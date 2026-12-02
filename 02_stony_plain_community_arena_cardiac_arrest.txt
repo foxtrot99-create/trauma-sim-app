@@ -1,0 +1,15 @@
+SCENARIO ID: FA-02
+TITLE: Community Hockey Arena - Sudden Adult Cardiac Arrest (ZERO-KIT BYSTANDER + WALL AED)
+SETTING: Municipal recreation arena lobby, Stony Plain, AB (Saturday morning minor hockey tournament)
+RESPONDER ROLE: Off-duty Standard First Aider (Level C) — YOU HAVE NO KIT ON YOU (wall AED cabinet is 15 metres away)
+
+DISPATCH / INITIAL SCENE ALERT:
+You are walking through the main lobby of the arena when a man in his late 50s standing near the concession stand suddenly clutches his chest, stumbles backward, and collapses hard onto the rubber mat floor. Parents nearby gasp and freeze. You have NO kit on your belt, but you see a red AED cabinet mounted on the concrete pillar 15 metres away near the main entrance. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: Safe indoor lobby; wet slush puddles near entrance mats, bystanders crowding closely around the casualty.
+- CASUALTY & PRIMARY SURVEY: Male, ~58 years old, lying supine on rubber matting. Completely unresponsive to shouting and firm shoulder tap/squeeze.
+- BREATHING CHECK (5-10 SECONDS): Not breathing normally—exhibits occasional gasping/snorting agonal breaths every 8–10 seconds. No normal chest rise.
+- CRITICAL ACTIONS: Responder must immediately call emergency services (or point directly to a specific bystander to call emergency services and bring the wall AED from the pillar), clear bystanders, bare the chest, wipe sweat/moisture off the chest, and start high-quality chest compressions immediately (30:2 at 100–120/min, depth 5–6 cm) until the AED arrives.
+- AED SEQUENCE: Once AED arrives and is powered on, it instructs applying pads to bare dry chest (upper right chest, lower left side). AED analyzes: "Shock advised. Stand clear." After clearing everyone visually and verbally and delivering Shock #1, responder must immediately resume chest compressions for 2 minutes (5 cycles of 30:2).
+- PROGRESSION: After 2 minutes of CPR following Shock #1, AED re-analyzes ("No shock advised") and the casualty begins coughing, groaning, and breathing spontaneously (shallow at 14/min, weak carotid/radial pulse returns). Responder should place him in the recovery position, keep him warm, monitor breathing continuously, and prepare handover for EMS arriving at 7 minutes.
