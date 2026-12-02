@@ -1,0 +1,40 @@
+SCENARIO 10: WELLHEAD PRESSURE RELEASE & SERVICE PLATFORM FALL — MULTI-SYSTEM BLUNT TRAUMA (ROCKY MOUNTAIN HOUSE, AB)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Sour gas / deep-basin wellsite lease ~35 km southwest of Rocky Mountain House, Alberta (Clearwater County foothills).
+- Weather & Conditions: -7°C, gusty west wind (20 km/h), snow-packed gravel lease pad around the wellhead and service rig/coil unit.
+- EMS Response Times: Ground ALS out of Rocky Mountain House is 34 minutes away upon dispatch; STARS Air Ambulance out of Calgary / Edmonton is 38 minutes flight time upon launch.
+- Initial Alert: Over your site radio, the wellsite supervisor calls urgently: "Medic to the wellhead! Pressure kicked on the lubricator stack—knocked our operator off the 12-foot work platform onto the steel skid! Well is shut in!" You start inside your MTC parked ~55 meters upwind at the lease entrance.
+- Site Hazards: Wellhead master valves must be confirmed closed, bleed-off verified at 0 PSI, and H2S/LEL confirmed 0 ppm / 0% before medic approaches the wellhead base. (Supervisor confirms well shut-in and 0 ppm H2S/LEL immediately if asked.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Nathan", 35-year-old male well-testing / coiled-tubing operator wearing heavy winter FR coveralls, fall-arrest harness (unhooked at the moment of transfer), hard hat, and steel-toed winter boots.
+- Mechanism: Sudden unbled pressure release from a wellhead lubricator connection threw the worker backward off a ~3.7-meter (12-foot) elevated work platform onto the steel wellhead skid and frozen ground below.
+- Hidden Injuries:
+  1. Closed mid-shaft right femur fracture with obvious angulation, shortening, and ~1,000 mL internal thigh compartment blood loss (requires **traction splint** once C-spine/pelvis are cleared and patient is packaged).
+  2. Blunt left upper quadrant (LUQ) abdominal trauma with suspected splenic laceration causing progressive internal hemorrhage (abdominal tenderness/guarding developing over 10–15 minutes).
+  3. High-risk thoracic/lumbar and cervical spinal trauma from a 12-foot fall onto steel (requires full spinal motion restriction: manual C-spine, C-collar, scoop/long spine board with head blocks and straps).
+  4. Secondary hypothermia risk (-7°C windchill on frozen ground).
+- Baseline Vitals (at T+02:00):
+  * Mental Status: Alert, groaning in severe right thigh and left rib/abdominal pain, anxious (GCS 15 initially, trending to GCS 13 lethargic by T+15:00 if shock is not managed).
+  * Airway & Breathing: Airway patent; RR 24, shallow due to left lower rib/abdominal pain; SpO2 93% on room air initially, climbing to 98% with 15 LPM NRB oxygen.
+  * Circulation: HR 122 regular/weak initially, climbing to 136 thready over 12 minutes; BP 106/70 initially, trending downward toward 88/54 (compensated transitioning to decompensated Class II/III internal hemorrhagic shock).
+  * Skin: Pale, cool, diaphoretic; right thigh visibly swollen and shortened/externally rotated once winter coveralls are cut away.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Spinal & Multi-System Assessment Rules:
+  * Mechanism (12-foot fall onto steel) mandates immediate manual C-spine stabilization, C-collar application, and full spinal motion restriction before moving.
+  * Exposing the lower body and abdomen reveals a deformed, swollen mid-shaft right femur AND tender/guarding left upper abdomen (pelvis is stable to gentle inspection).
+- Traction Splint Rules (CRITICAL):
+  * Applying a **traction splint (Sager/Hare)** from the MTC to the isolated mid-shaft right femur fracture aligns the bone ends, reduces thigh compartment bleeding by ~300–400 mL, and stabilizes BP/pain.
+  * Contraindication check: Medic must confirm pelvis is stable and knee/ankle are intact before pulling traction.
+- Internal Hemorrhage & Hypothermia Management:
+  * Because internal splenic bleeding cannot be stopped in the field, definitive survival depends on **early STARS/ALS launch**, **15 LPM NRB oxygen**, **rapid transfer into the heated +21°C MTC** to prevent hypothermia-induced coagulopathy, and serial vitals every 5 minutes.
+  * Leaving Nathan on the frozen ground in -7°C wind for >10 minutes accelerates shock and drops BP below 80 systolic by T+16:00.
+- Bystanders: Wellsite supervisor ("Darryl") and two operators ("Evan" and "Mitch") are on scene to maintain radio/STARS contact, hold manual C-spine, fetch bags/collar/traction splint/scoop stretcher from the MTC, and assist with lifting.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: March 11, 2015 — Oilfield wellsite near Rocky Mountain House / Clearwater County, Alberta.
+- Official Reference: Alberta Occupational Health and Safety (OHS) Serious Incident Investigation Report & Energy Safety Canada Wellhead Pressure Release / Fall Alert (March 2015).
+- What Actually Happened: During wellhead lubricator/pressure-control operations on a foothills gas wellsite, trapped pressure released unexpectedly while an operator was working on an elevated service platform without fall-restraint tied off, knocking the worker ~12 feet onto the steel substructure below.
+- Actual Real-World Outcome: Coworkers shut in the well, initiated spinal immobilization and shock management with on-site medical responders, and transferred the worker to ground ALS and STARS Air Ambulance for transport to Calgary Foothills Medical Centre. The worker survived after emergency orthopedic and trauma surgery, prompting strict zero-pressure bleed-off verification and 100% tie-off rules on elevated wellhead platforms.

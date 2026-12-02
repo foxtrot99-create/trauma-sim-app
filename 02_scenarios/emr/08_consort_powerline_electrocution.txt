@@ -1,0 +1,40 @@
+SCENARIO 08: BOOM / PICKER TRUCK OVERHEAD POWERLINE CONTACT — ELECTROCUTION & CARDIAC ARREST (CONSORT, AB)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Multi-well oilfield battery / lease pad ~20 km east of Consort, Alberta (Special Area No. 4).
+- Weather & Conditions: +12°C, dry prairie grass and gravel pad, clear sky, light breeze.
+- EMS Response Times: Ground ALS out of Consort / Coronation is 26 minutes away upon dispatch; STARS Air Ambulance out of Calgary is 52 minutes flight time upon launch.
+- Initial Alert: Over your site radio, a frantic swamper yells: "Medic to Pad 7! The picker truck boom hit the overhead powerlines! The driver jumped out and dropped—he's not moving!" You start inside your MTC parked ~60 meters away near the lease gate.
+- Site Hazards (CRITICAL — HIGH-VOLTAGE ENERGIZED SCENE):
+  * A 25 kV overhead distribution line is tangled across the raised knuckle-boom of the picker truck; one snapped phase conductor is dangling/arcing onto the gravel ~3 meters from the truck's outriggers, and the truck's rear tires are smoking/smoldering.
+  * The patient ("Brad") is lying supine on the gravel ~4 meters away from the picker truck tires (he jumped clear of the cab and was struck by step-potential / arcing ground current).
+  * SCENE ENTRY RULE: Medic MUST establish a minimum **10-meter (33-foot) exclusion perimeter** around the energized truck and downed wire, order the swamper NOT to run up to the truck/patient, and immediately notify the site supervisor / local utility (ATCO Electric) for emergency line de-energization.
+  * Once the site supervisor confirms via radio that the utility circuit breaker/recloser has tripped and been locked open at the substation (takes ~2 minutes after medic requests utility/site power isolation), the scene is safe to enter. Entering before power isolation results in fatal medic electrocution.
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Brad", 36-year-old male picker truck operator wearing FR coveralls, leather work gloves (charred across right palm), hard hat, and steel-toed boots.
+- Mechanism: High-voltage (25 kV) electrical contact when the picker boom struck an overhead distribution line during equipment offloading; current entered through his right hand/arm while touching the door handle/controls as he exited and exited through his left foot/boot.
+- Hidden Injuries:
+  1. Immediate electrical-induced **Ventricular Fibrillation (V-Fib) cardiac arrest** (pulseless, apneic).
+  2. Deep high-voltage electrical **entry burn** on the right palm/wrist and **exit burn** on the left plantar foot/heel (hidden inside leather glove and boot until exposed), with extensive underlying deep muscle/myoglobin injury (rhabdomyolysis risk).
+  3. Secondary blunt posterior scalp laceration and potential C-spine injury from collapsing backward onto the gravel pad.
+- Baseline Vitals (at T+03:30 once line is de-energized and medic reaches patient):
+  * Mental Status: Completely unresponsive (GCS 3: E1 V1 M1), no response to trapezius pinch.
+  * Airway & Breathing: Apneic (0 breaths/min), cyanotic face and lips; airway patent once jaw-thrust/head-tilt applied (no vomit initially).
+  * Circulation: Absent carotid pulse (0 bpm); heart is in coarse Ventricular Fibrillation (shockable rhythm on AED).
+  * Skin: Cool, pale/cyanotic, diaphoretic; charred leather glove on right hand, scorched sole/heel on left work boot.
+
+3. PROGRESSION & DETERIORATION RULES:
+- High-Voltage Perimeter Trap (CRITICAL): If the medic approaches within 10 meters of the truck/downed wire before requesting power isolation/confirmation, high-voltage ground gradient electrocutes the medic — immediate fatal outcome.
+- Immediate AED Priority (CRITICAL): Because the medic has an AED in their kit and is dealing with a witnessed electrical V-Fib arrest, **immediately powering on and applying the AED pads** (cutting open the FR coveralls/undershirt to bare the chest) is top priority alongside high-quality CPR (30:2 compressions + BVM at 15 LPM O2).
+- Resuscitation Timeline:
+  * Shock #1 via AED (coupled with immediate CPR + BVM 15 LPM O2) converts V-Fib into a perfusing sinus tachycardia (carotid pulse returns ~118 bpm, BP 96/60) after 1–2 cycles of CPR!
+  * If AED application is delayed beyond 6 minutes after reaching the patient, V-Fib degrades into asystole and the patient cannot be resuscitated.
+- Post-ROSC Care: Once pulses return, patient remains comatose (GCS 5) with shallow agonal breaths (8/min) — requires OPA insertion, ongoing assisted BVM ventilations at 10–12 breaths/min with 15 LPM O2, C-collar/spinal precautions, exposure and dry sterile dressings on right hand and left foot electrical burns, and transfer into the MTC for ALS/STARS intercept.
+- Bystanders: Swamper ("Tyler") and a lease operator ("Gord") are outside the 10-meter perimeter and can relay radio calls to the site supervisor/utility/STARS and assist with CPR compressions once the line is confirmed de-energized.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: August 16, 2011 — Oilfield lease site near Consort / Special Area No. 4, Alberta.
+- Official Reference: Alberta Occupational Health and Safety (OHS) Fatality Investigation Report (Consort Overhead Powerline Contact Incident, August 2011) & Energy Safety Canada Electrical Contact Safety Alert.
+- What Actually Happened: During equipment offloading on an oilfield lease pad, a picker truck operator raised the articulated boom into an overhead 25 kV powerline. When the operator attempted to exit the energized truck, high-voltage electrical current passed through his body to the ground.
+- Actual Real-World Outcome: Coworkers maintained a safe perimeter until utility personnel confirmed the circuit was de-energized, then initiated CPR and emergency response, but the worker succumbed to electrocution-induced cardiac arrest. The investigation reinforced strict minimum limits of approach (7+ meters), dedicated spotters near overhead lines, and the "stay in the cab / bunny-hop clear" protocol during powerline contact.

@@ -1,0 +1,37 @@
+SCENARIO 02: RIG FLOOR ROTATING EQUIPMENT / PIPE STRUCK-BY (GRANDE PRAIRIE, AB)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Active drilling rig lease site ~60 km south of Grande Prairie, Alberta (Wapiti area).
+- Weather & Conditions: -14°C, moderate northwest wind; rig floor is elevated ~5 meters (16 feet) via steep metal stairs, slippery with drilling mud and ice.
+- Ambient Noise: High background engine and generator noise near the rig floor until drawworks/rotary operations are shut down (stethoscope auscultation is nearly impossible until machinery is idled/shut down).
+- EMS Response Times: Ground ALS out of Grande Prairie is 45 minutes away upon dispatch; STARS Air Ambulance out of Grande Prairie is 22 minutes flight time upon launch (requires clearing a safe lease landing zone).
+- Initial Alert: Your site radio crackles urgently: "Medic to the rig floor! Floorhand got hit by the pipe/rotary—he's down hard by the rotary table!" You start inside your MTC parked at the edge of the lease pad, ~60 meters from the rig stairs.
+- Site Hazards: Rotary table brake must be locked, hoisting clutch disengaged, and rig floor power/air slips secured before medic approaches the rotary table. (Driller and rig manager confirm lockout/safe floor immediately if requested.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Jordan", 32-year-old male floorhand wearing winter FR coveralls, hard hat (knocked off beside him with a cracked shell), safety glasses, and steel-toed winter boots.
+- Mechanism: High-energy blunt rotational/whipping impact to the right side of the face, jaw, and temporal skull when trapped torque in the drill string released unexpectedly during tripping/unscrewing operations.
+- Hidden Injuries:
+  1. Severe traumatic brain injury (TBI) with rising intracranial pressure (ICP) and right temporal/basilar skull fracture (developing Battle's sign / blood from right ear canal).
+  2. Unstable right mandibular/maxillofacial fracture causing active intraoral bleeding and pooling blood/secretions in the oropharynx (immediate airway threat).
+  3. High-risk cervical spine injury from violent rotational lateral-flexion impact.
+  4. Secondary hypothermia risk (-14°C wind on an open/semi-sheltered rig floor).
+- Baseline Vitals (at T+02:30):
+  * Mental Status: Unresponsive to verbal stimuli (GCS 6: E1 V1 M4 — withdraws/flexes abnormally to trapezius pinch).
+  * Airway: Compromised — gurgling respirations from blood and saliva pooling in the back of the throat; intact gag reflex initially (rejects OPA; tolerates carefully sized NPA ONLY if no midface/cribriform plate instability, or requires jaw thrust + frequent suctioning + lateral/recovery positioning once C-spine is secured).
+  * Breathing: RR 14, irregular and sonorous/gurgling until suctioned; SpO2 87% on room air initially, rising to 96–98% with suctioning and 15 LPM NRB oxygen.
+  * Circulation: HR 64 initially, trending downward to 52 (Cushing's reflex bradycardia); BP 168/98, rising to 184/106 (widening pulse pressure from rising ICP).
+  * Pupils: Right pupil 6 mm and sluggish/non-reactive; left pupil 3 mm and briskly reactive (unilateral blown pupil).
+  * Skin: Cool, pale, dry; face smeared with blood from mouth and right ear.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Airway Timer (CRITICAL): Blood is actively pooling in the airway. If the medic does not perform a modified jaw thrust and suction the oropharynx within 4 minutes of reaching the patient, SpO2 drops below 78%, triggering hypoxic bradycardia and cardiac arrest by T+09:00.
+- C-Spine & Packaging: Because the patient is on an elevated rig floor (16 ft up steep metal stairs), extracting him to the warm MTC requires explicit C-spine stabilization, C-collar application, securing onto a scoop stretcher/long spine board with head blocks and straps, and recruiting 4–5 rig crew members to safely carry him down the rig stairs.
+- Hypoxia/Hypotension Prevention: Maintaining SpO2 >94% via suction + 15 LPM O2 and preventing hypothermia prevents secondary brain injury until STARS/ALS arrival.
+- Bystanders: Rig manager ("Grant") and two roughnecks ("Cole" and "Brett") are on the rig floor and will follow clear instructions (calling STARS/ALS, locking out equipment, fetching bags/scoop stretcher/C-collar from MTC, assisting with stair carry).
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: December 12, 2010 (09:45 a.m.) — Drilling rig near Grande Prairie, Alberta (Wapiti area) [1.2.5, 1.3.9].
+- Official Reference: Alberta Occupational Health and Safety (OHS) Fatality Investigation Report No. F-399123 [1.2.3, 1.2.5].
+- What Actually Happened: During drilling operations on a directional wellbore, a 32-year-old floorhand was positioned near the rotary table while the crew was unscrewing/tripping drill pipe [1.2.5, 1.2.6, 1.2.7]. Trapped torque in the drill string released unexpectedly when the hoisting assembly rotated, causing rotating equipment/pipe to strike the floorhand in the head [1.2.5, 1.2.7].
+- Actual Real-World Outcome: Co-workers found the floorhand unresponsive on the rig floor with severe blunt cranial trauma and initiated emergency response; the worker succumbed to his head injuries [1.2.7]. The investigation resulted in industry safety directives addressing trapped drill-string torque, rotary brake interlocks, and clear crew communication before engaging hoisting clutches [1.2.5].

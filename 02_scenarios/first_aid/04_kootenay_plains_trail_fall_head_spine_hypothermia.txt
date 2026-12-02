@@ -1,0 +1,22 @@
+SCENARIO ID: FA-04
+TITLE: Backcountry Foothills Trail - Icy Embankment Fall & Suspected Spine / Hypothermia (ZERO-KIT BYSTANDER)
+SETTING: Snow-covered multi-use trail near Rocky Mountain House / Kootenay Plains, AB (-8C, light wind, late afternoon)
+RESPONDER ROLE: Off-Duty Standard First Aider (Level C) out for a walk — YOU HAVE NO FIRST AID KIT (only your winter coat, extra fleece layer in daypack, toque, gloves, and cell phone)
+
+DISPATCH / INITIAL SCENE ALERT:
+You are walking along a snowy foothill trail when you hear someone groan from the bottom of a steep 4-metre icy rock embankment just off the trail. Looking down, you see a hiker in his late 20s lying twisted on his side on packed snow next to a fallen pine log, clutching his neck and shivering uncontrollably. You have NO first aid kit with you—only your winter daypack, extra fleece, winter gloves, and cell phone (1 bar of cell signal). What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: Steep, slick ice-covered 4-metre slope; loose rocks above; -8C ambient temperature with snow contact rapidly pulling heat from the casualty. Responder must choose a safe, controlled route down without slipping onto the casualty.
+- MECHANISM & CASUALTY: Kyle (28M) slipped on ice at the top of the embankment and tumbled 4 metres, striking his upper back and helmetless head against the frozen ground.
+- PRIMARY SURVEY:
+  * Responsiveness: Awake, alert, oriented, groaning in pain ("Don't move me, my neck hurts and my fingers feel tingly").
+  * Spine: High-risk mechanism + midline cervical spine tenderness + bilateral tingling/numbness in fingers = strong suspected spinal injury. Responder must immediately instruct Kyle not to move and hold manual C-spine stabilization.
+  * Airway & Breathing: Airway open, talking in full sentences. Breathing 20/min, slightly shallow due to rib pain and shivering.
+  * Circulation & Bleeding: No major external bleeding (minor forehead abrasion already clotted). Radial pulse 104 bpm, regular. Skin cold, pale, active uncontrollable shivering (mild hypothermia).
+- ZERO-KIT / IMPROVISED MANAGEMENT:
+  * Call emergency services early (share GPS/trailhead location, mechanism, suspected C-spine + cold exposure).
+  * Maintain manual C-spine stabilization without moving his neck/spine unnecessarily.
+  * Prevent further heat loss using ONLY available items: tuck extra fleece/jacket gently over his torso and legs (and slide a folded layer under exposed areas without rolling/twisting the spine), keep his toque on, shield from wind. Do NOT give hot drinks or rub extremities.
+- SECONDARY / SAMPLE: Midline neck pain, left shoulder bruising, tingling in both hands, intact ankle/toe movement. Allergies: None. Meds: None. Last meal: Trail mix 1 hour ago.
+- PROGRESSION: If responder maintains C-spine, activates emergency services/SAR, insulates him from the cold, and monitors ABCs/neuro status, Kyle remains stable and conscious until conservation officers / EMS arrive at 22 minutes.

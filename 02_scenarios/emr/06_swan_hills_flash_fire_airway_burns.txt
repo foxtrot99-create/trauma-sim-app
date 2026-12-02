@@ -1,0 +1,39 @@
+SCENARIO 06: WELLHEAD HYDROCARBON VAPOUR FLASH FIRE — AIRWAY & THERMAL BURNS (SWAN HILLS, AB)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Remote oilfield wellhead / service rig lease site ~25 km north of Swan Hills, Alberta.
+- Weather & Conditions: -8°C, light snow flurries, calm wind; snow-covered lease pad around the wellhead and accumulator shack.
+- EMS Response Times: Ground ALS out of Swan Hills / Whitecourt is 48 minutes away upon dispatch; STARS Air Ambulance out of Edmonton is 44 minutes flight time upon launch (immediate early launch is critical for rapid sequence intubation).
+- Initial Alert: Over your site radio, the toolpush yells: "Medic to the wellhead! Hydrocarbon flash fire—we got the fire out with extinguishers, but Derek took the blast right in the face and chest!" You start inside your MTC parked ~50 meters upwind at the lease entrance.
+- Site Hazards: Wellhead master valves must be closed, ignition sources killed, and LEL/gas readings confirmed at 0% before medic enters the wellhead perimeter. (Toolpush confirms well is shut in and atmosphere clear immediately if asked.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Derek", 29-year-old male roughneck/derrickhand wearing winter FR coveralls (charred/singed across the upper chest and shoulders, melted synthetic neck gaiter/balaclava around his collar), hard hat (visor warped/melted), and gloves.
+- Mechanism: Sudden ignition of accumulated hydrocarbon vapours near the wellhead during winter cold-weather operations, producing a brief, intense flash flame directly into the patient's face, neck, and upper torso.
+- Hidden Injuries:
+  1. Acute supraglottic thermal & inhalation airway burn with rapidly progressing laryngeal edema (time-critical airway compromise).
+  2. Full-thickness (3rd-degree) circumferential/anterior neck and upper chest burns (~14% TBSA) plus partial-thickness (2nd-degree) facial and bilateral hand/wrist burns (~9% TBSA) — total ~23% TBSA.
+  3. Early carbon monoxide (CO) inhalation exposure (falsely normal pulse oximeter reading until late hypoxia).
+  4. High risk of rapid hypothermia once burned skin loses thermoregulation in -8°C weather.
+- Baseline Vitals (at T+02:00):
+  * Mental Status: Alert, agitated, terrified, sitting on a wooden crate near the doghouse coughing up black carbonaceous sputum.
+  * Airway: Patent initially, but singed nasal hairs/eyebrows, soot around mouth/nostrils, hoarse/raspy voice, and painful swallowing. Develops audible inspiratory stridor by T+08:00 if not supported/monitored, progressing toward complete upper-airway obstruction by T+16:00–18:00.
+  * Breathing: RR 26, shallow and raspy; coughing carbonaceous soot; SpO2 reads 97% on pulse oximeter (artificially elevated due to carboxyhemoglobin) despite tissue hypoxia; bilateral wheezes/rhonchi developing on auscultation.
+  * Circulation: HR 134 regular/rapid; BP 138/88 initially (trending down toward 98/62 over 25 minutes as burn capillary leak develops).
+  * Skin: Blistering, charred, and erythematous burns across face, anterior neck, upper chest, and hands; intact skin is pale and cool.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Early STARS Activation (CRITICAL): Because Alberta EMRs cannot perform RSI/intubation and supraglottic edema will eventually occlude the airway, calling STARS + Ground ALS immediately upon size-up is vital so an ALS/STARS airway team intercepts before complete obstruction.
+- Airway & Oxygen Rules:
+  * Medic MUST administer **15 LPM high-flow O2 via Non-Rebreather Mask** immediately (both to maximize oxygenation and displace carbon monoxide).
+  * Do NOT force an OPA into an awake patient with an intact gag reflex (triggers laryngospasm/vomiting). Prepare BVM + suction at bedside in case stridor progresses to respiratory failure/loss of consciousness (at which point gentle BVM positive-pressure ventilation is required until ALS arrives).
+- Burn & Cooling Trap (CRITICAL):
+  * Do NOT apply ice, snow, or prolonged cold-water dousing in -8°C weather — burned patients lose core heat rapidly and develop lethal hypothermia.
+  * Cut away smoldering/singed clothing (do NOT peel off fabric adhered to burned skin), remove rings/watches from burned hands before swelling sets in, cover burns loosely with **dry sterile burn sheets/dressings** (from Trauma Bag), move Derek into the warm +21°C MTC, and cover with clean blankets.
+- Bystanders: Toolpush ("Ray") and two roughnecks ("Shane" and "Cody") are available to maintain radio/STARS contact, fetch bags/burn sheets from the MTC, and assist with transfer.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: November 29, 2013 — Well-servicing / oilfield lease near Swan Hills, Alberta.
+- Official Reference: Alberta Occupational Health and Safety (OHS) Investigation Report & Energy Safety Canada Hydrocarbon Flash Fire Safety Alert (November 2013).
+- What Actually Happened: During cold-weather well-servicing operations near Swan Hills, hydrocarbon vapours accumulated around the wellhead area and ignited from a nearby unisolated ignition source, creating a sudden flash fire that engulfed a worker standing beside the wellhead.
+- Actual Real-World Outcome: Coworkers extinguished the flames and shut in the well while on-site medical personnel initiated high-flow oxygen, burn dressings, and active warming before STARS Air Ambulance airlifted the worker to the University of Alberta Hospital Firefighters' Burn Treatment Unit in Edmonton. The worker survived after intensive airway management and skin grafting, leading to strict winter vapour-monitoring and ignition-source isolation mandates.

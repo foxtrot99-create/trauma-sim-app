@@ -1,0 +1,37 @@
+SCENARIO 09: UNGUARDED ROTATING PUMP DRIVELINE — UPPER EXTREMITY TRAUMATIC AMPUTATION (WAINWRIGHT, AB)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Multi-well oilfield injection / booster pump station ~30 km south of Wainwright, Alberta (MD of Wainwright No. 61).
+- Weather & Conditions: -4°C, overcast, light snow dusting on compacted gravel around the pump building; inside the semi-enclosed pump house it is noisy until pumps are locked out.
+- EMS Response Times: Ground ALS out of Wainwright is 26 minutes away upon dispatch; STARS Air Ambulance out of Edmonton is 46 minutes flight time upon launch.
+- Initial Alert: Over your site radio, an operator screams: "Medic to Booster Station 2! Mechanic got his arm caught in the pump drive shaft—we hit the E-stop, he's bleeding bad!" You start inside your MTC parked ~35 meters from the pump building entrance.
+- Site Hazards: Although the operator hit the Emergency Stop button, the pump motor power breaker must be locked/tagged out (LOTO) and hydraulic/line pressure verified at zero before reaching into or beside the drive skid. (Operator confirms electrical breaker is tripped and locked out immediately if asked.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Trevor", 47-year-old male millwright/mechanic wearing winter FR coveralls (right sleeve ripped away at the shoulder/upper arm), mechanic's gloves, and safety glasses.
+- Mechanism: While inspecting a vibrating injection pump bearing with the driveline guard removed, the cuff of his right coverall sleeve caught on the rotating PTO/drive coupling, violently avulsing and amputating his right arm just below the mid-humeral level before the operator hit the E-stop.
+- Hidden Injuries:
+  1. Complete traumatic amputation of the right upper extremity at the mid-to-proximal humerus (~8 cm distal to the axillary fold/shoulder joint) with brisk, pulsatile arterial bleeding from the transected brachial artery.
+  2. Severe soft-tissue degloving/avulsion extending toward the right anterior deltoid/axilla.
+  3. Rapidly progressing Class III hemorrhagic shock complicated by -4°C ambient temperatures.
+- Baseline Vitals (at T+01:45):
+  * Mental Status: Alert, intensely pale, panicked, screaming in severe pain, sitting slumped against the metal pump skid holding his mangled right upper stump against his chest with his left hand.
+  * Airway & Breathing: Airway patent; RR 30, rapid and shallow; SpO2 92% on room air initially, rising to 98% with 15 LPM NRB oxygen.
+  * Circulation: Left radial pulse rapid and weak at 134 bpm; BP 96/60 initially, dropping rapidly toward 76/46 over 6–8 minutes if brachial hemorrhage is not arrested immediately.
+  * Skin: Pale, cool, clammy/diaphoretic; heavy bright-red arterial blood pooling onto the grating and dripping into the drip pan beneath the skid.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Hemorrhage Control (CRITICAL):
+  * Because the amputation is at the mid-to-proximal humerus (~8 cm below the axilla), there is just enough proximal upper arm to seat a **CAT tourniquet high and tight** above the amputation stump (or if bleeding persists from proximal soft-tissue avulsion, supplement with **hemostatic gauze wound packing + direct pressure**).
+  * If arterial bleeding is not controlled within 6 minutes of patient contact, Trevor loses >1,500 mL of blood, drops into uncompensated Class IV shock/unconsciousness by T+08:00, and arrests by T+12:00.
+- Amputated Part Management (SECONDARY — ONLY AFTER LIFE THREATS CONTROLLED):
+  * The severed right forearm/hand lies inside the pump skid pan ~1.5 meters away once the machine is locked out.
+  * Proper care: Rinse gross oil/gravel gently with sterile saline if available, wrap in **sterile moistened gauze/dressing**, place inside a **sealed plastic bag**, and place that bag on **cold packs / ice-water slush** (NEVER place the severed limb directly on ice or submerged directly in water/ice, which causes tissue frostbite and ruins replantation viability).
+- Hypothermia & Transport Packaging: Move Trevor into the warm +21°C MTC via stretcher/walking assist with C-spine precautions if needed, administer 15 LPM NRB oxygen, cover with warm blankets, and prepare for rapid ALS/STARS handover.
+- Bystanders: Station operator ("Wade") and a junior helper ("Liam") are on scene to lock out the breaker, call ALS/STARS, fetch bags/stretcher from the MTC, and recover/bag the severed limb once instructed.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: October 9, 2013 — Oilfield booster / pump facility near Wainwright / Lloydminster corridor, Alberta.
+- Official Reference: Alberta Occupational Health and Safety (OHS) Serious Incident Investigation Report & Energy Safety Canada Rotating Equipment Guarding Alert (October 2013).
+- What Actually Happened: While troubleshooting a running oilfield transfer/injection pump assembly with a protective shaft guard removed, a mechanic's sleeve became entangled in the rotating coupling/driveline, resulting in a catastrophic upper-extremity amputation.
+- Actual Real-World Outcome: Coworkers activated the emergency stop, applied emergency hemorrhage control to the upper arm, and arranged rapid EMS/air ambulance transport to an Edmonton trauma centre. The worker survived with a permanent upper-limb amputation, prompting strict Alberta OHS enforcement of zero-energy lockout rules before removing any rotating equipment guards.

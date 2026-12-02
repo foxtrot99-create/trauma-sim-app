@@ -1,0 +1,19 @@
+SCENARIO ID: FA-05
+TITLE: Leduc Industrial Fabrication Shop - Chemical Eye Splash & Hot Coolant Scald (WORKPLACE KIT)
+SETTING: Heavy equipment repair & fabrication shop, Leduc, AB (Indoor shop bay)
+RESPONDER ROLE: Workplace Standard First Aider (Level C) with access to shop eyewash station and Level C First Aid kit
+
+DISPATCH / INITIAL SCENE ALERT:
+You are walking past Bay 2 in the fabrication shop when a pressurized radiator hose bursts on a service bench, spraying a mechanic across the face and right forearm with hot industrial glycol/alkaline degreaser solution. He drops his wrench, clutches his right eye screaming "My eye! It's burning!", and stumbles backward toward an open floor drain. A wall-mounted plumbed eyewash station is 6 metres away, and the shop Level C First Aid kit is on the tool crib wall. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: Wet, slippery chemical/coolant puddle across the concrete floor around Bay 2; hot engine manifold nearby; active chemical irritant on face and clothing. Responder must put on nitrile gloves (and eye protection if available) before touching the casualty.
+- CASUALTY & INJURIES: Devon (41M), conscious, agitated, in severe pain.
+  1. Right eye: Red, tearing heavily, severe burning pain from alkaline chemical splash; left eye unaffected.
+  2. Right forearm: Partial-thickness (second-degree) thermal scald burn (~12 cm x 8 cm) with redness and early blistering; shop shirt sleeve is soaked in hot chemical/coolant.
+- CRITICAL INTERVENTIONS:
+  1. Immediate continuous flushing of the RIGHT eye at the plumbed eyewash station for a full 15–20 minutes, tilting his head so the right eye is LOWER than the left eye (preventing chemical runoff from contaminating the uninjured left eye), gently holding eyelids open.
+  2. Remove contaminated wet shirt/watch/rings from the right forearm carefully, and cool the forearm thermal burn with cool running water for 10–20 minutes (do NOT apply ice, butter, or ointments).
+  3. Activate emergency services / workplace first aid response and check the product SDS/WHMIS label if a coworker can retrieve it safely without delaying irrigation.
+  4. After cooling, cover the forearm burn loosely with a dry, sterile, non-stick dressing.
+- PROGRESSION: If responder flushes the right eye immediately with proper head tilt and cools the forearm burn, pain decreases and vision is preserved when EMS arrives at 10 minutes.

@@ -1,0 +1,34 @@
+SCENARIO 01: PRESSURIZED WATER TRANSFER PIPING / HOSE FAILURE (FOX CREEK, AB)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Remote oilfield water-transfer / wellsite pad near Fox Creek, Alberta.
+- Weather & Conditions: -6°C, light wind, muddy/wet lease pad around the pump and manifold skid.
+- EMS Response Times: Ground ALS out of Fox Creek is 25 minutes away upon dispatch; STARS Air Ambulance out of Grande Prairie is 42 minutes away upon launch.
+- Initial Alert: Over site radio, an operator yells: "Medic to the water transfer manifold! Line blew apart—guy is down on the ground!" The medic starts inside their heated MTC parked 40 meters away.
+- Site Hazards: Pump must be shut down and line pressure bled to zero before medic enters the hazard zone. (Site supervisor confirms shutdown immediately if requested.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Tyler", late 20s / 30-year-old male worker wearing heavy insulated winter FR coveralls, jacket, and work boots.
+- Mechanism: High-pressure water transfer pump revved/over-pressurized; piping components and hose coupling detached violently, striking the worker's left proximal thigh and hip.
+- Hidden Injuries:
+  1. Deep 8 cm jagged laceration on the proximal anteromedial left thigh (~4 cm below the inguinal crease) severing a major branch of the femoral artery/venous plexus (life-threatening hemorrhage).
+  2. Closed proximal left femur / hip fracture with local swelling and deformity.
+  3. Rapid environmental hypothermia accelerated by -6°C weather and water-soaked winter coveralls.
+- Baseline Vitals (at T+02:00):
+  * Mental Status: Alert and anxious, complaining of severe leg pain and cold; progresses to lethargy/unresponsiveness around T+09:00–10:00 if blood loss continues.
+  * Airway: Patent initially; develops tongue/soft-tissue snoring obstruction once LOC drops below GCS 8 (requires jaw thrust + OPA).
+  * Breathing: RR 22 initially, climbing to 28 shallow as hemorrhagic shock and metabolic acidosis progress; SpO2 94% on room air initially, dropping to 88-91% without high-flow O2.
+  * Circulation: HR 118 weak/rapid initially, climbing to 136+ thready; BP 104/68 initially, dropping to 82/50 (decompensated Class III shock) unless hemorrhage is stopped.
+  * Skin: Pale, cool, diaphoretic; shivering violently on wet ground.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Hemorrhage: Direct pressure over thick winter coveralls slows bleeding slightly (~30%) but fails to stop arterial flow. Medic MUST cut/expose the limb and apply a high-and-tight CAT tourniquet above the wound (4 cm below inguinal crease is sufficient clearance) to achieve hemorrhage control.
+- Untreated Hemorrhage Timer: If tourniquet is not applied within 12 minutes of injury, patient progresses to Class IV shock and arrests at ~15 minutes.
+- Hypothermia Timer: Leaving the patient on the wet -6°C ground in soaked coveralls without moving into the warm MTC (+21°C) and removing wet clothing accelerates coagulopathy and shock.
+- Bystanders: Two coworkers on scene ("Worker 1" and "Devon") are willing and able to follow clear, single-task instructions (calling STARS/ALS, fetching bags/scoop stretcher from MTC, holding direct pressure).
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: October 23, 2016 — Oilfield worksite near Fox Creek, Alberta.
+- Official Reference: Alberta Occupational Health and Safety (OHS) Fatality Investigation Report No. F-OHS-111897-EAFEA.
+- What Actually Happened: During water transfer operations pumping water for wellsite activities, a trailer-mounted water transfer pump began revving and over-pressurized. Piping components and a pressurized hose assembly detached violently from the pump and struck a 47-year-old contractor in the hazard zone.
+- Actual Real-World Outcome: Co-workers and on-site responders initiated emergency care and transported the injured worker to the healthcare centre in Fox Creek, where he succumbed to his injuries later that evening. The incident led to renewed Alberta OHS and industry safety directives regarding pipe restraint systems (whip-checks), pressure-relief safeguards, and strict exclusion zones around pressurized transfer pumps and lines.

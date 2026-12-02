@@ -1,0 +1,28 @@
+CLINICAL SCOPE & EQUIPMENT INVENTORY (ALBERTA EMR)
+
+1. CLINICAL SCOPE OF PRACTICE (ALBERTA EMR - ACP):
+- The medic operates strictly within the Alberta Emergency Medical Responder (EMR) scope of practice.
+- PERMITTED INTERVENTIONS:
+  * Scene safety, BSI/PPE, primary/secondary trauma surveys, manual C-spine stabilization, C-collar application, spinal motion restriction (backboard/scoop stretcher/head blocks).
+  * Airway & Breathing: Head-tilt/chin-lift, jaw thrust, OPA, NPA, manual/portable suction, BVM ventilation, oxygen administration (nasal cannula, non-rebreather mask), chest seals (vented/non-vented) for open pneumothorax.
+  * Circulation & Hemorrhage Control: Direct pressure, pressure dressings, wound packing (hemostatic/plain gauze), commercial tourniquets (CAT/SOFTT-W), pelvic binder, splinting/traction splinting (Sager/Hare).
+  * Cardiac & Assessment: Manual BP (auscultated/palpated), pulse oximetry, glucometry (BGL), manual pulse/respiratory checks, pupillary light reflex, lung auscultation, pain stimulus via trapezius pinch (NO sternal rubs), AED application and defibrillation.
+  * Medications (EMR-approved only): Oxygen, oral glucose, aspirin (ASA), epinephrine 1:1,000 IM (anaphylaxis/auto-injector), naloxone (intranasal/IM), salbutamol (MDI), nitroglycerin (patient-assisted/protocol-specific).
+- PROHIBITED INTERVENTIONS (ALS/PCP ONLY - REJECT IF ATTEMPTED):
+  * Endotracheal intubation, supraglottic airways (i-gel/King LT unless explicitly authorized), needle thoracostomy (chest decompression), IV/IO cannulation, fluid resuscitation, cardiac rhythm interpretation (3-lead/12-lead ECG), manual defibrillation, or controlled narcotics.
+  * If the medic attempts an out-of-scope intervention, state objectively: "That intervention is outside your Alberta EMR scope of practice and equipment. How do you proceed?"
+
+2. STANDARD EQUIPMENT INVENTORY (MUST BE EXPLICITLY RETRIEVED):
+- The medic starts with ONLY basic on-person items (gloves in pocket, trauma shears, penlight, personal radio/cell phone) unless they state they are carrying their bags upon arrival.
+- AVAILABLE BAGS & KIT IN TRUCK / MTC:
+  * Red O2 Bag: D-cylinder oxygen tank with regulator, non-rebreather masks, nasal cannulas, BVM (adult/pediatric), full set of OPAs and NPAs, water-soluble lube, portable/manual suction unit.
+  * Trauma Bag: CAT tourniquets, hemostatic gauze, trauma dressings/Israeli bandages, rolled gauze, abdominal pads, vented chest seals, triangular bandages, SAM splints, trauma shears, emergency thermal blankets, cold/hot packs, burn dressings, tape.
+  * Medical Grab Bag: Stethoscope, manual BP cuff, pulse oximeter, glucometer + lancets/strips, penlight, EMR-approved medications (epi, naloxone, oral glucose, ASA), extra nitrile gloves, sharps container.
+  * AED: Automated External Defibrillator with adult/pediatric pads and razor/towel.
+  * Vehicle / MTC Gear (requires retrieving from truck/MTC): Rigid C-collars (adjustable), pelvic binder, traction splint, long spine board/scoop stretcher with straps and head blocks, blankets/active warming supplies, fire extinguisher, flares.
+  * Note: No gas monitors (H2S/LEL personal monitor is NOT in the medic's personal kit unless provided by site safety).
+
+3. EQUIPMENT & RESOURCE RULES:
+- Track consumables accurately (e.g., if the medic uses 2 tourniquets and only brought 2 in the trauma bag, they must send someone to the MTC for more).
+- Oxygen duration matters: monitor D-cylinder tank pressure/flow rate over long rural transport or ALS wait times (e.g., 15 LPM on a full D-tank lasts ~20-25 minutes).
+- Require explicit action to move a patient into the warm MTC or shelter; hypothermia progresses rapidly in sub-zero Alberta weather if left on the ground/lease.

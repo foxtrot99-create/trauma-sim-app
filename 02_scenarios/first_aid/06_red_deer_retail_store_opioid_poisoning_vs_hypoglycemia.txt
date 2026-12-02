@@ -1,0 +1,19 @@
+SCENARIO ID: FA-06
+TITLE: Commercial Alleyway / Loading Alcove - Unresponsive Person (ZERO-KIT BYSTANDER + WALL NALOXONE)
+SETTING: Sheltered loading alcove behind a strip mall, Red Deer, AB (Cool overcast morning, 4C)
+RESPONDER ROLE: Certified Standard First Aider (Level C) walking to your vehicle — YOU HAVE NO KIT ON YOU (a community Take-Home Naloxone & AED box is mounted inside the adjacent grocery store entrance 20 metres away)
+
+DISPATCH / INITIAL SCENE ALERT:
+As you walk past a sheltered loading alcove behind the strip mall, you spot a young man slumped awkwardly against a concrete wall beside a backpack, completely motionless, with bluish-grey lips. You have NO first aid kit on your person, though you know there is a public AED and Naloxone cabinet just inside the grocery store doors 20 metres away. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: Concrete alcove; an uncapped syringe and small foil packet lie on the ground 30 cm from his right hand (needlestick/sharps hazard—responder must visually scan the ground and avoid kneeling on or touching sharps).
+- CASUALTY & PRIMARY SURVEY:
+  * Responsiveness: Male (~25 years old), completely unresponsive to shouting and firm trapezius pinch / shoulder squeeze.
+  * Airway & Breathing (5-10 seconds): Airway partially occluded by slumped chin-to-chest posture. Once head-tilt/chin-lift is performed, breathing is dangerously slow and shallow at 4 breaths per minute (bradypnea with snoring respirations).
+  * Circulation: Carotid pulse present, slow and weak (~52 bpm). Skin cool, pale, cyanotic lips and nail beds. Pupils pinpoint (2 mm) if eyelids checked.
+- CRITICAL ZERO-KIT + PUBLIC ACCESS INTERVENTIONS:
+  1. Call emergency services immediately (or send a bystander to call emergency services AND bring the Naloxone + AED box from inside the grocery store entrance 20 metres away).
+  2. Open airway (head-tilt/chin-lift) and initiate rescue breathing immediately (1 breath every 5–6 seconds for an adult with a pulse) using the barrier mask from the store kit once retrieved (or hands-only/compression-only CPR if unwilling to give unprotected rescue breaths without a barrier—examiner accepts either safe Red Cross option!).
+  3. Administer 1 spray of Intranasal Naloxone (4 mg) into one nostril once the store kit arrives, and continue rescue breathing while waiting 2–3 minutes for effect.
+- PROGRESSION: ~2.5 minutes after the first intranasal Naloxone dose (and continuous rescue breathing), the casualty gasps, begins breathing on his own at 14/min, and starts groaning/waking up confused. Responder must immediately place him in the recovery position (protecting airway from vomiting), keep him warm, stay calm/reassuring (risk of agitation/withdrawal), and wait for EMS arriving at 8 minutes.

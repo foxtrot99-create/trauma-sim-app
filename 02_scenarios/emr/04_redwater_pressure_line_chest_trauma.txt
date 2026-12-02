@@ -1,0 +1,39 @@
+SCENARIO 04: HIGH-PRESSURE WELL-SERVICING LINE FAILURE — PENETRATING CHEST TRAUMA (REDWATER, AB)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Oilfield well-servicing / coil-tubing lease site ~15 km northeast of Redwater, Alberta (Industrial Heartland / Sturgeon County corridor).
+- Weather & Conditions: -2°C, brisk east wind (15 km/h), hard-packed snow and ice across the lease pad.
+- Ambient Noise: High-decibel pump truck diesel engines idling down after an emergency kill; moderate wind noise makes subtle lung auscultation difficult outside the MTC.
+- EMS Response Times: Ground ALS out of Fort Saskatchewan / Redwater is 24 minutes away upon dispatch; STARS Air Ambulance out of Edmonton is 18 minutes flight time upon launch.
+- Initial Alert: Your site radio crackles with a sharp shout from the well-servicing supervisor: "Medic to the wellhead! A iron/hose connection let go under test pressure—one of our hands took it right in the chest!" You start inside your MTC parked ~50 meters upwind at the lease entrance.
+- Site Hazards: High-pressure pumping unit must be shut down, bleed-off valves opened, and wellhead isolated at zero PSI before medic enters the exclusion zone. (Supervisor confirms zero pressure immediately if asked.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Marcus", 38-year-old male well-servicing operator wearing insulated winter FR coveralls, fleece mid-layer, and hard hat.
+- Mechanism: A temporary high-pressure test connection failed during pressure testing, propelling a heavy metal fitting and high-pressure fluid/air blast directly into the patient's right anterior-lateral chest wall.
+- Hidden Injuries:
+  1. Open right anterior-lateral pneumothorax ("sucking chest wound") — ~4 cm ragged penetrating defect at the 4th intercostal space, right mid-clavicular/anterior axillary line, bubbling bloody air with every inspiration.
+  2. Multiple right-sided rib fractures (ribs 3–6) with severe localized pain and splinting, plus underlying pulmonary contusion.
+  3. Progressive tension pneumothorax risk if sealed with an unvented dressing or if the wound flap acts as a one-way valve without burping/venting.
+  4. Secondary mild hypothermia risk (-2°C windchill on the open lease pad).
+- Baseline Vitals (at T+02:00):
+  * Mental Status: Alert, intensely anxious, panicked, sitting upright/tripoding in the snow clutching his right chest, speaking in 2–3 word gasps ("Can't... catch... my breath...").
+  * Airway: Patent; trachea midline initially (shifts slightly left ONLY if unvented seal causes tension physiology).
+  * Breathing: RR 34, shallow, painful, asymmetrical chest rise (right side lagging); audible sucking/bubbling sound from right anterior chest wall once outer FR coveralls are opened; SpO2 84% on room air initially, climbing to 94–95% once chest seal + 15 LPM NRB oxygen are applied.
+  * Auscultation (if performed): Absent/severely diminished breath sounds on the right side; clear but rapid breath sounds on the left.
+  * Circulation: HR 128 regular/rapid; BP 112/74 initially (drops to 84/56 with JVD and worsening hypoxia if tension pneumothorax develops).
+  * Skin: Pale, cool, clammy/diaphoretic, mild circumoral cyanosis.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Exposure Trap (CRITICAL): Thick winter FR coveralls and fleece hide the sucking chest wound visually at first glance, though bubbly blood is soaking the right chest fabric. Medic MUST cut/open the upper layers to expose the chest wall.
+- Chest Seal & Venting Rules:
+  * Applying a **vented chest seal** (from Trauma Bag) + **15 LPM NRB oxygen** immediately stabilizes intrathoracic air entry and lifts SpO2 from 84% to ~94%.
+  * If the medic applies an **occlusive non-vented dressing** (e.g., taped plastic/defib pad) and does NOT periodically "burp" (lift one corner on exhalation) when respiratory distress worsens, air traps in the pleural space—triggering progressive tension pneumothorax (HR >140, BP <85 systolic, severe cyanosis, JVD) within 5–6 minutes.
+- Position of Comfort: Patient tolerates semi-Fowler's / upright position best; forcing him flat supine worsens dyspnea and drops SpO2 by 4–5%. Moving him into the warm MTC on a stretcher in semi-Fowler's preserves both oxygenation and core temperature.
+- Scope Boundary: Needle thoracostomy (chest decompression) is strictly OUT OF SCOPE for Alberta EMR—if attempted, reject per scope rules; proper EMR management is vented chest seal (or burping occlusive seal), high-flow O2, warm MTC environment, and rapid ALS/STARS intercept.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: February 18, 2014 — Wellsite / industrial service lease near Redwater / Sturgeon County, Alberta.
+- Official Reference: Alberta Occupational Health and Safety (OHS) Investigation Report & Energy Safety Canada High-Pressure Line Failure Alert (February 2014).
+- What Actually Happened: During pressure-testing operations on surface piping/well-servicing lines in sub-zero winter conditions, an improperly restrained connection failed under pressure. The sudden energy release propelled a metal fitting and pressurized blast into a worker's chest within the exclusion zone.
+- Actual Real-World Outcome: Coworkers executed emergency pump shutdown and on-site responders initiated airway/oxygenation and thoracic wound management before ground EMS and STARS air ambulance transported the worker to an Edmonton trauma centre. The worker survived after emergency thoracic surgery, and the investigation led to mandatory whip-check/restraint verification and exclusion-zone enforcement during all pressure tests.

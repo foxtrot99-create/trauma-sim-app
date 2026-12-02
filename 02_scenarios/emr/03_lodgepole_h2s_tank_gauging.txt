@@ -1,0 +1,39 @@
+SCENARIO 03: SOUR GAS (H2S) KNOCKDOWN AT PRODUCTION TANK BATTERY (LODGEPOLE / DRAYTON VALLEY, AB)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Remote multi-well oil and sour gas production battery ~35 km southwest of Drayton Valley, Alberta (Lodgepole area).
+- Weather & Conditions: +4°C, calm/stagnant air (zero wind — gas pools heavily in low areas and around tank dykes), damp spring ground.
+- EMS Response Times: Ground ALS out of Drayton Valley is 38 minutes away upon dispatch; STARS Air Ambulance out of Edmonton is 36 minutes flight time upon launch (requires landing upwind outside the hazard perimeter).
+- Initial Alert: Your site radio crackles with a panicked voice from a contract operator: "Medic to Battery 4! My swamper went up the catwalk to gauge Tank 2 and just collapsed on the grating! I'm climbing up to get him!" You start inside your MTC parked at the lease gate ~75 meters upwind from the tank battery.
+- Site Hazards (CRITICAL — NO SCBA IN MEDIC KIT):
+  * High-concentration Hydrogen Sulfide (H2S > 500 ppm) is venting/pooling from an open thief hatch on Tank 2 and settling around the tank dyke.
+  * The medic does NOT own or carry a Scott pack (SCBA) or personal gas monitor. Entering the tank dyke or climbing the catwalk without facility SCBA-equipped rescue personnel results in immediate medic knockdown and scenario failure.
+  * Facility operators have SCBA units in the battery control shack. The medic must immediately warn the second operator over the radio NOT to climb up without SCBA, stay upwind, and coordinate an SCBA-equipped operator rescue to bring the patient out to the cold/clean upwind zone.
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "caleb", 26-year-old male battery operator/swamper wearing FR coveralls, hard hat, and steel-toed boots.
+- Mechanism: Acute high-concentration H2S inhalation ("knockdown") while manually gauging a sour production tank through an open thief hatch during calm, zero-wind conditions.
+- Hidden Injuries:
+  1. Acute H2S cellular asphyxiation (cytochrome oxidase inhibition) causing immediate loss of consciousness and respiratory arrest / severe bradypnea.
+  2. Chemical pneumonitis and rapidly developing non-cardiogenic pulmonary edema (pink/frothy sputum and bilateral crackles/rales developing 5–10 minutes post-rescue).
+  3. Secondary blunt scalp/shoulder contusion from collapsing onto the metal catwalk grating (no unstable C-spine fracture, though C-spine precautions are warranted until cleared).
+- Baseline Vitals (once extracted to clean upwind zone at T+04:00):
+  * Mental Status: Unresponsive (GCS 4: E1 V1 M2 initially), slowly improving to GCS 8–9 after several minutes of high-flow oxygenation/ventilation if rescued promptly.
+  * Airway: Patent initially, but develops copious frothy/pink secretions as chemical pulmonary edema sets in.
+  * Breathing: Apneic (0 breaths/min) immediately upon extraction; requires immediate BVM ventilation with 15 LPM O2. Spontaneous agonal/shallow gasps (6–8/min) return after ~3 minutes of effective BVM ventilation, requiring continued assisted ventilations; SpO2 76% initially, climbing to 93–95% with BVM + 15 LPM O2.
+  * Circulation: HR 132 sinus tachycardia initially (dropping toward bradycardic arrest if apnea is not corrected within 3 minutes of extraction); BP 148/92 initially, trending down to 96/60 as hypoxia/pulmonary edema progresses.
+  * Pupils: 5 mm, sluggishly reactive bilaterally.
+  * Skin: Cyanotic lips/nailbeds initially, pale, cool, diaphoretic.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Scene Entry Trap (CRITICAL): If the medic enters the tank dyke or climbs the catwalk without SCBA (which the medic does not possess), the medic is overcome by H2S and collapses — immediate fatal outcome.
+- Operator Trap: If the medic fails to warn the second operator ("Dale") over the radio not to climb up unprotected, Dale also collapses on the catwalk, creating a two-patient mass-casualty incident.
+- Airway & Ventilation Timer: Once SCBA-equipped operators bring Caleb to the clean upwind area, he is apneic. If BVM ventilation with 15 LPM O2 is not started within 2 minutes of extraction, hypoxic cardiac arrest occurs.
+- Pulmonary Edema Progression: Around 6–8 minutes after extraction, auscultation reveals bilateral fine crackles/rales and frothy sputum in the airway, requiring suctioning and high-concentration O2/BVM positive-pressure support.
+- Oxygen Supply: Prolonged BVM bagging at 15 LPM drains a single D-cylinder in ~20 minutes; medic should request spare industrial/medical O2 cylinders from the battery safety shack if waiting 38 minutes for ALS.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: May 15, 2002 — Oil and sour gas production battery near Lodgepole / Drayton Valley, Alberta.
+- Official Reference: Alberta Occupational Health and Safety (OHS) Fatality Investigation Report (Lodgepole Sour Gas Battery H2S Incident, May 2002) & Energy Safety Canada H2S Case Study.
+- What Actually Happened: During manual tank gauging operations at a sour crude/gas battery under calm wind conditions, a worker opened a thief hatch on top of a production tank and was immediately overcome by a concentrated pocket of Hydrogen Sulfide (H2S) gas. A coworker attempting an unequipped rescue without Self-Contained Breathing Apparatus (SCBA) was also overcome by the toxic atmosphere.
+- Actual Real-World Outcome: Both workers succumbed to acute H2S inhalation toxicity before SCBA-equipped responders could extract them. The investigation reinforced mandatory sour-site rules: never attempt an H2S rescue without SCBA, maintain upwind staging, use personal H2S monitors, and rely on remote tank-gauging systems.

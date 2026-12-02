@@ -1,0 +1,37 @@
+SCENARIO 05: UNSECURED DRILL PIPE / TUBULAR RACK ROLL — PELVIC CRUSH TRAUMA (BROOKS, AB)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Oilfield wellsite / pipe staging pad ~28 km north of Brooks, Alberta (Newell County).
+- Weather & Conditions: -11°C, brisk prairie crosswind (25 km/h), hard-packed snow and ice around flatbed trailers and steel pipe racks.
+- EMS Response Times: Ground ALS out of Brooks is 28 minutes away upon dispatch; STARS Air Ambulance out of Calgary is 38 minutes flight time upon launch.
+- Initial Alert: Over site radio, a frantic rig hand yells: "Medic to the pipe racks! A bundle of tubing rolled off the trailer—pinned Kevin across the hips! We just rolled the pipe off him!" You start inside your MTC parked ~45 meters away on the edge of the lease.
+- Site Hazards: Remaining joints of tubing on the flatbed/pipe rack are unstable unless chocked/pinned and trailer hydraulics/winches are locked out. Medic must confirm pipe racks are chocked and secured before kneeling alongside the rack. (Crew foreman confirms chocking immediately if asked.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Kevin", 41-year-old male lease hand/rigger wearing insulated winter FR coveralls, winter jacket, hard hat, and steel-toed boots.
+- Mechanism: High-energy lateral/anterior-posterior crush across the pelvis and lower abdomen when several heavy joints of steel well tubing rolled off an unchocked rack/trailer bed, pinning his hips against the steel skid rail before coworkers levered the pipe clear.
+- Hidden Injuries:
+  1. Unstable "open-book" pelvic ring disruption with laceration of the internal iliac venous plexus (massive hidden retroperitoneal hemorrhage — up to 2,000+ mL internal blood capacity with minimal external bleeding).
+  2. Suspected lower urinary tract/bladder contusion (blood spotting at urethral meatus if exposed/inspected).
+  3. Mild-to-moderate hypothermia (-11°C windchill on snow/ice accelerating trauma coagulopathy).
+- Baseline Vitals (at T+02:00):
+  * Mental Status: Alert, pale, restless, groaning in severe deep hip/groin and lower back pain ("Feels like my hips are coming apart...").
+  * Airway & Breathing: Airway patent; RR 24, shallow due to pain; SpO2 93% on room air initially, climbing to 98% with 15 LPM NRB oxygen.
+  * Circulation: HR 124 regular/weak initially, climbing to 142 thready over 10 minutes if pelvis is not bound; BP 102/66 initially, dropping to 78/48 (decompensated Class III/IV shock) if pelvic volume is not stabilized.
+  * Skin: Pale, cool, clammy/diaphoretic; shivering in the wind.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Pelvic Assessment Trap (CRITICAL):
+  * Do NOT aggressively rock or spring the iliac crests — doing so disrupts newly formed retroperitoneal clots and causes an immediate BP drop (-15 mmHg systolic) and severe pain spike. Gentle visual inspection + gentle palpation only (or assuming pelvic instability from mechanism and pain).
+- Pelvic Binder Intervention (CRITICAL):
+  * Medic MUST retrieve the **pelvic binder** (and scoop stretcher — NOT a standard log-roll onto a hard spine board, as log-rolling shears pelvic clots!) from the MTC.
+  * Binder MUST be centered over the **greater trochanters** (hip joints), NOT high over the iliac crests/abdomen, with knees/ankles gently secured together to prevent external rotation of the femurs.
+  * If pelvic binder is NOT applied within 10 minutes of patient contact, internal retroperitoneal bleeding progresses to uncompensated shock and cardiac arrest by T+18:00.
+- Extraction & Warming: Using a scoop stretcher (splitting halves and sliding under without rolling the pelvis) to move Kevin into the +21°C MTC out of the -11°C wind prevents lethal cold-induced coagulopathy.
+- Bystanders: Crew foreman ("Brent") and two rig hands ("Tyson" and "Kyle") are on scene and available to chock the pipe, call ALS/STARS, fetch gear from the MTC, and assist with a flat scoop-stretcher lift.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: January 19, 2012 — Oilfield worksite near Brooks, Alberta.
+- Official Reference: Alberta Occupational Health and Safety (OHS) Fatality Investigation Report (Brooks Pipe Rack Crush Incident, January 2012) & Energy Safety Canada Tubular Handling Safety Alert.
+- What Actually Happened: During unloading/staging of steel well tubing from a trailer onto pipe racks in winter conditions, securing stakes/chocks were removed prematurely while joints shifted on ice. Heavy steel pipe rolled off the rack and crushed a 41-year-old worker across the pelvis against an adjacent structure.
+- Actual Real-World Outcome: Coworkers used equipment to lift the pipe off the worker and initiated emergency response, but the worker succumbed to massive internal pelvic and retroperitoneal hemorrhage. The investigation resulted in mandatory mechanical pipe-stop/chock verification protocols and strict no-entry zones on the downhill/unloading side of tubular racks.

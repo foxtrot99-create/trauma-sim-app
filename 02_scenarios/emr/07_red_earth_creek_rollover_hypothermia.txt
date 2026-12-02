@@ -1,0 +1,37 @@
+SCENARIO 07: LEASE ROAD HEAVY TRUCK ROLLOVER — SEVERE HYPOTHERMIA & ENTRAPMENT (RED EARTH CREEK, AB)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Snow-covered single-lane oilfield lease access road ~45 km north of Red Earth Creek, Alberta (Loon Lake / Utikuma area).
+- Weather & Conditions: -28°C ambient temperature (-37°C with windchill), clear sky, packed ice and deep snowdrifts along a steep ditch embankment.
+- EMS Response Times: Ground ALS out of Slave Lake / High Prairie is 65 minutes away upon dispatch; STARS Air Ambulance out of Grande Prairie / Edmonton is 55 minutes flight time upon launch (requires a plowed lease pad ~800 meters back up the road for landing).
+- Initial Alert: Over your company/lease radio channel, a passing vacuum truck driver calls in: "Medic, I just found a 1-ton service truck upside down in the ditch at Km 18! Looks like it's been there a while—driver is still inside!" You were patrolling 5 minutes away in your MTC and arrive on scene just as the vac truck driver flags you down.
+- Site Hazards: Truck is resting on its driver-side roof/pillar in deep snow; engine is cold/off, faint smell of diesel fuel, unstable snow bank. Vehicle must be stabilized (wheel chocks/cribbing or vac-truck winch anchor) and ignition verified off before entering the cab.
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Garrett", 44-year-old male field operator wearing winter FR coveralls (unzipped at the chest), knit toque, thin work gloves, and insulated boots.
+- Mechanism: Single-vehicle rollover into a snow-filled ditch ~90 minutes earlier during sub-zero (-28°C) conditions; driver's left foot/ankle was wedged beneath the deformed brake pedal/dash panel, preventing self-extrication while the cab cooled to ambient temperature.
+- Hidden Injuries:
+  1. Severe systemic hypothermia (core temperature ~29.2°C) — cold myocardium is hyper-irritable and prone to spontaneous or rough-handling-induced Ventricular Fibrillation (V-Fib).
+  2. Closed left ankle/distal tibia-fibula fracture with localized swelling and mild frostbite to fingers/toes (no massive external hemorrhage).
+  3. Mild concussion / blunt forehead contusion from rollover impact; potential C-spine injury (requires gentle manual stabilization).
+- Baseline Vitals (at T+02:00):
+  * Mental Status: Markedly lethargic, confused, slurred speech, paradoxical lack of shivering (shivering has stopped due to severe hypothermia below 30°C — GCS 11: E3 V3 M5).
+  * Airway & Breathing: Airway patent; RR 10, slow and shallow; SpO2 fails to read on cold fingers (reads 92% on earlobe/forehead if attempted, otherwise "no waveform" due to extreme peripheral vasoconstriction).
+  * Circulation: Radial pulse is absent/impalpable due to peripheral vasoconstriction; carotid pulse is slow, faint, and irregular at 38 bpm (requires a full 30–60 second carotid check so you don't mistake slow bradycardia for cardiac arrest!); manual BP is difficult to auscultate (~84/52).
+  * Pupils: 5 mm, very sluggishly reactive bilaterally.
+  * Skin: Ice-cold to the touch across torso and extremities, pale/mottled, waxy-cold fingers.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Pulse Check Trap (CRITICAL): Because radial pulse is absent and carotid pulse is ~38 bpm, rushing a 5-second pulse check and starting premature CPR on a beating hypothermic heart triggers lethal Ventricular Fibrillation! Medic MUST palpate the carotid artery for a full 30–60 seconds before deciding on compressions.
+- Rough Handling / V-Fib Trap (CRITICAL): Jerking, shaking, or aggressively log-rolling the patient during pedal extrication or transfer triggers sudden **Ventricular Fibrillation (V-Fib) cardiac arrest**! Extrication from the wedged brake pedal (using pry bar/jack from truck + vac truck operator help) and transfer onto a scoop stretcher must be explicitly slow, gentle, and horizontal.
+- Rewarming Rules:
+  * Move Garrett gently and horizontally into the heated +21°C MTC as soon as the foot is freed.
+  * Cut away any damp outer layers, wrap him in dry warm blankets + thermal blankets, and place warm packs/hot-water bottles ONLY in the **axillae (armpits), groin, and neck** (trunk core) — do NOT rub frostbitten extremities or apply direct heat directly to bare skin (causes thermal burns and "afterdrop" shock).
+  * Administer high-flow O2 via NRB (15 LPM).
+- Bystanders: The vacuum truck driver ("Clint") is on scene with heavy rigging/winch gear, a pry bar, and a warm cab, and will follow clear, calm instructions.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: January 14, 2015 — Remote oilfield lease access road near Red Earth Creek / Loon Lake, Alberta.
+- Official Reference: Alberta Occupational Health and Safety (OHS) Fatality Investigation Report & Energy Safety Canada Winter Driving / Lone-Worker Incident Alert (January 2015).
+- What Actually Happened: During extreme sub-zero winter conditions (-28°C) on an icy oilfield access road, a worker's light-duty service truck left the roadway and rolled into a deep snow-filled ditch. Trapped inside the unheated cab without an active check-in response, the worker was exposed to extreme cold for an extended period before a passing commercial driver discovered the vehicle.
+- Actual Real-World Outcome: Emergency responders extricated the worker and initiated rewarming and transport, but the worker succumbed to severe hypothermia and trauma-related complications. The investigation led to strict winter lone-worker journey management check-ins, winter survival kit mandates, and rollover response protocols across northern Alberta operations.
