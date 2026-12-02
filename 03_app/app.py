@@ -10,12 +10,12 @@ SCOPES = {
     "Standard / Intermediate First Aid Level C": {
         "brain_file": "02_scope_first_aid_c.txt",
         "scenario_folder": "first_aid",
-        "caption": "Canadian Red Cross & Alberta OHS Standard First Aid Level C • Strict Sensory-Only Simulation"
+        "caption": "Canadian Red Cross & Alberta OHS Standard First Aid Level C • Sensory-Only Simulation"
     },
     "Alberta EMR (Rural & Oilfield)": {
         "brain_file": "02_scope_alberta_emr.txt",
         "scenario_folder": "emr",
-        "caption": "Alberta EMR Scope • Real-World OHS Incidents • Strict Sensory-Only Simulation"
+        "caption": "Alberta EMR Scope • Real-World OHS Incidents • Sensory-Only Simulation"
     }
 }
 
@@ -92,47 +92,46 @@ def ask_with_auto_fallback(clean_key, primary_model, all_models, sys_prompt, mes
             raise e
     raise last_err
 
-# Check for cloud secret API key first (for live public hosting), otherwise show sidebar input
 secret_key = ""
 try:
     secret_key = st.secrets.get("GEMINI_API_KEY", "")
 except Exception:
     secret_key = ""
 
-with st.sidebar:
-    st.title("🚑 Dispatch Control")
-    selected_scope = st.selectbox("Responder Certification Scope", list(SCOPES.keys()))
-    
-    if secret_key:
-        api_key = secret_key
-        st.success("✅ Examiner Connected")
-    else:
+api_key = secret_key
+if not secret_key:
+    with st.sidebar:
+        st.title("🔑 Local Setup")
         api_key = st.text_input("Gemini API Key", type="password")
 
-    model_choice, available_models = None, []
-    if api_key.strip():
-        try:
-            available_models = fetch_models(api_key.strip())
-            if available_models:
-                idx = available_models.index(st.session_state.working_model) if st.session_state.get("working_model") in available_models else 0
-                if secret_key:
-                    model_choice = available_models[idx]
-                else:
-                    model_choice = st.selectbox("Primary Examiner Engine", available_models, index=idx)
-        except Exception as e:
-            st.error(f"Key error: {e}")
+model_choice, available_models = None, []
+if api_key.strip():
+    try:
+        available_models = fetch_models(api_key.strip())
+        if available_models:
+            idx = available_models.index(st.session_state.working_model) if st.session_state.get("working_model") in available_models else 0
+            model_choice = available_models[idx]
+    except Exception as e:
+        st.error(f"Connection error: {e}")
 
-    st.divider()
+active_scope_display = st.session_state.get("active_scope", "Standard / Intermediate First Aid Level C")
+st.title("🚨 Alberta Trauma & First Aid Sim")
+st.caption(SCOPES[active_scope_display]["caption"])
+
+if not st.session_state.get("active"):
+    selected_scope = st.radio("1. Select Responder Certification Scope:", list(SCOPES.keys()), index=0)
     paths = get_scenarios_for_scope(selected_scope)
     names = [os.path.basename(p).replace(".txt", "").replace("_", " ").title() for p in paths]
-    mode = st.radio("Dispatch Mode", ["Random Dispatch (Blind)", "Select Specific Case"])
-    sel = paths[names.index(st.selectbox("Choose Scenario", names))] if (mode == "Select Specific Case" and paths) else (random.choice(paths) if paths else None)
+    
+    st.caption(f"Available Scenarios in this scope: **{len(paths)}**")
+    mode = st.radio("2. Dispatch Mode:", ["Random Dispatch (Blind)", "Select Specific Case"], horizontal=True)
+    sel = paths[names.index(st.selectbox("Choose Scenario:", names))] if (mode == "Select Specific Case" and paths) else (random.choice(paths) if paths else None)
 
-    if st.button("🚨 Start / Reset Simulation", use_container_width=True, type="primary"):
+    if st.button("🚨 Start Simulation", use_container_width=True, type="primary"):
         if not api_key or not model_choice:
-            st.error("Enter API Key first.")
+            st.error("Examiner key not connected yet.")
         elif not paths:
-            st.warning(f"No scenarios added yet for {selected_scope}!")
+            st.warning(f"No scenarios found for {selected_scope}.")
         else:
             chosen = random.choice(paths) if mode == "Random Dispatch (Blind)" else sel
             st.session_state.system_prompt = load_brain_for_scope(selected_scope) + "\n\n=== ACTIVE SCENARIO ===\n\n" + open(chosen, encoding="utf-8").read()
@@ -146,24 +145,23 @@ with st.sidebar:
             except Exception as e:
                 st.session_state.active = False
                 st.error(f"Connection issue: {e}")
-
-    if st.session_state.get("active"):
-        st.divider()
+else:
+    col1, col2 = st.columns(2)
+    with col1:
         if st.button("📋 End & Trigger Debrief", use_container_width=True):
             st.session_state.trigger_debrief = True
             st.rerun()
+    with col2:
+        if st.button("🔄 New Dispatch / Change Scope", use_container_width=True):
+            st.session_state.active = False
+            st.session_state.messages = []
+            st.rerun()
 
-active_scope_display = st.session_state.get("active_scope", selected_scope)
-st.title("🚨 Alberta Trauma & First Aid Sim")
-st.caption(SCOPES[active_scope_display]["caption"])
-
-if not st.session_state.get("active"):
-    st.info(f"👈 Select your scope (**{selected_scope}**), then click **Start / Reset Simulation** to receive a dispatch.")
-    st.markdown(f"**Selected Scope:** `{selected_scope}` | **Available Scenarios:** `{len(paths)}`")
-else:
+    st.divider()
     for m in st.session_state.messages:
         with st.chat_message(m["role"], avatar="🩺" if m["role"] == "assistant" else "🧑‍⚕️"):
             st.markdown(m["content"])
+
     ui = "END SCENARIO" if st.session_state.get("trigger_debrief") else st.chat_input("State your exact actions, assessments, and tools...")
     if st.session_state.get("trigger_debrief"):
         st.session_state.trigger_debrief = False
