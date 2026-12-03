@@ -103,7 +103,7 @@ def ask_with_auto_fallback(clean_key, primary_model, all_models, sys_prompt, mes
             raise e
     raise last_err
 
-def launch_scenario(clean_key, model_choice, available_models, scope_key, chosen_path):
+def start_new_case(clean_key, model_choice, available_models, scope_key, chosen_path):
     st.session_state.system_prompt = load_brain_for_scope(scope_key) + "\n\n=== ACTIVE SCENARIO ===\n\n" + open(chosen_path, encoding="utf-8").read()
     st.session_state.active_scope = scope_key
     st.session_state.last_scenario = chosen_path
@@ -114,16 +114,15 @@ def launch_scenario(clean_key, model_choice, available_models, scope_key, chosen
     try:
         reply, _ = ask_with_auto_fallback(clean_key, model_choice, available_models, st.session_state.system_prompt, [], is_start=True)
         st.session_state.messages.append({"role": "assistant", "content": reply})
-        st.rerun()
     except Exception as e:
         st.session_state.active = False
-        st.error(f"Dispatch radio temporarily busy—please tap Start New Dispatch again. ({e})")
+        st.error(f"Dispatch radio temporarily busy—please click Start New Dispatch again. ({e})")
 
-def submit_turn():
+def handle_enter():
     turn_num = len(st.session_state.get("messages", []))
     val = st.session_state.get(f"resp_{turn_num}", "").strip()
     if val:
-        st.session_state.quick_action = val
+        st.session_state.pending_input = val
 
 secret_key = ""
 try:
@@ -166,7 +165,7 @@ if st.sidebar.button("🚨 Start / Reset Simulation", use_container_width=True, 
     else:
         pool = [p for p in paths if p != st.session_state.get("last_scenario")] or paths
         chosen = random.choice(pool) if mode == "Random Dispatch (Blind)" else sel
-        launch_scenario(api_key.strip(), model_choice, available_models, selected_scope, chosen)
+        start_new_case(api_key.strip(), model_choice, available_models, selected_scope, chosen)
 
 active_scope_display = st.session_state.get("active_scope", selected_scope)
 st.title("🚨 TrauMax Simulator")
@@ -183,17 +182,22 @@ if not st.session_state.get("active"):
         elif not main_paths:
             st.warning(f"No scenarios found for {main_scope}.")
         else:
-            launch_scenario(api_key.strip(), model_choice, available_models, main_scope, random.choice(main_paths))
+            start_new_case(api_key.strip(), model_choice, available_models, main_scope, random.choice(main_paths))
+            st.rerun()
 else:
+    ui = st.session_state.pop("pending_input", None)
+    if ui:
+        if ui == "END SCENARIO":
+            st.session_state.debriefed = True
+        st.session_state.messages.append({"role": "user", "content": ui})
+        try:
+            reply, _ = ask_with_auto_fallback(api_key.strip(), model_choice, available_models, st.session_state.system_prompt, st.session_state.messages, is_start=False)
+            st.session_state.messages.append({"role": "assistant", "content": reply})
+        except Exception:
+            st.session_state.messages.pop()
+            st.session_state.pending_retry = ui
+
     for m in st.session_state.messages:
         msg_box = st.chat_message(m["role"], avatar="🩺" if m["role"] == "assistant" else "🧑‍⚕️")
         msg_box.markdown(m["content"])
-
-    if st.session_state.get("debriefed"):
-        st.success("✅ **Scenario Complete!** Ready for another call?")
-        if st.button("🚨 Start Next Scenario", use_container_width=True, type="primary", key="post_debrief_next"):
-            cur_scope = st.session_state.get("active_scope", selected_scope)
-            cur_paths = get_scenarios_for_scope(cur_scope)
-            pool = [p for p in cur_paths if p != st.session_state.get("last_scenario")] or cur_paths
-            launch_scenario(api_key.strip(), model_choice, available_models, cur_scope, random.choice(pool))
 
