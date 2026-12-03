@@ -44,21 +44,23 @@ def fetch_models(k):
         n = m.name.replace("models/", "")
         methods = getattr(m, "supported_actions", None) or getattr(m, "supported_generation_methods", None) or []
         if ("gemini" in n.lower() or "gemma" in n.lower()) and (not methods or "generateContent" in methods):
-            if not any(x in n.lower() for x in ["embedding", "imagen", "veo", "tts", "audio", "robotics", "computer", "deep-research", "2.0", "pro"]):
+            if not any(x in n.lower() for x in ["embedding", "imagen", "veo", "tts", "audio", "robotics", "computer", "deep-research", "2.0", "2.5-flash-lite", "pro"]):
                 usable.append(n)
     def rank(x):
         xl = x.lower()
-        if "gemini-2.5-flash-lite" in xl: return (0, x)
-        if "gemini-2.5-flash" in xl and "preview" not in xl: return (1, x)
-        if "gemma-3-27b" in xl: return (2, x)
-        if "gemma-3-12b" in xl: return (3, x)
-        if "flash" in xl: return (4, x)
-        return (5, x)
+        if "gemini-3.5-flash-lite" in xl: return (0, x)
+        if "gemini-3.5-flash" in xl and "preview" not in xl: return (1, x)
+        if "gemini-3" in xl and "flash" in xl: return (2, x)
+        if "gemma-3-27b" in xl: return (3, x)
+        if "gemma-3-12b" in xl: return (4, x)
+        if "gemini-2.5-flash" in xl: return (5, x)
+        if "flash" in xl: return (6, x)
+        return (7, x)
     usable.sort(key=rank)
     return usable
 
 def ask_with_auto_fallback(clean_key, primary_model, all_models, sys_prompt, messages_list, is_start=False):
-    candidates = [primary_model] + [m for m in all_models if m != primary_model][:7]
+    candidates = [primary_model] + [m for m in all_models if m != primary_model][:8]
     last_err = None
     client = make_client(clean_key, 15000)
     for m_name in candidates:
@@ -96,7 +98,7 @@ def ask_with_auto_fallback(clean_key, primary_model, all_models, sys_prompt, mes
         except Exception as e:
             last_err = e
             err_str = str(e).upper()
-            if any(code in err_str for code in ["503", "504", "500", "502", "UNAVAILABLE", "DEADLINE", "TIMEOUT", "429", "RESOURCE_EXHAUSTED", "OVERLOADED"]):
+            if any(code in err_str for code in ["404", "NOT_FOUND", "503", "504", "500", "502", "UNAVAILABLE", "DEADLINE", "TIMEOUT", "429", "RESOURCE_EXHAUSTED", "OVERLOADED"]):
                 continue
             raise e
     raise last_err
@@ -191,6 +193,3 @@ else:
     st.divider()
     c1, c2, c3 = st.columns(3)
     btn_hint = c1.button("💡 Field Hint", use_container_width=True)
-    btn_debrief = c2.button("📋 End & Debrief", use_container_width=True)
-    btn_next = c3.button("🚨 Next Scenario", use_container_width=True, type="primary")
-
