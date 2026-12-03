@@ -127,13 +127,11 @@ except Exception:
 with st.sidebar:
     st.title("🚑 Dispatch Control")
     selected_scope = st.selectbox("Responder Certification Scope", list(SCOPES.keys()), key="sidebar_scope")
-
     if secret_key:
         api_key = secret_key
         st.success("✅ Examiner Connected")
     else:
         api_key = st.text_input("Gemini API Key", type="password")
-
     model_choice, available_models = None, []
     if api_key.strip():
         try:
@@ -146,13 +144,11 @@ with st.sidebar:
                     model_choice = st.selectbox("Primary Examiner Engine", available_models, index=idx)
         except Exception as e:
             st.error(f"Key error: {e}")
-
     st.divider()
     paths = get_scenarios_for_scope(selected_scope)
     names = [os.path.basename(p).replace(".txt", "").replace("_", " ").title() for p in paths]
     mode = st.radio("Dispatch Mode", ["Random Dispatch (Blind)", "Select Specific Case"])
     sel = paths[names.index(st.selectbox("Choose Scenario", names))] if (mode == "Select Specific Case" and paths) else (random.choice(paths) if paths else None)
-
     if st.button("🚨 Start / Reset Simulation", use_container_width=True, type="primary"):
         if not api_key or not model_choice:
             st.error("Enter API Key first.")
@@ -194,8 +190,7 @@ else:
 
     st.divider()
     c1, c2, c3 = st.columns(3)
-    with c1:
-        if st.button("💡 Field Hint", use_container_width=True):
-            st.session_state.quick_action = "FIELD HINT"
-            st.rerun()
-    with c2:
+    btn_hint = c1.button("💡 Field Hint", use_container_width=True)
+    btn_debrief = c2.button("📋 End & Debrief", use_container_width=True)
+    btn_next = c3.button("🚨 Next Scenario", use_container_width=True, type="primary")
+
