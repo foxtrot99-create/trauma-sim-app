@@ -3,6 +3,7 @@ from google import genai
 from google.genai import types
 
 st.set_page_config(page_title="TrauMax • Alberta First Aid & Paramedicine Simulator", page_icon="🚑", layout="centered")
+st.markdown("<style>[data-testid='InputInstructions'] { display: none; }</style>", unsafe_allow_html=True)
 BASE_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 BRAIN_DIR, SCENARIOS_DIR = os.path.join(BASE_DIR, "01_brain"), os.path.join(BASE_DIR, "02_scenarios")
 
@@ -67,6 +68,11 @@ def begin_case(key, model, models, scope_key, path):
         st.session_state.active = False
         st.error(f"Dispatch busy—tap Start again. ({e})")
 
+def on_enter():
+    val = st.session_state.get(f"box_{len(st.session_state.get('msgs', []))}", "").strip()
+    if val:
+        st.session_state.queued = val
+
 secret_key = st.secrets.get("GEMINI_API_KEY", "") if hasattr(st, "secrets") else ""
 st.sidebar.title("🚑 Dispatch Control")
 scope = st.sidebar.selectbox("Responder Certification Scope", list(SCOPES.keys()))
@@ -122,7 +128,7 @@ else:
             begin_case(api_key.strip(), model, models, cur_scope, random.choice(pool))
             st.rerun()
 
-    txt = st.text_area("Your Response (click Send Action below when ready):", key=f"box_{len(st.session_state.msgs)}", height=90, placeholder="State your exact actions, assessments, and tools...")
+    txt = st.text_input("Your Response (press Enter or click Send Action):", key=f"box_{len(st.session_state.msgs)}", on_change=on_enter, placeholder="State your exact actions, assessments, and tools...")
     if st.button("📡 Send Action", use_container_width=True, type="primary") and txt.strip():
         st.session_state.queued = txt.strip()
         st.rerun()
