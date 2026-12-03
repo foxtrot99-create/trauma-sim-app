@@ -119,6 +119,12 @@ def launch_scenario(clean_key, model_choice, available_models, scope_key, chosen
         st.session_state.active = False
         st.error(f"Dispatch radio temporarily busy—please tap Start New Dispatch again. ({e})")
 
+def submit_turn():
+    turn_num = len(st.session_state.get("messages", []))
+    val = st.session_state.get(f"resp_{turn_num}", "").strip()
+    if val:
+        st.session_state.quick_action = val
+
 secret_key = ""
 try:
     secret_key = st.secrets.get("GEMINI_API_KEY", "")
@@ -191,5 +197,3 @@ else:
             pool = [p for p in cur_paths if p != st.session_state.get("last_scenario")] or cur_paths
             launch_scenario(api_key.strip(), model_choice, available_models, cur_scope, random.choice(pool))
 
-    turn_num = len(st.session_state.messages)
-    typed_input = st.text_input("Your Response:", key=f"resp_{turn_num}", placeholder="State your exact actions, assessments, and tools...")
