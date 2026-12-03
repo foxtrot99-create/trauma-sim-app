@@ -112,10 +112,7 @@ def launch_scenario(clean_key, model_choice, available_models, scope_key, chosen
     st.session_state.debriefed = False
     st.session_state.pending_retry = None
     try:
-        sp = st.spinner("Connecting to dispatch...")
-        sp.__enter__()
         reply, _ = ask_with_auto_fallback(clean_key, model_choice, available_models, st.session_state.system_prompt, [], is_start=True)
-        sp.__exit__(None, None, None)
         st.session_state.messages.append({"role": "assistant", "content": reply})
         st.rerun()
     except Exception as e:
@@ -195,3 +192,4 @@ else:
             launch_scenario(api_key.strip(), model_choice, available_models, cur_scope, random.choice(pool))
 
     turn_num = len(st.session_state.messages)
+    typed_input = st.text_input("Your Response:", key=f"resp_{turn_num}", placeholder="State your exact actions, assessments, and tools...")
