@@ -147,6 +147,11 @@ if not st.session_state.get("active"):
                 st.session_state.active = False
                 st.error(f"Connection issue: {e}")
 else:
+    for m in st.session_state.messages:
+        with st.chat_message(m["role"], avatar="🩺" if m["role"] == "assistant" else "🧑‍⚕️"):
+            st.markdown(m["content"])
+
+    st.divider()
     col1, col2, col3 = st.columns(3)
     with col1:
         if st.button("💡 Field Hint", use_container_width=True):
@@ -161,11 +166,6 @@ else:
             st.session_state.active = False
             st.session_state.messages = []
             st.rerun()
-
-    st.divider()
-    for m in st.session_state.messages:
-        with st.chat_message(m["role"], avatar="🩺" if m["role"] == "assistant" else "🧑‍⚕️"):
-            st.markdown(m["content"])
 
     user_text = None
     if st.session_state.get("trigger_debrief"):
@@ -191,6 +191,7 @@ else:
                     )
                     st.markdown(reply)
                     st.session_state.messages.append({"role": "assistant", "content": reply})
+                    st.rerun()
             except Exception as e:
                 st.session_state.messages.pop()
                 st.error(f"Examiner error: {e}")
