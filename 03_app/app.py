@@ -112,8 +112,10 @@ def launch_scenario(clean_key, model_choice, available_models, scope_key, chosen
     st.session_state.debriefed = False
     st.session_state.pending_retry = None
     try:
-        with st.spinner("Connecting to dispatch..."):
-            reply, _ = ask_with_auto_fallback(clean_key, model_choice, available_models, st.session_state.system_prompt, [], is_start=True)
+        sp = st.spinner("Connecting to dispatch...")
+        sp.__enter__()
+        reply, _ = ask_with_auto_fallback(clean_key, model_choice, available_models, st.session_state.system_prompt, [], is_start=True)
+        sp.__exit__(None, None, None)
         st.session_state.messages.append({"role": "assistant", "content": reply})
         st.rerun()
     except Exception as e:
@@ -126,40 +128,42 @@ try:
 except Exception:
     secret_key = ""
 
-with st.sidebar:
-    st.title("🚑 Dispatch Control")
-    selected_scope = st.selectbox("Responder Certification Scope", list(SCOPES.keys()), key="sidebar_scope")
-    if secret_key:
-        api_key = secret_key
-        st.success("✅ Examiner Connected")
+st.sidebar.title("🚑 Dispatch Control")
+selected_scope = st.sidebar.selectbox("Responder Certification Scope", list(SCOPES.keys()), key="sidebar_scope")
+if secret_key:
+    api_key = secret_key
+    st.sidebar.success("✅ Examiner Connected")
+else:
+    api_key = st.sidebar.text_input("Gemini API Key", type="password")
+
+model_choice, available_models = None, []
+if api_key.strip():
+    try:
+        available_models = fetch_models(api_key.strip())
+        if available_models:
+            idx = available_models.index(st.session_state.working_model) if st.session_state.get("working_model") in available_models else 0
+            if secret_key:
+                model_choice = available_models[idx]
+            else:
+                model_choice = st.sidebar.selectbox("Primary Examiner Engine", available_models, index=idx)
+    except Exception as e:
+        st.sidebar.error(f"Key error: {e}")
+
+st.sidebar.divider()
+paths = get_scenarios_for_scope(selected_scope)
+names = [os.path.basename(p).replace(".txt", "").replace("_", " ").title() for p in paths]
+mode = st.sidebar.radio("Dispatch Mode", ["Random Dispatch (Blind)", "Select Specific Case"])
+sel = paths[names.index(st.sidebar.selectbox("Choose Scenario", names))] if (mode == "Select Specific Case" and paths) else (random.choice(paths) if paths else None)
+
+if st.sidebar.button("🚨 Start / Reset Simulation", use_container_width=True, type="primary"):
+    if not api_key or not model_choice:
+        st.sidebar.error("Enter API Key first.")
+    elif not paths:
+        st.sidebar.warning(f"No scenarios added yet for {selected_scope}!")
     else:
-        api_key = st.text_input("Gemini API Key", type="password")
-    model_choice, available_models = None, []
-    if api_key.strip():
-        try:
-            available_models = fetch_models(api_key.strip())
-            if available_models:
-                idx = available_models.index(st.session_state.working_model) if st.session_state.get("working_model") in available_models else 0
-                if secret_key:
-                    model_choice = available_models[idx]
-                else:
-                    model_choice = st.selectbox("Primary Examiner Engine", available_models, index=idx)
-        except Exception as e:
-            st.error(f"Key error: {e}")
-    st.divider()
-    paths = get_scenarios_for_scope(selected_scope)
-    names = [os.path.basename(p).replace(".txt", "").replace("_", " ").title() for p in paths]
-    mode = st.radio("Dispatch Mode", ["Random Dispatch (Blind)", "Select Specific Case"])
-    sel = paths[names.index(st.selectbox("Choose Scenario", names))] if (mode == "Select Specific Case" and paths) else (random.choice(paths) if paths else None)
-    if st.button("🚨 Start / Reset Simulation", use_container_width=True, type="primary"):
-        if not api_key or not model_choice:
-            st.error("Enter API Key first.")
-        elif not paths:
-            st.warning(f"No scenarios added yet for {selected_scope}!")
-        else:
-            pool = [p for p in paths if p != st.session_state.get("last_scenario")] or paths
-            chosen = random.choice(pool) if mode == "Random Dispatch (Blind)" else sel
-            launch_scenario(api_key.strip(), model_choice, available_models, selected_scope, chosen)
+        pool = [p for p in paths if p != st.session_state.get("last_scenario")] or paths
+        chosen = random.choice(pool) if mode == "Random Dispatch (Blind)" else sel
+        launch_scenario(api_key.strip(), model_choice, available_models, selected_scope, chosen)
 
 active_scope_display = st.session_state.get("active_scope", selected_scope)
 st.title("🚨 TrauMax Simulator")
@@ -179,8 +183,8 @@ if not st.session_state.get("active"):
             launch_scenario(api_key.strip(), model_choice, available_models, main_scope, random.choice(main_paths))
 else:
     for m in st.session_state.messages:
-        with st.chat_message(m["role"], avatar="🩺" if m["role"] == "assistant" else "🧑‍⚕️"):
-            st.markdown(m["content"])
+        msg_box = st.chat_message(m["role"], avatar="🩺" if m["role"] == "assistant" else "🧑‍⚕️")
+        msg_box.markdown(m["content"])
 
     if st.session_state.get("debriefed"):
         st.success("✅ **Scenario Complete!** Ready for another call?")
@@ -190,4 +194,4 @@ else:
             pool = [p for p in cur_paths if p != st.session_state.get("last_scenario")] or cur_paths
             launch_scenario(api_key.strip(), model_choice, available_models, cur_scope, random.choice(pool))
 
-    with st.form("action_form", clear_on_submit=True):
+    turn_num = len(st.session_state.messages)
