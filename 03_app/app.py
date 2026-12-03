@@ -19,7 +19,7 @@ SCOPES = {
     }
 }
 
-def make_client(k, ms=45000):
+def make_client(k, ms=12000):
     return genai.Client(api_key=k, http_options=types.HttpOptions(timeout=ms))
 
 def load_brain_for_scope(scope_key):
@@ -37,22 +37,30 @@ def get_scenarios_for_scope(scope_key):
 
 @st.cache_data(ttl=300, show_spinner=False)
 def fetch_models(k):
-    client = make_client(k, 15000)
+    client = make_client(k, 8000)
     raw_list = list(client.models.list())
     usable = []
     for m in raw_list:
         n = m.name.replace("models/", "")
         methods = getattr(m, "supported_actions", None) or getattr(m, "supported_generation_methods", None) or []
         if ("gemini" in n.lower() or "gemma" in n.lower()) and (not methods or "generateContent" in methods):
-            if not any(x in n.lower() for x in ["embedding", "imagen", "veo", "tts", "audio", "robotics", "computer", "deep-research", "2.0", "2.5"]):
+            if not any(x in n.lower() for x in ["embedding", "imagen", "veo", "tts", "audio", "robotics", "computer", "deep-research", "2.0", "2.5", "pro"]):
                 usable.append(n)
-    usable.sort(key=lambda x: (0 if "gemma-3-27b" in x else (1 if "gemma-3-12b" in x else (2 if "flash" in x and "preview" not in x else 3)), x))
+    usable.sort(key=lambda x: (
+        0 if "gemma-3-27b" in x else (
+            1 if "gemma-3-12b" in x else (
+                2 if "lite" in x else (
+                    3 if "flash" in x and "preview" not in x else 4
+                )
+            )
+        ), x
+    ))
     return usable
 
 def ask_with_auto_fallback(clean_key, primary_model, all_models, sys_prompt, messages_list, is_start=False):
-    candidates = [primary_model] + [m for m in all_models if m != primary_model][:5]
+    candidates = [primary_model] + [m for m in all_models if m != primary_model][:4]
     last_err = None
-    client = make_client(clean_key, 45000)
+    client = make_client(clean_key, 12000)
     for m_name in candidates:
         try:
             if is_start:
@@ -87,9 +95,7 @@ def ask_with_auto_fallback(clean_key, primary_model, all_models, sys_prompt, mes
                 return resp.text, m_name
         except Exception as e:
             last_err = e
-            if any(code in str(e) for code in ["503", "504", "UNAVAILABLE", "DEADLINE_EXCEEDED", "429"]):
-                continue
-            raise e
+            continue
     raise last_err
 
 secret_key = ""
