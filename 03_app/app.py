@@ -67,11 +67,6 @@ def begin_case(key, model, models, scope_key, path):
         st.session_state.active = False
         st.error(f"Dispatch busy—tap Start again. ({e})")
 
-def on_enter():
-    val = st.session_state.get(f"box_{len(st.session_state.get('msgs', []))}", "").strip()
-    if val:
-        st.session_state.queued = val
-
 secret_key = st.secrets.get("GEMINI_API_KEY", "") if hasattr(st, "secrets") else ""
 st.sidebar.title("🚑 Dispatch Control")
 scope = st.sidebar.selectbox("Responder Certification Scope", list(SCOPES.keys()))
@@ -127,7 +122,7 @@ else:
             begin_case(api_key.strip(), model, models, cur_scope, random.choice(pool))
             st.rerun()
 
-    txt = st.text_input("Your Response (press Enter or click Send Action):", key=f"box_{len(st.session_state.msgs)}", on_change=on_enter, placeholder="State your exact actions, assessments, and tools...")
+    txt = st.text_area("Your Response (click Send Action below when ready):", key=f"box_{len(st.session_state.msgs)}", height=90, placeholder="State your exact actions, assessments, and tools...")
     if st.button("📡 Send Action", use_container_width=True, type="primary") and txt.strip():
         st.session_state.queued = txt.strip()
         st.rerun()
