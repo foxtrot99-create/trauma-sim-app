@@ -7,197 +7,147 @@ BASE_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 BRAIN_DIR, SCENARIOS_DIR = os.path.join(BASE_DIR, "01_brain"), os.path.join(BASE_DIR, "02_scenarios")
 
 SCOPES = {
-    "Standard / Intermediate First Aid Level C": {
-        "brain_file": "02_scope_first_aid_c.txt",
-        "scenario_folder": "first_aid",
-        "caption": "Canadian Red Cross & Alberta OHS Standard First Aid Level C • Strict Sensory-Only Simulation"
-    },
-    "Alberta EMR (Rural & Oilfield)": {
-        "brain_file": "02_scope_alberta_emr.txt",
-        "scenario_folder": "emr",
-        "caption": "Alberta EMR Scope • Real-World OHS Incidents • Strict Sensory-Only Simulation"
-    }
+    "Standard / Intermediate First Aid Level C": {"brain": "02_scope_first_aid_c.txt", "folder": "first_aid", "cap": "Canadian Red Cross & Alberta OHS Standard First Aid Level C • Strict Sensory-Only Simulation"},
+    "Alberta EMR (Rural & Oilfield)": {"brain": "02_scope_alberta_emr.txt", "folder": "emr", "cap": "Alberta EMR Scope • Real-World OHS Incidents • Strict Sensory-Only Simulation"}
 }
 
-def make_client(k, ms=15000):
-    return genai.Client(api_key=k, http_options=types.HttpOptions(timeout=ms))
-
-def load_brain_for_scope(scope_key):
-    scope_file = SCOPES[scope_key]["brain_file"]
-    files = [
-        os.path.join(BRAIN_DIR, "01_examiner_rules.txt"),
-        os.path.join(BRAIN_DIR, scope_file),
-        os.path.join(BRAIN_DIR, "03_debrief_rubric.txt")
-    ]
+def load_brain(scope_key):
+    files = [os.path.join(BRAIN_DIR, "01_examiner_rules.txt"), os.path.join(BRAIN_DIR, SCOPES[scope_key]["brain"]), os.path.join(BRAIN_DIR, "03_debrief_rubric.txt")]
     return "\n\n===\n\n".join(open(p, encoding="utf-8").read() for p in files if os.path.exists(p))
 
-def get_scenarios_for_scope(scope_key):
-    folder = os.path.join(SCENARIOS_DIR, SCOPES[scope_key]["scenario_folder"])
-    return sorted(glob.glob(os.path.join(folder, "*.txt")))
+def get_paths(scope_key):
+    return sorted(glob.glob(os.path.join(SCENARIOS_DIR, SCOPES[scope_key]["folder"], "*.txt")))
 
 @st.cache_data(ttl=300, show_spinner=False)
 def fetch_models(k):
-    client = make_client(k, 12000)
-    raw_list = list(client.models.list())
+    client = genai.Client(api_key=k, http_options=types.HttpOptions(timeout=12000))
     usable = []
-    for m in raw_list:
+    for m in client.models.list():
         n = m.name.replace("models/", "")
         methods = getattr(m, "supported_actions", None) or getattr(m, "supported_generation_methods", None) or []
         if ("gemini" in n.lower() or "gemma" in n.lower()) and (not methods or "generateContent" in methods):
             if not any(x in n.lower() for x in ["embedding", "imagen", "veo", "tts", "audio", "robotics", "computer", "deep-research", "2.0", "2.5-flash-lite", "pro"]):
                 usable.append(n)
-    def rank(x):
-        xl = x.lower()
-        if "gemini-3.5-flash-lite" in xl: return (0, x)
-        if "gemini-3.5-flash" in xl and "preview" not in xl: return (1, x)
-        if "gemini-3" in xl and "flash" in xl: return (2, x)
-        if "gemma-3-27b" in xl: return (3, x)
-        if "gemma-3-12b" in xl: return (4, x)
-        if "gemini-2.5-flash" in xl: return (5, x)
-        if "flash" in xl: return (6, x)
-        return (7, x)
-    usable.sort(key=rank)
+    usable.sort(key=lambda x: (0 if "3.5-flash-lite" in x else 1 if "3.5-flash" in x else 2 if "3" in x and "flash" in x else 3 if "gemma-3-27b" in x else 4, x))
     return usable
 
-def ask_with_auto_fallback(clean_key, primary_model, all_models, sys_prompt, messages_list, is_start=False):
-    candidates = [primary_model] + [m for m in all_models if m != primary_model][:8]
+def ask_ai(key, primary, all_models, sys_prompt, msgs, is_start=False):
+    candidates = [primary] + [m for m in all_models if m != primary][:7]
+    client = genai.Client(api_key=key, http_options=types.HttpOptions(timeout=15000))
     last_err = None
-    client = make_client(clean_key, 15000)
     for m_name in candidates:
         try:
             if is_start:
-                if "gemma" in m_name.lower():
-                    resp = client.models.generate_content(
-                        model=m_name,
-                        contents="SYSTEM RULES & SCENARIO:\n" + sys_prompt + "\n\nBegin simulation now. Deliver ONLY initial dispatch/scene alert and ask What do you do?"
-                    )
-                else:
-                    resp = client.models.generate_content(
-                        model=m_name,
-                        contents="Begin simulation now. Deliver ONLY initial dispatch/scene alert and ask What do you do?",
-                        config=types.GenerateContentConfig(system_instruction=sys_prompt, temperature=0.3)
-                    )
+                prompt = ("SYSTEM RULES & SCENARIO:\n" + sys_prompt + "\n\nBegin simulation now. Deliver ONLY initial dispatch/scene alert and ask What do you do?") if "gemma" in m_name.lower() else "Begin simulation now. Deliver ONLY initial dispatch/scene alert and ask What do you do?"
+                cfg = None if "gemma" in m_name.lower() else types.GenerateContentConfig(system_instruction=sys_prompt, temperature=0.3)
+                resp = client.models.generate_content(model=m_name, contents=prompt, config=cfg)
             else:
-                hist = []
-                if "gemma" in m_name.lower():
-                    hist.append(types.Content(role="user", parts=[types.Part.from_text(text="FOLLOW STRICTLY:\n" + sys_prompt)]))
-                    hist.append(types.Content(role="model", parts=[types.Part.from_text(text="Understood.")]))
-                for m in messages_list:
+                hist = [types.Content(role="user", parts=[types.Part.from_text(text="FOLLOW STRICTLY:\n" + sys_prompt)]), types.Content(role="model", parts=[types.Part.from_text(text="Understood.")])] if "gemma" in m_name.lower() else []
+                for m in msgs:
                     hist.append(types.Content(role="user" if m["role"] == "user" else "model", parts=[types.Part.from_text(text=m["content"])]))
-                if "gemma" in m_name.lower():
-                    resp = client.models.generate_content(model=m_name, contents=hist)
-                else:
-                    resp = client.models.generate_content(
-                        model=m_name,
-                        contents=hist,
-                        config=types.GenerateContentConfig(system_instruction=sys_prompt, temperature=0.3)
-                    )
+                cfg = None if "gemma" in m_name.lower() else types.GenerateContentConfig(system_instruction=sys_prompt, temperature=0.3)
+                resp = client.models.generate_content(model=m_name, contents=hist, config=cfg)
             if resp and resp.text:
                 st.session_state.working_model = m_name
-                return resp.text, m_name
+                return resp.text
         except Exception as e:
             last_err = e
-            err_str = str(e).upper()
-            if any(code in err_str for code in ["404", "NOT_FOUND", "503", "504", "500", "502", "UNAVAILABLE", "DEADLINE", "TIMEOUT", "429", "RESOURCE_EXHAUSTED", "OVERLOADED"]):
+            if any(c in str(e).upper() for c in ["404", "NOT_FOUND", "503", "504", "500", "502", "UNAVAILABLE", "DEADLINE", "TIMEOUT", "429", "RESOURCE_EXHAUSTED"]):
                 continue
             raise e
     raise last_err
 
-def start_new_case(clean_key, model_choice, available_models, scope_key, chosen_path):
-    st.session_state.system_prompt = load_brain_for_scope(scope_key) + "\n\n=== ACTIVE SCENARIO ===\n\n" + open(chosen_path, encoding="utf-8").read()
-    st.session_state.active_scope = scope_key
-    st.session_state.last_scenario = chosen_path
-    st.session_state.messages = []
-    st.session_state.active = True
-    st.session_state.debriefed = False
-    st.session_state.pending_retry = None
+def begin_case(key, model, models, scope_key, path):
+    st.session_state.sys = load_brain(scope_key) + "\n\n=== ACTIVE SCENARIO ===\n\n" + open(path, encoding="utf-8").read()
+    st.session_state.active_scope, st.session_state.last_path = scope_key, path
+    st.session_state.msgs, st.session_state.active, st.session_state.debriefed, st.session_state.retry = [], True, False, None
     try:
-        reply, _ = ask_with_auto_fallback(clean_key, model_choice, available_models, st.session_state.system_prompt, [], is_start=True)
-        st.session_state.messages.append({"role": "assistant", "content": reply})
+        st.session_state.msgs.append({"role": "assistant", "content": ask_ai(key, model, models, st.session_state.sys, [], True)})
     except Exception as e:
         st.session_state.active = False
-        st.error(f"Dispatch radio temporarily busy—please click Start New Dispatch again. ({e})")
+        st.error(f"Dispatch busy—tap Start again. ({e})")
 
-def handle_enter():
-    turn_num = len(st.session_state.get("messages", []))
-    val = st.session_state.get(f"resp_{turn_num}", "").strip()
+def on_enter():
+    val = st.session_state.get(f"box_{len(st.session_state.get('msgs', []))}", "").strip()
     if val:
-        st.session_state.pending_input = val
+        st.session_state.queued = val
 
-secret_key = ""
-try:
-    secret_key = st.secrets.get("GEMINI_API_KEY", "")
-except Exception:
-    secret_key = ""
-
+secret_key = st.secrets.get("GEMINI_API_KEY", "") if hasattr(st, "secrets") else ""
 st.sidebar.title("🚑 Dispatch Control")
-selected_scope = st.sidebar.selectbox("Responder Certification Scope", list(SCOPES.keys()), key="sidebar_scope")
+scope = st.sidebar.selectbox("Responder Certification Scope", list(SCOPES.keys()))
+api_key = secret_key if secret_key else st.sidebar.text_input("Gemini API Key", type="password")
 if secret_key:
-    api_key = secret_key
     st.sidebar.success("✅ Examiner Connected")
-else:
-    api_key = st.sidebar.text_input("Gemini API Key", type="password")
 
-model_choice, available_models = None, []
-if api_key.strip():
-    try:
-        available_models = fetch_models(api_key.strip())
-        if available_models:
-            idx = available_models.index(st.session_state.working_model) if st.session_state.get("working_model") in available_models else 0
-            if secret_key:
-                model_choice = available_models[idx]
-            else:
-                model_choice = st.sidebar.selectbox("Primary Examiner Engine", available_models, index=idx)
-    except Exception as e:
-        st.sidebar.error(f"Key error: {e}")
+models = fetch_models(api_key.strip()) if api_key.strip() else []
+idx = models.index(st.session_state.working_model) if st.session_state.get("working_model") in models else 0
+model = models[idx] if (secret_key and models) else (st.sidebar.selectbox("Engine", models, index=idx) if models else None)
 
-st.sidebar.divider()
-paths = get_scenarios_for_scope(selected_scope)
+paths = get_paths(scope)
 names = [os.path.basename(p).replace(".txt", "").replace("_", " ").title() for p in paths]
 mode = st.sidebar.radio("Dispatch Mode", ["Random Dispatch (Blind)", "Select Specific Case"])
 sel = paths[names.index(st.sidebar.selectbox("Choose Scenario", names))] if (mode == "Select Specific Case" and paths) else (random.choice(paths) if paths else None)
 
-if st.sidebar.button("🚨 Start / Reset Simulation", use_container_width=True, type="primary"):
-    if not api_key or not model_choice:
-        st.sidebar.error("Enter API Key first.")
-    elif not paths:
-        st.sidebar.warning(f"No scenarios added yet for {selected_scope}!")
-    else:
-        pool = [p for p in paths if p != st.session_state.get("last_scenario")] or paths
-        chosen = random.choice(pool) if mode == "Random Dispatch (Blind)" else sel
-        start_new_case(api_key.strip(), model_choice, available_models, selected_scope, chosen)
+if st.sidebar.button("🚨 Start / Reset Simulation", use_container_width=True, type="primary") and api_key and model and paths:
+    pool = [p for p in paths if p != st.session_state.get("last_path")] or paths
+    begin_case(api_key.strip(), model, models, scope, random.choice(pool) if mode == "Random Dispatch (Blind)" else sel)
 
-active_scope_display = st.session_state.get("active_scope", selected_scope)
+cur_scope = st.session_state.get("active_scope", scope)
 st.title("🚨 TrauMax Simulator")
-st.caption(SCOPES[active_scope_display]["caption"])
+st.caption(SCOPES[cur_scope]["cap"])
 
 if not st.session_state.get("active"):
     st.markdown("### Ready for Dispatch")
-    main_scope = st.selectbox("Select Responder Certification Level:", list(SCOPES.keys()), index=list(SCOPES.keys()).index(selected_scope), key="main_scope")
-    main_paths = get_scenarios_for_scope(main_scope)
-    st.caption(f"📚 **{len(main_paths)} scenarios** loaded for **{main_scope}**")
-    if st.button("🚨 Start New Dispatch", use_container_width=True, type="primary"):
-        if not api_key or not model_choice:
-            st.error("Open the sidebar (top-left `>`) and enter your Gemini API Key first.")
-        elif not main_paths:
-            st.warning(f"No scenarios found for {main_scope}.")
-        else:
-            start_new_case(api_key.strip(), model_choice, available_models, main_scope, random.choice(main_paths))
-            st.rerun()
+    m_scope = st.selectbox("Select Responder Certification Level:", list(SCOPES.keys()), index=list(SCOPES.keys()).index(scope))
+    m_paths = get_paths(m_scope)
+    st.caption(f"📚 **{len(m_paths)} scenarios** loaded for **{m_scope}**")
+    if st.button("🚨 Start New Dispatch", use_container_width=True, type="primary") and api_key and model and m_paths:
+        begin_case(api_key.strip(), model, models, m_scope, random.choice(m_paths))
+        st.rerun()
 else:
-    ui = st.session_state.pop("pending_input", None)
+    ui = st.session_state.pop("queued", None)
     if ui:
         if ui == "END SCENARIO":
             st.session_state.debriefed = True
-        st.session_state.messages.append({"role": "user", "content": ui})
+        st.session_state.msgs.append({"role": "user", "content": ui})
         try:
-            reply, _ = ask_with_auto_fallback(api_key.strip(), model_choice, available_models, st.session_state.system_prompt, st.session_state.messages, is_start=False)
-            st.session_state.messages.append({"role": "assistant", "content": reply})
+            st.session_state.msgs.append({"role": "assistant", "content": ask_ai(api_key.strip(), model, models, st.session_state.sys, st.session_state.msgs)})
         except Exception:
-            st.session_state.messages.pop()
-            st.session_state.pending_retry = ui
+            st.session_state.msgs.pop()
+            st.session_state.retry = ui
 
-    for m in st.session_state.messages:
-        msg_box = st.chat_message(m["role"], avatar="🩺" if m["role"] == "assistant" else "🧑‍⚕️")
-        msg_box.markdown(m["content"])
+    for m in st.session_state.msgs:
+        st.chat_message(m["role"], avatar="🩺" if m["role"] == "assistant" else "🧑‍⚕️").markdown(m["content"])
 
+    if st.session_state.get("debriefed"):
+        st.success("✅ **Scenario Complete!** Ready for another call?")
+        if st.button("🚨 Start Next Scenario", use_container_width=True, type="primary"):
+            c_paths = get_paths(cur_scope)
+            pool = [p for p in c_paths if p != st.session_state.get("last_path")] or c_paths
+            begin_case(api_key.strip(), model, models, cur_scope, random.choice(pool))
+            st.rerun()
+
+    txt = st.text_input("Your Response (press Enter or click Send Action):", key=f"box_{len(st.session_state.msgs)}", on_change=on_enter, placeholder="State your exact actions, assessments, and tools...")
+    if st.button("📡 Send Action", use_container_width=True, type="primary") and txt.strip():
+        st.session_state.queued = txt.strip()
+        st.rerun()
+
+    c1, c2, c3 = st.columns(3)
+    if c1.button("💡 Field Hint", use_container_width=True):
+        st.session_state.queued = "FIELD HINT"
+        st.rerun()
+    if c2.button("📋 End & Debrief", use_container_width=True):
+        st.session_state.queued = "END SCENARIO"
+        st.rerun()
+    if c3.button("🚨 Next Scenario", use_container_width=True):
+        c_paths = get_paths(cur_scope)
+        pool = [p for p in c_paths if p != st.session_state.get("last_path")] or c_paths
+        begin_case(api_key.strip(), model, models, cur_scope, random.choice(pool))
+        st.rerun()
+
+    if st.session_state.get("retry"):
+        st.warning("⚠️ Dispatch radio hit a brief traffic spike. Your message was saved.")
+        if st.button("🔄 Retry Last Transmission", use_container_width=True, type="primary"):
+            st.session_state.queued = st.session_state.retry
+            st.session_state.retry = None
+            st.rerun()
