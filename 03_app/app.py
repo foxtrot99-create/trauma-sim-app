@@ -190,6 +190,4 @@ else:
             pool = [p for p in cur_paths if p != st.session_state.get("last_scenario")] or cur_paths
             launch_scenario(api_key.strip(), model_choice, available_models, cur_scope, random.choice(pool))
 
-    st.divider()
-    c1, c2, c3 = st.columns(3)
-    btn_hint = c1.button("💡 Field Hint", use_container_width=True)
+    with st.form("action_form", clear_on_submit=True):
