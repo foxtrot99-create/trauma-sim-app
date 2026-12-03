@@ -131,7 +131,7 @@ if api_key.strip():
         st.error(f"Connection error: {e}")
 
 active_scope_display = st.session_state.get("active_scope", "Standard / Intermediate First Aid Level C")
-st.title("🚨 Alberta Trauma & First Aid Sim `v1.1`")
+st.title("🚨 Alberta Trauma & First Aid Sim v1.1")
 st.caption(SCOPES[active_scope_display]["caption"])
 
 if not st.session_state.get("active"):
@@ -184,8 +184,12 @@ else:
         with st.chat_message(m["role"], avatar="🩺" if m["role"] == "assistant" else "🧑‍⚕️"):
             st.markdown(m["content"])
 
-    audio_val = st.audio_input("🎤 Speak your actions (or type below)", key=f"mic_{st.session_state.get('audio_counter', 0)}")
-    typed_val = st.chat_input("State your exact actions, assessments, and tools...")
+    audio_val = None
+    if hasattr(st, "audio_input"):
+        with st.expander("🎤 Voice Input (Tap Mic -> Speak -> Tap Stop to Send)"):
+            audio_val = st.audio_input("Record field transmission", key=f"mic_{st.session_state.get('audio_counter', 0)}")
+
+    typed_val = st.chat_input("Type your exact actions, assessments, and tools...")
 
     user_text = None
     audio_bytes = None
@@ -196,6 +200,3 @@ else:
         st.session_state.trigger_debrief = False
     elif st.session_state.get("trigger_hint"):
         user_text = "FIELD HINT REQUESTED: Give me one brief, encouraging clinical nudge toward the next uncompleted priority without giving away the answer."
-        st.session_state.trigger_hint = False
-    elif audio_val is not None:
-        audio_bytes = audio_val.getvalue()
