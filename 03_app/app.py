@@ -49,13 +49,8 @@ def fetch_models(k):
     usable.sort(key=lambda x: (0 if "gemma-3-27b" in x else (1 if "gemma-3-12b" in x else (2 if "flash" in x and "preview" not in x else 3)), x))
     return usable
 
-def ask_with_auto_fallback(clean_key, primary_model, all_models, sys_prompt, messages_list, is_start=False, audio_bytes=None, audio_mime="audio/wav"):
-    if audio_bytes:
-        gemini_only = [m for m in all_models if "gemini" in m.lower()]
-        candidates = (gemini_only if gemini_only else all_models)[:6]
-    else:
-        candidates = [primary_model] + [m for m in all_models if m != primary_model][:5]
-
+def ask_with_auto_fallback(clean_key, primary_model, all_models, sys_prompt, messages_list, is_start=False):
+    candidates = [primary_model] + [m for m in all_models if m != primary_model][:5]
     last_err = None
     client = make_client(clean_key, 45000)
     for m_name in candidates:
@@ -77,18 +72,8 @@ def ask_with_auto_fallback(clean_key, primary_model, all_models, sys_prompt, mes
                 if "gemma" in m_name.lower():
                     hist.append(types.Content(role="user", parts=[types.Part.from_text(text="FOLLOW STRICTLY:\n" + sys_prompt)]))
                     hist.append(types.Content(role="model", parts=[types.Part.from_text(text="Understood.")]))
-                for idx, m in enumerate(messages_list):
-                    is_last_user = (idx == len(messages_list) - 1) and (m["role"] == "user") and (audio_bytes is not None)
-                    if is_last_user:
-                        hist.append(types.Content(
-                            role="user",
-                            parts=[
-                                types.Part.from_text(text="The responder spoke their actions aloud in this audio clip. Listen carefully to every action, assessment, and tool they state, and respond strictly as the trauma simulation examiner."),
-                                types.Part.from_bytes(data=audio_bytes, mime_type=audio_mime)
-                            ]
-                        ))
-                    else:
-                        hist.append(types.Content(role="user" if m["role"] == "user" else "model", parts=[types.Part.from_text(text=m["content"])]))
+                for m in messages_list:
+                    hist.append(types.Content(role="user" if m["role"] == "user" else "model", parts=[types.Part.from_text(text=m["content"])]))
                 if "gemma" in m_name.lower():
                     resp = client.models.generate_content(model=m_name, contents=hist)
                 else:
@@ -98,12 +83,11 @@ def ask_with_auto_fallback(clean_key, primary_model, all_models, sys_prompt, mes
                         config=types.GenerateContentConfig(system_instruction=sys_prompt, temperature=0.3)
                     )
             if resp and resp.text:
-                if not audio_bytes:
-                    st.session_state.working_model = m_name
+                st.session_state.working_model = m_name
                 return resp.text, m_name
         except Exception as e:
             last_err = e
-            if any(code in str(e) for code in ["503", "504", "UNAVAILABLE", "DEADLINE_EXCEEDED", "429", "400", "INVALID_ARGUMENT"]):
+            if any(code in str(e) for code in ["503", "504", "UNAVAILABLE", "DEADLINE_EXCEEDED", "429"]):
                 continue
             raise e
     raise last_err
@@ -153,7 +137,6 @@ if not st.session_state.get("active"):
             st.session_state.system_prompt = load_brain_for_scope(selected_scope) + "\n\n=== ACTIVE SCENARIO ===\n\n" + open(chosen, encoding="utf-8").read()
             st.session_state.active_scope = selected_scope
             st.session_state.messages = []
-            st.session_state.audio_counter = 0
             st.session_state.active = True
             try:
                 with st.spinner("Connecting to dispatch..."):
@@ -184,19 +167,30 @@ else:
         with st.chat_message(m["role"], avatar="🩺" if m["role"] == "assistant" else "🧑‍⚕️"):
             st.markdown(m["content"])
 
-    audio_val = None
-    if hasattr(st, "audio_input"):
-        with st.expander("🎤 Voice Input (Tap Mic -> Speak -> Tap Stop to Send)"):
-            audio_val = st.audio_input("Record field transmission", key=f"mic_{st.session_state.get('audio_counter', 0)}")
-
-    typed_val = st.chat_input("Type your exact actions, assessments, and tools...")
-
     user_text = None
-    audio_bytes = None
-    audio_mime = "audio/wav"
-
     if st.session_state.get("trigger_debrief"):
         user_text = "END SCENARIO"
         st.session_state.trigger_debrief = False
     elif st.session_state.get("trigger_hint"):
         user_text = "FIELD HINT REQUESTED: Give me one brief, encouraging clinical nudge toward the next uncompleted priority without giving away the answer."
+        st.session_state.trigger_hint = False
+    else:
+        user_text = st.chat_input("Type or tap your keyboard mic to speak your actions...")
+
+    if user_text:
+        st.session_state.messages.append({"role": "user", "content": user_text})
+        with st.chat_message("user", avatar="🧑‍⚕️"):
+            st.markdown(user_text)
+        with st.chat_message("assistant", avatar="🩺"):
+            try:
+                with st.spinner("Examiner evaluating scene..."):
+                    reply, used_m = ask_with_auto_fallback(
+                        api_key.strip(), model_choice, available_models,
+                        st.session_state.system_prompt, st.session_state.messages,
+                        is_start=False
+                    )
+                    st.markdown(reply)
+                    st.session_state.messages.append({"role": "assistant", "content": reply})
+            except Exception as e:
+                st.session_state.messages.pop()
+                st.error(f"Examiner error: {e}")
