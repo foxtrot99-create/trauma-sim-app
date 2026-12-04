@@ -1,0 +1,21 @@
+SCENARIO ID: FA-19
+TITLE: Community Ice Rink Dressing Room - Shaky, Confused Diabetic Player (Hypoglycemia)
+SETTING: Heated arena dressing room, Olds, AB (Saturday morning, 18C; hockey gear bags along the bench; facility canteen/vending machine with regular juice/pop just outside the door; responder's kit has glucose tablets)
+RESPONDER ROLE: Certified Standard First Aider (Level C) / Team safety person
+
+DISPATCH / INITIAL SCENE ALERT:
+Between periods in the arena dressing room, a 19-year-old hockey player sits hunched on the bench fumbling clumsily with his skate laces. His face is pale and drenched in sweat, his hands are trembling visibly, and when you ask if he's okay, he slurs irritably, "Leave me alone... I just feel super dizzy and shaky." What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: Slippery rubber matting and skate blades on the floor; **CRITICAL AIRWAY CHECK:** Responder must verify he is **awake enough to sit upright and swallow safely** before giving any oral sugar!
+- CASUALTY & SAMPLE HISTORY:
+  * Responsiveness: Awake, irritable, mildly confused/slow to answer, able to follow commands and swallow safely.
+  * Airway & Breathing: Airway intact, able to swallow water/liquid without coughing; breathing 18 breaths/min.
+  * Circulation: Skin pale, cool, and markedly diaphoretic (sweaty); radial pulse rapid and bounding (~114 bpm).
+  * SAMPLE / History: Teammate or patient confirms he has **Type 1 Diabetes**, took his morning insulin, and rushed to the rink without eating breakfast; wears an insulin pump or carries a glucometer in his gear bag showing blood glucose of **2.7 mmol/L** (if checked).
+- CRITICAL STANDARD FIRST AID LEVEL C INTERVENTIONS:
+  1. Have him sit safely on the bench (preventing fall), remove sharp skates/helmet if helpful, and keep him at rest (stop him from returning to the ice).
+  2. Ask SAMPLE questions (confirming Type 1 diabetes, insulin without food, and **verifying safe swallowing ability**).
+  3. Administer **15 to 20 grams of fast-acting oral sugar**: e.g., 3–4 glucose tablets, half a can (150–175 mL) of **regular (non-diet) fruit juice or regular pop**, or 1 tablespoon of honey/sugar dissolved in water. *(Trap: must NOT give diet pop or insulin!)*
+  4. Have him rest quietly for **10 to 15 minutes** and reassess symptoms—if still symptomatic after 15 minutes, repeat a second 15–20 g fast-acting sugar dose; once improved, encourage a longer-acting snack (crackers/cheese or sandwich) and call emergency services if symptoms fail to improve or consciousness declines.
+- PROGRESSION: Within 10 minutes of drinking 175 mL of regular orange juice, his tremors subside, sweating stops, and his speech and alertness return completely to normal; responder keeps him off the ice for the rest of the game and advises a complex carb/protein snack.
