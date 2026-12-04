@@ -21,7 +21,7 @@ def get_paths(scope_key):
 
 @st.cache_data(ttl=120, show_spinner=False)
 def fetch_models_v2(k):
-    client = genai.Client(api_key=k, http_options=types.HttpOptions(timeout=8000))
+    client = genai.Client(api_key=k, http_options=types.HttpOptions(timeout=11000))
     usable = []
     for m in client.models.list():
         n = m.name.replace("models/", "")
@@ -44,7 +44,7 @@ def fetch_models_v2(k):
 
 def ask_ai(key, primary, all_models, sys_prompt, msgs, is_start=False):
     candidates = [primary] + [m for m in all_models if m != primary][:5]
-    client = genai.Client(api_key=key, http_options=types.HttpOptions(timeout=9000))
+    client = genai.Client(api_key=key, http_options=types.HttpOptions(timeout=11000))
     last_err = None
     for m_name in candidates:
         try:
