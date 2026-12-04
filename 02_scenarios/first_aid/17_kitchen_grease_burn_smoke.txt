@@ -1,0 +1,21 @@
+SCENARIO ID: FA-17
+TITLE: Home Kitchen - Stovetop Grease Flare-Up (Thermal Burn & Smoke Exposure)
+SETTING: Residential kitchen, Spruce Grove, AB (Suppertime, 20C; kitchen sink with cold running water 2 metres away; clean cotton dish towels and a standard home first aid kit in the pantry)
+RESPONDER ROLE: Certified Standard First Aider (Level C) / Family member in the next room
+
+DISPATCH / INITIAL SCENE ALERT:
+Hearing a smoke alarm shriek and a loud gasp from the kitchen, you rush in to find your 36-year-old sister backing away from the stove, holding her right forearm and hand over the sink in pain. A frying pan on the burner has a smoldering lid over it, light haze hangs near the ceiling, and the skin on the back of her right hand and wrist is bright red and blistering. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: Hot burner still turned on underneath the covered pan (turn off stove element immediately; NEVER pour water on a grease pan or lift the lid while hot); light smoke near ceiling (open a window/door or move patient to fresh air once initial cooling starts).
+- CASUALTY & PRIMARY SURVEY:
+  * Responsiveness: Alert, anxious, in severe pain (8/10).
+  * Airway & Breathing: Voice clear, no singed nasal hairs or soot around mouth/nose, mild dry cough from brief smoke exposure; breathing 20 breaths/min.
+  * Circulation: Radial pulse ~102 bpm; skin warm.
+  * Burn Assessment (Right Hand & Distal Forearm): Partial-thickness (second-degree) thermal burn covering the dorsal right hand, fingers, and lower 8 cm of forearm (~3–4% BSA)—bright red, wet/blistering, very painful. **CRITICAL DETAIL:** She is wearing a snug metal wedding band and wristwatch on her right hand/wrist (swelling is already starting—must gently remove jewelry/watch BEFORE swelling traps them!).
+- CRITICAL STANDARD FIRST AID LEVEL C INTERVENTIONS:
+  1. Ensure scene safety: turn off the stove burner, keep the lid on the pan, and ventilate smoke/move to fresh air.
+  2. Cool the burn immediately with **cool (not ice-cold) running tap water** (or cool wet compresses) for **10 to 20 minutes** until pain subsides.
+  3. Gently remove rings, bracelets, and wristwatch from the injured hand/wrist early before swelling progresses (do NOT pull off clothing stuck to burned skin, and do NOT break blisters).
+  4. Loosely cover the cooled burn with a **sterile, non-stick, lint-free dressing** (or clean plastic wrap/gauze loosely wrapped—never tight around swelling fingers), do NOT apply butter, ointments, creams, or ice, and advise/arrange medical evaluation (burns involving the hand/joints require medical assessment; call emergency services if breathing worsens or severe pain/shock develops).
+- PROGRESSION: After turning off the burner, cooling the hand/forearm under cool running water for 15 minutes, removing her ring and watch, and applying a loose sterile non-stick dressing, pain drops from 8/10 to 3/10 and breathing stays clear at 16/min.
