@@ -140,7 +140,7 @@ else:
         try:
             reply = ask_ai(api_key.strip(), model, models, st.session_state.sys, st.session_state.msgs)
             st.session_state.msgs.append({"role": "assistant", "content": reply})
-            if "DEBRIEF COMPLETE" in reply.upper() or "NEXT SCENARIO" in reply.upper():
+            if "DEBRIEF COMPLETE" in reply.upper():
                 st.session_state.debriefed = True
         except Exception:
             st.session_state.msgs.pop()
@@ -172,3 +172,4 @@ else:
         if c3.button("🚨 Next Scenario", use_container_width=True):
             c_paths = get_paths(cur_scope)
             pool = [p for p in c_paths if p != st.session_state.get("last_path")] or c_paths
+            begin_case(api_key.strip(), model, models, cur_scope, random.choice(pool))
