@@ -1,0 +1,20 @@
+SCENARIO ID: FA-20
+TITLE: Outdoor Soccer Pitch - Collapsed Player with Hot Skin & Confusion (Heat Stroke)
+SETTING: Outdoor community soccer complex, Red Deer, AB (Hot humid July afternoon, 32C in direct sun; shaded team pop-up canopy 10 metres away; team cooler with ice bags, cold water bottles, and towels nearby)
+RESPONDER ROLE: Certified Standard First Aider (Level C) / Sideline tournament first aider
+
+DISPATCH / INITIAL SCENE ALERT:
+Late in the second half of a hot afternoon soccer match, a 22-year-old midfielder stops running, stumbles sideways off the pitch, and collapses onto the grass. When you reach her, she is flushed bright red, breathing fast, and muttering nonsense—asking where she is and trying to push your hands away. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: Direct 32C afternoon sun/heat exposure; **CRITICAL TRAP: Altered mental status (confusion/combativeness)** means she must **NOT be forced to drink fluids** due to severe aspiration/choking risk—and ice/cold packs must be wrapped/monitored safely while cooling aggressively!
+- CASUALTY & PRIMARY SURVEY:
+  * Responsiveness: Altered mental status (disoriented to time/place, irritable, mumbling incoherently—hallmark sign distinguishing **life-threatening Heat Stroke** from mild Heat Exhaustion!).
+  * Airway & Breathing: Airway open; rapid, shallow breathing at 28 breaths/min.
+  * Circulation: Skin hot, flushed red, and dry/clammy (sweating mechanism failing); radial pulse rapid and bounding (~136 bpm).
+- CRITICAL STANDARD FIRST AID LEVEL C INTERVENTIONS:
+  1. **Recognize life-threatening Heat Stroke** (collapsed in extreme heat + altered mental state/confusion + hot skin) and **call emergency services immediately**!
+  2. Move her immediately out of direct sun into the **shade** (under the team canopy) and remove excess outer gear (cleats, socks, shin guards, jersey).
+  3. **Begin rapid aggressive cooling immediately** using everything available: pour cool/cold water over her skin, cover her torso/limbs with soaking-cold wet towels (re-wetting frequently), fan air across her continuously, and place **wrapped ice packs at the neck, armpits, and groin** (large blood vessels).
+  4. **Do NOT force fluids by mouth** while she is confused/altered (keep airway protected; roll to recovery position if vomiting), and monitor breathing and consciousness continuously until EMS arrives at 8 minutes.
+- PROGRESSION: With immediate shade, cold wet towels, fanning, and ice packs at neck/armpits/groin (and no forced fluids), her skin begins cooling and her pulse slows to 114 bpm by the time EMS arrives at 8 minutes for rapid hospital transport.
