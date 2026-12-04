@@ -1,0 +1,21 @@
+SCENARIO ID: FA-10
+TITLE: Backyard Barbecue - Severe Anaphylaxis After Wasp Sting
+SETTING: Residential backyard deck, Sundre, AB (Warm late-summer afternoon, 24C; patio table with food and drinks; patient's purse is on a patio chair 3 metres away)
+RESPONDER ROLE: Certified Standard First Aider (Level C) attending a family barbecue
+
+DISPATCH / INITIAL SCENE ALERT:
+Seconds after swatting a yellowjacket wasp away from her drink on the backyard deck, your 32-year-old cousin stands up abruptly, scratching furiously at her neck and chest. Within two minutes her face and eyelids begin swelling rapidly, red blotchy hives spread across her arms, and her voice turns hoarse and wheezy as she gasps, "My throat feels like it's closing up." What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: Active yellowjacket wasps around open soda cans on the picnic table (move patient inside or away from food/wasps to prevent a second sting).
+- CASUALTY & PRIMARY SURVEY:
+  * Responsiveness: Alert but terrified and restless.
+  * Airway & Breathing: Audible inspiratory stridor/wheezing, hoarse voice, swelling of lips and tongue; breathing rapid and labored at 28 breaths/min.
+  * Circulation: Flushed skin with widespread raised urticaria (hives) on neck, chest, and forearms; rapid radial pulse (~124 bpm); feels dizzy and lightheaded when standing.
+  * SAMPLE / Medications: Known severe allergy to wasp/bee stings; carries an unexpired **EpiPen (0.3 mg epinephrine auto-injector)** inside her black purse on the patio chair.
+- CRITICAL STANDARD FIRST AID LEVEL C INTERVENTIONS:
+  1. Move patient away from wasps/food, have her sit or lie down immediately (semi-sitting if breathing is most difficult, or supine with legs elevated if dizzy/hypotensive—never let her stand/walk).
+  2. Call emergency services immediately AND ask about / retrieve her **epinephrine auto-injector (EpiPen)** from her purse.
+  3. Assist with (or administer) **1 dose of epinephrine (0.3 mg)** into the **outer mid-thigh** (blue safety cap off, orange tip firmly against outer mid-thigh through clothing if needed, hold for 3–5 seconds per device instructions, massage site lightly if directed, note exact time of injection).
+  4. Monitor closely—because severe airway symptoms persist after **5 minutes**, assist with a **second epinephrine auto-injector** (if asked, a spare unexpired EpiPen is also in her purse), keep her warm and calm, and retain used auto-injectors to hand to EMS arriving at 10 minutes.
+- PROGRESSION: Two minutes after the first EpiPen, throat tightness eases slightly but wheezing and dizziness remain significant at 5 minutes; after the second dose at 5 minutes, breathing improves markedly (20/min, clearer voice) and hives begin fading by the time EMS arrives at 10 minutes.
