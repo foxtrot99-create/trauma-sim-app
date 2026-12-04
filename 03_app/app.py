@@ -112,7 +112,10 @@ else:
             st.session_state.debriefed = True
         st.session_state.msgs.append({"role": "user", "content": ui})
         try:
-            st.session_state.msgs.append({"role": "assistant", "content": ask_ai(api_key.strip(), model, models, st.session_state.sys, st.session_state.msgs)})
+            reply = ask_ai(api_key.strip(), model, models, st.session_state.sys, st.session_state.msgs)
+            st.session_state.msgs.append({"role": "assistant", "content": reply})
+            if "DEBRIEF COMPLETE" in reply.upper() or "NEXT SCENARIO" in reply.upper():
+                st.session_state.debriefed = True
         except Exception:
             st.session_state.msgs.pop()
             st.session_state.retry = ui
@@ -127,28 +130,28 @@ else:
             pool = [p for p in c_paths if p != st.session_state.get("last_path")] or c_paths
             begin_case(api_key.strip(), model, models, cur_scope, random.choice(pool))
             st.rerun()
-
-    txt = st.text_input("Your Response (press Enter or click Send Action):", key=f"box_{len(st.session_state.msgs)}", on_change=on_enter, placeholder="State your exact actions, assessments, and tools...")
-    if st.button("📡 Send Action", use_container_width=True, type="primary") and txt.strip():
-        st.session_state.queued = txt.strip()
-        st.rerun()
-
-    c1, c2, c3 = st.columns(3)
-    if c1.button("💡 Field Hint", use_container_width=True):
-        st.session_state.queued = "FIELD HINT"
-        st.rerun()
-    if c2.button("📋 End & Debrief", use_container_width=True):
-        st.session_state.queued = "END SCENARIO"
-        st.rerun()
-    if c3.button("🚨 Next Scenario", use_container_width=True):
-        c_paths = get_paths(cur_scope)
-        pool = [p for p in c_paths if p != st.session_state.get("last_path")] or c_paths
-        begin_case(api_key.strip(), model, models, cur_scope, random.choice(pool))
-        st.rerun()
-
-    if st.session_state.get("retry"):
-        st.warning("⚠️ Dispatch radio hit a brief traffic spike. Your message was saved.")
-        if st.button("🔄 Retry Last Transmission", use_container_width=True, type="primary"):
-            st.session_state.queued = st.session_state.retry
-            st.session_state.retry = None
+    else:
+        txt = st.text_input("Your Response (press Enter or click Send Action):", key=f"box_{len(st.session_state.msgs)}", on_change=on_enter, placeholder="State your exact actions, assessments, and tools...")
+        if st.button("📡 Send Action", use_container_width=True, type="primary") and txt.strip():
+            st.session_state.queued = txt.strip()
             st.rerun()
+
+        c1, c2, c3 = st.columns(3)
+        if c1.button("💡 Field Hint", use_container_width=True):
+            st.session_state.queued = "FIELD HINT"
+            st.rerun()
+        if c2.button("📋 End & Debrief", use_container_width=True):
+            st.session_state.queued = "END SCENARIO"
+            st.rerun()
+        if c3.button("🚨 Next Scenario", use_container_width=True):
+            c_paths = get_paths(cur_scope)
+            pool = [p for p in c_paths if p != st.session_state.get("last_path")] or c_paths
+            begin_case(api_key.strip(), model, models, cur_scope, random.choice(pool))
+            st.rerun()
+
+        if st.session_state.get("retry"):
+            st.warning("⚠️ Dispatch radio hit a brief traffic spike. Your message was saved.")
+            if st.button("🔄 Retry Last Transmission", use_container_width=True, type="primary"):
+                st.session_state.queued = st.session_state.retry
+                st.session_state.retry = None
+                st.rerun()
