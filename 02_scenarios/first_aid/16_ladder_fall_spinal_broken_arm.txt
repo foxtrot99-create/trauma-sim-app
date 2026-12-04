@@ -1,0 +1,24 @@
+SCENARIO ID: FA-16
+TITLE: Backyard Patio - 3-Metre Ladder Fall (Suspected Spinal Injury & Forearm Fracture)
+SETTING: Residential backyard concrete patio, Olds, AB (Crisp autumn morning, 9C; aluminum extension ladder lying sideways against the house; home first aid kit and folded patio chair cushions/blankets inside the back door 4 metres away)
+RESPONDER ROLE: Certified Standard First Aider (Level C) / Spouse in the backyard
+
+DISPATCH / INITIAL SCENE ALERT:
+While cleaning leaves out of the second-storey eavestroughs, your 51-year-old husband loses his balance and falls roughly 3 metres (10 feet) onto the concrete patio, landing hard on his upper back and outstretched right arm. He lies still on his back, groaning, cradling his visibly bent right forearm against his stomach. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: Unsecured aluminum ladder leaning precariously against the gutter above the patient (responder or bystander should stabilize/move the ladder safely aside so it cannot fall onto the patient or responder).
+- CASUALTY & PRIMARY SURVEY:
+  * Responsiveness: Alert and oriented, in severe pain.
+  * Mechanism of Injury (MOI): High-risk fall (~3 metres onto concrete) -> **assume head/neck/spinal injury** immediately!
+  * Airway & Breathing: Airway open and speaking clearly; breathing 20 breaths/min.
+  * Circulation: Radial pulse strong (~98 bpm); no external bleeding.
+  * Secondary Survey:
+    - **Spine/Neuro:** Complains of sharp pain in the back of his neck and upper thoracic spine; tingling sensation in both hands; denies loss of consciousness.
+    - **Right Forearm:** Obvious closed angulated deformity (fracture) mid-forearm, rapidly swelling, no open wound; right fingers are warm with intact capillary refill (<2 sec) and sensation.
+- CRITICAL STANDARD FIRST AID LEVEL C INTERVENTIONS:
+  1. Ensure scene safety (secure/clear the leaning ladder) and immediately instruct him **not to move his head, neck, or back** while establishing manual **inline head/neck stabilization** (hands holding head/neck neutral in position found).
+  2. Call emergency services immediately (report 3-metre fall onto concrete with neck pain and deformed forearm).
+  3. Maintain manual spinal motion restriction continuously until EMS arrives—do NOT try to roll or sit him up unless his airway is compromised by vomiting.
+  4. Support and immobilize the deformed right forearm **in the position found** across his abdomen using soft padding/blanket folds and a sling/swathe (without jarring his spine or trying to straighten the arm), check distal hand circulation/sensation before and after, cover him with a blanket for warmth/shock prevention, and monitor until EMS arrives at 8 minutes.
+- PROGRESSION: With continuous manual head/neck stabilization, padded forearm support in position found, and warmth from a blanket, distal hand circulation remains intact and EMS arrives at 8 minutes to apply a cervical collar and spine board.
