@@ -1,0 +1,22 @@
+SCENARIO ID: FA-09
+TITLE: Community Arena Lobby - Female Patient with Atypical Cardiac Event
+SETTING: Heated indoor arena lobby, Stony Plain, AB (Tuesday evening, 19C; facility AED and standard first aid kit mounted on the lobby wall 10 metres away)
+RESPONDER ROLE: Certified Standard First Aider (Level C) / Parent in the lobby
+
+DISPATCH / INITIAL SCENE ALERT:
+While waiting in the arena lobby during hockey practice, you notice a 54-year-old woman sitting on a bench leaning forward, rubbing her upper back between her shoulder blades and gripping her jaw. She looks pale, sweaty, and short of breath, muttering to her friend, "I don't know why I'm suddenly so nauseous and exhausted—it feels like awful indigestion." What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: Busy public lobby with foot traffic; AED and first aid kit visible on wall 10 metres away.
+- CASUALTY & SAMPLE HISTORY:
+  * Responsiveness: Alert and oriented, visibly distressed, anxious, and fatigued.
+  * Airway & Breathing: Airway patent; breathing slightly rapid and shallow at 20 breaths/min, feels "winded" at rest.
+  * Circulation: Skin pale, cool, and noticeably diaphoretic (sweaty forehead and neck). Radial pulse regular, ~96 bpm.
+  * Signs/Symptoms (OPQRST): Dull aching pressure in upper back/between shoulder blades, tightness radiating into her lower jaw and left shoulder, marked nausea, dizziness, and sudden overwhelming fatigue that started 15 minutes ago while walking up the bleachers; pain rated 6/10, unaffected by position or antacids.
+  * Allergies/Medications/History (SAMPLE): No drug allergies (specifically NOT allergic to ASA/Aspirin and no history of stomach ulcers/bleeding); takes blood pressure medication (ramipril); does NOT carry nitroglycerin; mother had a heart attack at age 58.
+- CRITICAL STANDARD FIRST AID LEVEL C INTERVENTIONS:
+  1. Recognize atypical female cardiac symptoms (upper back/jaw discomfort, nausea, unexplained fatigue, diaphoresis without classic crushing left-chest pain), keep her completely at rest in a comfortable semi-sitting (W-position / knees bent) posture, and loosen tight clothing.
+  2. Call emergency services immediately AND send a bystander to bring the lobby **AED** and first aid kit to the patient's side right away (preparation for potential sudden cardiac arrest).
+  3. Ask SAMPLE screening questions (specifically checking for ASA allergy, bleeding disorders/ulcers, or physician advice against ASA) and assist her in chewing **1 adult 325 mg (or two 81 mg low-dose) uncoated ASA (Aspirin) tablets** from the first aid kit (or her purse if asked).
+  4. Provide calm reassurance, keep onlookers back, monitor breathing and responsiveness continuously, and stay ready with the AED until EMS arrives at 8 minutes.
+- PROGRESSION: Patient remains conscious and breathing throughout the 8-minute wait; nausea and diaphoresis persist at 5/10, no cardiac arrest occurs during this case, and EMS assumes care smoothly upon arrival.
