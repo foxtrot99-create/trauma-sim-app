@@ -1,0 +1,22 @@
+SCENARIO ID: FA-13
+TITLE: Mountain Creek Bank - Foot Wedged Between Boulders in Cold Water
+SETTING: Shallow rocky creek along a day-use trail west of Sundre, AB (Cool afternoon, 8C air / 4C water; responder has a daypack with a compact trail first aid kit, emergency foil blanket, and cell signal)
+RESPONDER ROLE: Certified Standard First Aider (Level C) hiking with a friend
+
+DISPATCH / INITIAL SCENE ALERT:
+While crossing a shallow, fast-flowing rocky creek, your 29-year-old hiking partner slips and wedges his left boot tightly between two heavy wet boulders just below the knee-deep waterline. His upper body is resting back against a flat dry rock above the water, shivering violently, yelling that his foot is pinned solid and throbbing. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: Slippery wet boulders, knee-deep 4C glacial creek water (rapid hypothermia risk), and heavy unstable rock above the pinned foot (do NOT violently pry/drop rocks onto the leg).
+- CASUALTY & PRIMARY SURVEY:
+  * Responsiveness: Alert, anxious, shivering hard.
+  * Airway & Breathing: Clear; breathing rapid at 22 breaths/min from cold shock and pain.
+  * Circulation: Radial pulse ~104 bpm; skin pale and cold.
+  * Trapped Limb Details: Left hiking boot is wedged sideways in a V-shaped gap between two boulders; water is flowing around his lower shin/ankle, soaking his pants up to the thigh. He has been trapped for ~5 minutes (NOT a prolonged >15–30 min crush syndrome scenario, so safe to free if gently leverageable—OR if unmovable without heavy tools, stabilize in place and wait for rescue).
+  * Extraction Outcome: If responder carefully braces footing, checks that no loose rock will shift onto him, and helps untie/loosen the boot laces or gently pivots the heel upward while supporting the ankle, the foot slides free! Once freed and brought onto the dry bank: ankle is bruised and swollen (sprain/contusion), no open bleeding, toes are pale and numb from cold water but capillary refill returns within 3 seconds once warmed.
+- CRITICAL STANDARD FIRST AID LEVEL C INTERVENTIONS:
+  1. Ensure responder footing on wet rocks and call emergency services immediately (in case heavy extraction/carry-out is needed).
+  2. Assess whether the foot can be safely freed without causing rockslide or forcing a fractured bone (loosening boot laces/gently lifting heel frees the foot; if responder chooses to wait for rescue instead, examiner also credits keeping his upper body out of the water and insulating him!).
+  3. Immediately get him out of the cold water onto the dry bank, remove wet socks/pants on the lower leg if dry layers/blanket are available, wrap him in the emergency foil blanket/dry jacket to stop hypothermia, and immobilize/elevate the swollen ankle on a backpack.
+  4. Check distal circulation/sensation in the toes and monitor closely for hypothermia until EMS / Search & Rescue arrives at 15 minutes.
+- PROGRESSION: Once freed onto the dry bank, wrapped in dry layers/foil blanket, and ankle supported, shivering slows and his toes regain warmth and sensation before rescue arrives at 15 minutes.
