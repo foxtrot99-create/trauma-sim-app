@@ -19,22 +19,31 @@ def load_brain(scope_key):
 def get_paths(scope_key):
     return sorted(glob.glob(os.path.join(SCENARIOS_DIR, SCOPES[scope_key]["folder"], "*.txt")))
 
-@st.cache_data(ttl=300, show_spinner=False)
+@st.cache_data(ttl=600, show_spinner=False)
 def fetch_models(k):
-    client = genai.Client(api_key=k, http_options=types.HttpOptions(timeout=12000))
+    client = genai.Client(api_key=k, http_options=types.HttpOptions(timeout=6000))
     usable = []
     for m in client.models.list():
         n = m.name.replace("models/", "")
         methods = getattr(m, "supported_actions", None) or getattr(m, "supported_generation_methods", None) or []
         if ("gemini" in n.lower() or "gemma" in n.lower()) and (not methods or "generateContent" in methods):
-            if not any(x in n.lower() for x in ["embedding", "imagen", "veo", "tts", "audio", "robotics", "computer", "deep-research", "2.0", "2.5-flash-lite", "pro"]):
+            if not any(x in n.lower() for x in ["embedding", "imagen", "veo", "tts", "audio", "robotics", "computer", "deep-research", "2.0", "pro"]):
                 usable.append(n)
-    usable.sort(key=lambda x: (0 if "3.5-flash-lite" in x else 1 if "3.5-flash" in x else 2 if "3" in x and "flash" in x else 3 if "gemma-3-27b" in x else 4, x))
+    def rank(x):
+        xl = x.lower()
+        if xl == "gemini-2.5-flash-lite": return (0, x)
+        if xl == "gemini-2.5-flash": return (1, x)
+        if "2.5-flash-lite" in xl: return (2, x)
+        if "2.5-flash" in xl: return (3, x)
+        if "flash" in xl: return (4, x)
+        if "gemma-3-27b" in xl: return (5, x)
+        return (6, x)
+    usable.sort(key=rank)
     return usable
 
 def ask_ai(key, primary, all_models, sys_prompt, msgs, is_start=False):
-    candidates = [primary] + [m for m in all_models if m != primary][:7]
-    client = genai.Client(api_key=key, http_options=types.HttpOptions(timeout=15000))
+    candidates = [primary] + [m for m in all_models if m != primary][:3]
+    client = genai.Client(api_key=key, http_options=types.HttpOptions(timeout=7000))
     last_err = None
     for m_name in candidates:
         try:
