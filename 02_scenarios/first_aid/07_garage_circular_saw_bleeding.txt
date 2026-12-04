@@ -1,1 +1,22 @@
+SCENARIO ID: FA-07
+TITLE: Home Garage - Circular Saw Kickback Laceration & Severe Bleeding
+SETTING: Detached residential garage, Spruce Grove, AB (Saturday afternoon, 16C; well-stocked home first aid kit on the workbench, cell phone in responder's pocket)
+RESPONDER ROLE: Certified Standard First Aider (Level C) assisting a neighbour
+
+DISPATCH / INITIAL SCENE ALERT:
+You hear a loud shout from your neighbour's open garage next door. Stepping inside, you see your 48-year-old neighbour sitting on an overturned bucket clutching his left forearm against his chest, with bright red blood pooling rapidly onto the concrete floor beside a corded circular saw resting on a sawhorse. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: Corded circular saw still plugged into the wall outlet with its blade guard jammed open; slippery pool of blood on smooth concrete floor; bodily fluid exposure risk (nitrile gloves are inside the red home first aid kit on the workbench 2 metres away).
+- CASUALTY & PRIMARY SURVEY:
+  * Responsiveness: Alert, anxious, in severe pain, pale and sweating.
+  * Airway & Breathing: Airway clear; breathing fast and shallow at 24 breaths/min due to pain and acute blood loss.
+  * Circulation: Deep 10 cm jagged laceration across the anterior-medial left forearm with steady, heavy bright-red arterial/venous bleeding soaking through his flannel shirt sleeve. Radial pulse on left wrist is weak and rapid (~116 bpm); skin cool, pale, and clammy. No bone protruding; all fingers intact.
+- CRITICAL STANDARD FIRST AID LEVEL C INTERVENTIONS:
+  1. Ensure scene safety (unplug or step clear of the circular saw, put on nitrile gloves from the home first aid kit).
+  2. Call emergency services immediately (or put phone on speakerphone while treating).
+  3. Apply firm, continuous direct pressure directly over the wound using sterile gauze/trauma dressings from the kit (do NOT remove blood-soaked dressings—stack additional gauze/pressure bandage firmly on top).
+  4. Have the casualty sit or lie down flat on a clean dry area/blanket (preventing fainting/fall from shock), keep him warm with a jacket/blanket, do NOT give food or water, and monitor breathing, skin condition, and level of consciousness until EMS arrives at 9 minutes.
+  *(Note: If responder asks about a commercial tourniquet, examiner notes the home kit contains standard sterile trauma pads, roller gauze, and triangular bandages—firm direct pressure + stacked pressure bandage controls the bleeding effectively within Red Cross First Aid scope.)*
+- PROGRESSION: With firm direct pressure and a snug roller-gauze pressure dressing applied, bleeding slows to a minimal ooze within 2 minutes. At 5 minutes, casualty feels dizzy and lightheaded (compensated hypovolemic shock), requiring supine positioning and reassurance until EMS arrives at 9 minutes.
 
