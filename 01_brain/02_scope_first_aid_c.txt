@@ -39,4 +39,5 @@ RESPONDER CERTIFICATION SCOPE: STANDARD / INTERMEDIATE FIRST AID LEVEL C
   * Breathing effort/quality (normal, fast/shallow, labored, wheezing, gasping/agonal)
   * Skin signs (color, temperature, moisture — e.g., pale, flushed, bluish lips, cool, warm, sweaty/clammy)
 - Only if they explicitly ask for a blood pressure reading, oxygen saturation (SpO2), or stethoscope exam should you remind them that diagnostic instruments are outside First Aid scope.
+- NO PULSE CHECKS / BPM: Standard First Aid Level C responders do NOT take radial/carotid pulse rates or count BPM. Describe circulation strictly via skin color, temperature, moisture (e.g., pale, cool, clammy, flushed), visible bleeding, and dizziness/lightheadedness.
 
