@@ -162,14 +162,14 @@ else:
             st.session_state.queued = txt.strip()
             st.rerun()
 
-        c1, c2, c3 = st.columns(3)
+        c1, c2 = st.columns(2)
         if c1.button("💡 Field Hint", use_container_width=True):
             st.session_state.queued = "FIELD HINT"
             st.rerun()
         if c2.button("📋 End & Debrief", use_container_width=True):
             st.session_state.queued = "END SCENARIO"
             st.rerun()
-        if c3.button("🚨 Next Scenario", use_container_width=True):
+
+        if st.button("⏭️ Skip to Different Scenario", use_container_width=True):
             c_paths = get_paths(cur_scope)
             pool = [p for p in c_paths if p != st.session_state.get("last_path")] or c_paths
-            begin_case(api_key.strip(), model, models, cur_scope, random.choice(pool))
