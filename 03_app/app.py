@@ -72,6 +72,7 @@ def begin_case(key, model, models, scope_key, path):
     st.session_state.sys = load_brain(scope_key) + "\n\n=== ACTIVE SCENARIO ===\n\n" + open(path, encoding="utf-8").read()
     st.session_state.active_scope, st.session_state.last_path = scope_key, path
     st.session_state.msgs, st.session_state.active, st.session_state.debriefed, st.session_state.retry = [], True, False, None
+    st.session_state.case_num = st.session_state.get("case_num", 0) + 1
     try:
         st.session_state.msgs.append({"role": "assistant", "content": ask_ai(key, model, models, st.session_state.sys, [], True)})
     except Exception as e:
@@ -79,7 +80,9 @@ def begin_case(key, model, models, scope_key, path):
         st.session_state.start_err = f"Dispatch radio busy—please click Start New Dispatch again. ({e})"
 
 def on_enter():
-    val = st.session_state.get(f"box_{len(st.session_state.get('msgs', []))}", "").strip()
+    c = st.session_state.get("case_num", 0)
+    t = len(st.session_state.get("msgs", []))
+    val = st.session_state.get(f"box_{c}_{t}", "").strip()
     if val:
         st.session_state.queued = val
 
@@ -111,6 +114,7 @@ if st.sidebar.button("🚨 Start / Reset Simulation", use_container_width=True, 
     elif paths:
         pool = [p for p in paths if p != st.session_state.get("last_path")] or paths
         begin_case(api_key.strip(), model, models, scope, random.choice(pool) if mode == "Random Dispatch (Blind)" else sel)
+        st.rerun()
 
 cur_scope = st.session_state.get("active_scope", scope)
 st.title("🚨 TrauMax Simulator")
@@ -151,25 +155,23 @@ else:
 
     if st.session_state.get("debriefed"):
         st.success("✅ **Scenario Complete!** Ready for another call?")
-        if st.button("🚨 Start Next Scenario", use_container_width=True, type="primary"):
+        if st.button("🚨 Start Next Scenario", use_container_width=True, type="primary", key="next_after_debrief"):
             c_paths = get_paths(cur_scope)
             pool = [p for p in c_paths if p != st.session_state.get("last_path")] or c_paths
             begin_case(api_key.strip(), model, models, cur_scope, random.choice(pool))
             st.rerun()
     else:
-        txt = st.text_input("Your Response (press Enter or click Send Action):", key=f"box_{len(st.session_state.msgs)}", on_change=on_enter, placeholder="State your exact actions, assessments, and tools...")
-        if st.button("📡 Send Action", use_container_width=True, type="primary") and txt.strip():
+        c_num = st.session_state.get("case_num", 0)
+        txt = st.text_input("Your Response (press Enter or click Send Action):", key=f"box_{c_num}_{len(st.session_state.msgs)}", on_change=on_enter, placeholder="State your exact actions, assessments, and tools...")
+        if st.button("📡 Send Action", use_container_width=True, type="primary", key="btn_send") and txt.strip():
             st.session_state.queued = txt.strip()
             st.rerun()
 
         c1, c2 = st.columns(2)
-        if c1.button("💡 Field Hint", use_container_width=True):
+        if c1.button("💡 Field Hint", use_container_width=True, key="btn_hint"):
             st.session_state.queued = "FIELD HINT"
             st.rerun()
-        if c2.button("📋 End & Debrief", use_container_width=True):
+        if c2.button("📋 End & Debrief", use_container_width=True, key="btn_debrief"):
             st.session_state.queued = "END SCENARIO"
             st.rerun()
 
-        if st.button("⏭️ Skip to Different Scenario", use_container_width=True):
-            c_paths = get_paths(cur_scope)
-            pool = [p for p in c_paths if p != st.session_state.get("last_path")] or c_paths
