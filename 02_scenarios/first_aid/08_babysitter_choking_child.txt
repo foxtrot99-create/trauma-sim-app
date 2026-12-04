@@ -10,11 +10,11 @@ HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
 - SCENE HAZARDS: Kitchen chairs and spilled cup of water near the table (clear space before lowering child to floor).
 - CASUALTY & PRIMARY SURVEY:
   * Initial State (Conscious Complete Airway Obstruction): 4-year-old male (~18 kg), silent, cannot speak, cry, or cough; lips beginning to turn dusky/bluish; panicking.
-  * Progression Trigger: After 2 rounds of back blows + abdominal thrusts (or after ~45 seconds), the obstruction remains lodged and the child goes limp and becomes unresponsive in the responder's arms.
+  * Progression Trigger: After 2 cycles of alternating 5s (any two of: back blows, abdominal thrusts, or chest thrusts) or after ~45 seconds, the obstruction remains lodged and the child goes limp and becomes unresponsive in the responder's arms.
   * Unresponsive Assessment: Unresponsive to shouting and tapping feet/shoulders; not breathing (or only occasional gasping).
 - CRITICAL STANDARD FIRST AID LEVEL C INTERVENTIONS:
   1. Confirm severe/complete choking ("Are you choking?"), call emergency services immediately (speakerphone on counter), and obtain consent/act under implied emergency duty of care as caregiver.
-  2. Perform alternating cycles of **5 firm back blows** (between the shoulder blades, leaning child forward over knee/arm) and **5 abdominal thrusts** (just above the navel, inward and upward) while conscious.
+  2. Perform alternating sets of **5** using **any two** of the Canadian Red Cross conscious choking methods in either order (**5 back blows**, **5 abdominal thrusts**, or **5 chest thrusts**) until the object clears or the child becomes unresponsive.
   3. When the child becomes unresponsive: carefully support and lower him flat onto his back on the clear kitchen floor, confirm emergency services is active, and immediately start **child CPR (30 chest compressions at ~1/3 chest depth, ~5 cm, at 100–120/min)**.
   4. Before giving **2 rescue breaths**, look inside the mouth—on the second cycle of 30 compressions, a piece of grape is visible in the back of the mouth; carefully finger-sweep/remove the visible object ONLY because it can be clearly seen (no blind finger sweeps), then deliver 2 rescue breaths.
 - PROGRESSION: Once the visible grape is removed after the 2nd compression cycle and 2 rescue breaths are delivered, the child's chest rises, he coughs, cries loudly, and begins breathing on his own at 24/min. Responder places him in the recovery position, comforts him, and monitors until EMS arrives at 7 minutes.
