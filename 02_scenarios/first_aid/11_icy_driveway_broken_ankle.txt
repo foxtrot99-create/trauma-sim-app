@@ -1,0 +1,21 @@
+SCENARIO ID: FA-11
+TITLE: Icy Residential Driveway - Slip and Fall with Suspected Ankle Fracture
+SETTING: Residential front walkway/driveway, Olds, AB (Crisp winter morning, -14C, packed ice with a thin dusting of snow; garage door open 5 metres away with blankets and a standard home first aid kit)
+RESPONDER ROLE: Certified Standard First Aider (Level C) / Neighbour shoveling next door
+
+DISPATCH / INITIAL SCENE ALERT:
+You hear a sharp thud and a cry for help from your neighbour's driveway next door. Walking over carefully on the slick ice, you find a 39-year-old woman sitting on the frozen concrete clutching her right lower leg, grimacing in pain, with her right boot visibly turned outward at an unnatural angle. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: Black ice across the driveway (responder must watch footing, avoid moving patient unnecessarily on ice, and insulate her from the freezing ground).
+- CASUALTY & PRIMARY SURVEY:
+  * Responsiveness: Alert and oriented, distressed, shivering slightly from sitting on cold concrete.
+  * Airway & Breathing: Clear; breathing slightly elevated at 18 breaths/min from pain.
+  * Circulation: Radial pulse strong and regular (~92 bpm); skin warm initially, becoming cool on extremities due to -14C air.
+  * Secondary Survey (Right Ankle): Severe pain (8/10), rapid swelling, and obvious lateral deformity of the right ankle. No open wound or bleeding. If responder checks distal circulation/sensation (CSM) at the toes/foot: toes are warm, normal capillary refill (<2 sec), and she can wiggle her toes slightly with tingling.
+- CRITICAL STANDARD FIRST AID LEVEL C INTERVENTIONS:
+  1. Ensure scene safety (stable footing on ice) and prevent further movement of the injured ankle (do NOT try to straighten/realign the deformity or remove her tight winter boot unless circulation is compromised).
+  2. Call emergency services (or have someone call) for ambulance transport since she cannot bear weight and requires hospital imaging/reduction.
+  3. Immobilize the ankle in the position found using bulky padding (rolled blankets, pillows, or jackets from the garage) on both sides of the ankle/lower leg, secured gently without cutting off circulation, and check distal CSM before and after splinting.
+  4. Protect from hypothermia: slide folded blankets/cardboard underneath her where possible without twisting the leg, wrap blankets over her, apply a cold pack wrapped in a cloth *gently* over the swelling if tolerated (without adding weight/pressure), do NOT give food or drink (possible surgery), and monitor until EMS arrives at 10 minutes.
+- PROGRESSION: With the ankle padded/immobilized in position found and blankets insulating her from the -14C ground, pain stabilizes at 6/10, distal toes remain warm with intact sensation, and EMS arrives at 10 minutes.
