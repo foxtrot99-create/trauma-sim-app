@@ -19,31 +19,32 @@ def load_brain(scope_key):
 def get_paths(scope_key):
     return sorted(glob.glob(os.path.join(SCENARIOS_DIR, SCOPES[scope_key]["folder"], "*.txt")))
 
-@st.cache_data(ttl=600, show_spinner=False)
-def fetch_models(k):
-    client = genai.Client(api_key=k, http_options=types.HttpOptions(timeout=6000))
+@st.cache_data(ttl=120, show_spinner=False)
+def fetch_models_v2(k):
+    client = genai.Client(api_key=k, http_options=types.HttpOptions(timeout=8000))
     usable = []
     for m in client.models.list():
         n = m.name.replace("models/", "")
         methods = getattr(m, "supported_actions", None) or getattr(m, "supported_generation_methods", None) or []
         if ("gemini" in n.lower() or "gemma" in n.lower()) and (not methods or "generateContent" in methods):
-            if not any(x in n.lower() for x in ["embedding", "imagen", "veo", "tts", "audio", "robotics", "computer", "deep-research", "2.0", "pro"]):
+            if not any(x in n.lower() for x in ["embedding", "imagen", "veo", "tts", "audio", "robotics", "computer", "deep-research", "2.0"]):
                 usable.append(n)
     def rank(x):
         xl = x.lower()
-        if xl == "gemini-2.5-flash-lite": return (0, x)
-        if xl == "gemini-2.5-flash": return (1, x)
-        if "2.5-flash-lite" in xl: return (2, x)
-        if "2.5-flash" in xl: return (3, x)
-        if "flash" in xl: return (4, x)
+        if xl == "gemini-2.5-flash": return (0, x)
+        if xl == "gemini-2.5-flash-lite": return (1, x)
+        if "2.5-flash" in xl and "lite" not in xl: return (2, x)
+        if "2.5-flash-lite" in xl: return (3, x)
+        if "flash" in xl and "pro" not in xl: return (4, x)
         if "gemma-3-27b" in xl: return (5, x)
-        return (6, x)
+        if "2.5-pro" in xl: return (6, x)
+        return (7, x)
     usable.sort(key=rank)
     return usable
 
 def ask_ai(key, primary, all_models, sys_prompt, msgs, is_start=False):
-    candidates = [primary] + [m for m in all_models if m != primary][:3]
-    client = genai.Client(api_key=key, http_options=types.HttpOptions(timeout=7000))
+    candidates = [primary] + [m for m in all_models if m != primary][:5]
+    client = genai.Client(api_key=key, http_options=types.HttpOptions(timeout=9000))
     last_err = None
     for m_name in candidates:
         try:
@@ -75,7 +76,7 @@ def begin_case(key, model, models, scope_key, path):
         st.session_state.msgs.append({"role": "assistant", "content": ask_ai(key, model, models, st.session_state.sys, [], True)})
     except Exception as e:
         st.session_state.active = False
-        st.error(f"Dispatch busy—tap Start again. ({e})")
+        st.session_state.start_err = f"Dispatch radio busy—please click Start New Dispatch again. ({e})"
 
 def on_enter():
     val = st.session_state.get(f"box_{len(st.session_state.get('msgs', []))}", "").strip()
@@ -89,7 +90,13 @@ api_key = secret_key if secret_key else st.sidebar.text_input("Gemini API Key", 
 if secret_key:
     st.sidebar.success("✅ Examiner Connected")
 
-models = fetch_models(api_key.strip()) if api_key.strip() else []
+models = []
+if api_key.strip():
+    try:
+        models = fetch_models_v2(api_key.strip())
+    except Exception as e:
+        st.sidebar.error(f"Key check error: {e}")
+
 idx = models.index(st.session_state.working_model) if st.session_state.get("working_model") in models else 0
 model = models[idx] if (secret_key and models) else (st.sidebar.selectbox("Engine", models, index=idx) if models else None)
 
@@ -98,9 +105,12 @@ names = [os.path.basename(p).replace(".txt", "").replace("_", " ").title() for p
 mode = st.sidebar.radio("Dispatch Mode", ["Random Dispatch (Blind)", "Select Specific Case"])
 sel = paths[names.index(st.sidebar.selectbox("Choose Scenario", names))] if (mode == "Select Specific Case" and paths) else (random.choice(paths) if paths else None)
 
-if st.sidebar.button("🚨 Start / Reset Simulation", use_container_width=True, type="primary") and api_key and model and paths:
-    pool = [p for p in paths if p != st.session_state.get("last_path")] or paths
-    begin_case(api_key.strip(), model, models, scope, random.choice(pool) if mode == "Random Dispatch (Blind)" else sel)
+if st.sidebar.button("🚨 Start / Reset Simulation", use_container_width=True, type="primary"):
+    if not api_key or not model:
+        st.sidebar.error("API Key or engine not ready yet.")
+    elif paths:
+        pool = [p for p in paths if p != st.session_state.get("last_path")] or paths
+        begin_case(api_key.strip(), model, models, scope, random.choice(pool) if mode == "Random Dispatch (Blind)" else sel)
 
 cur_scope = st.session_state.get("active_scope", scope)
 st.title("🚨 TrauMax Simulator")
@@ -111,9 +121,16 @@ if not st.session_state.get("active"):
     m_scope = st.selectbox("Select Responder Certification Level:", list(SCOPES.keys()), index=list(SCOPES.keys()).index(scope))
     m_paths = get_paths(m_scope)
     st.caption(f"📚 **{len(m_paths)} scenarios** loaded for **{m_scope}**")
-    if st.button("🚨 Start New Dispatch", use_container_width=True, type="primary") and api_key and model and m_paths:
-        begin_case(api_key.strip(), model, models, m_scope, random.choice(m_paths))
-        st.rerun()
+    if st.session_state.get("start_err"):
+        st.error(st.session_state.pop("start_err"))
+    if st.button("🚨 Start New Dispatch", use_container_width=True, type="primary"):
+        if not api_key or not model:
+            st.error("Examiner key is still connecting—wait 3 seconds and click Start New Dispatch again.")
+        elif not m_paths:
+            st.warning(f"No scenarios found for {m_scope}.")
+        else:
+            begin_case(api_key.strip(), model, models, m_scope, random.choice(m_paths))
+            st.rerun()
 else:
     ui = st.session_state.pop("queued", None)
     if ui:
@@ -155,12 +172,3 @@ else:
         if c3.button("🚨 Next Scenario", use_container_width=True):
             c_paths = get_paths(cur_scope)
             pool = [p for p in c_paths if p != st.session_state.get("last_path")] or c_paths
-            begin_case(api_key.strip(), model, models, cur_scope, random.choice(pool))
-            st.rerun()
-
-        if st.session_state.get("retry"):
-            st.warning("⚠️ Dispatch radio hit a brief traffic spike. Your message was saved.")
-            if st.button("🔄 Retry Last Transmission", use_container_width=True, type="primary"):
-                st.session_state.queued = st.session_state.retry
-                st.session_state.retry = None
-                st.rerun()
