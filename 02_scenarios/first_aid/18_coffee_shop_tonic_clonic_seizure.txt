@@ -1,0 +1,19 @@
+SCENARIO ID: FA-18
+TITLE: Local Coffee Shop - Sudden Generalized Tonic-Clonic Seizure
+SETTING: Neighbourhood café, Red Deer, AB (Mid-morning, 21C; tile floor surrounded by wooden chairs and café tables; medical alert bracelet on patient's left wrist)
+RESPONDER ROLE: Certified Standard First Aider (Level C) sitting at the next table
+
+DISPATCH / INITIAL SCENE ALERT:
+While waiting for your coffee at a local café, a 27-year-old man standing near the counter lets out a sudden cry, stiffens rigid, and collapses backward onto the tile floor, shaking violently with rhythmic jerking of all four limbs and foaming slightly at the mouth. Nearby patrons freeze in panic, and someone yells, "Hold him down and put a spoon in his mouth so he doesn't swallow his tongue!" What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: Hard café chairs/table legs right beside his thrashing head and limbs; **CRITICAL MYTH TRAP: Bystander trying to restrain him and force an object into his mouth** (First Aiders must NEVER restrain a seizing person or put anything in their mouth!).
+- CASUALTY & TIMELINE:
+  * Active Seizure Phase (0:00 to 1:45): Generalized tonic-clonic convulsions lasting **1 minute 45 seconds** (responder should note/time the duration); bluish tinge around lips during convulsions; frothy saliva at mouth; medical alert bracelet on left wrist reads *"EPILEPSY"*.
+  * Post-Ictal Phase (after 1:45): Convulsions stop completely; casualty is deeply unresponsive/drowsy for ~2 minutes, snoring loudly on his back with pooled saliva in his mouth, breathing slowly at 12 breaths/min with a strong carotid/radial pulse (~104 bpm). Gradually begins groaning and waking up confused at 4 minutes.
+- CRITICAL STANDARD FIRST AID LEVEL C INTERVENTIONS:
+  1. **Immediately stop bystanders from restraining him or putting anything in his mouth**, clear hard chairs/tables away from him, and place something soft and flat (folded jacket/sweater) under his head to protect against the tile floor.
+  2. **Time the seizure** from onset and check for medical alert jewelry (epilepsy bracelet on left wrist).
+  3. Call emergency services (indicated because it occurred in a public place with an unverified first-aid history/witnessed collapse, or to verify status—examiner credits calling emergency services immediately or after checking medical alert).
+  4. **As soon as convulsions stop (post-ictal phase):** Immediately roll him onto his side into the **recovery position** to drain saliva/maintain an open airway, verify normal breathing, loosen tight collar, keep onlookers back for privacy/calm, and stay with him until he is fully oriented or EMS arrives at 7 minutes.
+- PROGRESSION: Protected from head trauma during the 1-minute-45-second seizure and rolled into the recovery position immediately afterward, his snoring stops, airway clears, and he wakes up tired and confused as EMS arrives at 7 minutes.
