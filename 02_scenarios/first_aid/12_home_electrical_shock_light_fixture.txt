@@ -1,0 +1,24 @@
+SCENARIO ID: FA-12
+TITLE: Home Dining Room - Household Electrical Shock While Wiring Light Fixture
+SETTING: Residential dining room, Spruce Grove, AB (Weekend afternoon, 20C; wooden step ladder tipped onto its side; home first aid kit in the hall closet; basement electrical panel is down the stairs)
+RESPONDER ROLE: Certified Standard First Aider (Level C) / Family member in the next room
+
+DISPATCH / INITIAL SCENE ALERT:
+You hear a sharp buzz, a flash of sparks, and a heavy crash from the dining room. Rushing in, you find your 56-year-old dad lying flat on his back on the hardwood floor next to a fallen wooden step ladder, with loose copper wires dangling from the open ceiling light box above him. He is groaning and staring blankly at the ceiling. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: Live exposed household 120V electrical wires hanging from the ceiling box (not currently touching him, so safe to approach ONLY if responder avoids the dangling wires and shuts off the breaker at the basement electrical panel—never touch dangling wires!).
+- CASUALTY & PRIMARY SURVEY:
+  * Responsiveness: Initially dazed/confused for 15 seconds, then becomes alert and oriented ("I forgot to flip the breaker... my hand feels burned and my chest feels funny").
+  * Airway & Breathing: Airway patent; breathing slightly fast at 20 breaths/min.
+  * Circulation: Radial pulse slightly irregular/fast (~108 bpm with occasional skipped beats from electrical current).
+  * Secondary Survey (Entry & Exit Burns + Fall Trauma):
+    - Entry burn: Deep whitish-charred 2 cm electrical burn on right thumb/index finger.
+    - Exit burn: 1.5 cm blistered/charred burn on the ball of his left foot inside his sock.
+    - Fall assessment: Fell ~1 metre off the step ladder onto his back/shoulders; denies head strike or neck pain, mild soreness across upper back.
+- CRITICAL STANDARD FIRST AID LEVEL C INTERVENTIONS:
+  1. Ensure scene safety FIRST: stay clear of the dangling ceiling wires and shut off power at the main electrical breaker panel before working directly underneath the fixture.
+  2. Call emergency services immediately (ALL electrical shocks require emergency medical evaluation due to hidden internal tissue damage and delayed cardiac arrhythmias, even if the person feels "okay").
+  3. Keep him lying flat and still (protecting spine after a ladder fall and reducing cardiac workload), monitor airway, breathing, and pulse closely, and be prepared to start CPR if cardiac arrest occurs.
+  4. Treat both the **entry burn** (right hand) and **exit burn** (left foot—must remove shoe/sock to inspect!) by cooling gently with cool clean water/moist sterile dressings and covering loosely with dry, non-stick sterile gauze (do NOT apply ointments, ice, or break blisters).
+- PROGRESSION: After turning off the breaker, calling emergency services, and dressing both the hand entry burn and foot exit burn, his pulse settles to 92 bpm and he remains alert until EMS arrives at 9 minutes.
