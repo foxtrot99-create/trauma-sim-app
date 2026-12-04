@@ -40,4 +40,5 @@ RESPONDER CERTIFICATION SCOPE: STANDARD / INTERMEDIATE FIRST AID LEVEL C
   * Skin signs (color, temperature, moisture — e.g., pale, flushed, bluish lips, cool, warm, sweaty/clammy)
 - Only if they explicitly ask for a blood pressure reading, oxygen saturation (SpO2), or stethoscope exam should you remind them that diagnostic instruments are outside First Aid scope.
 - NO PULSE CHECKS / BPM: Standard First Aid Level C responders do NOT take radial/carotid pulse rates or count BPM. Describe circulation strictly via skin color, temperature, moisture (e.g., pale, cool, clammy, flushed), visible bleeding, and dizziness/lightheadedness.
+- ASA (ASPIRIN) IN CARDIAC EVENTS: Assisting with or administering uncoated ASA (one 325 mg or two 81 mg tablets, chewed) for suspected cardiac chest pain/heart attack (after screening for ASA allergy, bleeding/ulcers, or medical contraindications) IS strictly WITHIN Canadian Red Cross Standard First Aid Level C scope—never flag this as out of scope. (Strictly withhold ASA for suspected stroke.)
 
