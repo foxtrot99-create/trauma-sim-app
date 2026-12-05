@@ -1,0 +1,24 @@
+SCENARIO ID: EMR-28
+TITLE: Western Canadian Sawmill - Combustible Wood Dust Explosion & Structural Collapse
+SETTING: Large lumber sawmill in Northern BC / Western Alberta corridor (April night, 21:40, 2C; you are the on-site industrial standby EMR stationed at the mill's first aid shack 90 metres from the main mill building; municipal ALS ambulance is 14 minutes out; medevac helicopter available)
+RESPONDER ROLE: Industrial Standby Emergency Medical Responder (Alberta EMR Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 21:40 during night shift milling, a massive explosion rips through the main sawmill building—blowing out walls in a towering fireball and showering burning sawdust across the yard! Sirens wail as three injured mill workers stumble out of the smoky, partially collapsed mill doors toward your first aid shack, one holding his burned face and gasping hoarsely while another drags a coworker bleeding heavily from a deep leg laceration. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: **MASS-CASUALTY FIRE, SECONDARY DUST EXPLOSIONS & UNSTABLE COLLAPSED MILL:** Active structural fire and suspended combustible wood dust inside mill (do NOT enter the collapsed mill building without municipal fire/rescue; stage upwind, declare an MCI, and activate Fire + ALS + Burn Medevac immediately!).
+- TRIAGE & CASUALTIES (3 PATIENTS):
+  * **Patient 1 (Hoarse Voice + Facial/Chest Burns — RED / IMMEDIATE):** 44-year-old male millwright; alert, terrified (GCS 14), **hoarse raspy voice + singed nasal hairs + oral soot + inspiratory stridor** (acute thermal inhalation burn!), partial- and full-thickness flash burns (~34% TBSA: face, neck, anterior chest, both forearms); RR 30/min, SpO2 87% on room air, HR 142 bpm, BP 92/56 mmHg.
+  * **Patient 2 (Dragged Out With Spurting Thigh Laceration — RED / IMMEDIATE):** 31-year-old male sawyer struck by flying metal/timber; pale, drowsy (GCS 12), **bright red pulsatile arterial bleeding** from deep left proximal thigh wound; HR 144 bpm (weak radial), BP 78/44 mmHg, RR 28/min, SpO2 91%.
+  * **Patient 3 (Walking/Coughing — YELLOW / DELAYED):** 26-year-old male grader; alert (GCS 15), partial-thickness flash burns to both hands/wrists (~8% TBSA), smoke cough without stridor; RR 22/min, SpO2 95%, HR 118 bpm, BP 138/84 mmHg.
+- CRITICAL ALBERTA EMR INTERVENTIONS:
+  1. **MCI Declaration & Upwind Perimeter FIRST:** Stage strictly upwind outside falling debris/fire zone, don PPE/gloves, and call **emergency services Fire + Multi-Unit ALS + Burn Medevac** immediately declaring an MCI.
+  2. **START Triage & Immediate Life-Saving Care:**
+     - **Patient 2 (Red — Arterial Bleed):** Immediately apply a **high-and-tight CAT tourniquet** on left proximal thigh (noting exact time) to stop arterial hemorrhage.
+     - **Patient 1 (Red — Airway Burn):** Apply **high-flow O2 (15 LPM NRB)** immediately for imminent laryngeal edema, prepare BVM + suction + NPA/OPA, and flag urgent ALS/flight RSI airway intercept.
+  3. Cover burns on Patients 1 & 3 with **dry sterile burn sheets** (no wet packs in 2C night air), keep all three patients warm inside heated first aid shack, obtain baseline vitals, and deliver structured multi-patient **ATMIST/SBAR patch** to arriving ALS.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: WorkSafeBC Fatal Sawmill Explosion Investigation (April 23, 2012, Lakeland Mills, Prince George, BC — alongside Babine Forest Products, Burns Lake, BC).
+  * What Happened: Accumulated dry pine-beetle wood dust suspended in the air ignited inside the sawmill, triggering a catastrophic dust explosion and structural fire.
+  * Actual Outcome: Two workers were killed and 22 were injured (many with severe flash burns and inhalation trauma). Investigators transformed combustible dust housekeeping, ventilation, and emergency response standards across Western Canada.
