@@ -1,0 +1,24 @@
+SCENARIO ID: US-IND-16
+TITLE: Gulf Coast Refinery - Isomerization Unit Blowdown Stack Vapor Cloud Explosion
+SETTING: Large coastal petroleum refinery in Texas City, TX (March afternoon, 72°F / 22°C; you are a standby industrial EMT-Basic stationed at an upwind contractor medical trailer 150 yards from the isomerization unit; refinery emergency response brigade is 5 minutes out; municipal/county ALS ambulances and air medical helicopters available)
+RESPONDER ROLE: Industrial Standby EMT-Basic (NREMT Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 13:20 during unit startup, a thunderous series of explosions tears across the isomerization unit—sending a massive pressure wave that shatters windows in your medical trailer and collapses nearby contractor office trailers! Dozens of alarms blare as three injured workers stumble out of the dust and wreckage toward your trailer, one clutching a spurting forearm laceration while another collapses unconscious on the gravel. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: **MASS-CASUALTY BLAST ZONE, SECONDARY HYDROCARBON FIRES & COLLAPSED TRAILERS:** Active hydrocarbon fires burning inside unit + unstable collapsed portable trailers (do NOT enter unstable collapsed structures without structural/fire rescue; stage strictly upwind, declare a Mass-Casualty Incident [MCI], and activate Refinery Emergency + County ALS + Air Medical immediately!).
+- TRIAGE & CASUALTIES (3 PATIENTS):
+  * **Patient 1 (Collapsed Unconscious on Gravel — RED / IMMEDIATE):** 45-year-old male contractor thrown by primary blast wave; unresponsive (GCS 7 — E1 V2 M4), snoring respirations at 10/min, right pupil 6 mm sluggish / left 3 mm reactive (severe closed TBI), right-sided blast lung / pneumothorax (diminished right breath sounds, SpO2 83% on room air), HR 138 bpm, BP 86/52 mmHg.
+  * **Patient 2 (Spurting Right Forearm Laceration — RED / IMMEDIATE):** 33-year-old male pipefitter struck by flying glass/metal; alert, pale, panicked (GCS 14), **bright red pulsatile arterial bleeding** from deep right forearm laceration, HR 134 bpm, BP 88/54 mmHg, RR 26/min, SpO2 94%.
+  * **Patient 3 (Walking/Dazed With Lacerations — GREEN / MINOR):** 29-year-old male instrument tech; alert (GCS 15), superficial scalp/shoulder cuts with minor oozing, acoustic blast ringing in ears, RR 20/min, SpO2 97%, HR 106 bpm, BP 132/80 mmHg.
+- CRITICAL EMT-BASIC / PREHOSPITAL INTERVENTIONS:
+  1. **MCI Declaration & Upwind Safety FIRST:** Confirm upwind perimeter safe from fires/falling debris, don PPE/gloves, and call **Refinery Emergency + Municipal/County ALS + Air Medical** immediately declaring a **Mass-Casualty Incident (3+ blast trauma patients)**.
+  2. **START Triage & Immediate Life-Saving Interventions:**
+     - **Patient 2 (Red — Arterial Bleed):** Immediately apply a **high-and-tight CAT tourniquet** on right upper arm (or delegate Patient 3 / bystander to hold direct pressure while applying tourniquet, noting exact time).
+     - **Patient 1 (Red — Airway/TBI/Blast Lung):** Hold manual C-spine precautions, open airway with **modified jaw thrust + OPA/NPA**, suction if needed, and ventilate via **BVM + 15 LPM O2** at 10–12 breaths/min.
+  3. Dress Patient 3's minor lacerations, keep all patients warm, obtain baseline vitals on each patient, and deliver a structured multi-patient **MIST/SBAR radio patch** to incoming ALS / triage officer.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: U.S. Chemical Safety and Hazard Investigation Board (CSB) Investigation Report No. 2005-04-I-TX (March 23, 2005, BP Texas City Refinery, Texas City, Texas).
+  * What Happened: During startup of an isomerization unit, a raffinate splitter tower was overfilled, sending liquid hydrocarbons out an atmospheric blowdown stack that formed a ground-level vapor cloud and ignited, destroying nearby occupied contractor trailers.
+  * Actual Outcome: Fifteen workers were killed and 180 others were injured. The CSB transformed U.S. refinery safety standards regarding atmospheric blowdown stacks, high-level instrumentation, and siting occupied trailers away from process units.
