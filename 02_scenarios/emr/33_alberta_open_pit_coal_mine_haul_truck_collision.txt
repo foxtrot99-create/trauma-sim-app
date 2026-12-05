@@ -1,0 +1,23 @@
+SCENARIO ID: EMR-33
+TITLE: Surface Coal Mine Haul Road - Heavy Haul Truck Crushes Light Service Pickup
+SETTING: Active open-pit surface coal mine haul road near Hinton, AB (February morning, -18C; you are an industrial mine standby EMR stationed in an emergency response truck 3 minutes away; municipal ALS ambulance is 25 minutes out; STARS air ambulance dispatch available)
+RESPONDER ROLE: Industrial Standby Emergency Medical Responder (Alberta EMR Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 07:40 during shift-change traffic on the main mine haul road, emergency mine dispatch drops tones: "Code 1 Emergency at Ramp 3 Intersection—a 240-ton haul truck ran over the cab of a light-duty maintenance pickup!" Arriving 2 minutes later, you see the massive haul truck stopped 15 metres past the crushed pickup truck, where a 42-year-old male mechanic is pinned inside the deformed cab, groaning faintly with blood streaming down his face. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: **CRITICAL MINE HAUL TRAFFIC, UNSTABLE WRECK & FUEL/BATTERY HAZARD:** Confirm Mine Control has halted all heavy haul traffic on Ramp 3 and chocked/shut down both vehicles; leaking diesel fuel and severed battery cables (disconnect/isolate battery if safe, stage fire extinguisher); Mine Rescue hydraulic extrication team is 6 minutes out; extreme -18C cold.
+- MECHANISM & INJURIES: Massive low-speed crushing deformation of light pickup cab by a 240-ton haul truck tire, freed once Mine Rescue spreads/lifts the crushed cab roof at ~6 minutes.
+  * Hidden Pathology: Severe **closed head injury (GCS 8)**, left-sided **flail chest / multiple rib fractures with left tension pneumothorax**, closed left mid-shaft femur fracture, and progressive hemorrhagic/obstructive shock + -18C hypothermia.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–6:00 min (While Pinned in Cab): Responsive only to pain (GCS 8 — E2 V2 M4), snoring respirations at 10/min; SpO2 83% on room air; HR 138 bpm (weak radial); BP 86/52 mmHg; Left chest wall: paradoxical motion visible when winter jacket opened.
+  * 6:00 min (Upon Mine Rescue Cab Extrication): SpO2 79%, RR 8/min shallow, left pupil 6 mm sluggish / right 3 mm reactive, lung sounds **absent on left side**, left thigh swollen/deformed, ice-cold skin (-18C).
+- CRITICAL ALBERTA EMR INTERVENTIONS:
+  1. **Mine Haul Road Control & Rescue Activation FIRST:** Verify Mine Control has halted all haul trucks on Ramp 3, don PPE/gloves, activate **Mine Rescue Extrication + STARS air ambulance + ground ALS** immediately, and stabilize/chock pickup cab.
+  2. **In-Cab & Post-Extrication Airway/Breathing Care:** Hold manual C-spine stabilization, open airway with **modified jaw thrust + NPA/OPA**, suction blood/saliva, and assist ventilations via **BVM + 15 LPM O2** at 10–12 breaths/min (exposing chest wall to confirm left flail/pneumothorax).
+  3. Apply cervical collar, extricate smoothly onto spine board/scoop into **heated emergency response truck** (-18C), splint left femur, wrap aggressively in warm blankets, obtain baseline vitals/BGL, and deliver urgent **ATMIST/SBAR patch** to STARS / ALS.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: Documented Alberta OHS Surface Mining Heavy Haul Truck / Light Vehicle Collision Fatality Investigations (Hinton & Grande Cache, Alberta).
+  * What Happened: A light-duty service pickup entered the blind spot of a 240-ton haul truck at an intersection and was crushed beneath the haul truck's tires.
+  * Actual Outcome: Alberta OHS mandated high-visibility buggy whips, proximity-detection radar/GPS systems, positive radio clearance before entering haul roads, and rapid Mine Rescue + STARS air-medical coordination.
