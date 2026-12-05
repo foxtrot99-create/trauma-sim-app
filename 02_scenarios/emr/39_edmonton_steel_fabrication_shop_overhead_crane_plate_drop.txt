@@ -1,0 +1,23 @@
+SCENARIO ID: EMR-39
+TITLE: Heavy Steel Fabrication Plant - 2-Ton Steel Plate Slips From Overhead Crane Clamp
+SETTING: Structural steel fabrication shop in Edmonton / Nisku, AB (February afternoon, 14C inside shop / -14C outside; you are an industrial standby EMR stationed at the shop first aid room 45 metres from Bay 2; municipal ALS ambulance is 10 minutes out)
+RESPONDER ROLE: Industrial Standby Emergency Medical Responder (Alberta EMR Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 13:35 in Fabrication Bay 2, the shop emergency horn blasts after a heavy 2-ton steel plate slips out of a vertical plate-lifting clamp on the overhead bridge crane, striking a 41-year-old steel fitter across his pelvis and legs and pinning his right lower leg beneath the edge of the plate! Shop workers immediately bring over a heavy forklift with hardwood cribbing to lift the steel edge off his leg. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: **CRITICAL OVERHEAD BRIDGE CRANE & STEEL PLATE SHIFT HAZARD:** Confirm overhead bridge crane power is locked out and forklift + solid hardwood cribbing secure the lifted steel plate before reaching underneath; sharp steel edges on shop floor.
+- MECHANISM & INJURIES: High-force blunt impact and shearing crush from a falling 2-ton steel plate across the pelvis and lower extremities.
+  * Hidden Pathology: Traumatic **partial amputation / mangled right lower leg with brisk popliteal/tibial arterial hemorrhage**, unstable open-book pelvic fracture with internal retroperitoneal bleeding, and compensated -> decompensated hemorrhagic shock.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Alert, agitated, pale, shouting in severe pain (GCS 14); **bright red pulsatile arterial bleeding** pouring from mangled right lower leg as plate is cribbed/lifted; Airway patent; RR 28/min, shallow; SpO2 90% on room air; HR 142 bpm (weak radial); BP 82/48 mmHg; Pelvis: obvious asymmetry/instability; Skin pale, cold, diaphoretic.
+  * Progression: Rapid exsanguination—if a **high-and-tight CAT tourniquet** is NOT applied on the right thigh (above the knee) within **3:30 min** AND a **pelvic binder** applied, BP drops to 58/30 mmHg and patient suffers hypovolemic cardiac arrest at 5:30 min!
+- CRITICAL ALBERTA EMR INTERVENTIONS:
+  1. **Overhead Crane Lockout, Cribbing & Bleeding Control FIRST:** Confirm overhead crane is locked out and plate is securely cribbed, don PPE/gloves, immediately apply a **commercial CAT tourniquet** on the right thigh above the knee (noting exact time) to stop arterial hemorrhage, and activate **emergency services ALS** immediately.
+  2. **Pelvic Stabilization, Oxygen & Spine:** Hold manual C-spine precautions, apply **high-flow O2 (15 LPM NRB)**, expose lower torso/pelvis, and apply a **commercial pelvic binder** centered over the greater trochanters + bind legs together.
+  3. Scoop carefully onto backboard, cover aggressively with warm blankets (prevent lethal triad of trauma), obtain full baseline vitals/BGL, and deliver structured **ATMIST/SBAR patch** to arriving ALS paramedics.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: Documented Alberta OHS Heavy Steel Fabrication & Overhead Crane Rigging Fatality Investigations (Edmonton & Nisku industrial shops).
+  * What Happened: A heavy steel plate slipped from a friction lifting clamp on an overhead crane and struck a worker standing inside the fall zone.
+  * Actual Outcome: Alberta OHS cited lifting-clamp capacity/thickness matching, strict exclusion from walking or working beneath suspended crane loads, and immediate tourniquet + pelvic hemorrhage control.
