@@ -1,0 +1,23 @@
+SCENARIO ID: EMR-24
+TITLE: Oilfield Fluid Hauling Lease - Worker Entangled in Rotating Tanker Truck PTO Shaft
+SETTING: Remote oilfield battery fluid loading pad near Slave Lake, AB (January afternoon, -19C; you are stationed in your parked MTC 50 metres from a vacuum/tanker truck loading produced water; nearest ground ALS ambulance is 36 minutes away; STARS dispatch available)
+RESPONDER ROLE: Industrial Standby Emergency Medical Responder (Alberta EMR Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 13:50 during routine tank loading, you hear a sudden violent thudding noise from the tanker truck followed by the truck engine stalling out. Stepping out of your MTC, you see the 44-year-old tanker operator wrapped awkwardly around the unguarded rotating PTO drive shaft beneath the truck chassis, motionless with blood pooling on the snow beneath his right arm and chest. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: **CRITICAL ROTATING EQUIPMENT & VEHICLE LOCKOUT HAZARD:** Truck ignition/PTO driveline MUST be shut off, keys removed, and wheels chocked before reaching underneath the chassis (or cutting entangled FR coveralls free); confined undercarriage access requiring careful extrication; -19C snow contact.
+- MECHANISM & INJURIES: Heavy winter FR parka caught in unguarded rotating PTO shaft on a tanker truck, violently whipping and compressing the worker against the undercarriage.
+  * Hidden Pathology: Traumatic near-amputation / mangled right upper extremity with severe brachial/axillary arterial hemorrhage, multiple right rib fractures with flail/pneumothorax, and severe cervical/thoracic spinal trauma.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Unresponsive to voice, withdraws weakly to trapezius pinch (GCS 7 — E1 V2 M4); snoring respirations; bright red pulsatile arterial bleeding from mangled right upper arm/axilla; RR 10/min, shallow; SpO2 83% on room air; HR 144 bpm (carotid weak, left radial barely palpable); BP 74/40 mmHg; Lung sounds: absent on right side, clear on left; Skin ice-cold, pale, mottled.
+  * Progression: Exsanguination + airway obstruction -> cardiac arrest within **4:30 min** unless proximal right arm **CAT tourniquet** (or wound packing + direct pressure if too high for tourniquet) is applied immediately, truck PTO is locked out, airway is opened (jaw thrust + OPA/NPA + BVM with 15 LPM O2), and patient is extricated into heated MTC!
+- CRITICAL ALBERTA EMR INTERVENTIONS:
+  1. **Lockout & Bleeding Control FIRST:** Confirm truck engine/PTO is shut off and keys pulled, don PPE/gloves, apply **high-and-tight CAT tourniquet** on right upper arm (or tight hemostatic wound packing + direct pressure at axillary junction if proximal), and activate **STARS + ground ALS** immediately.
+  2. **Airway & Extrication:** Cut entangled winter coveralls free safely while maintaining manual C-spine stabilization, open airway with **modified jaw thrust + OPA/NPA**, ventilate via **BVM + 15 LPM O2**, and extricate gently onto spine board/scoop into **heated MTC** (-19C).
+  3. Wrap in warm blankets, obtain specific baseline vitals (left arm BP, carotid/left radial pulse, SpO2, lung sounds, pupils, BGL), and deliver urgent **ATMIST/SBAR patch** to STARS / ALS.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: Alberta OHS Fatality Investigation Report F-OHS-266208 (January 11, 2022, Slave Lake area, Alberta) [1.5.1].
+  * What Happened: A worker died after becoming entangled in unguarded rotating PTO equipment on a tanker truck during field operations [1.5.1].
+  * Actual Outcome: The worker suffered fatal traumatic injuries [1.5.1]. Alberta OHS reinforced mandatory physical guarding on all rotating drivelines/PTO shafts and zero proximity to unguarded moving parts.
