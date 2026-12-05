@@ -1,0 +1,21 @@
+SCENARIO ID: EMR-15
+TITLE: Northern Alberta SAGD Pad - Heavy Pipe Rolled Off Flatbed During Unloading
+SETTING: SAGD oilsands wellpad laydown yard south of Fort McMurray, AB (January afternoon, -22C; you are stationed in your on-site MTC 2 minutes away; site ambulance/ALS 20 minutes away; medevac helipad on site)
+RESPONDER ROLE: Industrial Standby Emergency Medical Responder (Alberta EMR Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 14:15 on a -22C afternoon, emergency tones drop over your site channel: "Code 1 Medical at Laydown Pad 4—a joint of heavy steel pipe rolled off a flatbed trailer during unloading, two contractor workers struck!" Arriving 90 seconds later, you see a flatbed trailer with unstrapped pipe joints and two workers down beside the trailer—one groaning loudly while holding his right leg, and a second worker lying completely silent under the edge of a 12-metre steel pipe. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: **CRITICAL MULTI-CASUALTY & UNSTABLE LOAD HAZARD:** Remaining unchocked/unstrapped pipes on the flatbed could roll at any moment; loader/picker operator on scene must chock remaining load and lift/crib the pipe off Patient 1 before responder reaches underneath; extreme -22C cold exposure.
+- TRIAGE & CASUALTIES (2 PATIENTS):
+  * **Patient 1 (Silent Worker Pinned Under Pipe — RED / IMMEDIATE):** 38-year-old male contractor pinned across upper abdomen/pelvis by heavy pipe (freed once loader lifts/cribs pipe). Unresponsive (GCS 6), agonal/shallow breathing at 8/min, absent radial pulse, weak carotid at 148 bpm, BP 64/36 mmHg, pale/cyanotic, massive internal abdominal/pelvic crush hemorrhage and suspected crush syndrome/traumatic arrest risk.
+  * **Patient 2 (Groaning Worker — YELLOW / DELAYED):** 41-year-old male contractor struck on lower right leg as pipe rolled past. Alert and oriented (GCS 15), screaming in pain; open mid-shaft right tibia/fibula fracture with moderate venous oozing (controlled easily with direct pressure/pressure dressing); RR 22/min, SpO2 95%, HR 112 bpm, BP 134/82 mmHg; distal right foot pale/cool with intact pedal pulse.
+- CRITICAL ALBERTA EMR INTERVENTIONS:
+  1. Scene size-up/PPE, halt unloading immediately, have loader/riggers chock flatbed load and safely lift/crib the pipe off Patient 1, and call for backup/site ALS + medevac immediately (2 trauma patients!).
+  2. **Triage & Prioritize Patient 1 (Red) first:** Manual C-spine, open airway (jaw thrust/OPA), suction if needed, assist ventilations with **BVM + 15 LPM O2**, apply **pelvic binder**, move into heated MTC immediately, wrap in warm blankets (-22C), and prepare AED/CPR in case of traumatic arrest.
+  3. **Manage Patient 2 (Yellow):** Delegate bystander/first aider to hold direct pressure and keep Patient 2 warm/off the snow while Patient 1 is stabilized, then apply sterile dressing and splint right tibia/fibula fracture, reassess distal CSM, and deliver structured multi-patient ATMIST handover to incoming ALS/medevac.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: Documented Northern Alberta Oilsands Workplace Fatality & Serious Injury (January 29, 2026, Christina Lake North SAGD site, ~150 km south of Fort McMurray, AB).
+  * What Happened: Two third-party contractor employees were unloading pipe from a truck when a piece of pipe rolled off the trailer and struck both workers.
+  * Actual Outcome: One worker was killed and the second worker was seriously injured; Alberta Occupational Health and Safety (OHS) investigated and halted work in the unloading area.
