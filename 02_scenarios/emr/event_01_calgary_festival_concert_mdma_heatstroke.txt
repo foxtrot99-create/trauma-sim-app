@@ -1,0 +1,21 @@
+SCENARIO ID: EMR-EVENT-01
+TITLE: Outdoor Summer Music Festival - Collapse in Crowd Crush (Exertional / MDMA Hyperthermia)
+SETTING: Outdoor summer festival medical tent, Calgary, AB (July afternoon, 31C, full sun; you are a solo standby EMR stationed at a pop-up medical tent beside the main stage with jump bag, portable O2 cylinder, AED, suction, glucometer, BP cuff, stethoscope, tympanic thermometer, cold packs, and bottled water; festival security brings patients to your tent; city EMS ambulance is 18 minutes away due to festival road closures)
+RESPONDER ROLE: Solo Event Standby Emergency Medical Responder (Alberta EMR Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+After three quiet hours handing out adhesive bandages and sunscreen at your festival medical tent, two security guards half-carry, half-drag a 22-year-old female into your tent, saying, "She was dancing up near the front barricade and just dropped—she's burning up and talking nonsense!" Behind them, a loud crowd of friends pushes toward the tent entrance trying to film on their phones. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS & CROWD CONTROL: Intoxicated/panicked friends crowding tent entrance (must instruct festival security immediately to hold crowd/friends outside tent perimeter and clear an access lane for incoming EMS); loud stage bass making stethoscope auscultation difficult unless tent flaps are closed/quieted.
+- MECHANISM & INJURIES: Severe exertional + stimulant-induced (MDMA/ecstasy) heatstroke with dehydration and hyponatremia/neurotoxicity.
+  * Hidden Pathology: Classic heatstroke triad—extreme hyperthermia (>40.5C), CNS dysfunction (delirium -> seizures/coma), and hot flushed skin (anhidrosis/sweating stopped).
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Confused, agitated, slurring incoherent words (GCS 11 — E3 V3 M5), grinding teeth (bruxism); Pupils: **dilated (7 mm) bilaterally**, sluggish; Airway patent; RR 28/min; SpO2 94% on room air; HR 154 bpm (bounding radial); BP 92/54 mmHg; **Temperature (tympanic): 41.1C (106.0F)**; BGL: 5.1 mmol/L; Skin: **hot, dry, bright red/flushed**.
+  * Progression: If active rapid cooling is NOT started within 5 minutes (removing outer clothing, cold water/ice packs to neck, axillae, groin, misting + fanning) and high-flow O2 + emergent emergency services ALS activation are delayed, patient suffers a generalized hyperthermic seizure at 6:00 min and progresses to cardiovascular collapse at 9:30 min.
+- CRITICAL ALBERTA EMR INTERVENTIONS:
+  1. **Scene & crowd control:** Have security clear friends/onlookers outside tent and hold open the emergency vehicle gate; don PPE/gloves and activate emergency services ALS immediately (critical heatstroke emergency).
+  2. **Immediate Airway, Oxygen & Cooling:** Position laterally/semi-reclined to protect airway, apply **high-flow O2 (15 LPM NRB)**, remove excess clothing/festival gear, and begin **aggressive active cooling** immediately (ice/cold packs to neck, armpits, and groin + tepid water spray/wet towels + vigorous fanning—never force oral fluids into a confused/altered patient!).
+  3. Obtain full specific vitals (tympanic temp, BP, HR, RR, SpO2, pupils, BGL), prepare suction + BVM + AED for imminent heatstroke seizures, and deliver structured **ATMIST/SBAR patch** to arriving city EMS.
+- REAL-WORLD CLINICAL CONNECTION (FOR DEBRIEF ONLY):
+  * At Alberta summer festivals (Calgary Stampede, Badlands, Big Valley Jamboree), solo standby EMRs frequently see stimulant-associated heatstroke. Unlike heat exhaustion, **heatstroke (Temp >40C + altered mental status)** is a true life threat where rapid cooling *before* transport ("cool first, transport second") directly prevents permanent brain injury and death.
