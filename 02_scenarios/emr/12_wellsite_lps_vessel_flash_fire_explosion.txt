@@ -1,0 +1,23 @@
+SCENARIO ID: EMR-12
+TITLE: Gas Wellsite - Low-Pressure Separator (LPS) Flash Fire & Explosion
+SETTING: Remote natural gas wellsite, West-Central Alberta / Peace Region (December morning, -14C, light snow; you are stationed in your MTC 90 metres from a vacuum truck and low-pressure separator vessel; ground ALS 55 minutes out; STARS dispatch available)
+RESPONDER ROLE: Industrial Standby Emergency Medical Responder (Alberta EMR Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 09:40 after an uneventful morning shift in your MTC, a deep muffled boom shakes your truck cab, followed by a burst of orange flame and dark smoke from the low-pressure separator (LPS) building where a vac-truck crew was preparing to clean sludge. Seconds later, a worker stumbles out of the doorway screaming, his FR coveralls smoldering at the collar and sleeves. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: Potential secondary flammable vapour ignition / iron sulfide pyrophoric reaction at the LPS vessel; active H2S/LEL hazard until site supervisor/operators verify gas monitors clear and move patient upwind/into MTC; sub-zero (-14C) rapid heat loss once burned/smoldering gear is cut away.
+- MECHANISM & INJURIES: Pyrophoric iron sulfide reaction ignited flammable vapours inside a low-pressure separator vessel during sludge-cleaning preparation, blasting a 29-year-old male vac-truck operator backward.
+  * Hidden Pathology: Thermal inhalation airway burn (supraglottic edema developing rapidly), partial- and full-thickness flash burns (~28% TBSA: face, neck, anterior chest, both forearms/hands), plus closed posterior scalp laceration from blast throw.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Alert, in severe pain, hoarse raspy voice; singed nasal hairs, soot in mouth/oropharynx, carbonaceous sputum; RR 26/min with mild inspiratory stridor; SpO2 91% on room air; HR 132 bpm; BP 138/86 mmHg; Lung sounds: scattered wheezes bilaterally; Skin: blistered/charred burns on face, neck, chest, forearms; posterior scalp oozing moderately.
+  * Progression: Airway swelling worsens steadily over 6–10 minutes (stridor louder, voice lost, SpO2 dropping to 84% if high-flow humidified/non-rebreather O2 and early ALS/STARS airway intercept are delayed; severe hypothermia sets in if exposed to -14C without dry sterile burn sheets and heated MTC).
+- CRITICAL ALBERTA EMR INTERVENTIONS:
+  1. Scene safety/PPE, verify gas/LEL/H2S clearance and move patient upwind into heated MTC immediately (never enter unmonitored vapour zone).
+  2. Immediate airway priority: recognize imminent thermal airway edema (hoarse voice, singed nasal hairs, soot), apply high-flow O2 (15 LPM NRB), prepare BVM and suction/OPA/NPA, and activate STARS/ALS immediately for urgent advanced airway management (RSI/intubation beyond EMR scope).
+  3. Stop burning process/remove smoldering non-adherent FR gear and rings/watches, cover burns with dry sterile dressings/burn sheets (no wet dressings in -14C due to severe hypothermia risk), control posterior scalp bleeding, obtain baseline vitals, and give structured ATMIST patch.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: Western Canadian Oil & Gas Well Servicing Investigation Report #2019178760030 (December 2019).
+  * What Happened: While workers at a natural gas wellsite were preparing to vacuum and clean fluids, sludge, and sediment from a low-pressure separator vessel, an iron sulfide pyrophoric reaction ignited flammable vapours inside the vessel, causing a flash fire and explosion.
+  * Actual Outcome: One worker sustained serious thermal and blast injuries and required emergency hospital transport; investigators cited failure to purge/inert the vessel and control pyrophoric ignition sources.
