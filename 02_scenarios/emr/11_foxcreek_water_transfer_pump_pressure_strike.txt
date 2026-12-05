@@ -1,0 +1,23 @@
+SCENARIO ID: EMR-11
+TITLE: Fox Creek Lease - Pressurized Water Transfer Pump Piping Strike
+SETTING: Remote multi-well lease site near Fox Creek, AB (October afternoon, 3C, steady northwest wind; you are stationed in your parked MTC/medic truck 80 metres upwind from a trailer-mounted high-pressure water transfer pump; nearest ground ALS ambulance is 48 minutes away; STARS dispatch available)
+RESPONDER ROLE: Industrial Standby Emergency Medical Responder (Alberta EMR Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+After three quiet hours sitting in your MTC reading safety bulletins, your site radio crackles urgently: "Medic to the water transfer trailer—high-pressure line just blew off the pump, a worker is down!" Looking out your windshield, you see pressurized water spraying sideways before an operator shuts down the pump, and two hands waving frantically beside the trailer. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: Residual pressure in adjacent frac/water transfer lines until pump operator confirms full bleed-down/isolation; mud and slick pooling water around trailer; loud generator/pump idle noise until shut down; heavy FR coveralls and safety harness over patient's torso.
+- MECHANISM & INJURIES: High-pressure piping/manifold component detached under pressure from the trailer-mounted water transfer pump and struck a 34-year-old male pump hand across the right anterior chest and right upper arm/shoulder.
+  * Hidden Pathology: Right-sided flail segment / multiple displaced rib fractures (ribs 3–6) with developing right tension pneumothorax, pulmonary contusion, and a closed mid-shaft right humerus fracture.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Alert, agitated, clutching right chest, short of breath; Airway patent; RR 28/min, shallow and paradoxical movement on right chest wall if exposed; SpO2 88% on room air; HR 126 bpm (weak radial); BP 102/68 mmHg; Lung sounds: markedly diminished/absent on right side, clear on left; Trachea midline initially; Skin pale, cool, diaphoretic.
+  * If untreated / no high-flow O2 / no rapid ALS/STARS activation by 6:00 min: SpO2 drops to 81%, RR 36/min, HR 142 bpm, BP 84/50 mmHg, severe respiratory distress, JVD and late tracheal deviation to left; progresses to obstructive/hypoxic cardiac arrest at 11:00 min if untreated.
+- CRITICAL ALBERTA EMR INTERVENTIONS:
+  1. Scene size-up/PPE, confirm pump shut down & line depressurized before approaching, and bring trauma bag + O2 kit + AED/monitor from MTC.
+  2. Manual C-spine stabilization (high-energy blunt impact), cut/expose FR coveralls to visualize paradoxical right chest wall movement, apply high-flow O2 via non-rebreather mask (15 LPM) or assist ventilations with BVM if RR/SpO2 deteriorates, and stabilize flail segment/splint right arm.
+  3. Move patient out of cold/wet mud into heated MTC, prevent hypothermia (blankets/warm cab), obtain full baseline vitals, and activate ground ALS + STARS air ambulance early with structured ATMIST/SBAR patch (recognizing need for needle decompression/chest tube beyond EMR scope).
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: Alberta OHS Fatality Investigation Report F-OHS-111897 (October 2016, near Fox Creek, Alberta).
+  * What Happened: A worker was struck by piping components that detached under pressure from a trailer-mounted water transfer pump at an oil and gas lease site.
+  * Actual Outcome: The worker suffered fatal blunt-force trauma. Alberta OHS cited failure to properly restrain/secure pressurized piping components and keeping workers out of the line of fire during pressure operations.
