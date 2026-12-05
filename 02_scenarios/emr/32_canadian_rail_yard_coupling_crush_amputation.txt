@@ -1,0 +1,23 @@
+SCENARIO ID: EMR-32
+TITLE: Industrial Rail & Intermodal Yard - Conductor Pinned Between Coupling Railcars
+SETTING: Industrial rail switching & bulk loading terminal near Fort Saskatchewan, AB (January afternoon, -15C; you are an industrial standby EMR stationed at the terminal medical post 120 metres from Track 4; municipal ALS ambulance is 14 minutes out; STARS dispatch available)
+RESPONDER ROLE: Industrial Standby Emergency Medical Responder (Alberta EMR Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 15:20 during winter railcar switching, an urgent emergency call broadcasts over the yard channel: "Emergency! Stop all rail movement on Track 4—a conductor got caught between two coupling boxcars!" Arriving 60 seconds later, you see the locomotive engineer has just separated the cars under radio direction, leaving a 37-year-old male conductor slumped on the snowy ballast beside the track with a mangled, spurting left leg and severe lower torso pain. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: **CRITICAL LIVE RAIL TRACK & SWITCHING MOVEMENT:** Confirm with Yardmaster and locomotive engineer that **all rail movement on Track 4 and adjacent tracks is halted, locomotive brakes set, and blue-flag / track protection applied** before kneeling beside the rails; icy ballast footing; extreme -15C snow contact.
+- MECHANISM & INJURIES: High-force crushing and shearing impact between steel railcar couplers across the left pelvis and proximal left thigh.
+  * Hidden Pathology: Traumatic near-amputation / mangled left proximal thigh with **brisk femoral arterial hemorrhage**, unstable open-book pelvic fracture with internal retroperitoneal bleeding, and rapid -15C hypothermia.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Responsive to voice/pain (GCS 12 — E3 V4 M5), pale, groaning in severe pain; **bright red pulsatile arterial bleeding** soaking through torn winter bibs on left upper thigh; Airway patent; RR 30/min, shallow; SpO2 87% on room air; HR 146 bpm (carotid weak, radial absent); BP 74/40 mmHg; Pelvis: obvious asymmetry/instability; Skin ice-cold, grey, mottled.
+  * Progression: Rapid dual exsanguination (external femoral artery + internal pelvic hemorrhage)—if a **high-and-tight CAT tourniquet** is NOT applied on the left proximal thigh within **3:30 min** (plus **pelvic binder** + high-flow O2 + heated shelter), patient suffers hypovolemic cardiac arrest at 5:30 min!
+- CRITICAL ALBERTA EMR INTERVENTIONS:
+  1. **Track Protection & Bleeding Control FIRST:** Confirm Track 4 rail movement is locked out/blue-flagged, don PPE/gloves, immediately apply a **high-and-tight CAT tourniquet** on the left proximal thigh (noting exact time) to stop arterial hemorrhage, and activate **emergency services ALS + STARS** immediately.
+  2. **Pelvic Stabilization, Oxygen & Spine:** Hold manual C-spine precautions, apply **high-flow O2 (15 LPM NRB)**, expose lower torso/pelvis, and apply a **commercial pelvic binder** centered over the greater trochanters.
+  3. Scoop carefully off frozen ballast into **heated terminal medical post / MTC** (-15C), wrap aggressively in warm blankets (prevent lethal triad of trauma), obtain baseline vitals/BGL, and deliver structured **ATMIST/SBAR patch** to ALS / STARS.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: Transportation Safety Board of Canada (TSB) Rail Switching & Coupling Fatality Investigations (Western Canadian industrial & freight yards).
+  * What Happened: During winter switching operations, a conductor stepped between moving railcars to adjust a coupler/air hose and was crushed when the cars coupled.
+  * Actual Outcome: TSB investigations emphasize strict rule compliance against stepping between moving equipment, positive locomotive brake confirmation prior to responder entry, and immediate extremity hemorrhage + pelvic stabilization.
