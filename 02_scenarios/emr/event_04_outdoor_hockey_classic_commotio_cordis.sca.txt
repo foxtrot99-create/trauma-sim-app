@@ -1,0 +1,21 @@
+SCENARIO ID: EMR-EVENT-04
+TITLE: Winter Outdoor Pond Hockey Tournament - Teenage Player Collapses After Puck Strike to Chest
+SETTING: Outdoor community pond hockey tournament, Sylvan Lake, AB (January afternoon, -10C; you are the solo standby EMR stationed at the warming shack beside Rink 2 with AED, BVM, O2 cylinder, OPA/NPA, suction, trauma bag, and thermal blankets; local EMS ambulance is 16 minutes away)
+RESPONDER ROLE: Solo Event Standby Emergency Medical Responder (Alberta EMR Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+After two hours of treating cold toes and minor skate cuts in the warming shack, the air horn blasts repeatedly on Rink 2. Looking out the door, you see a 16-year-old hockey player take a hard slapshot directly off the center of his chest, skate two strides, and collapse face-down onto the ice motionless as teammates wave frantically for help. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS & EQUIPMENT READINESS: Slippery ice surface (wear traction/cleats or move cautiously, bring **AED + O2 + BVM + airway kit** immediately on first trip—don't walk out empty-handed!); sub-zero (-10C) rapid hypothermia on ice; teammates/parents crowding ice surface.
+- MECHANISM & INJURIES: **Commotio cordis** — blunt non-penetrating impact over the precordium during the vulnerable T-wave repolarization window, triggering sudden **ventricular fibrillation (VF) cardiac arrest**.
+  * Hidden Pathology: Primary ventricular fibrillation arrest in a healthy 16-year-old athlete (highly survivable with immediate high-quality CPR + early AED defibrillation!).
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–2:00 min: Completely unresponsive to voice and pain (GCS 3); **apneic / occasional agonal gasps**; **carotid pulse ABSENT**; Skin pale, cyanotic lips; AED rhythm analysis: **"Shock Advised" (Ventricular Fibrillation)**.
+  * Progression: If high-quality CPR (30:2, 100–120/min, 5–6 cm depth) + early AED shock + BVM ventilation with 15 LPM O2 are performed within 3–4 minutes, patient achieves **ROSC (Return of Spontaneous Circulation)** after Shock #2 (carotid pulse returns at 116 bpm, weak spontaneous gasping -> slow breathing at 10/min, SpO2 89% -> 95% with BVM/NRB O2)! If AED/CPR is delayed past 5 minutes, rhythm degrades to asystole.
+- CRITICAL ALBERTA EMR INTERVENTIONS:
+  1. Grab **AED, O2, BVM, and airway kit** immediately, reach patient safely on ice, verify unresponsiveness + absent breathing + **carotid pulse check (<=10 sec)**, and have tournament staff call emergency services ALS + clear ice lane immediately.
+  2. **Immediate High-Quality CPR & Early Defibrillation:** Start chest compressions immediately while cutting jersey/chest pad to apply **AED pads on bare dry skin**, clear everyone, deliver **Shock #1**, immediately resume CPR for 2 minutes, insert **OPA/NPA**, and ventilate via **BVM + 15 LPM O2** (30:2 ratio).
+  3. Re-analyze at 2 minutes -> deliver **Shock #2** -> check carotid pulse -> recognize **ROSC**, support ventilations/oxygenation, slide onto insulated spine board/blankets into heated warming shack (-10C), obtain post-ROSC vitals (BP, HR, SpO2, BGL), and give structured **ATMIST/SBAR patch** to arriving EMS.
+- REAL-WORLD CLINICAL CONNECTION (FOR DEBRIEF ONLY):
+  * Commotio cordis is a leading cause of sudden cardiac death in young hockey and lacrosse players across Canada. Because the heart itself is structurally healthy, **immediate CPR + rapid AED shock within 3 minutes** produces survival rates over 50–60%.
