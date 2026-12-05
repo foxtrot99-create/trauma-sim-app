@@ -1,0 +1,23 @@
+SCENARIO ID: EMR-36
+TITLE: High-Voltage Substation / Distribution Line - Lineman Suffers 25 kV Electrical Arc Flash
+SETTING: Rural electrical substation & overhead distribution upgrade site near Lacombe / Ponoka, AB (September afternoon, 15C; you are an industrial standby EMR stationed in your medic truck 50 metres outside the substation fence; utility rescue crew is lowering the bucket; ground ALS ambulance is 16 minutes out; STARS dispatch available)
+RESPONDER ROLE: Industrial Standby Emergency Medical Responder (Alberta EMR Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 14:10 during live-line maintenance, a blinding blue-white electrical arc flashes with a deafening boom from the elevated insulated bucket truck! The groundman immediately uses the lower hydraulic override controls to bring the boom down while yelling over the radio: "Medic to the bucket truck—our lineman took a 25 kV phase-to-phase arc flash to his chest and arms!" What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: **CRITICAL HIGH-VOLTAGE ELECTRICAL ISOLATION & BOOM CLEARANCE:** Confirm with the utility foreman/groundman that the **bucket is lowered completely clear of the 25 kV conductors and the circuit is locked out/de-energized** before touching the truck or patient; hot smoldering arc-rated clothing.
+- MECHANISM & INJURIES: High-energy 25 kV electrical arc flash thermal blast + electrical current conduction through upper torso/arms.
+  * Hidden Pathology: Deep partial- and full-thickness arc-flash thermal burns (~36% TBSA: face, neck, anterior chest, both arms/hands), **acute thermal inhalation airway burn** (hoarse voice, singed facial hair, soot in mouth/oropharynx), and high risk for **delayed ventricular dysrhythmia / cardiac arrest**!
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Alert, agitated, in severe pain (GCS 14), **hoarse raspy voice**; singed eyebrows/lashes, soot around nostrils/mouth; Airway patent with mild inspiratory stridor; RR 28/min; SpO2 89% on room air; HR 144 bpm (irregular radial pulse with frequent ectopic beats!); BP 96/58 mmHg; Lung sounds: scattered wheezes; Skin: charred/blistered burns across face, neck, chest, and both arms.
+  * Progression: Rapid supraglottic airway edema + dysrhythmia risk—if high-flow O2 (15 LPM NRB) and urgent **STARS / ALS** airway & cardiac monitoring intercept are delayed past 6 minutes, stridor worsens markedly and SpO2 drops to 80%.
+- CRITICAL ALBERTA EMR INTERVENTIONS:
+  1. **Electrical Clearance & Emergency Activation FIRST:** Confirm bucket is completely clear of overhead lines and circuit is locked out before touching truck/patient, don PPE/gloves, and activate **STARS air ambulance + ground ALS** immediately.
+  2. **Immediate Airway & Cardiac Readiness:** Recognize red-flag thermal airway burn (hoarse voice, singed nasal hairs, oral soot, stridor), apply **high-flow O2 (15 LPM NRB)** immediately, prepare BVM + suction + NPA/OPA, and stage **AED** right beside patient due to irregular pulse/electrical conduction.
+  3. Extricate smoothly from bucket onto stretcher into **heated medic truck**, remove smoldering non-adherent gear and rings/watches, cover burns with **dry sterile burn sheets** (no wet dressings in 15C wind), obtain full baseline vitals/BGL, and deliver structured **ATMIST/SBAR patch** to STARS / ALS.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: Documented Alberta OHS High-Voltage Electrical Utility & Substation Arc-Flash Fatality Investigations (Alberta Electrical Utility Code).
+  * What Happened: An electrical worker performing elevated distribution/substation work breached minimum approach distances or experienced phase-to-phase arc flash, sustaining catastrophic thermal and electrical injuries.
+  * Actual Outcome: Alberta OHS reinforced positive isolation/grounding, arc-flash boundary controls, and immediate airway + cardiac monitoring transport for high-voltage arc survivors.
