@@ -1,0 +1,23 @@
+SCENARIO ID: US-IND-05
+TITLE: Gulf Coast Production Platform - Deck Rigger Struck by Falling Crane Cargo Load
+SETTING: Offshore / coastal barge production platform in the Gulf of Mexico off Louisiana (June morning, 86°F / 30°C, high humidity; you are the solo offshore medic / EMT-Basic stationed in the platform sickbay; U.S. Coast Guard / Medevac helicopter evacuation is 35 minutes out)
+RESPONDER ROLE: Industrial / Offshore Standby EMT-Basic (NREMT Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 09:50 during morning supply-boat cargo transfers, the platform crane horn blasts repeatedly and the deck foreman shouts over the marine channel: "Medic to the main pipe deck immediately! A sling parted on the crane lift—a heavy chemical tote dropped and pinned a rigger against the pipe rack!" Arriving 60 seconds later, you see the deck crew has just swung the crane hook clear and pulled the tote back, leaving a 37-year-old male rigger slumped on the hot steel deck clutching his right thigh and chest. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: **OVERHEAD CRANE & DECK OPERATIONS:** Confirm crane operator has boomed down/locked out crane controls and halted supply-boat transfer before stepping onto pipe deck; hot steel grating (86°F/30°C) and spilled non-toxic glycol/water slick on deck.
+- MECHANISM & INJURIES: High-force blunt crushing and shearing impact from a falling heavy cargo container pinning worker against steel pipe rack.
+  * Hidden Pathology: Open right mid-shaft femur fracture with **brisk femoral arterial hemorrhage**, right-sided flail chest / multiple rib fractures with developing right pneumothorax, and suspected spinal trauma.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Alert, agitated, pale, shouting in agony (GCS 14); **bright red pulsatile arterial bleeding** soaking through right work pant leg; Airway patent; RR 28/min, shallow with asymmetrical right chest rise; SpO2 88% on room air; HR 142 bpm (carotid weak, left radial barely palpable); BP 80/46 mmHg; Lung sounds: **diminished/absent on right side**, clear on left; Skin pale, cool, drenched in sweat.
+  * Progression: Rapid exsanguination from open femoral artery injury—if a **commercial windlass tourniquet (CAT)** is NOT applied high and tight on the right proximal thigh within **4:00 min**, patient progresses to profound hemorrhagic shock (BP 58/30 mmHg) and cardiac arrest at 6:30 min!
+- CRITICAL EMT-BASIC INTERVENTIONS:
+  1. **Scene safety & Bleeding Control FIRST:** Confirm crane is locked out/halted, don PPE/gloves, immediately apply a **high-and-tight CAT tourniquet** on the right upper thigh (noting exact time) to stop arterial hemorrhage, and alert OIM / Coast Guard **Medevac helicopter** immediately.
+  2. **Airway, Breathing & Spine:** Hold manual C-spine stabilization, apply **high-flow O2 (15 LPM NRB)** immediately, expose shirt/coveralls to inspect chest wall mechanics, and stabilize right femur (rigid/board splint + bind legs together—note: traction splint is contraindicated with open proximal thigh/tourniquet injury!).
+  3. Transfer carefully onto scoop stretcher into air-conditioned **platform sickbay**, obtain full specific vitals (auscultate lung fields, check left-arm BP, carotid/radial pulse, SpO2, BGL), cover with light blanket to prevent shock hypothermia, and deliver structured **MIST/SBAR radio patch** to Medevac flight crew.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: Bureau of Safety and Environmental Enforcement (BSEE) Offshore Crane & Rigging Investigation Findings (Gulf of Mexico Outer Continental Shelf).
+  * What Happened: During offshore supply-vessel cargo transfer operations, a rigging/sling failure caused a suspended load to drop onto the platform deck, striking a rigger working in the drop zone.
+  * Actual Outcome: BSEE investigators cited rigging inspection deficiencies and strict enforcement of "red-zone / no-go" exclusion perimeters beneath suspended crane loads.
