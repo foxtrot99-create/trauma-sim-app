@@ -2,7 +2,7 @@ import os, glob, random, streamlit as st
 from google import genai
 from google.genai import types
 
-st.set_page_config(page_title="TrauMax Simulator", page_icon="🚑", layout="centered")
+st.set_page_config(page_title="TrauMax • Free Interactive First Aid, Alberta EMR & US EMT Simulator", page_icon="🚑", layout="centered")
 BASE = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 BRAIN, SCEN = os.path.join(BASE, "01_brain"), os.path.join(BASE, "02_scenarios")
 FEEDBACK_URL = "https://forms." + "gle/KFQzbCztRwSjy5jb6"
