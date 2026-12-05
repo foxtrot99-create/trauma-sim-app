@@ -1,0 +1,23 @@
+SCENARIO ID: US-IND-09
+TITLE: Oilfield Gathering Pipeline Construction - Unshored Trench Wall Cave-In Crushes Worker
+SETTING: Rural pipeline right-of-way excavation near Midland, TX (March afternoon, 72°F / 22°C; you are a standby construction/oilfield EMT-Basic stationed in a medic truck 60 yards from a 9-foot-deep unshored pipeline trench; county Fire/Rescue Trench Team is 18 minutes out; county ALS ambulance is 15 minutes out)
+RESPONDER ROLE: Industrial Standby EMT-Basic (NREMT Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 13:15 during gathering-line tie-in work, a heavy vibratory roller passes beside the open 9-foot trench and the vertical sandy-clay trench wall collapses inward with a dull roar, burying a 35-year-old pipefitter up to his mid-chest! Coworkers immediately start grabbing shovels to jump down into the trench to dig him out. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: **CRITICAL SECONDARY TRENCH COLLAPSE TRAP:** Unshored 9-foot vertical trench wall is actively fissuring at the rim—jumping into an unshored trench to dig by hand causes secondary cave-ins and multiple rescuer fatalities! Must **STOP coworkers immediately from entering the trench**, shut down all heavy equipment/vibrations within 100 feet, call **emergency services Fire/Trench Rescue + ALS** immediately, and treat/communicate from the safe trench rim (or via ground pads/ladder ONLY once Fire/Rescue shores the trench)!
+- MECHANISM & INJURIES: High-weight soil compression across lower chest, abdomen, and pelvis (**traumatic asphyxia + prolonged crush compression**), freed once Fire/Rescue installs trench shoring and excavates worker at ~18 minutes (or if coworkers safely uncover head/chest from trench box/shoring).
+  * Hidden Pathology: Severe **traumatic asphyxia** (facial/neck cyanosis, conjunctival petechiae), bilateral rib fractures / pulmonary contusion, unstable pelvic crush fracture, and **crush syndrome / hyperkalemia risk** once soil weight is removed!
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–5:00 min (Buried to Mid-Chest): Alert, panicked, gasping desperately against soil weight compressing chest wall (GCS 14); facial/neck petechiae; RR 32/min, tiny shallow breaths; SpO2 82% (if hand/ear reachable); HR 146 bpm.
+  * 18:00 min (Upon Shored Fire/Rescue Extrication): Drowsy, confused (GCS 11 — E3 V3 M5), severe chest/hip pain; RR 28/min, shallow; SpO2 85% on room air; HR 138 bpm (weak radial); BP 82/48 mmHg; Lung sounds: coarse crackles/diminished bases bilaterally; Pelvis: unstable/asymmetric.
+- CRITICAL EMT-BASIC INTERVENTIONS:
+  1. **Zero Unshored Trench Entry (Save Rescuers FIRST):** Halt coworkers immediately from jumping into the unshored trench, shut off all nearby heavy machinery/trucks to stop ground vibration, keep everyone back from the trench lip, and call **emergency services Technical Trench Rescue + ALS** immediately.
+  2. **Pre-Extrication Support (From Safe Perimeter):** Reassure patient verbally, lower high-flow O2 mask (15 LPM NRB) if safely reachable without entering unshored zone, and prepare trauma bag + pelvic binder + scoop stretcher + AED at safe staging area.
+  3. **Post-Extrication Care (Once Shored Rescue Frees Patient):** Hold manual C-spine stabilization, maintain **high-flow O2 (15 LPM NRB)** (ready to assist with BVM), apply **commercial pelvic binder** over greater trochanters, keep warm (prevent hypothermia), obtain full baseline vitals/BGL, alert ALS explicitly to **prolonged crush syndrome** (needs IV fluids/calcium/sodium bicarb beyond EMT-B scope), and deliver structured **MIST/SBAR patch**.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: Documented OSHA Oil & Gas Pipeline Trench Collapse Fatality Investigations (Permian Basin / Midland-Odessa, Texas; OSHA Trenching & Excavation National Emphasis Program).
+  * What Happened: Workers entered an unprotected, unshored pipeline trench deeper than 5 feet when adjacent equipment vibration triggered a sudden wall cave-in, burying a worker under thousands of pounds of soil.
+  * Actual Outcome: OSHA data shows trench cave-ins carry one of the highest fatality rates in construction—and roughly half of trench fatalities are would-be rescuers who jumped into unshored trenches before technical shoring arrived.
