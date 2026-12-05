@@ -1,0 +1,21 @@
+SCENARIO ID: EMR-NEMT-09
+TITLE: Whiteout Blizzard Highway Closure - Stranded NEMT Van With Frail Hypothermic Patient
+SETTING: Highway 22 north of Sundre, AB (January evening, -26C with blowing snow and whiteout conditions; transferring a frail 79-year-old female with mild dementia and pacemaker from Sundre hospital to Rocky Mountain House; a jackknifed semi-trailer has blocked Highway 22 completely; your NEMT van's rear cabin heater core just failed and exhaust pipe is clear of snow; local Fire/Rescue & ALS ambulance are 45 minutes out due to blizzard conditions)
+RESPONDER ROLE: Non-Emergency Medical Transport Emergency Medical Responder (Alberta EMR Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+Sitting stopped behind a jackknifed semi-trailer in a -26C whiteout on Highway 22, your partner calls back from the cab: "Highway's shut down for at least an hour—and the rear cabin heater just blew cold air!" Looking at your 79-year-old female patient on the stretcher, you notice she has stopped talking, is shivering uncontrollably, and her fingers look waxy white against the blanket. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS & HYPOTHERMIA TRAPS: Extreme -26C ambient temperature inside cooling rear van; **CRITICAL ROUGH-HANDLING / AFTERDROP TRAP:** Severe hypothermia sensitizes the myocardium to **ventricular fibrillation (VF)**—must handle the patient gently (no rough shaking, rubbing extremities, or forcing her to walk/sit upright suddenly) and keep her horizontal; must also check that vehicle exhaust pipe stays clear of drifting snow if idling front cab engine for heat!
+- MECHANISM & INJURIES: Progressive moderate-to-severe accidental hypothermia in a frail elderly patient with impaired thermoregulation.
+  * Hidden Pathology: Core temperature dropping rapidly (33.4C -> 31.5C), bradycardia, slowed respirations, and slurred/lethargic CNS depression.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Lethargic, slurring words, confused (GCS 12 — E3 V4 M5); intense shivering initially (which stops if core temp drops below 32C—an ominous sign!); Airway patent; RR 12/min, shallow; SpO2 89% (poor peripheral waveform due to cold fingers—earlobe/forehead probe or clinical skin/breathing check needed); HR **48 bpm (weak, slow radial—check for full 30–60 seconds!)**; BP 94/58 mmHg; **Temperature (tympanic): 33.4C (92.1F)**; BGL: 4.3 mmol/L; Skin ice-cold, pale, stiff muscles.
+  * Progression: If active external rewarming (moving to warm front cab or wrapping in insulated blankets + chemical heat packs wrapped in towels to axillae/groin/chest + warm humidified/supplemental O2) and emergency services/Fire-Rescue emergency extraction are delayed past 10 minutes, core temp drops to 31.2C, shivering stops, GCS falls to 7, and rough movement risks triggering refractory VF cardiac arrest.
+- CRITICAL ALBERTA EMR INTERVENTIONS:
+  1. Call emergency services / Dispatch immediately to report stranded medical transfer in blizzard + request Fire/Rescue/ALS priority extraction; verify van tailpipe is clear of snowdrifts.
+  2. **Gentle Handling & Active Rewarming:** Keep patient horizontal and handle gently (prevent VF trigger); layer dry blankets underneath and over patient (vapour barrier/foil blanket + wool blankets over head/neck), place **wrapped chemical heat packs** to chest/axillae/groin (never directly on bare skin), and apply **warmed/supplemental O2 (NRB 15 LPM)**.
+  3. Obtain full specific vitals (checking pulse for a full 30–60 sec so slow hypothermic bradycardia isn't mistaken for pulselessness!, BP, tympanic temp, BGL), monitor continuously for shivering cessation or dysrhythmia, and deliver structured **SBAR/ATMIST patch** to incoming rescue/ALS crew.
+- REAL-WORLD CLINICAL CONNECTION (FOR DEBRIEF ONLY):
+  * Winter highway closures on Highway 22 and the QEII are an annual reality for Alberta NEMT crews. In moderate/severe hypothermia, **gentle horizontal handling, insulating underneath the patient, checking pulses for a full 30–60 seconds, and wrapping heat packs** prevent fatal rewarming shock and ventricular fibrillation.
