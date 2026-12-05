@@ -1,0 +1,23 @@
+SCENARIO ID: US-IND-08
+TITLE: Northern Refinery Turnaround - Fluid Catalytic Cracking Unit Explosion & Shrapnel Strike
+SETTING: Crude oil refinery in Superior, WI (April morning, 42°F / 6°C; you are a standby industrial EMT-Basic stationed at a turnaround medical trailer 110 yards upwind from the Fluid Catalytic Cracking Unit [FCCU]; municipal ALS ambulance is 10 minutes out; air medical helicopter dispatch available)
+RESPONDER ROLE: Industrial Standby EMT-Basic (NREMT Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 10:06 during shutdown of the refinery's Fluid Catalytic Cracking Unit, a massive explosion tears apart a pressure vessel, blasting heavy steel shrapnel across the unit and igniting a major refinery fire. A 38-year-old contractor pipefitter stumbles out of the unit gate bleeding heavily from a deep shrapnel wound in his left thigh while holding his right chest and gasping for air. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: **ACTIVE REFINERY FIRE, HYDROFLUORIC ACID (HF) / TOXIC SMOKE PLUME & FALLING DEBRIS:** Refinery emergency sirens active; massive asphalt/hydrocarbon fire burning inside unit (must stage strictly upwind, verify unit perimeter is clear of falling debris, and prepare for facility evacuation); 42°F (6°C) cool air causing rapid shock hypothermia.
+- MECHANISM & INJURIES: High-velocity vessel-rupture blast wave and flying steel shrapnel impact.
+  * Hidden Pathology: Deep penetrating left proximal thigh laceration with **brisk arterial femoral branch hemorrhage**, right-sided **open/sucking chest wound (penetrating shrapnel)** with developing tension pneumothorax, and acoustic blast tympanic rupture (difficulty hearing responder!).
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Alert, terrified, pale, shouting loudly (blast hearing loss) and gasping (GCS 14); **bright red pulsatile arterial bleeding** from left upper thigh; sucking/bubbling wound on right anterior chest wall when coveralls exposed; RR 30/min, shallow; SpO2 84% on room air; HR 144 bpm (carotid weak, right radial barely palpable); BP 78/44 mmHg; Lung sounds: **absent on right side**, clear on left; Skin cold, grey, drenched in sweat.
+  * Progression: Dual life threats—exsanguination from left thigh AND tension pneumothorax from right chest wound! Unless a **CAT tourniquet** is applied high and tight on the left thigh AND a **vented occlusive chest seal** is placed over the right chest wound within **4:30 min**, patient progresses to hemorrhagic/obstructive cardiac arrest at 6:30 min!
+- CRITICAL EMT-BASIC INTERVENTIONS:
+  1. **Scene safety & Bleeding Control FIRST:** Stay strictly upwind outside blast/fire perimeter, don PPE/gloves, immediately apply a **high-and-tight CAT tourniquet** on the left proximal thigh (noting exact time) to stop arterial hemorrhage, and activate **Refinery Emergency / Municipal ALS + Air Medical** immediately.
+  2. **Breathing & Chest Seal:** Expose right chest wall, immediately seal the penetrating chest wound with a **vented commercial chest seal** (or 3-sided occlusive dressing—watching closely for tension pneumothorax buildup and burping seal if needed!), and apply **high-flow O2 (15 LPM NRB)** immediately.
+  3. Move inside heated medical trailer (42°F/6°C), wrap in warm blankets (prevent lethal triad), obtain full baseline vitals (right-arm BP, carotid/radial pulse, SpO2, lung sounds, BGL), and deliver structured **MIST/SBAR radio patch** to ALS / Air Medical.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: U.S. Chemical Safety and Hazard Investigation Board (CSB) Investigation Report No. 2018-02-I-WI (April 26, 2018, Husky Superior Refinery, Superior, Wisconsin).
+  * What Happened: During shutdown of the Fluid Catalytic Cracking Unit (FCCU), worn slide valves allowed air and flammable hydrocarbons to mix inside process vessels, triggering a massive explosion that sent shrapnel flying 200 feet and punctured an asphalt tank, sparking a major fire and city evacuation.
+  * Actual Outcome: Thirty-six workers were injured (11 transported to hospitals) and thousands of residents were evacuated. The CSB cited transient shutdown operating procedures and safeguard verification.
