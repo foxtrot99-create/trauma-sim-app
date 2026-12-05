@@ -150,4 +150,5 @@ else:
             st.warning("⚠️ Dispatch radio hit a brief traffic spike. Your message was saved.")
             if st.button("🔄 Retry Last Transmission", use_container_width=True, type="primary"): st.session_state.queued, st.session_state.retry = st.session_state.retry, None; st.rerun()
 
-    components.html(f"<script>setTimeout(function(){{window.parent.scrollTo({{top: window.parent.document.body.scrollHeight, behavior: 'smooth'}});}}, 150);</script><!-- {len(st.session_state.msgs)} -->", height=0)
+        components.html(f"<script>[150,450].forEach(t=>setTimeout(()=>{{let d=window.parent.document;let m=d.querySelector('section.main')||d.documentElement;m.scrollTop=m.scrollHeight;window.parent.scrollTo(0,d.body.scrollHeight);}},t));</script><!-- {len(st.session_state.msgs)} -->", height=0)
+
