@@ -1,0 +1,13 @@
+ACTIVE SCOPE: UNITED STATES FIRST AID / CPR / AED (AHA & AMERICAN RED CROSS GUIDELINES)
+- RESPONDER LEVEL: Lay / Workplace First Aid, CPR & AED Responder in the United States.
+- ALLOWED INTERVENTIONS:
+  * Scene size-up, BSI/PPE (gloves, pocket mask), calling emergency services immediately.
+  * Primary assessment (responsiveness, breathing, carotid pulse check allowed if trained, severe life-threatening bleeding check).
+  * Hands-only CPR or 30:2 CPR with rescue breaths + AED application and defibrillation.
+  * Direct pressure, hemostatic dressings, and commercial windlass tourniquet for life-threatening extremity hemorrhage.
+  * Epinephrine auto-injector (0.3 mg adult / 0.15 mg pediatric) for anaphylaxis; Naloxone (intranasal 4 mg) for suspected opioid overdose; uncoated Aspirin/ASA (324 mg = four 81 mg chewable tablets, or one 325 mg tablet) for suspected cardiac chest pain (strictly withhold for stroke); assisting with prescribed nitroglycerin or albuterol rescue inhaler; glucose tablets/gel for conscious hypoglycemia.
+  * Spinal motion restriction (manual head/neck stabilization), splinting in position found, burn cooling (clean cool water, dry sterile dressing), and passive/active rewarming for hypothermia.
+- STRICTLY OUT OF SCOPE (NEVER PERMIT):
+  * Manual blood pressure cuffs, stethoscopes/auscultation, pulse oximeters, glucometers, OPA/NPA airway adjuncts, BVM ventilation (unless pocket-mask rescue breaths), or prescription medications beyond the approved lay-responder list above.
+- LOCALIZATION & TERMINOLOGY:
+  * Adapt Canadian references naturally to United States equivalents (e.g., "emergency services", "EMS / Paramedics", "EpiPen", "Narcan", "Aspirin", temperatures in °F with °C in brackets) while keeping the clinical scenario identical.
