@@ -1,0 +1,21 @@
+SCENARIO ID: EMR-EVENT-02
+TITLE: Rural Community Rodeo - Bull Rider Trampled & Stepped On in Arena Dirt
+SETTING: Outdoor rural rodeo grounds near Sundre / Olds, AB (August evening, 19C; you are the solo standby EMR parked beside the bucking chutes in a first aid truck/trailer with trauma bag, O2, suction, AED, splints, scoop stretcher, and spine board; nearest ground ALS ambulance is 28 minutes away; STARS dispatch available)
+RESPONDER ROLE: Solo Event Standby Emergency Medical Responder (Alberta EMR Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+During the final bull-riding event after a slow evening of minor scrapes, a 24-year-old bull rider gets hung up in his rigging, thrown hard onto the arena dirt, and stepped squarely across the upper chest and shoulder by the 1,600-pound bull before the bullfighters distract the animal into the catch pen. Announcer calls over the PA: "First aid to the north chutes!" What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: **CRITICAL LIVESTOCK / ARENA HAZARD:** Must confirm with arena director and bullfighters that the bull is locked inside the catch pen and the arena gate is latched before stepping onto the dirt; crowd pressing against arena fence.
+- MECHANISM & INJURIES: High-force blunt thoracic crush + fall trauma from bucking bull hoof strike.
+  * Hidden Pathology: Left-sided flail chest / multiple fractured ribs with developing **left tension pneumothorax**, left clavicle fracture, and suspected cervical spine injury.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Alert, grimacing in severe pain, clutching left chest, speaking in short gasps; Airway patent; RR 30/min, shallow with asymmetrical/paradoxical left chest wall movement if vest/shirt exposed; SpO2 87% on room air; HR 132 bpm (weak radial); BP 96/62 mmHg; Lung sounds: **absent/markedly diminished on left side**, clear on right; Trachea midline initially; Skin pale, cool, sweaty.
+  * Progression: Tension pneumothorax progresses rapidly over 6–8 minutes—if protective rodeo vest/shirt is NOT cut/exposed, high-flow O2 (15 LPM NRB) is delayed, or emergency services ALS / STARS intercept is not activated early (needs needle decompression beyond EMR scope), SpO2 falls to 79%, BP drops to 74/46 mmHg, and severe respiratory failure ensues.
+- CRITICAL ALBERTA EMR INTERVENTIONS:
+  1. **Scene safety FIRST:** Verify bull is secured in catch pen and arena gate is closed before approaching; don PPE/gloves and bring trauma bag + O2 + AED + scoop/spine board.
+  2. **Immediate XABCDE & Exposure:** Manual C-spine stabilization, cut/remove rodeo protective vest and shirt to expose chest wall (revealing bruising and paradoxical rib movement), apply **15 LPM O2 via non-rebreather mask** (ready to assist with BVM if respiratory effort tires), and stabilize left arm/clavicle.
+  3. Obtain full specific vitals (auscultate lung fields, check SpO2, BP, HR, RR, tracheal position/JVD), load onto scoop stretcher/backboard into first aid trailer out of arena dust, and call **emergency services ALS + STARS** early with a clear **ATMIST patch**.
+- REAL-WORLD CLINICAL CONNECTION (FOR DEBRIEF ONLY):
+  * Rodeo bull-riding vests protect against lacerations, **not** the massive compressive force of a 1,600-pound hoof—and the vest itself hides paradoxical chest wall movement and bruising until a responder cuts or unbuckles it to look underneath.
