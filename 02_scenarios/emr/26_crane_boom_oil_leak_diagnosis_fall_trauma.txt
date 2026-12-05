@@ -1,0 +1,23 @@
+SCENARIO ID: EMR-26
+TITLE: Oilfield Service Yard / Lease - Worker Falls From Trailer Deck Diagnosing Crane Boom Leak
+SETTING: Remote oilfield service lease near Whitecourt, AB (May afternoon, 12C; you are stationed in your parked MTC 50 metres away while a mechanic and operator troubleshoot a hydraulic oil leak on a boom truck/crane trailer; ground ALS ambulance is 26 minutes away; STARS dispatch available)
+RESPONDER ROLE: Industrial Standby Emergency Medical Responder (Alberta EMR Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 11:20 during equipment troubleshooting, you hear a shout from beside the crane trailer and see the 52-year-old heavy-duty mechanic lying flat on his back on the compacted gravel beside the trailer deck, motionless beneath a dripping hydraulic crane boom. The crane operator runs toward your MTC yelling, "He slipped off the oily trailer deck and landed straight on his back and head!" What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: Slick hydraulic oil pool on gravel beside trailer + suspended/leaking crane boom overhead (must confirm crane boom is lowered/cribbed or swung clear and hydraulic pressure is shut down before kneeling underneath); uneven gravel pad.
+- MECHANISM & INJURIES: Unprotected ~2.5-metre fall onto frozen/compacted gravel while diagnosing a hydraulic leak on an oily trailer/crane deck, landing flat on posterior occiput and upper back.
+  * Hidden Pathology: Severe cervical/high-thoracic spinal cord injury (**neurogenic shock** — hypotension with paradoxical bradycardia and warm dry skin below injury level!), closed occipital skull fracture / TBI (GCS 9), and left distal radius fracture.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Groans weakly to voice/pain, opens eyes briefly (GCS 9 — E2 V2 M5); unable to move legs or grip hands when asked; Airway patent with mild snoring; RR 14/min, shallow diaphragmatic breathing; SpO2 90% on room air; **HR 52 bpm (slow, regular radial)**; **BP 78/44 mmHg**; Pupils: 4 mm equal and sluggish; Skin: **warm, dry, flushed torso/legs** (classic **neurogenic shock** hallmark—unlike cold clammy hemorrhagic shock!) with cool hands/face.
+  * Progression: Progressive neurogenic hypotension + diaphragmatic fatigue -> hypoxic/bradysystolic arrest within 8 minutes if spinal motion restriction, high-flow O2 (15 LPM NRB -> BVM assist), supine positioning (never elevate head if BP is 78/44!), and rapid **STARS / ALS** activation (needs IV fluids + vasopressors beyond EMR scope) are delayed!
+- CRITICAL ALBERTA EMR INTERVENTIONS:
+  1. Scene size-up/PPE, confirm crane boom is secured/lowered so it cannot drop, bring trauma bag + O2 + cervical collar + scoop/backboard + AED, and activate **STARS + ground ALS** immediately.
+  2. **Strict Spinal Motion Restriction & Airway:** Hold manual C-spine stabilization immediately, open airway with **modified jaw thrust**, insert **NPA/OPA** if snoring persists, apply **high-flow O2 (15 LPM NRB)** (ready to assist with BVM if diaphragmatic breathing weakens), and apply cervical collar.
+  3. Keep patient **supine/horizontal** (supports cerebral perfusion in neurogenic shock), splint left wrist, scoop/log-roll carefully onto backboard into **heated MTC**, obtain full baseline vitals/BGL (recognizing **neurogenic shock**: low BP + slow HR + warm dry skin), and deliver structured **ATMIST/SBAR patch** to STARS / ALS.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: Alberta OHS Fatality Investigation Report (Incident May 2023; published January 24, 2024, Mining and Petroleum Development Sector, Alberta) [1.3.3, 1.6.3].
+  * What Happened: A worker was fatally injured after slipping and falling from a trailer while diagnosing an oil leak on a crane boom [1.3.3, 1.6.3].
+  * Actual Outcome: The worker died from blunt-force head and spinal fall trauma [1.3.3, 1.6.3]. Alberta OHS cited lack of fall protection/safe elevated work platform and oil contamination on walking surfaces.
