@@ -1,0 +1,23 @@
+SCENARIO ID: US-IND-14
+TITLE: Bakken Wellpad Fluid Loading - Vacuum Truck Boom Contacts 14.4 kV Overhead Powerline
+SETTING: Remote oil production wellpad near Williston, ND (September afternoon, 62°F / 17°C; you are a standby industrial EMT-Basic stationed in a medic truck 90 yards from the tank battery; county ALS ambulance is 25 minutes out; air medical helicopter dispatch available)
+RESPONDER ROLE: Industrial Standby EMT-Basic (NREMT Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 16:10 during tank gauging and fluid transfer, a loud electrical arc crackles across the wellpad as the extended gauge pole/catwalk boom on a vacuum truck brushes a 14.4 kV overhead distribution powerline! You see the 35-year-old driver thrown 8 feet backward off the truck step onto the gravel pad motionless, while the truck's rear tires begin smoking and arcing against the ground. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: **CRITICAL LIVE HIGH-VOLTAGE ELECTRICAL HAZARD (14.4 kV):** The vacuum truck is still energized and tires are smoking/arcing—ground within 35 feet of the truck has lethal **step-potential voltage gradients**! Responder MUST **STAY AT LEAST 35–50 FEET BACK**, yell to anyone inside the truck cab to stay inside, call **emergency services + Electric Utility Company immediately to de-energize the 14.4 kV line**, and **DO NOT TOUCH OR APPROACH THE PATIENT** until utility/site supervisor confirms the line is de-energized and grounded (or if arcing stops and victim lies >35 ft clear)!
+- MECHANISM & INJURIES: High-voltage (14.4 kV) electrical shock + arc blast throw onto compacted gravel (line de-energized by utility/recloser lockout at **5:00 min** so responder can safely reach victim!).
+  * Hidden Pathology: High-voltage **ventricular fibrillation (VF) cardiac arrest** (highly reversible with immediate CPR + AED once power is confirmed OFF!), deep electrical entry/exit burns (left hand and right boot/foot), and suspected cervical spine injury from blast throw.
+- BASELINE & PROGRESSIVE VITALS (ONCE UTILITY CONFIRMS POWER OFF AT 5:00 MIN):
+  * 5:00 min (Safe Approach Confirmed): Unresponsive to voice and pain (GCS 3); **apneic**, **carotid pulse ABSENT**; charred electrical entry burn on left palm and exit burn on right foot; AED pads applied -> **"Shock Advised" (Ventricular Fibrillation)**.
+  * Progression: Once high-quality CPR (30:2, 100–120/min) + early **AED Shock #1 / #2** + BVM ventilation with 15 LPM O2 are initiated, patient achieves **ROSC** (carotid pulse returns at 104 bpm, BP 98/62 mmHg, SpO2 93% with supplemental O2)!
+- CRITICAL EMT-BASIC INTERVENTIONS:
+  1. **Electrical Scene Safety FIRST (Zero Premature Entry):** Keep all bystanders at least 35–50 feet away from energized truck/downed lines, call **emergency services + Electric Utility + Air Medical/ALS** immediately, and wait until power de-energization is verified before approaching.
+  2. **Immediate High-Quality CPR & Early Defibrillation (Once Safe):** Hold manual C-spine precautions, verify unresponsiveness + absent breathing/carotid pulse (<=10 sec), start **chest compressions** immediately, cut FR shirt to apply **AED pads**, deliver **Shock #1**, insert **OPA/NPA**, and ventilate via **BVM + 15 LPM O2**.
+  3. Reassess rhythm/pulse at 2 minutes -> deliver **Shock #2** if advised -> recognize **ROSC**, cover electrical entry/exit burns with **dry sterile dressings**, keep patient warm in heated medic truck, obtain post-ROSC vitals/BGL, and deliver structured **MIST/SBAR radio patch** to Air Medical / ALS.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: Documented OSHA Oil & Gas Wellpad Overhead Powerline Electrocution Investigations (Bakken & Permian Basins; OSHA Electrical Safety Standards 29 CFR 1910.333).
+  * What Happened: An oilfield fluid truck / crane boom contacted an energized overhead powerline during wellpad operations, electrocuting the operator standing at the controls.
+  * Actual Outcome: OSHA emphasizes minimum 10–20 foot overhead powerline clearance zones, strict zero-approach perimeter rules until utility lock-out is confirmed, and immediate post-isolation AED defibrillation for high-voltage VF arrest.
