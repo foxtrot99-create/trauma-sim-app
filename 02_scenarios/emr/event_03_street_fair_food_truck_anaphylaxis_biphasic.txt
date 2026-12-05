@@ -1,0 +1,21 @@
+SCENARIO ID: EMR-EVENT-03
+TITLE: Downtown Street Festival - Severe Peanut Anaphylaxis at Food Truck Row
+SETTING: Urban community street fair, St. Albert, AB (Saturday afternoon, 22C; you are a solo standby EMR at an event first aid booth 50 metres from food truck row; your kit has jump bag, O2, suction, pulse ox, BP cuff, stethoscope, BVM, AED, and 2 adult Epinephrine auto-injectors [0.3 mg] per Alberta EMR anaphylaxis protocol; city EMS is 12 minutes away through pedestrian barricades)
+RESPONDER ROLE: Solo Event Standby Emergency Medical Responder (Alberta EMR Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 13:20 after a quiet morning shift, a panicked teenager runs up to your first aid booth shouting, "My brother just ate a satay skewer at the Thai food truck and his face is blowing up—he can barely breathe!" Arriving at the picnic table 30 seconds later, you find a 19-year-old male slumped forward over the table, wheezing audibly with swollen lips and red hives covering his neck. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS & ACCESS: Dense pedestrian festival crowd around picnic tables—must assign event volunteer/security to clear onlookers and meet arriving EMS at the nearest street barricade so they don't get stuck behind roadblocks; patient left his own EpiPen at home.
+- MECHANISM & INJURIES: Acute severe IgE-mediated anaphylactic shock triggered by peanut sauce ingestion.
+  * Hidden Pathology: Rapid upper airway angioedema, severe lower-airway bronchospasm, and distributive vasodilation/hypotension.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Alert, terrified, restless, hoarse voice; Airway: swollen lips/tongue, audible inspiratory stridor and expiratory wheezing; RR 30/min; SpO2 86% on room air; HR 138 bpm (weak, thready radial); BP 82/48 mmHg; Lung sounds: tight diffuse wheezes bilaterally; Skin: flushed, warm, widespread raised urticaria (hives).
+  * Progression: Refractory severe anaphylaxis—requires **immediate IM Epinephrine (0.3 mg)** into outer mid-thigh, supine/semi-reclined positioning (never let him stand/walk!), high-flow O2 (15 LPM NRB), AND a **second dose of IM Epinephrine (0.3 mg) at 5 minutes** because stridor and hypotension persist after dose #1! If Epinephrine is delayed past 4 minutes, airway closes completely at 6:30 min.
+- CRITICAL ALBERTA EMR INTERVENTIONS:
+  1. Scene size-up/PPE, delegate event staff to clear crowd and guide EMS past street barricades, and call emergency services ALS immediately.
+  2. **Positioning & Epinephrine FIRST:** Keep patient seated/semi-reclined (or supine with legs elevated if dizzy/hypotensive—**never allow patient to stand or walk** due to empty-ventricle sudden cardiac arrest risk!), immediately administer **Epinephrine 0.3 mg IM** into the anterolateral mid-thigh (noting exact time), and apply **high-flow O2 (15 LPM NRB)**.
+  3. Reassess vitals (BP, HR, RR, SpO2, lung sounds) at 5 minutes—because stridor and hypotension (BP 86/50 mmHg) persist, administer **second Epinephrine 0.3 mg IM** in the opposite thigh, prepare BVM/suction/OPA/NPA, and deliver structured **ATMIST/SBAR patch** to arriving paramedics.
+- REAL-WORLD CLINICAL CONNECTION (FOR DEBRIEF ONLY):
+  * Two rules save lives in severe event anaphylaxis: **never let a hypotensive anaphylactic patient stand or walk** (sudden posture change triggers fatal cardiovascular collapse), and don't hesitate to give a **second dose of epinephrine at 5 minutes** when airway stridor or low blood pressure persists.
