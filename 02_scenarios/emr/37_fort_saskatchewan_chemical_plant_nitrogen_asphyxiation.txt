@@ -1,0 +1,23 @@
+SCENARIO ID: EMR-37
+TITLE: Industrial Heartland Chemical Plant - Contractor Overcome by Nitrogen Purge Gas at Vessel Manway
+SETTING: Petrochemical & fertilizer manufacturing complex in Fort Saskatchewan, AB (November morning, -6C; you are an industrial standby EMR stationed at a turnaround medical post 80 metres from a purged reactor vessel; plant Emergency Response Team with SCBAs is 4 minutes out; municipal ALS ambulance is 13 minutes out)
+RESPONDER ROLE: Industrial Standby Emergency Medical Responder (Alberta EMR Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 10:45 during reactor turnaround purging, a hole-watch attendant shouts over the plant radio: "Man down at Reactor 2 lower manway! A technician leaned his head and shoulders inside the open flange to check an internal tray and went completely limp!" Looking across the pad, you see the hole-watch grabbing the technician's ankles to pull him out while preparing to lean into the manway himself. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: **CRITICAL INVISIBLE ODORLESS NITROGEN (N2) IDLH ATMOSPHERE (0% OXYGEN):** Pure nitrogen gas is colorless, odorless, and causes **instantaneous loss of consciousness within one single breath** (zero warning sensation of suffocation!); responder and hole-watch MUST **NOT put their head or torso inside the manway without an SCBA**—pulling the victim's legs from completely outside in fresh air is safe ONLY if the rescuer stays completely outside the flange plane, otherwise wait 4 minutes for Plant SCBA Rescue Team!
+- MECHANISM & INJURIES: Acute anoxic asphyxiation from breathing 100% nitrogen purge gas inside vessel manway.
+  * Hidden Pathology: Severe **hypoxic respiratory & myocardial depression** (unresponsive, apneic/agonal respirations, profound bradycardia/hypotension rapidly progressing to hypoxic cardiac arrest unless ventilated immediately with 100% O2!).
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min (Pulled Clear Into Fresh Air Outside Flange): Completely unresponsive to voice and pain (GCS 3 — E1 V1 M1); **apneic / occasional agonal gasps**; weak carotid pulse **44 bpm** (radial absent); Pupils: 5 mm sluggish; SpO2 **68% on room air**; BP 72/40 mmHg; Skin cyanotic blue/grey lips and nailbeds, cold (-6C).
+  * Progression: **HIGHLY REVERSIBLE IF VENTILATED IMMEDIATELY:** Because nitrogen is inert (not toxic to cells like H2S), immediate airway opening + **BVM positive-pressure ventilation with 100% O2 (15 LPM)** rapidly washes out nitrogen and restores SpO2 to **96%** and HR to 108 bpm within 3 minutes! If BVM ventilation is delayed past **3:30 min**, carotid pulse is lost into asystole/PEA arrest!
+- CRITICAL ALBERTA EMR INTERVENTIONS:
+  1. **Zero Manway Entry & Emergency Activation FIRST:** Yell to hole-watch NOT to put his head/upper body inside the manway without SCBA; once patient is pulled clear into fresh air outside the flange, activate **Plant Emergency Response + Municipal ALS** immediately.
+  2. **Immediate Airway & BVM Ventilation Rescue:** Open airway with **modified jaw thrust / head-tilt chin-lift**, suction if needed, insert **OPA/NPA**, and begin **BVM ventilations with 100% O2 (15 LPM)** at 10–12 breaths/min immediately (ready to start CPR + AED if carotid pulse disappears!).
+  3. Move into **heated medical post / MTC** (-6C), wrap in warm blankets, obtain full baseline vitals (SpO2, BP, HR, RR, pupils, BGL), and deliver structured **ATMIST/SBAR patch** to incoming ALS paramedics.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: Documented Alberta OHS & CSB Nitrogen Purge Confined-Space Asphyxiation Investigations (Alberta Industrial Heartland & Gulf Coast chemical plants).
+  * What Happened: A worker leaned into or entered a vessel being purged with nitrogen without an atmospheric oxygen test or supplied-air respirator and collapsed within seconds.
+  * Actual Outcome: Nitrogen asphyxiation is the #1 silent killer during industrial turnarounds—requiring strict physical barriers over purged flanges, continuous O2 monitoring, zero unprotected entry, and immediate post-extraction BVM oxygen ventilation.
