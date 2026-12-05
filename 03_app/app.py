@@ -9,14 +9,28 @@ BRAIN_DIR, SCENARIOS_DIR = os.path.join(BASE_DIR, "01_brain"), os.path.join(BASE
 
 SCOPES = {
     "Standard / Intermediate First Aid Level C": {"brain": "02_scope_first_aid_c.txt", "folder": "first_aid", "cap": "Canadian Red Cross & Alberta OHS Standard First Aid Level C • Strict Sensory-Only Simulation"},
-    "Alberta EMR (Rural & Oilfield)": {"brain": "02_scope_alberta_emr.txt", "folder": "emr", "cap": "Alberta EMR Scope • Real-World OHS Incidents • Strict Sensory-Only Simulation"}
+    "Alberta EMR (Emergency Medical Responder)": {"brain": "02_scope_alberta_emr.txt", "folder": "emr", "cap": "Alberta EMR Scope • Real-World Field & Standby Simulation"}
+}
+
+EMR_SETTINGS = {
+    "All Alberta EMR Scenarios (Mixed)": "all",
+    "Oilfield & Industrial Standby (MTC / Lease)": "oilfield",
+    "Non-Emergency Medical Transport (NEMT)": "nemt",
+    "Event & Community Medical Standby (Solo EMR)": "event"
 }
 
 def load_brain(s):
     return "\n\n===\n\n".join(open(os.path.join(BRAIN_DIR, f), encoding="utf-8").read() for f in ["01_examiner_rules.txt", SCOPES[s]["brain"], "03_debrief_rubric.txt"] if os.path.exists(os.path.join(BRAIN_DIR, f)))
 
-def get_paths(s):
-    return sorted(glob.glob(os.path.join(SCENARIOS_DIR, SCOPES[s]["folder"], "*.txt")))
+def get_paths(s, setting="all"):
+    all_p = sorted(glob.glob(os.path.join(SCENARIOS_DIR, SCOPES[s]["folder"], "*.txt")))
+    if s != "Alberta EMR (Emergency Medical Responder)" or setting == "all":
+        return all_p
+    if setting == "nemt":
+        return [p for p in all_p if os.path.basename(p).lower().startswith("nemt_")]
+    if setting == "event":
+        return [p for p in all_p if os.path.basename(p).lower().startswith("event_")]
+    return [p for p in all_p if not os.path.basename(p).lower().startswith(("nemt_", "event_"))]
 
 @st.cache_data(ttl=120, show_spinner=False)
 def fetch_models(k):
@@ -32,7 +46,7 @@ def ask_ai(key, primary, all_models, sys_prompt, msgs, is_start=False):
         try:
             gemma = "gemma" in m_name.lower()
             if is_start:
-                prompt = ("SYSTEM RULES & SCENARIO:\n" + sys_prompt + "\n\nBegin simulation now. Deliver ONLY initial dispatch/scene alert and ask What do you do?") if gemma else "Begin simulation now. Deliver ONLY initial dispatch/scene alert and ask What do you do?"
+                prompt = ("SYSTEM RULES & SCENARIO:\n" + sys_prompt + "\n\nBegin simulation now. Deliver ONLY initial dispatch/scene alert and ask What would you like to do next?") if gemma else "Begin simulation now. Deliver ONLY initial dispatch/scene alert and ask What would you like to do next?"
                 resp = client.models.generate_content(model=m_name, contents=prompt, config=None if gemma else types.GenerateContentConfig(system_instruction=sys_prompt, temperature=0.3))
             else:
                 hist = [types.Content(role="user", parts=[types.Part.from_text(text="FOLLOW STRICTLY:\n" + sys_prompt)]), types.Content(role="model", parts=[types.Part.from_text(text="Understood.")])] if gemma else []
@@ -53,9 +67,9 @@ def has_full_debrief(txt):
     u = txt.upper()
     return ("FINAL OUTCOME" in u or "OUTCOME" in u) and ("TAKEAWAYS" in u or "AUDIT" in u)
 
-def begin_case(key, model, models, s, path):
+def begin_case(key, model, models, s, setting, path):
     st.session_state.sys = load_brain(s) + "\n\n=== ACTIVE SCENARIO ===\n\n" + open(path, encoding="utf-8").read()
-    st.session_state.active_scope, st.session_state.last_path = s, path
+    st.session_state.active_scope, st.session_state.active_setting, st.session_state.last_path = s, setting, path
     st.session_state.msgs, st.session_state.active, st.session_state.debriefed, st.session_state.retry = [], True, False, None
     st.session_state.case_num = st.session_state.get("case_num", 0) + 1
     try:
@@ -71,6 +85,9 @@ def on_enter():
 secret_key = st.secrets.get("GEMINI_API_KEY", "") if hasattr(st, "secrets") else ""
 st.sidebar.title("🚑 Dispatch Control")
 scope = st.sidebar.selectbox("Responder Certification Scope", list(SCOPES.keys()))
+sb_set_label = st.sidebar.selectbox("EMR Practice Setting", list(EMR_SETTINGS.keys())) if scope == "Alberta EMR (Emergency Medical Responder)" else "All Alberta EMR Scenarios (Mixed)"
+sb_setting = EMR_SETTINGS[sb_set_label]
+
 api_key = secret_key if secret_key else st.sidebar.text_input("Gemini API Key", type="password")
 if secret_key:
     st.sidebar.success("✅ Examiner Connected")
@@ -78,29 +95,32 @@ if secret_key:
 models = fetch_models(api_key.strip()) if api_key.strip() else []
 idx = models.index(st.session_state.working_model) if st.session_state.get("working_model") in models else 0
 model = models[idx] if (secret_key and models) else (st.sidebar.selectbox("Engine", models, index=idx) if models else None)
-paths = get_paths(scope)
+paths = get_paths(scope, sb_setting)
 names = [os.path.basename(p).replace(".txt", "").replace("_", " ").title() for p in paths]
 mode = st.sidebar.radio("Dispatch Mode", ["Random Dispatch (Blind)", "Select Specific Case"])
 sel = paths[names.index(st.sidebar.selectbox("Choose Scenario", names))] if (mode == "Select Specific Case" and paths) else (random.choice(paths) if paths else None)
 
 if st.sidebar.button("🚨 Start / Reset Simulation", use_container_width=True, type="primary") and api_key and model and paths:
     pool = [p for p in paths if p != st.session_state.get("last_path")] or paths
-    begin_case(api_key.strip(), model, models, scope, random.choice(pool) if mode == "Random Dispatch (Blind)" else sel)
+    begin_case(api_key.strip(), model, models, scope, sb_setting, random.choice(pool) if mode == "Random Dispatch (Blind)" else sel)
     st.rerun()
 
 cur_scope = st.session_state.get("active_scope", scope)
+cur_setting = st.session_state.get("active_setting", sb_setting)
 st.title("🚨 TrauMax Simulator")
 st.caption(SCOPES[cur_scope]["cap"])
 
 if not st.session_state.get("active"):
     st.markdown("### Ready for Dispatch")
     m_scope = st.selectbox("Select Responder Certification Level:", list(SCOPES.keys()), index=list(SCOPES.keys()).index(scope))
-    m_paths = get_paths(m_scope)
-    st.caption(f"📚 **{len(m_paths)} scenarios** loaded for **{m_scope}**")
+    m_set_label = st.selectbox("Select EMR Practice Setting:", list(EMR_SETTINGS.keys()), index=list(EMR_SETTINGS.keys()).index(sb_set_label)) if m_scope == "Alberta EMR (Emergency Medical Responder)" else "All Alberta EMR Scenarios (Mixed)"
+    m_setting = EMR_SETTINGS[m_set_label]
+    m_paths = get_paths(m_scope, m_setting)
+    st.caption(f"📚 **{len(m_paths)} scenarios** loaded for **{m_scope}**" + (f" • **{m_set_label}**" if m_scope == "Alberta EMR (Emergency Medical Responder)" else ""))
     if st.session_state.get("start_err"):
         st.error(st.session_state.pop("start_err"))
     if st.button("🚨 Start New Dispatch", use_container_width=True, type="primary") and api_key and model and m_paths:
-        begin_case(api_key.strip(), model, models, m_scope, random.choice(m_paths))
+        begin_case(api_key.strip(), model, models, m_scope, m_setting, random.choice(m_paths))
         st.rerun()
 else:
     ui = st.session_state.pop("queued", None)
@@ -124,25 +144,3 @@ else:
 
     if st.session_state.get("debriefed"):
         st.success("✅ **Scenario Complete!** Ready for another call?")
-        if st.button("🚨 Start Next Scenario", use_container_width=True, type="primary", key="next_done"):
-            c_paths = get_paths(cur_scope)
-            begin_case(api_key.strip(), model, models, cur_scope, random.choice([p for p in c_paths if p != st.session_state.get("last_path")] or c_paths))
-            st.rerun()
-    else:
-        txt = st.text_input("Your Response (press Enter or click Send Action):", key=f"box_{st.session_state.get('case_num', 0)}_{len(st.session_state.msgs)}", on_change=on_enter, placeholder="State your exact actions, assessments, and tools...")
-        if st.button("📡 Send Action", use_container_width=True, type="primary") and txt.strip():
-            st.session_state.queued = txt.strip()
-            st.rerun()
-        c1, c2 = st.columns(2)
-        if c1.button("💡 Field Hint", use_container_width=True):
-            st.session_state.queued = "FIELD HINT"
-            st.rerun()
-        if c2.button("📋 End & Debrief", use_container_width=True):
-            st.session_state.queued = "END SCENARIO"
-            st.rerun()
-        if st.button("⏭️ Skip to Different Scenario", use_container_width=True):
-            c_paths = get_paths(cur_scope)
-            begin_case(api_key.strip(), model, models, cur_scope, random.choice([p for p in c_paths if p != st.session_state.get("last_path")] or c_paths))
-            st.rerun()
-        if st.session_state.get("retry"):
-            st.warning("⚠️ Dispatch radio hit a brief traffic spike. Your message was saved.")
