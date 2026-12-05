@@ -1,0 +1,21 @@
+SCENARIO ID: EMR-EVENT-06
+TITLE: Outdoor Karting Track - High-Speed Kart Crash Into Tire Barrier (Driver Pinned & Winded)
+SETTING: Outdoor kart racing circuit near Warburg / Devon, AB (June afternoon, 21C; you are the solo standby EMR stationed at the pit lane first aid post beside your MTC/truck equipped with trauma bag, O2, suction, AED, cervical collars, splints, scoop stretcher, and spine board; nearest ground ALS ambulance is 25 minutes away; STARS dispatch available)
+RESPONDER ROLE: Solo Event Standby Emergency Medical Responder (Alberta EMR Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+During the afternoon senior shifter-kart heat after two quiet hours at the pit post, the corner marshal waves the red flag frantically at Turn 4—a 19-year-old kart driver lost braking into the hairpin at 95 km/h and slammed head-on into the tire wall, wedging the front nose cone of the kart against his chest and lap. Track marshals are running over as the other karts coast into pit lane. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS & EXTRICATION TRAPS: **ACTIVE RACE TRACK & FUEL HAZARD:** Confirm red flag has halted all karts on track and kart engine/ignition is killed before kneeling beside wreck; leaking racing fuel/hot exhaust pipe; full-face racing helmet on patient (leave helmet on while holding manual C-spine unless airway obstruction requires two-person inline helmet removal!).
+- MECHANISM & INJURIES: High-speed frontal deceleration against steering column and tire barrier without a seatbelt/roll cage.
+  * Hidden Pathology: Blunt steering-wheel chest impact with right-sided simple -> tension pneumothorax (ribs 3–5), suspected cervical/thoracic spinal trauma, and closed right mid-shaft femur fracture wedged under steering hoop.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Alert, anxious, clutching upper chest through racing suit, speaking in short gasps inside helmet; Airway patent (visor open); RR 28/min, shallow; SpO2 88% on room air; HR 132 bpm (weak radial); BP 98/62 mmHg; Lung sounds: **markedly diminished/absent on right side**, clear on left; Right thigh: deformed, swollen, painful; Skin pale, cool, sweaty.
+  * Progression: Tension pneumothorax progresses over 6–8 minutes—if high-flow O2 (15 LPM NRB -> BVM assist if needed), rapid extrication onto scoop/spine board with C-spine protection, and early **STARS / ALS** activation (needs needle decompression beyond EMR scope) are delayed, SpO2 drops to 80% and BP falls to 76/48 mmHg.
+- CRITICAL ALBERTA EMR INTERVENTIONS:
+  1. **Track safety FIRST:** Confirm red flag/all karts stopped and kart engine shut off, don PPE/gloves, bring trauma bag + O2 + AED + cervical collar + splints + scoop/backboard, and activate **emergency services ALS + STARS** early.
+  2. **In-Kart Stabilization & Extrication:** Hold manual C-spine stabilization (open helmet visor; remove helmet only with proper two-person inline stabilization once extricated or if airway compromise occurs), apply **high-flow O2 (15 LPM NRB)** immediately, have marshals lift steering hoop/kart body off legs, and extricate driver smoothly onto spine board/scoop into heated/shaded MTC.
+  3. Expose racing suit to inspect chest/abdomen/pelvis, splint right femur, obtain full specific vitals (auscultate lung fields, check SpO2, BP, HR, RR, tracheal position/JVD), and deliver structured **ATMIST/SBAR patch** to STARS / ALS.
+- REAL-WORLD CLINICAL CONNECTION (FOR DEBRIEF ONLY):
+  * Motorsport standby (karting, motocross, oval track) combines high-speed deceleration with zero crumple zones. Confirming the **red flag**, leaving a full-face helmet in place unless airway access demands removal, and catching a developing **tension pneumothorax** early saves young drivers.
