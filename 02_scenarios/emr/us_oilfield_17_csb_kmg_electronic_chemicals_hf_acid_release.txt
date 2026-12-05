@@ -1,0 +1,23 @@
+SCENARIO ID: US-IND-17
+TITLE: Petrochemical / Alkylation Facility - Worker Sprayed With Hydrofluoric (HF) Acid Line Leak
+SETTING: Chemical & refinery alkylation processing unit near Baytown, TX (May morning, 79°F / 26°C; you are a standby industrial EMT-Basic stationed at an upwind medical & hazmat decontamination post 80 yards from the acid unit; facility hazmat team is 4 minutes out; municipal ALS ambulance is 11 minutes out)
+RESPONDER ROLE: Industrial Standby EMT-Basic (NREMT Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 10:25 during valve maintenance, a low-pressure hydrofluoric (HF) acid sample line leaks, spraying a fine mist across the right forearm, hand, and lower thigh of a 36-year-old operator wearing partial acid splash gear! He sprints upwind into the unit's emergency safety shower/eyewash station yelling in sharp burning pain. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: **CRITICAL HYDROFLUORIC (HF) ACID SECONDARY CONTAMINATION & SYSTEMIC HYPOCALCEMIA TRAP:** HF acid penetrates skin deeply, binds serum calcium/magnesium, and causes **lethal sudden ventricular fibrillation (VF) cardiac arrest** even from small (>2–5% TBSA) skin burns! Responder MUST wear **double nitrile/chemical-resistant gloves, eye/face shield, and protective gown** before touching the patient or wet clothing (never touch wet HF-contaminated clothing with bare hands or single thin exam gloves!).
+- MECHANISM & INJURIES: Dermal hydrofluoric acid chemical burn (~6% TBSA: right forearm/hand and right anterior thigh) with systemic fluoride ion toxicity risk.
+  * Hidden Pathology: Deep tissue fluoride penetration causing progressive pain out of proportion to initial skin appearance, acute hypocalcemia/hyperkalemia, and high risk for sudden malignant ventricular dysrhythmia (VF).
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Alert, anxious, complaining of severe throbbing deep bone-like pain in right forearm and thigh (GCS 15); Airway patent (no inhalation cough/stridor—exposure was below waist/arm level); RR 24/min; SpO2 97% on room air; HR 128 bpm (irregular/premature beats palpable on radial pulse!); BP 132/84 mmHg; Skin: blanched white/erythematous chemical burn on right forearm/hand and thigh.
+  * Progression: Requires **15+ minutes of continuous copious water irrigation** while safely removing contaminated clothing/boots inside decon shower, followed by **2.5% Calcium Gluconate gel** application (if in site medical protocol / directed by Poison Control / medical control) AND immediate **ALS cardiac monitoring + IV calcium** transport!
+- CRITICAL EMT-BASIC / PREHOSPITAL INTERVENTIONS:
+  1. **Hazmat PPE & Decon FIRST:** Don double chemical-resistant gloves, splash shield, and gown immediately; ensure patient stays under **continuous copious water irrigation for at least 15–20 minutes** while carefully cutting/removing contaminated clothing, gloves, and boots into hazmat containment.
+  2. **Emergency ALS & Poison Control Activation:** Call **Facility Hazmat + Municipal ALS + Regional Poison Control / Burn Center** immediately (explicitly flagging **Hydrofluoric Acid exposure** so ALS brings IV Calcium Gluconate/Chloride and continuous 12-lead ECG monitoring!).
+  3. Apply **2.5% Calcium Gluconate gel** liberally to burned areas after irrigation (wearing double clean gloves, per site HF medical protocol), apply **high-flow O2 (15 LPM NRB)**, attach **AED pads / pulse ox** on standby due to high dysrhythmia risk, obtain baseline vitals, and deliver structured **MIST/SBAR radio patch** to ALS / receiving hospital.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: U.S. Chemical Safety and Hazard Investigation Board (CSB) Investigation Report No. 2011-01-I-CA & CSB Refinery HF Alkylation Safety Bulletins (Baytown, TX / Pueblo, CO).
+  * What Happened: During maintenance on a pressurized hydrofluoric acid line, residual acid sprayed onto a worker, causing severe chemical burns and systemic fluoride toxicity.
+  * Actual Outcome: The CSB emphasized strict hazmat PPE to prevent secondary rescuer burns, immediate 15–20 minute water irrigation, topical calcium gluconate gel, and urgent ALS cardiac monitoring for fatal hypocalcemic arrhythmias.
