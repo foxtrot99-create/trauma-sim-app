@@ -1,0 +1,23 @@
+SCENARIO ID: US-IND-02
+TITLE: Mid-Continent Drilling Rig - Sudden Gas Well Blowout & Rig Floor Flash Fire
+SETTING: Remote natural gas drilling rig near Quinton, OK (January morning, 34°F / 1°C; you are a standby industrial EMT-Basic stationed in a mobile medical trailer 110 yards upwind from the rig substructure; county ALS ambulance is 28 minutes out; air medical helicopter dispatch available)
+RESPONDER ROLE: Industrial Standby EMT-Basic (NREMT Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 08:35 during tripping operations on a deep natural gas well, a deafening roar of escaping gas erupts from the wellbore, instantly igniting into a towering fireball across the rig floor and doghouse. Seconds later, a 27-year-old floorhand scrambles down the rig stairs with his FR coveralls smoking at the shoulders and neck, coughing violently and screaming in pain. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: **ACTIVE WELL BLOWOUT, RADIANT HEAT & SECONDARY EXPLOSION HAZARD:** Uncontrolled natural gas blowout burning at the rig floor (five other crew members trapped inside doghouse—must NOT approach burning rig substructure; activate emergency services / Fire / Hazmat / Air Medical immediately and relocate upwind to safe lease entrance!).
+- MECHANISM & INJURIES: High-intensity natural gas flash fire and superheated gas inhalation while escaping the rig floor.
+  * Hidden Pathology: Severe **thermal inhalation airway injury** (rapidly progressive supraglottic/laryngeal edema), partial- and full-thickness flash burns (~32% TBSA: face, neck, upper back, both arms/hands), and acute hypothermia risk once smoldering gear is cut away in 34°F (1°C) wind.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Alert, terrified, severe pain, **hoarse raspy voice**; singed eyebrows/nasal hairs, soot in mouth/oropharynx, carbonaceous sputum; RR 28/min with audible inspiratory stridor; SpO2 90% on room air; HR 138 bpm (weak radial); BP 142/88 mmHg; Lung sounds: diffuse inspiratory/expiratory wheezes; Skin: blistered/charred burns to face, neck, upper torso, and arms.
+  * Progression: Supraglottic airway edema closes the upper airway rapidly over **6–9 minutes**—if high-flow O2 (15 LPM NRB) and urgent **Air Medical / ALS airway intercept** (needs rapid sequence intubation / surgical airway beyond EMT-B scope) are delayed, stridor worsens, voice is lost, and SpO2 plunges to 78%!
+- CRITICAL EMT-BASIC INTERVENTIONS:
+  1. **Scene safety & upwind relocation FIRST:** Confirm rig blowout fire hazard, move patient safely upwind inside heated medical trailer away from radiant heat/gas plume, and call emergency services for **Air Medical helicopter + ALS + Fire/Hazmat** immediately (reporting multi-worker rig blowout).
+  2. **Immediate Airway Priority:** Recognize red-flag inhalation burn signs (hoarse voice, singed nasal hairs, oral soot, stridor), apply **high-flow O2 (15 LPM NRB)** immediately, prepare BVM + suction + NPA/OPA, and request immediate air-medical ALS airway intercept.
+  3. Extinguish/remove smoldering non-adherent FR gear and watches/rings, cover burns with **dry sterile burn sheets** (strictly NO wet dressings or ice in 34°F/1°C weather due to lethal hypothermia!), obtain baseline vitals, and deliver structured **MIST/SBAR radio patch** to Air Medical / ALS.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: U.S. Chemical Safety and Hazard Investigation Board (CSB) Investigation Report No. 2018-01-I-OK (January 22, 2018, Pryor Trust 1H-9 Well, Quinton, Oklahoma).
+  * What Happened: During tripping operations on a gas well, well control was lost (underbalanced drilling mud + disabled surface blowout preventer alarms), causing a massive blowout and fire that engulfed the rig floor and doghouse.
+  * Actual Outcome: Five workers trapped in the driller's doghouse died from thermal and inhalation injuries, while surviving rig floor hands required emergency burn and airway resuscitation. The CSB cited failure to maintain primary hydrostatic well control and functional mud-gas monitoring alarms.
