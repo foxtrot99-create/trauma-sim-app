@@ -1,0 +1,23 @@
+SCENARIO ID: EMR-31
+TITLE: Municipal Utility Construction Site - Deep Trench Wall Collapse Buries Pipe Layer
+SETTING: Suburban deep-utility infrastructure construction site in Edmonton, AB (October afternoon, 5C; you are an industrial/construction standby EMR stationed in a site first aid trailer 50 metres from a 4-metre-deep sewer trench; Edmonton Fire Rescue Technical Trench Team & AHS ALS ambulance are 9 minutes out)
+RESPONDER ROLE: Industrial Standby Emergency Medical Responder (Alberta EMR Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 14:50 during sewer pipe installation, the unsupported clay trench wall shears off without warning, burying a 34-year-old pipe layer up to his shoulders in wet clay! Three excavation crew members immediately grab shovels and start climbing down the ladder into the cracked trench to dig him out. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: **CRITICAL SECONDARY TRENCH CAVE-IN TRAP:** Vertical 4-metre wet clay trench wall is actively cracking along the surface—jumping into an unshored trench causes secondary collapses that kill would-be rescuers! Must **STOP coworkers immediately from descending into the trench**, shut down nearby excavators/vibrations, keep everyone back from the trench edge, and call **emergency services Fire Technical Trench Rescue + AHS ALS** immediately!
+- MECHANISM & INJURIES: High-pressure wet clay soil compression across chest, abdomen, and pelvis (**traumatic asphyxia + crush syndrome**), freed once Edmonton Fire Rescue installs pneumatic trench shoring and excavates worker at ~9 minutes.
+  * Hidden Pathology: Severe **traumatic asphyxia** (facial/neck petechiae, subconjunctival hemorrhage), bilateral rib fractures / pulmonary contusion, unstable pelvic crush fracture, and **crush syndrome / hyperkalemia risk** upon soil release.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–4:00 min (Buried to Shoulders): Alert, panicked, gasping shallowly against clay weight compressing chest (GCS 14); facial petechiae; RR 32/min, tiny breaths; HR 144 bpm.
+  * 9:00 min (Upon Shored Fire Rescue Extrication): Drowsy, confused (GCS 12 — E3 V3 M6), severe chest and hip pain; RR 28/min, shallow; SpO2 86% on room air; HR 136 bpm (weak radial); BP 84/50 mmHg; Lung sounds: coarse crackles/diminished bases bilaterally; Pelvis: unstable/asymmetric; Skin pale, cold, wet mud.
+- CRITICAL ALBERTA EMR INTERVENTIONS:
+  1. **Zero Unshored Trench Entry FIRST:** Stop coworkers immediately from climbing into the unshored trench, halt nearby heavy machinery vibrations, clear perimeter, and call **emergency services Technical Trench Rescue + AHS ALS** immediately.
+  2. **Pre-Extrication Support (From Safe Perimeter):** Reassure patient verbally, lower high-flow O2 mask (15 LPM NRB) if reachable without entering trench, and stage trauma bag + pelvic binder + scoop stretcher + blankets + AED safely back from the rim.
+  3. **Post-Extrication Care:** Hold manual C-spine precautions, maintain **high-flow O2 (15 LPM NRB)**, apply **commercial pelvic binder** over greater trochanters, remove wet muddy outer layers and wrap in warm blankets (5C hypothermia risk), obtain baseline vitals/BGL, flag **crush syndrome** explicitly to ALS, and deliver structured **ATMIST/SBAR patch**.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: Documented Alberta OHS Trench Collapse Fatality Investigations (Edmonton & Calgary municipal deep-utility construction; Alberta OHS Code Part 32 Excavating and Tunnelling).
+  * What Happened: A worker entered an unshored/improperly sloped trench deeper than 1.5 metres when the clay wall collapsed, burying him under heavy soil.
+  * Actual Outcome: Alberta OHS reinforces mandatory trench boxes/shoring or proper cut-back sloping for any excavation over 1.5 metres deep, and strict prohibition against unprotected coworker entry after a collapse.
