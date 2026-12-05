@@ -1,0 +1,21 @@
+SCENARIO ID: US-IND-15
+TITLE: Industrial Process Facility - Contractors Trapped in Confined-Space Tank Flash Fire
+SETTING: Industrial manufacturing & chemical processing facility in Canton, NC (September afternoon, 74°F / 23°C; you are a standby industrial EMT-Basic stationed at an outdoor contractor medical post 90 yards from a large process storage tank undergoing lining repair; facility Fire/Confined-Space Rescue Brigade is 5 minutes out; county ALS ambulance is 12 minutes out)
+RESPONDER ROLE: Industrial Standby EMT-Basic (NREMT Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 15:40 during a tank-lining turnaround, a muffled boom and thick black smoke erupt from the lower side manway of a 30-foot process tank where contractors were applying flammable resin! One worker scrambles out of the manway with his Tyvek suit and shirt burning, rolling on the concrete pad while a second coworker collapses half-way out of the smoky manway opening. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: **CRITICAL CONFINED-SPACE TOXIC SMOKE, FLAMMABLE VAPORS & SECONDARY IGNITION:** Active toxic resin smoke and unventilated flammable vapors inside tank—must **NOT climb inside the tank** without SCBA/confined-space retrieval gear; activate facility Fire/Confined-Space Rescue + ALS + Burn Center Air Medical immediately, extinguish burning clothing on Patient 1, and pull Patient 2 clear ONLY if safely reachable from outside the manway without entering!
+- TRIAGE & CASUALTIES (2 PATIENTS):
+  * **Patient 2 (Collapsed at Manway Opening — RED / IMMEDIATE):** 42-year-old male contractor dragged clear of manway smoke; unresponsive (GCS 6 — E1 V1 M4), shallow snoring respirations at 8/min with heavy soot in mouth/oropharynx and stridor, partial- and full-thickness burns (~45% TBSA: upper torso, face, neck, both arms); SpO2 80% on room air, HR 144 bpm, BP 84/50 mmHg.
+  * **Patient 1 (Rolled on Concrete Pad — RED / IMMEDIATE):** 29-year-old male contractor; alert, screaming in agony (GCS 14), **hoarse voice + singed nasal hairs + oral soot** (acute inhalation burn!), partial- and full-thickness thermal burns (~32% TBSA: back, arms, neck); RR 28/min, SpO2 89% on room air, HR 138 bpm, BP 96/60 mmHg.
+- CRITICAL EMT-BASIC INTERVENTIONS:
+  1. **Zero Unprotected Confined-Space Entry & Mass-Casualty Activation:** Never enter the smoky tank without SCBA; call **Facility Fire/Confined-Space Rescue + County ALS + Burn Air Medical** immediately (2 critical burn/inhalation patients!).
+  2. **Extinguish & Prioritized Airway Rescue:** Ensure flames on Patient 1 are completely out; prioritize **Patient 2 (Unconscious/Apneic-Hypoventilating)** first—open airway with **modified jaw thrust**, **suction soot/secretions**, insert **OPA/NPA**, and ventilate immediately via **BVM + 15 LPM O2**; apply **high-flow O2 (15 LPM NRB)** immediately to **Patient 1** for inhalation burn.
+  3. Cut away smoldering non-adherent clothing/rings on both patients, cover burns with **dry sterile burn sheets**, keep both patients warm (prevent severe burn hypothermia), obtain full baseline vitals, and deliver structured multi-patient **MIST/SBAR radio patch** to ALS / Burn Air Medical.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: U.S. Chemical Safety and Hazard Investigation Board (CSB) Investigation Report No. 2020-02-I-NC (September 21, 2020, Canton, North Carolina).
+  * What Happened: Contractors working inside a confined-space process vessel were applying flammable epoxy/resin coatings without adequate mechanical ventilation or continuous gas monitoring when an ignition source triggered a flash fire inside the tank.
+  * Actual Outcome: Two contract workers died from severe thermal and smoke inhalation injuries. The CSB emphasized permit-required confined-space ventilation, LEL atmospheric monitoring, and dedicated standby rescue readiness.
