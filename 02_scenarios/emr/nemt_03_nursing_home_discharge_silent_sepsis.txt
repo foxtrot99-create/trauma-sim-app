@@ -1,0 +1,21 @@
+SCENARIO ID: EMR-NEMT-03
+TITLE: Long-Term Care Transfer - Discharged "UTI" Patient Deteriorates Into Septic Shock
+SETTING: Non-Emergency Medical Transport (NEMT) van on Highway 16 west of Stony Plain, AB (January morning, -16C; transferring an 82-year-old male from a rural hospital back to his long-term care lodge after treatment for a urinary tract infection; partner driving; ground ALS 18 minutes away)
+RESPONDER ROLE: Non-Emergency Medical Transport Emergency Medical Responder (Alberta EMR Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At hospital pickup, the ward nurse rushed the handover, saying, "He's just sleepy from a rough night—all ready to go back to his lodge." Twenty-five minutes down Highway 16, you notice the 82-year-old male has stopped answering your questions, his head is slumped forward on his chest, and his breathing has become fast and shallow. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS & TRANSPORT REALITIES: Sub-zero (-16C) highway environment; must alert partner to pull over safely and activate emergency services ALS intercept; transfer envelope on clipboard contains vital clinical history (recent urosepsis, penicillin allergy, active **Goals of Care: R1 / Full Resuscitation**).
+- MECHANISM & INJURIES: Urosepsis / decompensated septic shock prematurely discharged before antibiotic stabilization.
+  * Hidden Pathology: Severe distributive septic shock with systemic vasodilation, hyperthermia (or hypothermic sepsis), tachypnea, and altered mental status.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Responsive only to painful trapezius pinch (GCS 8 — E2 V2 M4), muttering incomprehensibly; snoring airway due to slumped chin; RR 30/min; SpO2 87% on room air; HR 134 bpm (bounding/weak rapid radial); BP 76/42 mmHg; Temperature (tympanic/temporal): 39.4C; BGL: 6.8 mmol/L; Skin: hot, flushed trunk with cold mottled knees/feet.
+  * Progression: Unrecognized septic shock + airway obstruction causes hypoxic/hypotensive arrest within 7 minutes if airway is not opened, high-flow O2 applied, and ALS activated immediately.
+- CRITICAL ALBERTA EMR INTERVENTIONS:
+  1. Alert driving partner to pull safely onto Highway 16 shoulder and call emergency services for emergent ALS intercept.
+  2. Immediate airway & breathing care: Reposition head/neck (head-tilt chin-lift or lateral recovery position), suction if needed, insert **NPA/OPA**, and apply **high-flow O2 (15 LPM NRB)** (or BVM assist if RR/tidal volume drops).
+  3. Obtain full specific vitals (BP, HR, RR, SpO2, Temp, BGL), review transfer packet for **Goals of Care / DNR status** and allergies, place stretcher flat/supine to support cerebral perfusion (protecting airway), maintain normothermia without overheating in -16C van, and deliver structured **SBAR/ATMIST patch** to ALS.
+- REAL-WORLD CLINICAL CONNECTION (FOR DEBRIEF ONLY):
+  * "Hospital-to-lodge" discharges are the single most common call where subtle deterioration gets missed because the patient was already cleared by a physician. Checking transfer paperwork for **Goals of Care** status and catching early septic shock (hypotension + tachycardia + tachypnea + fever/altered LOC) saves lives.
