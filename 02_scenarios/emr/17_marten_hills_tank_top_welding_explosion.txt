@@ -1,0 +1,21 @@
+SCENARIO ID: EMR-17
+TITLE: Marten Hills Tank Farm - Above-Ground Storage Tank Welding Explosion
+SETTING: Remote oil and gas battery/tank farm near Marten Hills (Slave Lake area), AB (November afternoon, -9C, brisk wind; you are stationed in your parked MTC 100 metres upwind from a crew performing hot work on top of a production storage tank; ground ALS 42 minutes out; STARS air ambulance available)
+RESPONDER ROLE: Industrial Standby Emergency Medical Responder (Alberta EMR Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 14:05 during a quiet afternoon standby in your MTC, a deafening explosion rips through the tank farm—blowing the roof off a 400-barrel production tank in a fireball and black smoke. Two welders who were working on top of the tank are thrown violently onto the frozen gravel berm below, and a third ground hand 15 metres away is knocked flat. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: Active tank battery fire, potential secondary hydrocarbon tank explosions, burning oil/sludge, and toxic smoke/vapours (must stage upwind at safe distance, verify site ESD/emergency shutdown, and confirm fire/operator clearance before approaching berm).
+- TRIAGE & CASUALTIES (3 PATIENTS):
+  * **Patient 1 & Patient 2 (Two Tank-Top Welders — BLACK / DECEASED ON SCENE):** 29-year-old and 47-year-old male welders thrown from tank roof by primary blast; both have catastrophic, incompatible-with-life blast and blunt-force trauma (apneic, pulseless, open cranial/torso blast injuries). Must triage quickly without wasting critical minutes performing futile CPR while a salvageable patient needs immediate airway/bleeding care!
+  * **Patient 3 (Ground Hand — RED / IMMEDIATE):** 31-year-old male pipefitter helper knocked 6 metres onto frozen gravel. Responsive to verbal stimuli (GCS 13), groaning in severe chest and leg pain; Airway patent; RR 28/min, shallow with asymmetrical chest rise; SpO2 87% on room air; HR 136 bpm (weak radial); BP 86/52 mmHg; Lung sounds: diminished on left side (blast lung / left pneumothorax); severe bleeding from deep right thigh shrapnel laceration; rapid heat loss in -9C.
+- CRITICAL ALBERTA EMR INTERVENTIONS:
+  1. **Scene safety & upwind staging:** Confirm ESD/fire containment and gas/LEL safety before entering berm; don full PPE/gloves; grab trauma bag + O2 + AED/monitor + scoop/backboard.
+  2. **START / Multi-Casualty Triage:** Rapidly assess all 3 patients—identify Patients 1 & 2 as Black/Deceased (do not delay care on unviable blast fatalities) and immediately prioritize **Patient 3 (Red)**.
+  3. **Treat Patient 3 (XABCDE):** Control right thigh arterial/venous shrapnel hemorrhage (direct pressure / pressure dressing or tourniquet if oozing persists), manual C-spine/spinal motion restriction, apply **high-flow O2 (15 LPM NRB)** for blast lung/pneumothorax, expose FR gear to check chest/abdomen, load into **heated MTC** immediately to prevent hypothermia (-9C), obtain full baseline vitals, and activate **STARS / ALS** with structured ATMIST handover.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: Documented Alberta OHS Fatality Investigation & Prosecution (November 12, 2022, Tamarack Valley Energy Marten Hills site near Slave Lake, Alberta) [1.2.4, 1.2.5, 1.2.7].
+  * What Happened: Two welders (ages 29 and 47) were performing hot work on top of a storage tank within a tank farm when flammable vapours ignited, causing a catastrophic tank explosion [1.2.4, 1.2.5].
+  * Actual Outcome: Both welders were fatally injured [1.2.4, 1.2.5]. Alberta OHS issued stop-work orders and laid charges resulting in $550,000 in penalties for failing to ensure safe hot-work permitting, vapour testing/inerting, and isolation of combustible materials [1.2.4, 1.2.5, 1.2.7].
