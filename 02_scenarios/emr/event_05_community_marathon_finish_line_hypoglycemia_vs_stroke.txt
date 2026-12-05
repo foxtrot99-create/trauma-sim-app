@@ -1,0 +1,21 @@
+SCENARIO ID: EMR-EVENT-05
+TITLE: Charity 10K Fun Run Finish Line - Collapsing Runner With Slurred Speech & Right-Sided Weakness
+SETTING: Community charity road race finish chute, Sherwood Park, AB (September morning, 11C; you are a solo standby EMR at the finish-line medical tent equipped with jump bag, glucometer, O2, BP cuff, stethoscope, pulse ox, BVM, suction, AED, oral glucose, and recovery cots; county EMS ambulance is 11 minutes away)
+RESPONDER ROLE: Solo Event Standby Emergency Medical Responder (Alberta EMR Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 09:45 as the middle pack of 10K runners crosses the finish line, race volunteers catch a 48-year-old male runner who stumbles sideways into the metal barricades. When you reach him, he is slumped on the pavement with his eyes half-open, slurring his words unintelligibly and unable to lift his right arm. A volunteer says, "Looks like he's having a stroke!" What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS & DIAGNOSTIC TRAP: Finish-line runner congestion (move patient out of active finish chute onto medical tent cot); **CLASSIC STROKE MIMIC TRAP:** Patient wears a medical alert bracelet/insulin pump on his waistband (Type 1 diabetic who ran a 10K without reducing basal insulin)—focal neurological deficits (slurred speech + right-sided hemiparesis) are caused by **severe acute hypoglycemia (BGL 1.8 mmol/L)**, NOT a stroke!
+- MECHANISM & INJURIES: Exercise-induced severe neuroglycopenia (acute hypoglycemia mimicking acute ischemic stroke).
+  * Hidden Pathology: Profound cerebral glucose deprivation causing focal motor weakness, dysarthria, and diaphoresis—rapidly reversible once BGL is checked and treated!
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Drowsy, confused, responds to voice by opening eyes (GCS 11 — E3 V3 M5); right facial droop and right arm drift (positive FAST mimic); Airway patent (intact gag/swallow reflex when alert enough to sip); RR 20/min; SpO2 97% on room air; HR 124 bpm (bounding radial); BP 148/88 mmHg; **BGL (glucometer): 1.8 mmol/L**; Skin: **pale, cool, profuse cold sweat (diaphoretic)**; Waistband: insulin pump visible if exposed.
+  * Progression: If BGL is NOT checked and treated, patient becomes completely unresponsive (GCS 5) and suffers a hypoglycemic seizure at 5:30 min (at which point oral glucose is contraindicated and ALS IV Dextrose/IM Glucagon is required). If BGL is checked early while gag/swallow reflex is intact and **oral glucose gel (15–20 g)** is administered inside cheek, BGL rises to **4.9 mmol/L** within 5 minutes and speech + right arm strength return completely!
+- CRITICAL ALBERTA EMR INTERVENTIONS:
+  1. Scene size-up/PPE, move patient safely out of finish chute onto medical tent cot, and activate emergency services ALS.
+  2. **Perform Full Secondary / Diagnostic Assessment (Don't Assume Stroke Without BGL!):** Check specific vitals including **BGL via glucometer (1.8 mmol/L)**, check pupils, BP, HR, SpO2, and inspect for medical alert ID / insulin pump.
+  3. **Treat Hypoglycemia Safely Within EMR Scope:** Confirm patient is awake enough to protect his airway/swallow, administer **oral glucose gel (15–20 g)** buccal/sublingual, recheck **BGL + neurological status** in 5 minutes, keep warm, and deliver structured **SBAR/ATMIST patch** to arriving EMS.
+- REAL-WORLD CLINICAL CONNECTION (FOR DEBRIEF ONLY):
+  * "Never diagnose a stroke without a blood glucose reading." Severe hypoglycemia is the #1 stroke mimic in prehospital medicine—catching a BGL of 1.8 mmol/L at a community race turns a terrifying neurological emergency into a complete recovery before EMS even pulls up.
