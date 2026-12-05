@@ -1,10 +1,8 @@
 import os, glob, random, streamlit as st
-import streamlit.components.v1 as components
 from google import genai
 from google.genai import types
 
 st.set_page_config(page_title="TrauMax Simulator", page_icon="🚑", layout="centered")
-st.markdown("<style>[data-testid='InputInstructions'] { display: none; }</style>", unsafe_allow_html=True)
 BASE = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 BRAIN, SCEN = os.path.join(BASE, "01_brain"), os.path.join(BASE, "02_scenarios")
 
@@ -66,7 +64,6 @@ def begin_case(key, model, models, reg, s, stg, path):
     st.session_state.sys = load_brain(reg, s) + "\n\n=== ACTIVE SCENARIO ===\n\n" + open(path, encoding="utf-8").read()
     st.session_state.active_reg, st.session_state.active_scope, st.session_state.active_setting, st.session_state.last_path = reg, s, stg, path
     st.session_state.msgs, st.session_state.active, st.session_state.debriefed, st.session_state.retry = [], True, False, None
-    st.session_state.case_num = st.session_state.get("case_num", 0) + 1
     try:
         st.session_state.msgs.append({"role": "assistant", "content": ask_ai(key, model, models, st.session_state.sys, [], True)})
     except Exception as e:
@@ -110,7 +107,8 @@ if not st.session_state.get("active"):
         begin_case(api_key.strip(), model, models, m_reg, m_scope, m_stg, random.choice(m_paths))
         st.rerun()
 else:
-    ui = st.session_state.pop("queued", None)
+    typed = st.chat_input("State your exact actions, assessments, and tools...") if not st.session_state.get("debriefed") else None
+    ui = typed.strip() if typed else st.session_state.pop("queued", None)
     if ui:
         st.session_state.msgs.append({"role": "user", "content": ui})
         try:
@@ -120,6 +118,7 @@ else:
                 reply = reply.replace("Debrief complete. Click 🚨 Next Scenario whenever you are ready for your next scenario.", "").strip() + "\n\n---\n\n" + ask_ai(api_key.strip(), model, models, st.session_state.sys, forced)
             st.session_state.msgs.append({"role": "assistant", "content": reply})
             if has_debrief(reply) or "DEBRIEF COMPLETE" in reply.upper() or ui == "END SCENARIO": st.session_state.debriefed = True
+            st.rerun()
         except Exception:
             st.session_state.msgs.pop()
             st.session_state.retry = ui
@@ -134,22 +133,13 @@ else:
             begin_case(api_key.strip(), model, models, cur_reg, cur_scope, cur_stg, random.choice([p for p in c_paths if p != st.session_state.get("last_path")] or c_paths))
             st.rerun()
     else:
-        with st.form(key=f"frm_{st.session_state.get('case_num', 0)}_{len(st.session_state.msgs)}", clear_on_submit=True):
-            txt = st.text_input("Your Response (press Enter or click Send Action):", placeholder="State your exact actions, assessments, and tools...")
-            if st.form_submit_button("📡 Send Action", use_container_width=True, type="primary") and txt.strip():
-                st.session_state.queued = txt.strip()
-                st.rerun()
-        c1, c2 = st.columns(2)
+        c1, c2, c3 = st.columns(3)
         if c1.button("💡 Field Hint", use_container_width=True): st.session_state.queued = "FIELD HINT"; st.rerun()
         if c2.button("📋 End & Debrief", use_container_width=True): st.session_state.queued = "END SCENARIO"; st.rerun()
-        if st.button("⏭️ Skip to Different Scenario", use_container_width=True):
+        if c3.button("⏭️ Skip Call", use_container_width=True):
             c_paths = get_paths(cur_reg, cur_scope, cur_stg)
             begin_case(api_key.strip(), model, models, cur_reg, cur_scope, cur_stg, random.choice([p for p in c_paths if p != st.session_state.get("last_path")] or c_paths))
             st.rerun()
         if st.session_state.get("retry"):
             st.warning("⚠️ Dispatch radio hit a brief traffic spike. Your message was saved.")
             if st.button("🔄 Retry Last Transmission", use_container_width=True, type="primary"): st.session_state.queued, st.session_state.retry = st.session_state.retry, None; st.rerun()
-
-            components.html(f"<script>[150,500,900].forEach(t=>setTimeout(()=>{{let d=window.parent.document;let el=window.frameElement;while(el&&el.parentElement){{el=el.parentElement;if(el.scrollHeight>el.clientHeight)el.scrollTop=el.scrollHeight;}}let inp=d.querySelector('input[type=\"text\"]');if(inp){{inp.scrollIntoView({{block:'center'}});inp.focus({{preventScroll:true}});}}}},t));</script><!-- {len(st.session_state.msgs)} -->", height=0)
-
-
