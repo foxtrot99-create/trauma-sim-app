@@ -1,0 +1,23 @@
+SCENARIO ID: US-IND-18
+TITLE: Oil Production Lease - Lease Operator Crushed by Rotating Pumpjack Counterweight
+SETTING: Remote stripper-well oil lease near Big Spring, TX (October morning, 64°F / 18°C; you are a standby industrial EMT-Basic patrolling field leases in a mobile medic truck 2 minutes away; county ALS ambulance is 28 minutes out; air medical helicopter dispatch available)
+RESPONDER ROLE: Industrial Standby EMT-Basic (NREMT Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 09:15 during morning well checks, a contract gauger calls on your field radio in a panic: "Medic to Well Pad 14B right now—a roustabout climbed inside the pumpjack guard fence to grease a bearing without shutting the unit down and got pinned by the rotating counterweight!" Arriving 90 seconds later, you see the gauger has just hit the electrical disconnect switch, stopping the massive counterweight crank inches above a 40-year-old worker lying crumpled inside the guard perimeter. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: **CRITICAL STORED GRAVITATIONAL ENERGY & LOTO TRAP:** Even with the motor power turned off, an unchained/unbraked pumpjack walking beam and counterweight hold **thousands of pounds of stored gravitational energy** and can swing violently if the brake slips! Must **confirm the pumpjack mechanical brake is set and the walking beam/cranks are physically chained/cribbed** (or carefully slide/extricate the patient clear of the crank swing arc immediately without climbing between counterweights!).
+- MECHANISM & INJURIES: High-force rotational crushing impact from a multi-ton steel pumpjack counterweight against the steel skid frame.
+  * Hidden Pathology: Severe blunt thoracic & abdominal crush injury (right-sided flail chest / ribs 3–7 with **right tension pneumothorax**, suspected liver laceration with internal hemorrhage, and right humeral fracture).
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Responsive to voice/pain (GCS 12 — E3 V4 M5), pale, gasping in severe pain; Airway patent; RR 32/min, shallow with paradoxical right chest wall movement when FR shirt exposed; SpO2 84% on room air; HR 142 bpm (weak, thready radial); BP 80/46 mmHg; Lung sounds: **absent on right side**, clear on left; Abdomen: rigid, tender right upper quadrant; Skin cold, grey, diaphoretic.
+  * Progression: Rapid obstructive + hemorrhagic shock—if high-flow O2 (15 LPM NRB -> BVM assist), rapid scoop extraction clear of crank arc into heated medic truck, and urgent **Air Medical / ALS** activation (needs needle decompression + blood/fluids beyond EMT-B scope) are delayed past 6 minutes, BP crashes to 60/32 mmHg and patient suffers cardiac arrest at 8:30 min.
+- CRITICAL EMT-BASIC / PREHOSPITAL INTERVENTIONS:
+  1. **Mechanical Lockout & Swing-Arc Safety FIRST:** Verify pumpjack disconnect is locked out and mechanical brake/cribbing is engaged before entering guard fence, don PPE/gloves, bring trauma bag + O2 + AED + scoop stretcher, and call emergency services for **Air Medical helicopter + ALS** immediately.
+  2. **Immediate XABCDE:** Hold manual C-spine stabilization, apply **high-flow O2 (15 LPM NRB)** immediately (ready to assist ventilations with BVM if respiratory effort fatigues), expose FR shirt to visualize paradoxical right chest wall motion, and splint right arm.
+  3. Extricate smoothly on scoop stretcher clear of crank arc into **medic truck**, cover with warm blanket (prevent lethal triad), obtain full baseline vitals (auscultate lung fields, check SpO2, BP, HR, RR, tracheal position/JVD, BGL), and deliver structured **MIST/SBAR radio patch** to Air Medical / ALS.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: Documented OSHA Oil & Gas Well Production Pumpjack Counterweight Fatality Investigations (Permian Basin, Texas & California oilfields; OSHA Lockout/Tagout Standard 29 CFR 1910.147).
+  * What Happened: A worker bypassed the pumpjack guard fence to perform maintenance while the unit was operating—or after shutting off electrical power without securing stored gravitational energy—and was crushed by the rotating counterweight.
+  * Actual Outcome: OSHA emphasizes full Lockout/Tagout (LOTO) including mechanical braking and chaining of counterweights/horseheads before entering any pumpjack guard perimeter.
