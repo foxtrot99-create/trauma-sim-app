@@ -1,0 +1,21 @@
+SCENARIO ID: EMR-NEMT-01
+TITLE: QEII Highway Transfer - Post-Hip Surgery Discharge Develops Sudden Pulmonary Embolism
+SETTING: Non-Emergency Medical Transport (NEMT) van northbound on Highway 2 (QEII) near Innisfail, AB (October afternoon, 8C; routine hospital discharge from Red Deer Regional Hospital to a continuing care facility in Leduc; partner driving at 110 km/h; you are in the rear patient compartment with jump bag, portable O2 cylinder, pulse oximeter, manual BP cuff, stethoscope, BVM, suction, and AED; nearest ALS intercept / Red Deer or Innisfail EMS is 15 minutes away)
+RESPONDER ROLE: Non-Emergency Medical Transport Emergency Medical Responder (Alberta EMR Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+Forty minutes into a routine, uneventful highway discharge of a 71-year-old female who had right hip replacement surgery four days ago, she suddenly gasps, grabs the center of her chest, and says, "I can't catch my breath—my chest hurts so bad!" Looking up from your transfer chart, you see her sitting upright on the stretcher, pale and wide-eyed. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS & TRANSPORT REALITIES: Moving at 110 km/h on QEII Highway—must alert partner driving immediately to pull safely onto the wide highway shoulder / activate emergency services ALS intercept (NEMT units do not run emergency lights/sirens and cannot manage unstable obstructive shock alone); patient cannot lie flat (severe orthopnea/dyspnea).
+- MECHANISM & INJURIES: Acute massive pulmonary embolism (deep vein thrombosis dislodged 4 days post-orthopedic surgery during highway transfer).
+  * Hidden Pathology: Acute right-heart strain and ventilation-perfusion mismatch (obstructive shock); right calf swollen, warm, and tender if inspected.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Alert, anxious, air-hungry, speaking in 2–3 word sentences; Airway patent; RR 32/min, shallow; SpO2 83% on room air; HR 136 bpm (weak, irregular/rapid radial); BP 88/56 mmHg; Lung sounds: clear bilaterally (classic PE hallmark—severe hypoxia with clear lungs!); Skin pale, cool, diaphoretic; Right lower leg: mild calf swelling/tenderness if exposed.
+  * Progression: If high-flow O2 (15 LPM NRB), position of comfort (high Fowler's), and immediate emergency services / ALS intercept are delayed past 6 minutes, SpO2 drops to 75%, BP falls to 68/40 mmHg, and patient suffers obstructive cardiac arrest at 9:00 min.
+- CRITICAL ALBERTA EMR INTERVENTIONS:
+  1. Alert driving partner immediately to pull safely off QEII Highway and call emergency services for emergency ALS intercept (upgrading routine NEMT transfer to emergent Code 1).
+  2. Position patient upright (High Fowler's / position of comfort—never force flat), apply **high-flow O2 at 15 LPM via non-rebreather mask** immediately, and prepare BVM + AED at bedside.
+  3. Obtain specific baseline vitals (SpO2, radial/carotid pulse, manual BP, lung auscultation—noting clear lung sounds despite severe hypoxia), check transfer paperwork for DNR/goals of care status, keep patient warm, and deliver a concise **ATMIST/SBAR radio/phone patch** to incoming ALS paramedics.
+- REAL-WORLD CLINICAL CONNECTION (FOR DEBRIEF ONLY):
+  * Post-orthopedic discharge transfers on Alberta highways carry one of the highest risks for acute pulmonary embolism. Classic clinical clue: sudden pleuritic chest pain, tachycardia, and profound hypoxia (SpO2 <85%) with **clear lung sounds**—requiring immediate high-flow oxygen, upright positioning, and emergent emergency services ALS intercept rather than attempting to "push through" to the destination.
