@@ -1,0 +1,21 @@
+SCENARIO ID: US-IND-13
+TITLE: Offshore Gas Compressor Module - Hydrocarbon Blowdown Flash Fire & Blast Injury
+SETTING: Offshore gas compression platform in the Gulf of Mexico off Louisiana (July afternoon, 89°F / 32°C, high humidity; you are the solo offshore medic / EMT-Basic stationed in the platform sickbay; U.S. Coast Guard / Medevac helicopter evacuation is 40 minutes out)
+RESPONDER ROLE: Industrial / Offshore Standby EMT-Basic (NREMT Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 11:15 during gas compressor maintenance on the production deck, the platform general alarm sounds alongside a muffled explosion from the compressor module! Two mechanics scramble out of the module—one is holding his right arm and bleeding heavily from a deep laceration while coughing soot, and the second is sitting on the deck grating dizzy with flash burns to his face and forearms. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: **ACTIVE PLATFORM ESD, HIGH-PRESSURE GAS & HELIDECK CLEARANCE:** Confirm Control Room has activated platform Emergency Shutdown (ESD) and depressurized compressor module before approaching; confirm helideck is clear/fire team standing by for Medevac landing; hot steel deck (89°F/32°C).
+- TRIAGE & CASUALTIES (2 PATIENTS):
+  * **Patient 1 (Bleeding Right Arm + Soot Inhalation — RED / IMMEDIATE):** 41-year-old male compressor mechanic blown against steel manifold; deep laceration to right mid-forearm/brachial region with **brisk arterial bleeding**, **hoarse voice + oral soot + mild inspiratory stridor** (inhalation burn!), and closed left shoulder injury; GCS 14, RR 28/min, SpO2 89% on room air, HR 138 bpm, BP 90/54 mmHg.
+  * **Patient 2 (Facial/Forearm Flash Burns — YELLOW / DELAYED):** 28-year-old male helper; alert (GCS 15), partial-thickness flash burns to face, ears, and both forearms (~14% TBSA), normal voice/no oral soot; RR 22/min, SpO2 96% on room air, HR 114 bpm, BP 134/82 mmHg.
+- CRITICAL EMT-BASIC INTERVENTIONS:
+  1. **Platform ESD & Medevac Activation FIRST:** Confirm module depressurized/ESD active, don PPE/gloves, and alert OIM / Coast Guard **Medevac helicopter** immediately (2 priority burn/trauma patients!).
+  2. **Prioritize Patient 1 (Red) — Bleeding + Airway:** Immediately stop right arm arterial hemorrhage (firm direct pressure / hemostatic packing / **CAT tourniquet** on right upper arm if arterial bleeding persists, noting exact time), apply **high-flow O2 (15 LPM NRB)** immediately for inhalation burn/stridor, and prepare BVM + suction + NPA/OPA.
+  3. **Manage Patient 2 & Transport to Sickbay:** Move both patients into air-conditioned **platform sickbay**, remove smoldering non-adherent gear/watches/rings, cover burns with **dry sterile burn sheets**, obtain full baseline vitals on both patients, and deliver structured multi-patient **MIST/SBAR radio patch** to Medevac flight crew.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: Bureau of Safety and Environmental Enforcement (BSEE) Offshore Gas Compressor Flash Fire & Blowdown Investigation Findings (Gulf of Mexico Outer Continental Shelf).
+  * What Happened: Residual natural gas vapours escaped during compressor maintenance due to incomplete isolation/bleed-down and ignited, causing a flash fire and blast pressure wave inside the module.
+  * Actual Outcome: BSEE investigators cited Lockout/Tagout (LOTO) verification, gas detection prior to breaking containment, and rapid offshore medevac coordination.
