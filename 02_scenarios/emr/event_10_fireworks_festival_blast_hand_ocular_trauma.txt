@@ -1,0 +1,21 @@
+SCENARIO ID: EMR-EVENT-10
+TITLE: Canada Day Community Fireworks - Rogue Mortar Shell Explodes Near Spectator Bleachers
+SETTING: Municipal park & sports field fireworks display, St. Albert / Beaumont, AB (July 1 night, 22:45, 16C, dark with stadium floodlights; you are the solo standby EMR stationed beside the spectator bleachers in your first aid post with trauma bag, O2, suction, sterile saline irrigation, eye shields, hemostatic gauze, CAT tourniquet, AED, and blankets; municipal ALS ambulance is 13 minutes away through post-fireworks traffic)
+RESPONDER ROLE: Solo Event Standby Emergency Medical Responder (Alberta EMR Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 22:45 near the finale of a community Canada Day fireworks show, a misfired mortar shell shoots sideways into the front fence of the spectator bleachers and detonates in a blinding flash and shower of sparks. Screaming breaks out as families scatter, and a 34-year-old male stumbles toward your first aid post holding a mangled, spurting right hand against his chest while blood and soot streak his face and eyes. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS & SAFETY: **CRITICAL UNEXPLODED PYROTECHNICS & CROWD PANIC:** Confirm with fire department / pyrotechnic crew that fireworks launch is halted and no unexploded shells remain near bleachers; fleeing crowd bottlenecking park exits (assign event security/fire marshals immediately to clear an emergency corridor for incoming ALS); low-light night conditions.
+- MECHANISM & INJURIES: Close-proximity low-order pyrotechnic blast + thermal flash injury.
+  * Hidden Pathology: Traumatic partial amputation of right index/middle fingers with brisk arterial palmar/radial bleeding, bilateral corneal flash burns + suspected right globe rupture/penetrating shrapnel injury (**CRITICAL EYE TRAP:** Do NOT put pressure on or pack a suspected ruptured eyeball—must shield with rigid **fox/cup eye shield** without pressure, and cover **BOTH eyes** to prevent consensual eye movement!), plus superficial facial flash burns.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Alert, terrified, in severe pain (GCS 15), unable to open eyes due to pain/swelling; Airway patent (no soot inside mouth/oropharynx, normal voice); RR 24/min; SpO2 96% on room air; HR 132 bpm (weak left radial); BP 102/66 mmHg; Right hand: mangled digits with bright red arterial spurting; Right eye: blood-tinged fluid/tear-drop pupil abnormality beneath swollen lid (globe injury!); Skin pale, cool, sweaty.
+  * Progression: Ongoing right-hand arterial hemorrhage causes progressive hypovolemic shock (BP drops to 80/48 mmHg by 6:00 min) unless direct pressure / hemostatic packing / **right forearm CAT tourniquet** is applied early!
+- CRITICAL ALBERTA EMR INTERVENTIONS:
+  1. **Scene safety & crowd corridor FIRST:** Confirm fireworks halted, have event security/fire clear an EMS access lane through departing crowd, don PPE/gloves, and call **emergency services ALS** immediately.
+  2. **Immediate XABCDE — Control Hand Hemorrhage FIRST:** Apply firm direct pressure / hemostatic dressing to mangled right hand—and if arterial bleeding persists, apply a **CAT tourniquet on the right forearm** (noting exact time) and elevate/splint hand in position of function.
+  3. **Ocular & Burn Care (No Pressure on Globe!):** Gently flush superficial soot from uninjured skin without pressing on the right eye, apply a **rigid protective shield (fox shield / paper cup) over the right eye with ZERO pressure**, patch/cover **both eyes** to stop sympathetic eye movement, cover facial flash burns with dry sterile dressing, obtain baseline vitals on **left arm**, and deliver structured **ATMIST/SBAR patch** to arriving ALS.
+- REAL-WORLD CLINICAL CONNECTION (FOR DEBRIEF ONLY):
+  * Community Canada Day and New Year's fireworks standbys carry high risk for combined **blast hand hemorrhage + penetrating eye trauma**. Stopping arterial hand bleeding first and shielding a suspected **ruptured globe without pressure (covering both eyes)** protects both life and eyesight.
