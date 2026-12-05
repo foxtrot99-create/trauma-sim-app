@@ -1,0 +1,23 @@
+SCENARIO ID: EMR-40
+TITLE: Industrial Warehouse Roof Replacement - Roofer Falls 9 Metres Through Unprotected Skylight
+SETTING: Commercial industrial warehouse complex in Calgary / Edmonton, AB (October morning, 4C; you are an industrial construction standby EMR stationed in your medic vehicle outside the building; municipal Fire & AHS ALS ambulance are 9 minutes out)
+RESPONDER ROLE: Industrial Standby Emergency Medical Responder (Alberta EMR Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 10:15 during commercial flat-roof replacement, a shattering crash echoes inside the warehouse followed by workers yelling over the site radio: "Medic inside Bay 4 right now—a roofer stepped backward onto a plastic skylight dome and fell 9 metres (30 feet) onto the concrete warehouse floor!" Arriving 45 seconds later, you see a 29-year-old male roofer lying motionless on the concrete floor surrounded by shattered acrylic fragments, groaning weakly. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: **OVERHEAD FALLING DEBRIS FROM OPEN ROOF SKYLIGHT:** Shattered acrylic panels and roofing tools above—must immediately have roofers step back from the open skylight hole on the roof so nothing else drops onto responders below; sharp broken plastic on concrete floor; 4C cold warehouse slab.
+- MECHANISM & INJURIES: Unprotected 9-metre (30-foot) vertical fall onto concrete floor, landing on right side, pelvis, and head.
+  * Hidden Pathology: Severe **closed traumatic brain injury (subdural hematoma, GCS 8)**, unstable cervical/lumbar spinal fracture, closed unstable pelvic fracture with internal hemorrhage, and closed right mid-shaft femur fracture.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Unresponsive to voice, withdraws weakly to trapezius pinch (GCS 8 — E2 V2 M4); snoring respirations at 10/min; Pupils: **right pupil 6 mm sluggish**, left 3 mm reactive; SpO2 85% on room air; HR 138 bpm (weak radial); BP 84/50 mmHg; Lung sounds: diminished at right base; Pelvis: obvious hip asymmetry/instability; Right thigh: swollen, deformed, shortened; Skin pale, ice-cold (4C concrete contact).
+  * Progression: Airway obstruction + hypoxia + internal pelvic/femoral bleeding—if airway is NOT opened immediately with **modified jaw thrust + NPA/OPA + BVM with 15 LPM O2**, **pelvic binder** applied, and urgent **AHS ALS** trauma transport activated, patient suffers hypoxic/hemorrhagic arrest at 6:00 min!
+- CRITICAL ALBERTA EMR INTERVENTIONS:
+  1. **Overhead Skylight Perimeter & Emergency Activation FIRST:** Have roofers clear back from open skylight above, don PPE/gloves, bring trauma bag + O2 + suction + BVM + pelvic binder + splints + scoop/backboard + AED, and call **emergency services AHS ALS** immediately.
+  2. **Immediate Airway & C-Spine Rescue:** Hold manual C-spine stabilization, open airway with **modified jaw thrust**, suction saliva/blood if needed, insert **NPA/OPA**, and assist ventilations gently via **BVM + 15 LPM O2** at 10–12 breaths/min.
+  3. Apply cervical collar, apply **commercial pelvic binder** over greater trochanters, splint right femur (rigid/board splint + bind legs together—traction splint contraindicated with unstable ipsilateral pelvic fracture!), scoop carefully onto backboard into **heated medic vehicle** (4C concrete), obtain baseline vitals/BGL, and deliver structured **ATMIST/SBAR patch** to arriving AHS ALS paramedics.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: Documented Alberta OHS Commercial Roofing & Skylight Fall Fatality Investigations (Calgary & Edmonton industrial buildings; Alberta OHS Code Part 9 Fall Protection).
+  * What Happened: A worker performing commercial roof work stepped onto an unguarded plastic skylight cover without fall-arrest tie-off or guardrail protection and fell 9 metres to the concrete floor below.
+  * Actual Outcome: Unprotected roof openings and skylights are a leading cause of fatal falls in Canadian construction, requiring engineered skylight covers/guardrails, 100% fall arrest, and immediate airway + pelvic trauma resuscitation.
