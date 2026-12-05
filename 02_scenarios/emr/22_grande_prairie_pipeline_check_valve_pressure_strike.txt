@@ -1,0 +1,23 @@
+SCENARIO ID: EMR-22
+TITLE: Pipeline Riser Site - Struck by Pressurized Pipeline Check Valve
+SETTING: Remote pipeline tie-in / riser lease near Grande Prairie, AB (November afternoon, -8C, packed snow; you are stationed in your parked MTC 60 metres away while a pipeline crew services a check valve assembly; ground ALS ambulance is 38 minutes away; STARS dispatch available)
+RESPONDER ROLE: Industrial Standby Emergency Medical Responder (Alberta EMR Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 14:30 after two quiet hours in your MTC, a loud metallic bang cracks across the lease, followed by a frantic call on the site radio: "Medic to the riser skid now—the check valve blew apart under pressure and hit Mark square in the chest!" Looking out your window, you see two workers waving you over beside the pipeline skid. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: Residual line pressure / gas or liquid release at the blown check valve manifold (must confirm upstream/downstream block valves are closed and line is depressurized before approaching); icy steel grating around skid; -8C hypothermia risk.
+- MECHANISM & INJURIES: High-velocity blunt impact from a pipeline check valve component expelled under trapped line pressure, striking a 41-year-old male pipeline worker across the anterior chest and upper abdomen.
+  * Hidden Pathology: Severe blunt cardiac/thoracic trauma (sternal fracture, bilateral rib fractures, left tension hemopneumothorax, and suspected splenic/hepatic internal hemorrhage).
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Responsive to voice/pain (GCS 12 — E3 V4 M5), pale, gasping in agony; Airway patent; RR 30/min, shallow; SpO2 85% on room air; HR 140 bpm (weak, thready radial); BP 82/48 mmHg; Lung sounds: **absent on left side with dullness/bruising**, diminished on right; Abdomen: rigid, guarded upper quadrants if palpated; Skin ice-cold, grey, diaphoretic.
+  * Progression: Decompensated hemorrhagic + obstructive shock—if high-flow O2 (15 LPM NRB -> BVM assist), rapid scoop extraction into heated MTC, and immediate **STARS / ALS** activation are delayed past 6 minutes, BP falls to 60/30 mmHg and patient suffers traumatic cardiac arrest at 8:30 min.
+- CRITICAL ALBERTA EMR INTERVENTIONS:
+  1. Scene size-up/PPE, verify pipeline isolation/depressurization with site supervisor before stepping onto skid, bring trauma bag + O2 + AED/monitor + scoop stretcher.
+  2. Manual C-spine stabilization, expose FR winter coveralls to inspect chest/abdomen, apply **high-flow O2 (15 LPM NRB)** immediately (ready to assist with BVM if respiratory effort falters), and load gently onto scoop stretcher into **heated MTC** (-8C).
+  3. Obtain full specific vitals (auscultate lung fields, check SpO2, BP, HR, RR, tracheal position/JVD), wrap aggressively in warm blankets (prevent lethal triad of trauma), and deliver urgent **ATMIST/SBAR patch** to **STARS air ambulance + ALS**.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: Alberta OHS Fatality Investigation Report F-OHS-263202 (November 22, 2021, Grande Prairie area, Alberta) [1.3.4].
+  * What Happened: A worker sustained fatal blunt-force injuries after being struck by a pipeline check valve that released violently under trapped pressure [1.3.4].
+  * Actual Outcome: The worker died from severe blunt chest/internal trauma [1.3.4]. Alberta OHS emphasized zero-energy verification (bleeding down trapped pressure across check valves) and staying out of the line of fire when unbolting pressurized fittings.
