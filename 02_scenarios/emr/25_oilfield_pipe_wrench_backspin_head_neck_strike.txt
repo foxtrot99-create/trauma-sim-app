@@ -1,0 +1,23 @@
+SCENARIO ID: EMR-25
+TITLE: Wellhead Maintenance Lease - High-Torque Pipe Wrench Backspin Strike to Head & Neck
+SETTING: Remote oil and gas wellhead lease near Drayton Valley / Edson, AB (November afternoon, -5C; you are stationed in your parked MTC 45 metres away while a two-man crew tightens a high-torque wellhead clamp; ground ALS ambulance is 30 minutes away; STARS dispatch available)
+RESPONDER ROLE: Industrial Standby Emergency Medical Responder (Alberta EMR Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 15:10 while sitting in your MTC, you see a worker using a large heavy-duty pipe wrench with a cheater bar on a wellhead clamp suddenly lose grip—the wrench back-spins violently under stored torque and strikes him squarely across the side of his jaw, neck, and hard hat, knocking him flat onto the frozen gravel pad. His partner waves frantically for you to come immediately. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: Stored mechanical torque / pressurized wellhead clamp (confirm crew has stepped back and secured tools/wellhead before approaching); frozen uneven gravel pad; rapid airway blood pooling from maxillofacial/jaw fracture.
+- MECHANISM & INJURIES: High-energy rotational blunt impact from a heavy steel pipe wrench back-spinning under stored torque, striking the right mandible, neck, and temporal skull.
+  * Hidden Pathology: Unstable bilateral mandibular (jaw) fracture with active oral bleeding obstructing the airway, severe cervical spine fracture (C2–C4), and closed traumatic brain injury (epidural hematoma, GCS 8).
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Unresponsive to voice, withdraws to trapezius pinch (GCS 8 — E2 V2 M4); **loud gurgling respirations with bright red blood pooling in mouth/oropharynx** from fractured jaw; swelling/bruising over right lateral neck; RR 10/min, irregular; Pupils: **right pupil 6 mm sluggish**, left 3 mm reactive; SpO2 84% on room air; HR 62 bpm (full radial); BP 176/102 mmHg; Skin pale, cool.
+  * Progression: **AIRWAY ASPIRATION TRAP:** Blood pooling in airway + unstable fractured jaw causes complete airway obstruction and hypoxic arrest at **4:30 min** unless airway is suctioned immediately, opened with **modified jaw thrust** (avoiding OPA if severe jaw instability/gag reflex; use careful **NPA** only if no basilar skull fracture signs like raccoon eyes/Battle's sign/CSF ear bleed, or continuous suction + jaw thrust + **BVM with 15 LPM O2**)!
+- CRITICAL ALBERTA EMR INTERVENTIONS:
+  1. Scene size-up/PPE, confirm wellhead/tools are safe, bring trauma bag + **suction + O2 + BVM** + cervical collar + scoop/backboard + AED, and activate **STARS + ground ALS** immediately.
+  2. **Immediate Airway & C-Spine Rescue:** Hold manual C-spine stabilization, **suction blood/clots from mouth immediately**, open airway with **modified jaw thrust**, and ventilate via **BVM + 15 LPM O2** at 10–12 breaths/min (keeping suction ready continuously).
+  3. Apply properly sized cervical collar, log-roll/scoop carefully onto backboard into **heated MTC** (-5C) with head elevated slightly (15–30° neutral spinal alignment) if BP tolerates, obtain baseline vitals/BGL, and deliver urgent **ATMIST/SBAR patch** to STARS / ALS.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: Alberta OHS Fatality Investigation Report (Incident November 2023; published May 8, 2024, Mining and Petroleum Development Sector, Alberta) [1.6.3].
+  * What Happened: A worker was using a pipe wrench to tighten a clamp on an oil and gas site when built-up rotational torque back-spun the wrench, striking the worker in the head/neck [1.6.3].
+  * Actual Outcome: The worker sustained fatal blunt-force head and neck trauma [1.6.3]. Alberta OHS cited unsafe torque-application practices (use of cheater bars/improper body positioning in the line of fire) and emphasized mechanical torque tools.
