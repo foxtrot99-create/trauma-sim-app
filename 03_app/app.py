@@ -17,7 +17,7 @@ REGIONS = {
         "US EMT-Basic (NREMT Scope)": ("02_scope_us_emt_basic.txt", "emr", "US NREMT EMT-Basic Scope • Field, Transport & Standby Simulation")
     }
 }
-SETTINGS = {"All Scenarios (Mixed)": "all", "Oilfield & Industrial Standby": "oilfield", "Non-Emergency Medical Transport (NEMT)": "nemt", "Event & Community Medical Standby": "event"}
+SETTINGS = {"All Scenarios (Mixed)": "all", "Oilfield & Industrial Standby": "oilfield", "US Oilfield & Industrial (OSHA / CSB / BSEE)": "us_oilfield", "Non-Emergency Medical Transport (NEMT)": "nemt", "Event & Community Medical Standby": "event"}
 
 def is_prehospital(s):
     return "EMR" in s or "EMT" in s
@@ -29,8 +29,8 @@ def load_brain(reg, s):
 def get_paths(reg, s, stg="all"):
     p = sorted(glob.glob(os.path.join(SCEN, REGIONS[reg][s][1], "*.txt")))
     if not is_prehospital(s) or stg == "all": return p
-    if stg in ("nemt", "event"): return [x for x in p if os.path.basename(x).lower().startswith(stg + "_")]
-    return [x for x in p if not os.path.basename(x).lower().startswith(("nemt_", "event_"))]
+    if stg in ("us_oilfield", "nemt", "event"): return [x for x in p if os.path.basename(x).lower().startswith(stg + "_")]
+    return [x for x in p if not os.path.basename(x).lower().startswith(("us_oilfield_", "nemt_", "event_"))]
 
 @st.cache_data(ttl=120, show_spinner=False)
 def fetch_models(k):
