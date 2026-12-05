@@ -5,6 +5,7 @@ from google.genai import types
 st.set_page_config(page_title="TrauMax Simulator", page_icon="🚑", layout="centered")
 BASE = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 BRAIN, SCEN = os.path.join(BASE, "01_brain"), os.path.join(BASE, "02_scenarios")
+FEEDBACK_URL = "https://forms.gle"
 
 REGIONS = {
     "🇨🇦 Canada (Red Cross & Alberta EMR)": {
@@ -68,7 +69,6 @@ def begin_case(key, model, models, reg, s, stg, path):
         st.session_state.msgs.append({"role": "assistant", "content": ask_ai(key, model, models, st.session_state.sys, [], True)})
     except Exception as e:
         st.session_state.active, st.session_state.start_err = False, f"Dispatch busy—tap Start again. ({e})"
-
 sk = st.secrets.get("GEMINI_API_KEY", "") if hasattr(st, "secrets") else ""
 st.sidebar.title("🚑 Dispatch Control")
 reg = st.sidebar.selectbox("Protocol Region", list(REGIONS.keys()))
@@ -89,6 +89,7 @@ sel = paths[names.index(st.sidebar.selectbox("Choose Scenario", names))] if (mod
 if st.sidebar.button("🚨 Start / Reset Simulation", use_container_width=True, type="primary") and api_key and model and paths:
     begin_case(api_key.strip(), model, models, reg, scope, sb_stg, random.choice([p for p in paths if p != st.session_state.get("last_path")] or paths) if mode == "Random Dispatch (Blind)" else sel)
     st.rerun()
+st.sidebar.link_button("💬 Send Feedback / Request Scenarios", FEEDBACK_URL, use_container_width=True)
 
 cur_reg, cur_scope, cur_stg = st.session_state.get("active_reg", reg), st.session_state.get("active_scope", scope), st.session_state.get("active_setting", sb_stg)
 st.title("🚨 TrauMax Simulator")
@@ -106,6 +107,7 @@ if not st.session_state.get("active"):
     if st.button("🚨 Start New Dispatch", use_container_width=True, type="primary") and api_key and model and m_paths:
         begin_case(api_key.strip(), model, models, m_reg, m_scope, m_stg, random.choice(m_paths))
         st.rerun()
+    st.link_button("💬 Send Feedback / Request Scenarios", FEEDBACK_URL, use_container_width=True)
 else:
     typed = st.chat_input("State your exact actions, assessments, and tools...") if not st.session_state.get("debriefed") else None
     ui = typed.strip() if typed else st.session_state.pop("queued", None)
@@ -132,6 +134,7 @@ else:
             c_paths = get_paths(cur_reg, cur_scope, cur_stg)
             begin_case(api_key.strip(), model, models, cur_reg, cur_scope, cur_stg, random.choice([p for p in c_paths if p != st.session_state.get("last_path")] or c_paths))
             st.rerun()
+        st.link_button("💬 Send Feedback / Request Scenarios", FEEDBACK_URL, use_container_width=True)
     else:
         c1, c2, c3 = st.columns(3)
         if c1.button("💡 Field Hint", use_container_width=True): st.session_state.queued = "FIELD HINT"; st.rerun()
