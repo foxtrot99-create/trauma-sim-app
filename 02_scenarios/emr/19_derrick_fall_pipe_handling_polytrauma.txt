@@ -1,0 +1,23 @@
+SCENARIO ID: EMR-19
+TITLE: Drilling Rig Derrick - Worker Fall While Handling Drill Collar Pipe
+SETTING: Remote drilling lease northwest of Grande Prairie, AB (LSD 4-08-78-12 W6; June afternoon, 16C, light rain; you are stationed in your parked MTC 70 metres from the rig; ground ALS 55 minutes away; STARS dispatch available)
+RESPONDER ROLE: Industrial Standby Emergency Medical Responder (Alberta EMR Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+During a quiet afternoon trip-out on a drilling rig, a loud metallic clatter echoes from the derrick followed by shouts from the rig floor: "Man down! Derrickhand fell off the monkeyboard—get the medic!" Approaching the rig substructure, you find a 28-year-old male derrickhand lying twisted in a crumpled heap on the steel cellar/substructure deck below the derrick, groaning faintly. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: Overhead pipe/derrick operations (confirm driller has halted all pipe movement and secured drill collar pipe above before stepping onto deck); wet, slippery steel decking from light rain; tight substructure clearance requiring scoop stretcher extraction.
+- MECHANISM & INJURIES: While working 20 metres up in the drilling rig derrick handling a 22-metre drill collar pipe, a 28-year-old male worker fell onto the lower substructure deck (partial arrest/deflection off derrick girts before impact).
+  * Hidden Pathology: Severe multisystem fall trauma—closed unstable pelvic fracture, right mid-shaft femur fracture, left wrist Colles fracture, suspected cervical/lumbar spinal fracture, and compensated -> decompensated hemorrhagic shock.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Responsive to voice/pain (GCS 11 — E3 V3 M5), confused and moaning; Airway patent; RR 24/min; SpO2 92% on room air; HR 132 bpm (weak radial); BP 92/58 mmHg; Lung sounds clear bilaterally; Pelvis: obvious hip asymmetry/crepitus if visually/gently assessed once (do NOT rock pelvis repeatedly); Right thigh: swollen, deformed, shortened; Skin pale, cool, damp from rain.
+  * Progression: Uncontrolled internal pelvic/femoral bleeding + wet cold exposure triggers the lethal triad—if pelvic binder, right femur traction/splinting, warm MTC shelter, and rapid STARS activation are delayed past 7 minutes, BP drops to 72/44 mmHg and GCS falls to 8.
+- CRITICAL ALBERTA EMR INTERVENTIONS:
+  1. Scene safety/PPE, verify overhead drill collar pipe is secured, bring trauma bag + O2 + pelvic binder + traction splint/splints + scoop/backboard.
+  2. Immediate XABCDE: Manual C-spine stabilization, apply **high-flow O2 (15 LPM NRB)**, expose wet FR gear to inspect chest/abdomen/pelvis/extremities, apply **pelvic binder** over greater trochanters, splint right femur (note: traction splint is contraindicated if ipsilateral pelvic fracture is unstable—use Sager/board/vacuum/pillow splint and bind legs together instead!) and splint left wrist.
+  3. Move into heated MTC out of rain, wrap in warm blankets, obtain baseline vitals/BGL, and activate **STARS air ambulance + ALS** immediately with structured ATMIST handover.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: Alberta OHS Fatality Investigation Report F-OHS-044139-D9370 (June 2013, LSD 4-08-78-12 W6, Alberta) [1.3.3].
+  * What Happened: A worker was working 20 metres up in a drilling rig derrick handling a 22-metre drill collar pipe when the worker fell [1.3.3].
+  * Actual Outcome: The worker suffered fatal fall injuries [1.3.3]. Alberta OHS highlighted mandatory 100% tie-off fall-arrest inspection and strict derrick pipe-handling controls.
