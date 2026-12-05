@@ -1,0 +1,21 @@
+SCENARIO ID: EMR-NEMT-07
+TITLE: Cross Cancer / Edmonton Discharge - Chemotherapy Patient Develops Neutropenic Septic Shock
+SETTING: Non-Emergency Medical Transport (NEMT) van southbound on Highway 2 near Ponoka, AB (December afternoon, -14C; transferring a 58-year-old female breast cancer patient from an Edmonton oncology clinic back to Red Deer; partner driving; rear compartment equipped with standard Alberta EMR jump bag, O2, pulse ox, BP cuff, stethoscope, tympanic thermometer, glucometer, BVM, suction, and AED; nearest ALS ambulance in Ponoka is 12 minutes away)
+RESPONDER ROLE: Non-Emergency Medical Transport Emergency Medical Responder (Alberta EMR Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+Thirty-five minutes into a routine oncology transfer, your 58-year-old female patient begins shivering violently (rigors), complains of sudden dizziness and blurry vision, and then slumps back onto the stretcher pillow, barely able to keep her eyes open or finish a sentence. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS & CLINICAL TRAPS: Sub-zero (-14C) highway environment—alert driving partner immediately to pull safely off Highway 2 and call emergency services for emergent ALS intercept; **CRITICAL CHEMO PORT / LYMPHEDEMA ARM TRAP:** Transfer chart notes recent right mastectomy/lymph node dissection (avoid BP cuff on right arm if noted) and an implanted left subclavian **Port-a-Cath** (red, warm, tender skin over left upper chest port site = catheter-related bloodstream infection / neutropenic septic shock!).
+- MECHANISM & INJURIES: Fulminant neutropenic septic shock originating from an infected implanted central venous port during active chemotherapy.
+  * Hidden Pathology: Profound systemic vasodilation, severe hypotension, tachycardia, tachypnea, and high fever masked until tympanic temperature is checked.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Drowsy, confused, opens eyes to voice (GCS 11 — E3 V3 M5), slurring faintly; Airway patent; RR 30/min, shallow; SpO2 88% on room air; HR 142 bpm (weak, thready radial); BP **74/40 mmHg**; **Temperature (tympanic): 39.8C (103.6F)**; BGL: 6.2 mmol/L; Skin: hot, flushed chest/face with cold, mottled hands/feet; Left upper chest: erythema/swelling over implanted port site if inspected.
+  * Progression: Rapid decompensated septic shock—if patient is left sitting upright (worsening cerebral hypoperfusion), high-flow O2 is delayed, or emergent ALS intercept is not activated within 5 minutes, BP drops to 58/32 mmHg and patient becomes unresponsive (GCS 5) at 7:00 min.
+- CRITICAL ALBERTA EMR INTERVENTIONS:
+  1. Alert driving partner immediately to pull safely onto Highway 2 shoulder and call emergency services for emergent ALS intercept.
+  2. **Positioning & Oxygenation:** Place stretcher **flat/supine** (or slight passive leg raise if airway remains patent) to restore cerebral blood flow; apply **high-flow O2 (15 LPM NRB)** immediately; keep suction and BVM ready.
+  3. Obtain full specific vitals (BP on left arm, HR, RR, SpO2, **tympanic temperature 39.8C**, BGL), inspect chest/transfer paperwork (identifying infected Port-a-Cath and active **Goals of Care: R1**), avoid piling heavy blankets over a 39.8C febrile patient while keeping van cabin comfortable (-14C outside), and deliver structured **SBAR/ATMIST patch** to incoming ALS crew.
+- REAL-WORLD CLINICAL CONNECTION (FOR DEBRIEF ONLY):
+  * Chemotherapy patients can go from "feeling tired" to lethal **neutropenic septic shock** in under 30 minutes. Catching the triad of **fever (>38.3C) + hypotension (SBP <90) + tachycardia/tachypnea**, laying the patient flat for brain perfusion, and calling emergent ALS intercept saves lives.
