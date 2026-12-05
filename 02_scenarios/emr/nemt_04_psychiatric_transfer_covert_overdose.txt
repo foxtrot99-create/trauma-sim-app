@@ -1,0 +1,21 @@
+SCENARIO ID: EMR-NEMT-04
+TITLE: Inter-Facility Mental Health Transfer - Covert Opioid / Sedative Ingestion En Route
+SETTING: Non-Emergency Medical Transport (NEMT) van on Highway 2A near Lacombe, AB (March evening, -2C; transferring a 27-year-old female from a rural emergency department to an inpatient psychiatric unit in Ponoka; patient was searched casually at pickup and allowed to keep her winter coat; partner driving; your jump bag has BVM, OPA/NPA, suction, O2, pulse ox, BP cuff, glucometer, and intranasal Naloxone 4 mg)
+RESPONDER ROLE: Non-Emergency Medical Transport Emergency Medical Responder (Alberta EMR Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+Thirty minutes into a quiet evening transfer, the 27-year-old female—who had been staring silently out the side window with her hands inside her winter coat pockets—suddenly slumps sideways onto the stretcher bench, drops an empty unmarked pill bottle onto the floor, and stops responding when you call her name. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS & SAFETY: Potential unrecovered pills/sharps inside coat pockets (wear gloves, secure/collect dropped pill bottle to hand to ALS/hospital, do not reach blindly into pockets); moving highway vehicle—alert partner to pull over safely and activate emergency services ALS intercept.
+- MECHANISM & INJURIES: Covert ingestion of illicit fentanyl/opioid tablets concealed in coat pocket prior to hospital departure.
+  * Hidden Pathology: Acute severe opioid toxidrome with central nervous system and respiratory depression.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Completely unresponsive to voice and trapezius pinch (GCS 3 — E1 V1 M1); snoring/gurgling respirations at **4 breaths/min**; Pupils: **pinpoint (1–2 mm) bilaterally**; SpO2 78% on room air; HR 58 bpm (weak radial); BP 94/58 mmHg; BGL: 5.4 mmol/L; Skin pale, cool, cyanotic lips/nailbeds.
+  * Progression: Respiratory arrest -> hypoxic cardiac arrest at **4:30 min** unless airway is opened, BVM ventilation with 15 LPM O2 is started immediately, and intranasal Naloxone is administered!
+- CRITICAL ALBERTA EMR INTERVENTIONS:
+  1. Alert driving partner to pull safely onto shoulder and call emergency services for emergent ALS intercept; don gloves and secure dropped pill bottle safely for hospital toxicology.
+  2. **Immediate Airway & Ventilation FIRST (before waiting for Naloxone to kick in!):** Open airway (head-tilt chin-lift / jaw thrust), suction if needed, insert **OPA/NPA**, and begin **BVM ventilations with 15 LPM O2** at 10–12 breaths/min immediately.
+  3. Check specific vitals (pupils, RR, SpO2, BP, HR, BGL), administer **intranasal Naloxone (4 mg in one nostril)** per Alberta EMR protocol (repeating in 3–5 min if inadequate respiratory response), be ready for sudden agitation/vomiting on wake-up, and deliver structured **ATMIST/SBAR patch** to ALS.
+- REAL-WORLD CLINICAL CONNECTION (FOR DEBRIEF ONLY):
+  * Mental health inter-facility transfers frequently involve patients who concealed substances prior to discharge. Remember the golden rule of opioid overdose: **ventilate with BVM + oxygen FIRST** before reaching for Naloxone so the brain never goes anoxic while waiting for the medication to absorb.
