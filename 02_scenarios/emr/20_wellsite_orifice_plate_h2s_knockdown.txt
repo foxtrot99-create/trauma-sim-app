@@ -1,0 +1,21 @@
+SCENARIO ID: EMR-20
+TITLE: Production Metering Skid - Field Operator Overcome by H2S Removing Orifice Plate
+SETTING: Remote sour gas production battery near Whitecourt / Fox Creek, AB (LSD 16-20-59-14 W5; winter morning, -11C; you are parked in your MTC at the lease entrance while a lone field operator checks a production gas metering skid; you do NOT have an SCBA; nearest SCBA fire/rescue is 18 minutes away; ground ALS 40 minutes out)
+RESPONDER ROLE: Industrial Standby Emergency Medical Responder (Alberta EMR Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 10:15 during a routine production check where you've been sitting in your MTC for two hours, you notice through your binoculars that the 46-year-old field operator standing beside the gas metering building suddenly grabs his throat, collapses face-down in the snow beside the open meter run, and stops moving—just as the battery's high-H2S beacon starts flashing amber on the lease shack! What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: **CRITICAL SOUR GAS (H2S) KNOCKDOWN TRAP:** The operator opened a pressurized orifice plate fitting without full isolation/depressurization, releasing concentrated H2S gas right at breathing height. Responder has **NO SCBA** on the MTC—walking into the metering building or downwind vapour plume without SCBA will immediately cause secondary responder fatality! Must stay strictly upwind, sound site alarm, call SCBA-equipped Fire/Rescue + site operators (for remote ESD/isolation) + ALS/STARS immediately, and wait at upwind safe zone until SCBA rescue extracts the patient.
+- CASUALTY & TIMELINE (ONCE EXTRACTED BY SCBA RESCUE AT ~18 MIN, OR IF SITE OPERATOR WITH SCBA EXTRACTS AT ~8 MIN):
+  * Assume a site production operator arriving in a supplied-air breathing pack (SCBA) extracts the unconscious patient upwind to your MTC perimeter at **8 minutes**:
+  * Patient State at 8:00 min: Unresponsive (GCS 4 — E1 V1 M2), irregular gasping/agonal respirations at 6/min, copious frothy pink-tinged sputum in airway, fixed sluggish 5 mm pupils, weak carotid pulse 54 bpm (radial absent), SpO2 76%, BP 80/48 mmHg, ice-cold skin (-11C snow exposure).
+- CRITICAL ALBERTA EMR INTERVENTIONS:
+  1. **Zero unprotected entry:** Refuse to enter the unmonitored/alarming metering area without SCBA; stage strictly upwind, trigger site emergency alarm/remote ESD, and immediately dispatch SCBA rescue + ALS/STARS.
+  2. **Rapid decontamination & airway rescue upon upwind handoff:** Strip H2S-contaminated outer parka/coveralls before loading into heated MTC (prevents toxic off-gassing inside enclosed cab), open airway with **modified jaw thrust + OPA/NPA**, **suction frothy pulmonary edema secretions**, and ventilate immediately with **BVM + 100% O2 (15 LPM)** at 10–12 breaths/min.
+  3. Aggressive hypothermia rewarming in heated MTC, continuous pulse/SpO2/BP monitoring (ready with AED if carotid pulse is lost), and structured ATMIST handover to incoming ALS/STARS.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: Alberta OHS Fatality Investigation Report F-OHS-016337 (LSD 16-20-59-14 W5, Whitecourt/Fox Creek area) & Fox Creek Orifice Plate H2S Investigation [1.2.2, 1.2.3].
+  * What Happened: A 46-year-old field operator was attempting to remove an orifice plate from a production gas metering system when sour gas (hydrogen sulfide) released and overcame him at the skid [1.2.2, 1.2.3].
+  * Actual Outcome: The operator died from acute hydrogen sulfide inhalation [1.2.2, 1.2.3]. Alberta OHS cited failure to isolate, depressurize, and purge the meter run and verify zero H2S before breaking containment—and reinforced that unequipped responders must never enter an H2S knockdown zone without SCBA.
