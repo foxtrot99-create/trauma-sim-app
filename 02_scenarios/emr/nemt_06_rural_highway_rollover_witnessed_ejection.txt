@@ -1,0 +1,21 @@
+SCENARIO ID: EMR-NEMT-06
+TITLE: Rural Highway Transfer - NEMT Crew First on Scene at High-Speed Pickup Rollover
+SETTING: Highway 27 west of Olds, AB (November morning, -7C, icy bridge deck; you and your driving partner are returning empty in your NEMT transfer van after dropping a patient off in Red Deer; equipped with standard Alberta EMR jump bag, portable O2 cylinder, BVM, OPA/NPA, suction, pulse ox, manual BP cuff, stethoscope, cervical collars, splints, blankets, and AED; nearest ground ALS ambulance is 19 minutes away; STARS dispatch available)
+RESPONDER ROLE: Non-Emergency Medical Transport Emergency Medical Responder (Alberta EMR Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+Driving west on Highway 27 in an empty NEMT transfer van, you round a curve onto an icy creek bridge and see a half-ton pickup truck upside down in the snowy ditch 40 metres ahead, steam rising from its hood. A 31-year-old male driver was thrown through the passenger window and lies motionless in the snow 8 metres from the wreck, while a shaken bystander waves frantically from the shoulder. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: **CRITICAL ICY HIGHWAY TRAFFIC & FUEL LEAK:** Black ice on bridge deck + active two-lane highway traffic (partner must position NEMT van well back upwind/upstream with 4-way flashers and deploy reflective triangles/flares before exiting); leaking gasoline smell near overturned pickup; -7C snow contact causing rapid hypothermia.
+- MECHANISM & INJURIES: Unrestrained driver ejected during high-speed rollover onto frozen ground.
+  * Hidden Pathology: Severe traumatic brain injury (subdural/epidural hematoma with rising ICP, GCS 7), unstable cervical/thoracic spinal trauma, closed left mid-shaft femur fracture, and progressive hemorrhagic/neurogenic shock + hypothermia.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Unresponsive to voice, localizes/withdraws weakly to trapezius pinch (GCS 7 — E1 V2 M4); snoring respirations with blood-tinged saliva in airway; RR 10/min, irregular; Pupils: **right pupil dilated (6 mm) and sluggish**, left 3 mm reactive; SpO2 85% on room air; HR 132 bpm (weak radial); BP 86/52 mmHg; Left thigh: swollen, deformed, shortened; Skin ice-cold, pale, clammy.
+  * Progression: Airway obstruction + hypoxia + rising intracranial pressure causes respiratory arrest at **5:30 min** unless airway is opened immediately with **modified jaw thrust** (preserving C-spine), suctioned, secured with **NPA/OPA**, and ventilated gently with **BVM + 15 LPM O2** (10–12 breaths/min—avoid hyperventilation unless active herniation signs!).
+- CRITICAL ALBERTA EMR INTERVENTIONS:
+  1. **Highway scene protection FIRST:** Park NEMT van safely blocking upstream lane with hazards/triangles, don high-vis vest + gloves, bring jump bag + O2 + suction + AED + blankets, and call emergency services / ALS + STARS immediately.
+  2. **Immediate Airway & C-Spine:** Hold manual C-spine stabilization, open airway using **modified jaw thrust**, suction blood/saliva, insert **NPA** (preferred over OPA if gag intact), and assist ventilations via **BVM + 15 LPM O2** at 10–12 breaths/min.
+  3. Apply cervical collar, splint left femur (using Sager/traction splint only after confirming pelvis is stable, or rigid/board splint + bind legs together), move carefully onto stretcher inside heated NEMT van (-7C), obtain baseline vitals/BGL, and deliver structured **ATMIST radio/phone patch** to STARS / ALS.
+- REAL-WORLD CLINICAL CONNECTION (FOR DEBRIEF ONLY):
+  * NEMT crews traveling Alberta highways frequently come across fresh MVCs before emergency services arrive. Controlling highway traffic first, opening the airway with a **jaw thrust** while protecting C-spine, and preventing hypothermia in the heated van buys the critical window needed for STARS/ALS neuro-trauma transport.
