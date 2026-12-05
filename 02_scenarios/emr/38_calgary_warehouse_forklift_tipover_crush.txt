@@ -1,0 +1,23 @@
+SCENARIO ID: EMR-38
+TITLE: Industrial Distribution Warehouse - Unbelted Forklift Operator Pinned Under Overhead Guard
+SETTING: Large industrial supply warehouse loading dock in Calgary, AB (November afternoon, 2C on loading bay; you are an industrial standby EMR covering warehouse shutdown/inventory from the first aid office 40 metres away; Calgary Fire & AHS ALS ambulance are 8 minutes out)
+RESPONDER ROLE: Industrial Standby Emergency Medical Responder (Alberta EMR Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 15:05 on the concrete loading dock, a loud metallic crash echoes through the warehouse as a counterbalanced forklift turns too sharply on a wet dock plate and tips sideways—pinning the 33-year-old male operator (who was not wearing his seatbelt) beneath the steel overhead rollover cage across his upper back and chest! Warehouse workers are running over trying to lift the 9,000-pound forklift by hand. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: **CRITICAL UNSTABLE 9,000-LB FORKLIFT, LEAKING PROPANE/BATTERY ACID & HYDRAULIC JACK CRIBBING:** Workers trying to hand-lift a tipped forklift risk dropping it back onto the victim! Must **STOP workers from hand-lifting without solid cribbing/blocks**, shut off forklift ignition/propane tank valve, use a second heavy forklift + solid wood cribbing/jacks to lift and crib the cage safely (takes ~3:00 min), and call **emergency services Fire Rescue + AHS ALS** immediately!
+- MECHANISM & INJURIES: High-force steel overhead-guard crush across the thoracic spine, ribs, and right shoulder.
+  * Hidden Pathology: Severe **traumatic asphyxia + bilateral rib fractures / left tension pneumothorax**, thoracic spinal fracture, and closed right humeral fracture.
+- BASELINE & PROGRESSIVE VITALS (UPON CRIBBED LIFT AT 3:00 MIN — REVEAL ONLY WHEN EXPLICITLY ASSESSED):
+  * 3:00 min (Freed From Under Cage): Responsive to voice/pain (GCS 11 — E3 V3 M5), pale, gasping desperately; facial/neck petechiae and subconjunctival hemorrhage; Airway patent; RR 32/min, shallow; SpO2 83% on room air; HR 142 bpm (weak radial); BP 84/50 mmHg; Lung sounds: **absent on left side**, coarse crackles on right; Right arm: swollen, deformed; Skin cold, clammy.
+  * Progression: Rapid hypoxic + obstructive shock—if high-flow O2 (15 LPM NRB -> BVM assist), full spinal motion restriction, warmth (2C loading bay), and urgent **AHS ALS** activation (needs needle decompression beyond EMR scope) are delayed past 6 minutes, SpO2 drops to 74% and BP falls to 64/36 mmHg.
+- CRITICAL ALBERTA EMR INTERVENTIONS:
+  1. **Safe Cribbing & Emergency Activation FIRST:** Stop workers from hand-lifting the forklift without cribbing, shut off propane/ignition, coordinate controlled lift + solid wood cribbing, don PPE/gloves, and call **emergency services Fire Rescue + AHS ALS** immediately.
+  2. **Immediate Airway, Oxygen & Spine:** Hold manual C-spine stabilization, apply **high-flow O2 (15 LPM NRB)** immediately (ready to assist with BVM if respiratory effort falters), expose outer clothing to inspect chest wall mechanics, and splint right arm.
+  3. Scoop/log-roll carefully onto backboard into heated first aid room (2C dock), wrap in warm blankets, obtain full baseline vitals (auscultate lung fields, check SpO2, BP, HR, RR, tracheal position/JVD, BGL), and deliver structured **ATMIST/SBAR patch** to arriving AHS ALS paramedics.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: Documented Alberta OHS Warehousing & Industrial Forklift Tip-Over Fatality Investigations (Calgary & Edmonton industrial parks; Alberta OHS Code Part 19 Powered Mobile Equipment).
+  * What Happened: A forklift tipped laterally while turning on a ramp/dock; the operator was not wearing a seatbelt, tried to jump clear, and was pinned beneath the overhead guard.
+  * Actual Outcome: Alberta OHS mandates operator seatbelt use on all counterbalanced forklifts, staying inside the cab during tip-overs ("hold on, brace feet, lean away"), and proper mechanical cribbing during rescue lifts.
