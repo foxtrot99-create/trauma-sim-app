@@ -1,0 +1,21 @@
+SCENARIO ID: EMR-NEMT-05
+TITLE: Rural Hospital Transfer - Bariatric Patient Develops Flash Pulmonary Edema
+SETTING: Non-Emergency Medical Transport (NEMT) van on Highway 13 near Wetaskiwin, AB (February afternoon, -12C; transferring a 69-year-old male weighing 165 kg (365 lbs) with known congestive heart failure and COPD from a rural clinic to an Edmonton hospital; partner driving; ground ALS 20 minutes away)
+RESPONDER ROLE: Non-Emergency Medical Transport Emergency Medical Responder (Alberta EMR Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+Twenty minutes into the transfer, your 69-year-old male patient suddenly begins coughing up frothy, pink-tinged sputum, gasping desperately for air, and clawing at his shirt collar while wheezing loudly. He tries to push himself upright against the stretcher straps, panic-stricken. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS & BARIATRIC / TRANSPORT REALITIES: 165 kg (365 lb) bariatric patient in a confined NEMT rear cabin—must **never lay him flat** (laying a flash pulmonary edema patient flat causes immediate drowning in alveolar fluid and respiratory arrest!); must alert partner to pull over safely and call emergency services for emergent ALS intercept (needs CPAP/nitroglycerin/IV diuretics beyond EMR scope).
+- MECHANISM & INJURIES: Acute decompensated congestive heart failure with flash cardiogenic pulmonary edema.
+  * Hidden Pathology: Severe left ventricular fluid backup flooding alveoli, profound hypoxia, hypertensive crisis, and jugular venous distension.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Alert, terrified, sitting bolt upright, speaking single words ("Can't... breathe..."); frothy pink sputum at lips; RR 36/min, labored with accessory muscle use; SpO2 79% on room air; HR 138 bpm (irregularly irregular radial); BP **212/118 mmHg**; Lung sounds: **diffuse coarse wet crackles/rales halfway up both lung fields**; JVD markedly distended; pitting edema in ankles; Skin cold, grey, drenched in sweat.
+  * Progression: If patient is laid supine or high-flow O2 + emergent ALS intercept are delayed past 5 minutes, SpO2 drops to 70% and patient suffers hypoxic cardiac arrest at 7:30 min.
+- CRITICAL ALBERTA EMR INTERVENTIONS:
+  1. Alert driving partner immediately to pull safely off Highway 13 and call emergency services for emergent ALS intercept (explicitly requesting ALS with **CPAP** capability).
+  2. **Positioning & Airway:** Keep patient **sitting bolt upright (90° High Fowler's)** with legs dependent if stretcher allows—NEVER lay flat; suction frothy pink sputum gently as needed; apply **high-flow O2 (15 LPM NRB)** immediately (or assist ventilations upright with BVM if respiratory fatigue sets in).
+  3. Obtain specific vitals (auscultate lung fields for wet crackles, check BP, HR, SpO2), keep cab warm (-12C outside), prepare AED/suction, and deliver structured **SBAR/ATMIST patch** to incoming ALS crew.
+- REAL-WORLD CLINICAL CONNECTION (FOR DEBRIEF ONLY):
+  * Flash pulmonary edema is one of the fastest-deteriorating medical emergencies an NEMT crew can face. Recognizing **pink frothy sputum + diffuse wet lung crackles + severe hypertension** and keeping the patient **sitting upright at 90 degrees** on 15 LPM O2 buys critical minutes until ALS arrives with CPAP and vasodilators.
