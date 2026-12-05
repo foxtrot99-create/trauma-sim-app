@@ -1,0 +1,23 @@
+SCENARIO ID: EMR-16
+TITLE: Fox Creek Lease - Sour Gas (H2S) Release While Steaming Frozen Pipeline
+SETTING: Remote gas lease off Highway 947 south of Fox Creek, AB (Evening, -4C, calm wind; you are stationed in your parked MTC/medic truck 120 metres upwind from a three-man maintenance crew steaming an ice plug in a gas line; you do NOT have an SCBA/Scott pack on your truck; local volunteer fire dept with SCBAs is 14 minutes out; ground ALS ambulance is 45 minutes out)
+RESPONDER ROLE: Industrial Standby Emergency Medical Responder (Alberta EMR Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+After sitting quietly in your MTC for four hours during a routine line-steaming job, your personal H2S clip monitor chirps a low warning as a third worker sprints frantically out of the lease shack area yelling, "Gas! H2S leak on the line—two guys went down beside the steam truck!" Looking through your windshield, you see two workers lying motionless in the snow beside the steaming manifold 100 metres away, and the third worker is coughing and stumbling toward your MTC. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: **CRITICAL LETHAL IDLH ATMOSPHERE (>100 ppm H2S) & NO SCBA TRAP:** Responder does NOT have an SCBA/supplied-air breathing apparatus on the MTC. Entering the hot zone without SCBA will immediately knock down and kill the responder! Must stay strictly upwind, stop anyone from running back into the hot zone, activate site emergency/fire rescue (SCBA equipped) + ALS/STARS immediately, and establish an upwind casualty collection point.
+- CASUALTIES & TIMELINE (3 PATIENTS):
+  * **Patient 1 (Stumbling Escape Worker — Immediate Upwind Access):** 33-year-old male maintenance hand who ran upwind out of the vapour cloud. Alert but coughing heavily, tearing/burning eyes (keratoconjunctivitis), headache, nausea, mild dizziness; Airway patent; RR 26/min; SpO2 92% on room air; HR 128 bpm; BP 146/90 mmHg; Lung sounds: scattered expiratory wheezes bilaterally.
+  * **Patient 2 & Patient 3 (Down in Hot Zone — Accessible ONLY after Fire/Rescue in SCBA extracts them at ~14 minutes):**
+    - **Patient 2:** 38-year-old male extracted unconscious (GCS 4), snoring/apneic with foaming pulmonary edema, weak carotid pulse 48 bpm, SpO2 74%, BP 82/46 mmHg—requires immediate suction, OPA/NPA, BVM with 100% O2 (15 LPM), and decontamination (removing H2S-saturated outer coveralls before placing inside enclosed MTC cab!).
+    - **Patient 3:** 49-year-old male extracted apneic and pulseless with fixed dilated pupils and prolonged >14-minute anoxic H2S exposure (obvious fatal cardiac arrest / unviable if fire rescue confirms prolonged downtime, or immediate AED/CPR if witnessed arrest).
+- CRITICAL ALBERTA EMR INTERVENTIONS:
+  1. **Zero-entry hot zone discipline:** Recognize lack of SCBA, stay strictly upwind, prevent Patient 1 or bystanders from re-entering, and immediately call site dispatch, SCBA-equipped Fire/Rescue, and ALS/STARS.
+  2. **Treat Patient 1 upwind inside heated MTC:** Remove H2S-contaminated outer jacket/coveralls, apply high-flow O2 (15 LPM NRB), flush irritated eyes with sterile normal saline/water, obtain full baseline vitals, and monitor for delayed pulmonary edema.
+  3. **Receive & manage Patient 2 upon SCBA rescue extraction:** Strip contaminated outer FR gear outside MTC (prevent off-gassing inside cab), open airway (jaw thrust/OPA), suction frothy secretions, ventilate via **BVM + 15 LPM O2**, wrap in warm blankets (-4C), and deliver structured multi-patient ATMIST handover to ALS/STARS.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: Documented Alberta Oilfield H2S Fatality Investigation (April 30, 2011, off Highway 947 near Fox Creek, Alberta) [1.2.6, 1.2.8, 1.2.11].
+  * What Happened: Three oilfield maintenance workers were using steam wands to thaw an ice plug in a gas pipeline when hydrogen sulfide (H2S) gas leaked [1.2.6, 1.2.9]. Two workers were overcome at the line while a third worker escaped to get help; Fox Creek firefighters in breathing packs rescued the two downed workers, and an RCMP officer at a nearby roadblock was also hospitalized from gas exposure [1.2.6, 1.2.11].
+  * Actual Outcome: A 49-year-old worker died at the scene and two other workers (plus an RCMP officer) required hospital treatment [1.2.6, 1.2.11]. Alberta OHS reinforced strict continuous gas monitoring, upwind escape planning, and zero unprotected entry into sour gas zones [1.2.6].
