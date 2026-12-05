@@ -1,0 +1,22 @@
+SCENARIO ID: EMR-EVENT-09
+TITLE: Community Seniors' Summer Games - 72-Year-Old Competitor With Crushing Chest Pain & V-Fib Arrest
+SETTING: Outdoor municipal lawn bowling club, Sherwood Park / Spruce Grove, AB (August afternoon, 25C; you are the solo standby EMR stationed at the clubhouse porch with jump bag, O2, suction, pulse ox, manual BP cuff, stethoscope, BVM, OPA/NPA, AED, and chewable ASA 81 mg tablets; municipal ALS ambulance is 11 minutes away)
+RESPONDER ROLE: Solo Event Standby Emergency Medical Responder (Alberta EMR Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+After three quiet hours watching seniors play lawn bowls in the sunshine, a teammate waves urgently from Green 3: "Medic! Arthur just sat down on the bench holding his chest—he says it feels like an elephant is sitting on him and he's sweating buckets!" Walking briskly over with your bags, you see a 72-year-old male slumped forward on the wooden bench, grey-faced and drenched in sweat. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS & CLINICAL TIMELINE: Outdoor public green with elderly spectators crowding around (have club volunteers clear space and hold open parking lot gate for incoming EMS); **WITNESSED CARDIAC ARREST TIMELINE:** Patient is initially alert with acute inferior/anterior STEMI (BP 96/60 mmHg—**Nitroglycerin is contraindicated if SBP <100 mmHg or no 12-lead ECG/prescription!**—while **chewable ASA 160–325 mg** IS indicated!), and at **4:30 min** (or right after ASA/vitals) he suddenly slumps sideways into **witnessed Ventricular Fibrillation (VF) cardiac arrest**!
+- MECHANISM & INJURIES: Acute myocardial infarction (STEMI) degenerating into witnessed ventricular fibrillation cardiac arrest.
+  * Hidden Pathology: Acute coronary occlusion -> malignant ventricular dysrhythmia (VF), highly responsive to immediate high-quality CPR + early AED defibrillation!
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–4:00 min (Pre-Arrest STEMI Phase): Alert, anxious, clutching central chest, pain radiating to left jaw/arm (9/10); Airway patent; RR 22/min; SpO2 91% on room air; HR 108 bpm (irregular/weak radial); **BP 96/60 mmHg**; Lung sounds: clear with faint bibasilar crackles; Skin: ashen grey, cold, profuse diaphoresis.
+  * 4:30 min (Sudden Witnessed VF Arrest): Eyes roll back, slumps unresponsive (GCS 3), **apneic / agonal gasps**, **carotid pulse ABSENT**; AED pads applied -> **"Shock Advised" (Ventricular Fibrillation)**.
+  * If high-quality CPR (30:2, 100–120/min, 5–6 cm depth) + early **AED Shock #1** + BVM ventilation with 15 LPM O2 are performed promptly, patient achieves **ROSC** after Shock #1 or #2 (carotid pulse returns at 92 bpm, BP 104/66 mmHg, SpO2 94% with supplemental O2)!
+- CRITICAL ALBERTA EMR INTERVENTIONS:
+  1. Scene size-up/PPE, delegate tournament staff to clear spectators and meet EMS at entrance, and activate **emergency services ALS** immediately.
+  2. **Pre-Arrest ACS Care:** Position comfortably (semi-reclined on bench/ground), apply **O2** (since SpO2 is 91% < 94%), obtain specific vitals (BP 96/60, HR, RR, SpO2, OPQRST/SAMPLE), and administer **chewable ASA (160–325 mg)** after confirming no aspirin allergy/active GI bleed (while properly withholding Nitroglycerin due to SBP <100 mmHg!).
+  3. **Immediate Witnessed Arrest Rescue:** Recognize sudden unresponsiveness + absent breathing/carotid pulse (<=10 sec), lower flat onto firm ground, start **high-quality chest compressions** immediately, apply **AED pads**, deliver **Shock #1**, insert **OPA/NPA**, ventilate via **BVM + 15 LPM O2**, reassess post-ROSC vitals, and deliver structured **ATMIST/SBAR patch** to arriving ALS paramedics.
+- REAL-WORLD CLINICAL CONNECTION (FOR DEBRIEF ONLY):
+  * Community sporting and seniors' events are prime settings for witnessed cardiac arrests. Giving **ASA** early (and respecting the SBP <100 mmHg contraindication for Nitro), recognizing sudden collapse immediately, and delivering an **AED shock within 2 minutes of witnessed VF** yields the highest cardiac arrest survival rates in prehospital care.
