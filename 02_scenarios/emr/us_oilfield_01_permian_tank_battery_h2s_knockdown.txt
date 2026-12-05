@@ -1,0 +1,21 @@
+SCENARIO ID: US-IND-01
+TITLE: Permian Basin Waterflood Station - Operator & Spouse Overcome by H2S at Pump House
+SETTING: Remote oilfield waterflood injection station near Odessa, TX (October night, 58°F / 14°C; you are a standby industrial EMT-Basic stationed in a mobile medical unit 120 yards upwind from the waterflood pump house; you do NOT have an SCBA; local fire/rescue hazmat with SCBAs is 14 minutes out; county ALS ambulance is 22 minutes out)
+RESPONDER ROLE: Industrial Standby EMT-Basic (NREMT Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 21:40 during a quiet night standby shift, the waterflood station's high-H2S beacon begins strobing amber across the lease just as a pickup truck speeds up to the pump house doorway and a frantic woman jumps out yelling, "My husband isn't answering his phone—he's lying on the floor inside the pump house!" Seconds later, she runs through the pump house doorway and collapses face-down beside him. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: **CRITICAL LETHAL IDLH SOUR GAS (H2S > 100 ppm) & NO SCBA TRAP:** Responder has **NO SCBA** on the standby unit. Entering the pump house or downwind plume without supplied air will cause instant knockdown and responder death! Must stay strictly upwind, sound facility alarm / trigger remote ESD if available, block anyone else from entering, and dispatch SCBA-equipped Fire/Hazmat + ALS immediately.
+- CASUALTIES & EXTRACTION TIMELINE (2 PATIENTS — EXTRACTED BY SCBA FIRE/RESCUE AT 14:00 MIN):
+  * **Patient 1 (39-year-old Male Lease Operator — BLACK / DECEASED ON SCENE):** Prolonged >15-minute anoxic H2S exposure inside unventilated pump house; extracted apneic, pulseless, fixed dilated 7 mm pupils, rigor/lividity onset (unviable prolonged anoxic arrest).
+  * **Patient 2 (36-year-old Female Spouse — RED / IMMEDIATE):** Down ~11 minutes near open doorway; extracted unresponsive (GCS 4 — E1 V1 M2), irregular agonal gasps at 6/min with copious frothy pink pulmonary edema sputum, weak carotid pulse 46 bpm (radial absent), SpO2 72%, BP 78/44 mmHg, cool diaphoretic skin.
+- CRITICAL EMT-BASIC INTERVENTIONS:
+  1. **Zero-entry hot zone discipline:** Refuse to enter the pump house without SCBA; stage strictly upwind, secure perimeter so no bystanders/deputies enter unprotected, and immediately call emergency services for SCBA Fire/Hazmat + ALS intercept.
+  2. **Receive, Decontaminate & Ventilate Patient 2 Upon SCBA Extraction:** Strip H2S-saturated outer clothing outside the medical unit (prevent toxic off-gassing inside enclosed cabin), open airway with **modified jaw thrust + OPA/NPA**, **suction frothy secretions thoroughly**, and ventilate immediately via **BVM + 100% O2 (15 LPM)** at 10–12 breaths/min.
+  3. Keep Patient 2 warm, monitor continuous carotid pulse/SpO2/BP (ready with AED if carotid pulse is lost), and deliver structured **MIST/SBAR radio patch** to incoming ALS paramedics / receiving Emergency Department.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: U.S. Chemical Safety and Hazard Investigation Board (CSB) Investigation Report No. 2020-01-I-TX (October 26, 2019, Aghorn Operating Inc., Odessa, Texas).
+  * What Happened: A waterflood station pump failed and released lethal concentrations of hydrogen sulfide (H2S) inside an enclosed pump house while the facility's H2S detection and alarm systems were non-functional. When the operator failed to return home, his wife drove to the lease to check on him and was also overcome by H2S at the doorway.
+  * Actual Outcome: Both the 39-year-old operator and his 36-year-old wife died from acute H2S inhalation. The CSB highlighted functional fixed H2S alarms, proper lockout/tagout, and strict prohibition against unprotected rescue entry without SCBA.
