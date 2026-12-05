@@ -1,0 +1,23 @@
+SCENARIO ID: US-IND-10
+TITLE: Well Completions Frac Spread - Worker Engulfed / Asphyxiated Inside Frac Sand Hopper
+SETTING: Multi-well hydraulic fracturing completions pad near Karnes City, TX (Eagle Ford Shale; May afternoon, 88°F / 31°C; you are a standby industrial EMT-Basic stationed in a mobile medical unit 80 yards from the sand king / proppant storage silos; county Fire/Confined-Space Rescue with SCBAs & tripods is 16 minutes out; county ALS ambulance is 20 minutes out)
+RESPONDER ROLE: Industrial Standby EMT-Basic (NREMT Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 15:30 during hydraulic fracturing stages, the sand coordinator screams over the completions radio: "Medic to Sand Silo 3 right now—a sand hand climbed into the top hatch without a harness to break up a bridged sand jam and disappeared down into the hopper!" Looking up at the catwalk, you see a coworker leaning over the open top manway preparing to climb down inside after him. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: **CRITICAL PERMIT-REQUIRED CONFINED SPACE ENGULFMENT & OXYGEN-DEFICIENT ATMOSPHERE TRAP:** Entering a grain/frac-sand hopper without a retrieval tripod, full-body harness, SCBA, and pneumatic gate lockout causes instant engulfment/suffocation of the rescuer! Must **STOP the coworker from entering the hatch**, immediately have the sand operator **shut/lock out the bottom discharge slide gate and pneumatic vibrators** (so the victim isn't pulled further down!), and call **emergency services Confined-Space Rescue + ALS** immediately!
+- MECHANISM & INJURIES: Engulfment and dust/oxygen-deficient asphyxiation inside a frac-sand storage hopper, extricated by Confined-Space Rescue (cutting hopper side panel / tripod haul) at ~16 minutes.
+  * Hidden Pathology: Severe **hypoxic respiratory failure / fine silica dust airway obstruction**, traumatic asphyxia chest compression, and suspected spinal trauma during vertical rescue haul.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 16:00 min (Upon Confined-Space Rescue Extrication): Unresponsive to voice, withdraws weakly to painful pinch (GCS 7 — E1 V2 M4); snoring/gurgling respirations with fine white silica sand packed around lips/nostrils; RR 8/min, shallow; SpO2 76% on room air; HR 136 bpm (weak radial); BP 86/52 mmHg; Lung sounds: **coarse rhonchi/diminished air entry bilaterally**; Skin pale, cyanotic lips/nailbeds, sweaty.
+  * Progression: Profound hypoxia -> cardiac arrest within **4:00 min post-extrication** unless sand/debris is wiped and suctioned from mouth/oropharynx immediately, airway is opened with **modified jaw thrust + OPA/NPA**, and positive-pressure ventilation via **BVM + 100% O2 (15 LPM)** is started!
+- CRITICAL EMT-BASIC INTERVENTIONS:
+  1. **Zero Unprotected Confined-Space Entry & Lockout FIRST:** Stop the coworker from climbing into the manway, order operators to **lock out bottom hopper gates and vibrators** immediately, and dispatch **Confined-Space Fire/Rescue + ALS + Air Medical** immediately.
+  2. **Immediate Post-Extrication Airway Rescue:** Hold manual C-spine stabilization, **wipe and suction fine sand/secretions from mouth/oropharynx**, open airway with **modified jaw thrust + OPA/NPA**, and ventilate immediately via **BVM + 15 LPM O2** at 10–12 breaths/min.
+  3. Move into air-conditioned medical unit, obtain full baseline vitals (SpO2, BP, HR, lung sounds, pupils, BGL), keep AED pads nearby, and deliver structured **MIST/SBAR radio patch** to incoming ALS / Air Medical crew.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: Documented OSHA Oil & Gas Well Completions Confined-Space Engulfment Investigations (Eagle Ford & Bakken Shale frac operations; OSHA Permit-Required Confined Spaces Standard 29 CFR 1910.146).
+  * What Happened: A worker entered an unpermitted proppant/frac-sand hopper to clear bridged sand without fall-arrest retrieval gear or gate lockout and was engulfed when the sand bridge collapsed.
+  * Actual Outcome: OSHA emphasizes locking out bottom discharge gates, never entering bridged hoppers/silos without retrieval harness/tripod and atmospheric testing, and zero unequipped entry by coworkers or medical responders.
