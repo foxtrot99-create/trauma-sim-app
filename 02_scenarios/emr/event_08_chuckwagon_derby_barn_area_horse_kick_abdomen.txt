@@ -1,0 +1,21 @@
+SCENARIO ID: EMR-EVENT-08
+TITLE: Rodeo / Chuckwagon Barn Area - Groom Kicked Squarely in Upper Abdomen by Thoroughbred
+SETTING: Chuckwagon & rodeo stabling barns, Ponoka / Calgary Stampede grounds, AB (July morning, 20C; you are the solo standby EMR patrolling the barn area in a medical utility cart with jump bag, O2, suction, pulse ox, manual BP cuff, stethoscope, scoop stretcher, and AED; on-site/municipal ALS ambulance is 10 minutes away)
+RESPONDER ROLE: Solo Event Standby Emergency Medical Responder (Alberta EMR Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+During quiet morning barn chores after an uneventful night shift, a barn hand flags down your medical cart outside Barn 4 yelling, "Come quick—a spooky thoroughbred just kicked our 28-year-old groom with both hind hooves right in the stomach!" Inside the aisleway, you find the 28-year-old male curled on his side in the straw, pale and clutching his upper abdomen. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: Loose/agitated thoroughbred horse in adjacent stall/aisleway (confirm barn hands have secured the horse inside a latched stall before kneeling in the aisleway); narrow barn aisleway requiring scoop stretcher extraction.
+- MECHANISM & INJURIES: High-velocity double hind-hoof kick directly to the epigastrium / left upper quadrant (classic occult blunt visceral/splenic/hepatic rupture).
+  * Hidden Pathology: Grade IV splenic laceration with massive occult hemoperitoneum (internal abdominal hemorrhage), referred left shoulder pain (**Kehr's sign** if asked/assessed!), and rapidly decompensating hypovolemic shock.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Alert, restless, anxious (GCS 15), complaining of severe upper abdominal pain and sharp pain in the tip of his **left shoulder** (Kehr's sign); Airway patent; RR 26/min, shallow; SpO2 94% on room air; HR 132 bpm (weak, thready radial); BP 90/56 mmHg; Lung sounds clear bilaterally; Abdomen: rigid, board-like, distended and exquisitely tender in LUQ/epigastrium; Skin pale, cool, diaphoretic.
+  * Progression: Rapid occult intra-abdominal exsanguination—if high-flow O2 (15 LPM NRB), supine shock positioning, warmth, and immediate Code 1 ALS trauma activation (needs emergent OR / blood products beyond EMR scope) are delayed past 6 minutes, BP crashes to 66/38 mmHg and patient becomes unresponsive (GCS 7).
+- CRITICAL ALBERTA EMR INTERVENTIONS:
+  1. **Livestock safety FIRST:** Verify horse is secured inside a latched stall before kneeling beside patient; don PPE/gloves and activate **emergency services ALS** immediately for emergent trauma transport.
+  2. **Positioning & Oxygenation:** Place patient **supine** (or knees slightly bent if comfortable while BP tolerates, keeping flat as BP drops), apply **high-flow O2 (15 LPM NRB)** immediately, and cover with blankets to prevent hypothermia (lethal triad of trauma).
+  3. Obtain full specific vitals (BP, HR, RR, SpO2, gentle abdominal palpation noting rigidity/guarding, BGL), scoop smoothly onto stretcher out of narrow barn aisle, and deliver concise **ATMIST/SBAR patch** to incoming ALS paramedics.
+- REAL-WORLD CLINICAL CONNECTION (FOR DEBRIEF ONLY):
+  * A horse kick delivers massive kinetic energy across a small surface area—causing devastating **splenic or liver rupture** with almost no external bleeding. Recognizing early **compensated -> decompensated hemorrhagic shock** + rigid abdomen + **Kehr's sign (left shoulder tip pain)** ensures immediate surgical trauma activation.
