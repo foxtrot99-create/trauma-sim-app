@@ -1,0 +1,23 @@
+SCENARIO ID: US-IND-04
+TITLE: Bakken Shale Production Pad - Crude Oil Tank Battery Explosion During Gauging
+SETTING: Remote oil and gas tank battery near Watford City, ND (November afternoon, 18°F / -8°C, brisk northwest wind; you are a standby industrial EMT-Basic stationed in a heated medic truck 80 yards upwind from a 4-tank crude battery; county ALS ambulance is 32 minutes out; air medical helicopter dispatch available)
+RESPONDER ROLE: Industrial Standby EMT-Basic (NREMT Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 15:05 while sitting in your medic truck during routine production gauging, a thunderous explosion blows the thief hatch and roof off Tank 2 in a ball of black smoke and orange flame, hurling a 33-year-old lease operator off the catwalk stairs onto the frozen gravel berm below. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: Active crude tank fire + potential secondary tank boilover/explosion + sour/flammable hydrocarbon vapours (must stage upwind at safe distance, confirm operator/supervisor triggers remote ESD and fire suppression, and verify gas/LEL safety before approaching outer berm); 18°F (-8°C) rapid hypothermia.
+- MECHANISM & INJURIES: Hydrocarbon vapour ignition during manual tank thief-hatch gauging, throwing worker ~12 feet off steel catwalk onto frozen gravel.
+  * Hidden Pathology: Severe **blast lung / right-sided tension pneumothorax**, closed unstable pelvic fracture with retroperitoneal hemorrhage, partial-thickness flash burns to face/hands (~12% TBSA), and suspected cervical/lumbar spinal trauma.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Responsive to voice/pain (GCS 12 — E3 V4 M5), groaning in severe chest and hip pain; singed facial hair, normal voice (no airway stridor); RR 30/min, shallow; SpO2 85% on room air; HR 140 bpm (weak radial); BP 84/50 mmHg; Lung sounds: **absent on right side**, clear on left; Pelvis: unstable/asymmetric if visually/gently assessed once (do NOT rock pelvis repeatedly!); Skin ice-cold, pale, diaphoretic.
+  * Progression: Combined hemorrhagic + obstructive shock + 18°F (-8°C) cold exposure—if high-flow O2 (15 LPM NRB -> BVM assist), **pelvic binder**, heated medic truck shelter, and urgent **Air Medical / ALS** activation (needs needle decompression + blood/fluids beyond EMT-B scope) are delayed past 6 minutes, BP drops to 64/36 mmHg and patient arrests at 9:00 min.
+- CRITICAL EMT-BASIC INTERVENTIONS:
+  1. **Scene safety & upwind staging FIRST:** Confirm ESD/fire containment and gas/LEL clearance before approaching berm, don PPE/gloves, bring trauma bag + O2 + pelvic binder + scoop stretcher + AED, and call emergency services for **Air Medical helicopter + ALS + Fire** immediately.
+  2. **Immediate XABCDE:** Manual C-spine stabilization, apply **high-flow O2 (15 LPM NRB)** immediately, expose outer FR winter gear to inspect chest/abdomen/pelvis, and apply a **commercial pelvic binder** centered over the greater trochanters + bind legs together.
+  3. Cover facial/hand flash burns with **dry sterile dressings** (no wet dressings in 18°F/-8°C), load carefully onto scoop stretcher into **heated medic truck**, wrap aggressively in warm blankets, obtain baseline vitals/BGL, and deliver structured **MIST/SBAR radio patch** to Air Medical / ALS.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: Documented Bakken Shale Tank Battery Explosion & OSHA Oil & Gas Tank Gauging Investigation (Watford City, North Dakota; aligned with CSB Oil & Gas Storage Tank Explosion Safety Findings).
+  * What Happened: Flammable hydrocarbon vapours venting from an open thief hatch ignited during manual tank gauging/maintenance, causing a catastrophic tank explosion that threw the operator from the catwalk.
+  * Actual Outcome: The operator suffered fatal blast and fall trauma. OSHA and the CSB cited ignition of vented hydrocarbon vapours and urged remote automated tank gauging to keep workers off tank roofs and catwalks.
