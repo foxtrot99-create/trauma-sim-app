@@ -1,0 +1,23 @@
+SCENARIO ID: EMR-23
+TITLE: Oilsands Mine Drilling Rig - Worker Crushed by Malfunctioning Hydraulic Equipment
+SETTING: Active oilsands mine exploration/blasthole drilling bench north of Fort McMurray, AB (January morning, -24C; you are stationed in your on-site MTC 3 minutes away; site ambulance/ALS is 16 minutes away; medevac helipad available)
+RESPONDER ROLE: Industrial Standby Emergency Medical Responder (Alberta EMR Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 08:45 on a -24C morning, site emergency dispatch tones drop over your radio: "Code 1 Medical at North Bench Drill Rig 7—worker pinned and crushed by hydraulic mast/breakout equipment!" Arriving 2 minutes later, you see the drilling crew has just used the manual hydraulic bypass to retract the malfunctioning clamp arm, freeing a 36-year-old driller's helper who lies slumped on the frozen bench beside the rig tracks. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: **CRITICAL HYDRAULIC LOCKOUT & EXTREME COLD (-24C):** Malfunctioning hydraulic system must be locked out/de-energized with hydraulic pressure bled off before responder works beside the rig; high-pressure hydraulic fluid injection/spray hazard if lines ruptured; extreme -24C windchill causing rapid hypothermia.
+- MECHANISM & INJURIES: High-force hydraulic equipment crush across the lower chest, abdomen, and pelvis while troubleshooting malfunctioning rig hydraulics.
+  * Hidden Pathology: Unstable pelvic ring fracture, severe intra-abdominal crush hemorrhage, lower rib fractures, and impending crush syndrome / hypovolemic shock.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Responsive to verbal stimuli (GCS 13 — E3 V4 M6), groaning in severe abdominal/pelvic pain; Airway patent; RR 28/min, shallow; SpO2 89% on room air; HR 138 bpm (weak, thready radial); BP 84/50 mmHg; Lung sounds: diminished at both bases; Pelvis: unstable/asymmetric if visually/gently assessed once (do NOT rock pelvis repeatedly!); Skin ice-cold, pale, clammy.
+  * Progression: Rapid hemorrhagic shock + -24C hypothermia—if **pelvic binder**, high-flow O2 (15 LPM NRB), heated MTC shelter, and emergent site ALS/medevac activation are delayed past 6 minutes, BP drops to 64/36 mmHg and GCS falls to 7.
+- CRITICAL ALBERTA EMR INTERVENTIONS:
+  1. Scene size-up/PPE, confirm hydraulic power is shut down and locked out before approaching, bring trauma bag + O2 + pelvic binder + scoop stretcher + AED.
+  2. Manual C-spine/spinal motion restriction, apply **high-flow O2 (15 LPM NRB)**, expose outer winter coveralls to inspect torso/pelvis, and apply a **commercial pelvic binder** centered over the greater trochanters + bind legs together.
+  3. Scoop carefully onto stretcher inside **heated MTC** (-24C), wrap in warm blankets, obtain full specific vitals (BP, HR, RR, SpO2, lung sounds, BGL), and deliver structured **ATMIST/SBAR patch** to incoming site ALS / medevac.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: Alberta OHS Fatality Investigation Report F-OHS-194115 (January 18, 2020, Fort McMurray oilsands mine, Alberta) [1.1.3].
+  * What Happened: A worker was crushed by hydraulic equipment on a drilling rig at an oilsands mine while working around malfunctioning hydraulic controls [1.1.3].
+  * Actual Outcome: The worker died from severe crush injuries; the contractor pleaded guilty under Alberta OHS legislation and received a $270,000 penalty for permitting work on malfunctioning hydraulic equipment without proper lockout/safeguards [1.1.3].
