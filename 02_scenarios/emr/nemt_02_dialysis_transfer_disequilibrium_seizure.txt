@@ -1,0 +1,22 @@
+SCENARIO ID: EMR-NEMT-02
+TITLE: Rural Return Transfer - Post-Dialysis Hypotension & Generalized Seizure
+SETTING: Non-Emergency Medical Transport (NEMT) van on Highway 22 south of Drayton Valley, AB (November late afternoon, -6C; returning a 64-year-old male home after a 4-hour hemodialysis session; partner driving; rear compartment equipped with standard Alberta EMR jump bag, O2, suction, glucometer, BP cuff, stethoscope, BVM, and AED; nearest ALS ambulance is 22 minutes away)
+RESPONDER ROLE: Non-Emergency Medical Transport Emergency Medical Responder (Alberta EMR Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+Fifteen minutes after leaving the dialysis unit, your 64-year-old male patient complains of a sudden pounding headache and nausea, slumps sideways against the stretcher rail, and begins having violent, full-body tonic-clonic convulsions with frothy saliva at his lips. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS & EQUIPMENT TRAPS: Moving highway van at -6C—must instruct partner to pull safely onto shoulder and activate emergency services ALS intercept; **CRITICAL AV FISTULA TRAP:** Patient has a surgical dialysis arteriovenous (AV) fistula/graft in his **left forearm** (palpable thrill/bruit if checked)—Responder MUST NOT take a blood pressure on the left arm (can thrombose/destroy the dialysis fistula)!
+- MECHANISM & INJURIES: Dialysis disequilibrium syndrome / acute post-dialysis hypotension and hypoglycemia triggering a generalized tonic-clonic seizure.
+  * Hidden Pathology: Post-ictal airway obstruction (tongue/secretions), hypotension from rapid fluid shift, and acute hypoglycemia (BGL 2.6 mmol/L).
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–2:00 min (Active Seizure): Unresponsive (GCS 3), generalized tonic-clonic convulsions lasting ~90 seconds, clenched jaw, frothy saliva, SpO2 reading erratic/84%.
+  * 2:00–5:00 min (Post-Ictal Phase): Seizure stops; patient unresponsive to voice, groaning weakly to pain (GCS 7 — E1 V2 M4); snoring respirations with pooled saliva; RR 10/min; SpO2 86% on room air; HR 118 bpm (weak radial); BP (taken on **right arm**): 84/50 mmHg; **BGL (glucometer): 2.6 mmol/L**; Left forearm: warm vibrating AV fistula thrill present.
+  * Progression: If airway is not positioned/suctioned and BGL is not checked/treated (or if oral glucose is forced into an unconscious patient causing aspiration!), patient becomes hypoxic (SpO2 <78%) and arrests at 8:00 min.
+- CRITICAL ALBERTA EMR INTERVENTIONS:
+  1. Instruct partner to pull over safely and call emergency services for ALS intercept; protect patient's head/limbs from striking stretcher rails during active seizure (never restrain forcefully or put anything in mouth).
+  2. Immediately post-seizure: roll patient into **left/lateral recovery position**, **suction airway**, insert **NPA** (avoid OPA if gag reflex intact), and apply **high-flow O2 (15 LPM NRB)** or assist slow ventilations with **BVM**.
+  3. Obtain specific vitals using the **RIGHT arm ONLY for BP** (protecting left forearm dialysis AV fistula), check **BGL via glucometer (2.6 mmol/L)**—recognize patient is unconscious/post-ictal (GCS 7) so **oral glucose gel is strictly contraindicated** (aspiration risk; requires ALS IV Dextrose/Glucagon), keep warm (-6C), and deliver structured **ATMIST/SBAR patch** to ALS.
+- REAL-WORLD CLINICAL CONNECTION (FOR DEBRIEF ONLY):
+  * Post-dialysis transfers are bread-and-butter NEMT calls across rural Alberta. Two classic traps catch EMRs off guard: placing a BP cuff on an active dialysis AV fistula arm, and attempting to squeeze oral glucose into a post-ictal patient who cannot protect their airway.
