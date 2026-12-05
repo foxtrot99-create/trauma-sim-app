@@ -1,0 +1,23 @@
+SCENARIO ID: EMR-14
+TITLE: Highway Rig Move Staging Area - Pilot Truck Operator Entangled & Dragged
+SETTING: Rural highway pullout / staging area near Drayton Valley, AB (January morning, -18C, snow-packed shoulder; you are following a rig equipment move in your MTC unit; ground ALS 32 minutes away)
+RESPONDER ROLE: Industrial Standby Emergency Medical Responder (Alberta EMR Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+During a routine morning rig move convoy, you pull into a highway staging pullout behind a heavy-haul jeep and two pilot trucks. As the lead rig truck pulls back onto the highway shoulder, the second pilot driver screams over the rig channel: "Stop! Stop the rig! Dave got caught on the back of the jeep and dragged onto the highway!" Ahead of you, a worker lies motionless in the snow 150 metres down the highway shoulder. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: **CRITICAL HIGHWAY TRAFFIC HAZARD:** Active two-lane Alberta highway at -18C with heavy-haul trucks and civilian traffic (must position MTC with emergency beacons blocking upwind/upstream traffic and have pilot trucks block both lanes before exiting vehicle!).
+- MECHANISM & INJURIES: While assisting with rig-move equipment at a pullout, a 47-year-old male pilot truck operator's winter parka/harness became entangled in the rear of a heavy-haul jeep and he was dragged ~150–200 metres onto the highway before breaking free.
+  * Hidden Pathology: Severe mangled left lower extremity with arterial femoral/popliteal hemorrhage, severe traumatic brain injury (subdural hematoma, GCS 7), bilateral friction/avulsion injuries across torso, and rapid severe hypothermia (-18C snow contact).
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Unresponsive to voice, withdraws weakly to trapezius pinch (GCS 7 — E1 V2 M4); snoring respirations (tongue partially obstructing airway) with blood-tinged saliva; RR 10/min, irregular; bright red pulsatile arterial bleeding soaking through torn FR winter pants on left thigh; Pupils: left pupil 6 mm sluggish, right 3 mm reactive; SpO2 85% on room air; HR 142 bpm (carotid weak, radial absent); BP 76/42 mmHg; Skin ice-cold, pale, mottled.
+  * Progression: Exsanguination and hypoxic arrest within 4–5 minutes unless tourniquet is applied immediately to left proximal thigh AND airway is opened (jaw thrust + suction + OPA/NPA + BVM ventilation with 15 LPM O2).
+- CRITICAL ALBERTA EMR INTERVENTIONS:
+  1. **Highway scene protection FIRST:** Block traffic with MTC + pilot vehicles/flares, don high-vis PPE/gloves, grab trauma bag + O2 + suction + AED.
+  2. **Immediate XABCDE:** Apply **CAT tourniquet high and tight** on left thigh immediately to stop arterial bleed; open airway with **modified jaw thrust** (manual C-spine), suction mouth, insert **NPA** (preferred over OPA if gag reflex intact, or OPA if no gag), and assist ventilations with **BVM + 15 LPM O2** at 10–12 breaths/min.
+  3. Rapidly load onto backboard/scoop into heated MTC, cut away wet/torn outer layers, wrap in warm blankets (prevent hypothermia), obtain baseline vitals/BGL, and call STARS / ALS immediately for critical polytrauma/TBI intercept.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: Alberta OHS Fatality Investigation Report F-OHS-036172 (January 2013, Alberta).
+  * What Happened: Two pilot truck operators were piloting a rig equipment move; when pulling out onto the highway, one operator became entangled in the back end of a rig jeep and was dragged approximately 200 metres out onto the highway before being freed.
+  * Actual Outcome: The worker died from severe multi-system traumatic injuries. Alberta OHS highlighted strict exclusion zones around moving heavy-haul units, zero loose clothing/straps near pinch points, and positive visual/radio clearance before rolling.
