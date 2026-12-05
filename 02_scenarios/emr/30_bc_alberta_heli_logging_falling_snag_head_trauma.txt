@@ -1,0 +1,23 @@
+SCENARIO ID: EMR-30
+TITLE: Remote Forestry Cutblock - Faller Struck by Falling Dead Snag ("Widowmaker")
+SETTING: Active timber harvesting cutblock west of Rocky Mountain House, AB (November morning, -4C, snow-dusted slash; you are an industrial bush standby EMR stationed in a 4x4 MTC truck at the active landing 300 metres from the falling strip; ground ALS ambulance is 55 minutes out on logging roads; STARS air ambulance dispatch available)
+RESPONDER ROLE: Industrial Standby Emergency Medical Responder (Alberta EMR Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 10:10 during morning timber falling, the buckerman at the landing waves frantically and yells over the bush radio: "Medic to Strip 2 right now—a rotten birch snag snapped off and hit our faller right across his hard hat and shoulder!" Walking carefully through the cutblock with your bags, you find a 49-year-old faller lying unconscious beside a running/idling chainsaw in the snow. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: **CRITICAL OVERHEAD HANG-UPS ("WIDOWMAKERS") & IDLING CHAINSAW:** Scan canopy overhead for leaning/hung-up trees before kneeling beside victim; immediately engage chain brake / shut off idling chainsaw beside victim; uneven snow-covered slash/logs requiring coordinated backboard/basket stretcher carry out to landing; -4C hypothermia.
+- MECHANISM & INJURIES: High-force vertical blunt impact from a falling dead timber snag striking the helmeted head and left shoulder.
+  * Hidden Pathology: Severe **traumatic brain injury (subdural hematoma with rising ICP, GCS 7)**, unstable cervical spine fracture, closed left clavicle/scapular fracture, and left-sided simple pneumothorax.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Unresponsive to voice, localizes/withdraws weakly to trapezius pinch (GCS 7 — E1 V2 M4); snoring respirations with blood-tinged saliva; RR 10/min, irregular; Pupils: **left pupil dilated (6 mm) and sluggish**, right 3 mm reactive; SpO2 85% on room air; HR 56 bpm (full radial); BP 174/100 mmHg (early Cushing's response); Lung sounds: diminished on left side, clear on right; Skin cold, pale.
+  * Progression: Airway obstruction + rising ICP -> respiratory arrest at **5:30 min** unless airway is opened immediately with **modified jaw thrust** (preserving C-spine), suctioned, secured with **NPA/OPA**, and ventilated gently via **BVM + 15 LPM O2** (10–12 breaths/min)!
+- CRITICAL ALBERTA EMR INTERVENTIONS:
+  1. **Bush Scene Safety FIRST:** Scan overhead canopy for hung-up snags, shut off idling chainsaw, don PPE/gloves, bring trauma bag + O2 + suction + BVM + cervical collar + basket/scoop stretcher + AED, and activate **STARS air ambulance + ground ALS** immediately (giving exact GPS/landing zone coordinates).
+  2. **Immediate Airway & C-Spine Rescue:** Hold manual C-spine stabilization, open airway with **modified jaw thrust**, suction blood/saliva, insert **NPA** (or OPA if no gag), and assist ventilations via **BVM + 15 LPM O2** at 10–12 breaths/min.
+  3. Apply cervical collar, package securely in basket/scoop stretcher for carry-out to **heated 4x4 MTC** (-4C), keep head elevated 15–30° (neutral spinal alignment) once packaged, obtain baseline vitals/BGL, and deliver structured **ATMIST radio patch** to STARS / ALS.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: Documented Alberta OHS & WorkSafeBC Forestry Timber Falling Fatality Investigations (Western Canadian Boreal & Foothills cutblocks).
+  * What Happened: While felling timber, a faller was struck by an overhead dead snag ("widowmaker") dislodged during tree fall.
+  * Actual Outcome: Overhead snags and hung-up trees remain the #1 cause of fatal head and spinal trauma in Canadian forestry, requiring strict overhead danger-tree assessment and rapid bush medevac extraction.
