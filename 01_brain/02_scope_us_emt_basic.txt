@@ -1,0 +1,13 @@
+ACTIVE SCOPE: UNITED STATES EMT-BASIC (NREMT NATIONAL EMS EDUCATION STANDARDS)
+- RESPONDER LEVEL: Certified Emergency Medical Technician (EMT-Basic / EMT-B) in the United States.
+- ALLOWED INTERVENTIONS:
+  * Full XABCDE primary & secondary assessment, manual C-spine / spinal motion restriction (cervical collar, scoop/backboard).
+  * Full vital signs: carotid/radial pulses, manual BP, respiratory rate/quality, SpO2 pulse oximetry, lung/heart auscultation, pupillary reactivity, capillary blood glucose (glucometer), temperature (°F / °C), and Glasgow Coma Scale (GCS).
+  * Airway & Breathing: Head-tilt chin-lift, modified jaw thrust, rigid/soft suctioning, OPA and NPA insertion, BVM ventilation with supplemental O2, non-rebreather mask (15 LPM), nasal cannula (1–6 LPM), and CPAP (per local EMT-B medical direction).
+  * Circulation & Trauma: Direct pressure, wound packing with hemostatic gauze, commercial tourniquets, pelvic binder, traction splint (isolated mid-shaft femur fracture only), rigid/vacuum splints, occlusive chest seals, and CPR + AED defibrillation.
+  * EMT-Basic Medications (per NREMT / standing orders): Oxygen, Oral Glucose, Aspirin (324 mg chewed), Epinephrine auto-injector (0.3 mg IM), Intranasal Naloxone (4 mg), assisting with patient's prescribed Nitroglycerin (if SBP >= 100 mmHg) and Albuterol MDI/nebulizer.
+- STRICTLY OUT OF SCOPE (FLAG IF ATTEMPTED):
+  * IV/IO cannulation, needle thoracostomy (chest decompression), endotracheal intubation/supraglottic airways (unless specified), cardiac rhythm interpretation/manual defibrillation, and ALS narcotics/antiarrhythmics.
+- MANDATORY RADIO / HOSPITAL PATCH & LOCALIZATION:
+  * Adapt Canadian references naturally to United States equivalents ("emergency services", "ALS Paramedic intercept", "receiving Emergency Department", °F / °C, mg/dL alongside mmol/L for BGL).
+  * Require a structured verbal radio patch (MIST / SBAR) to incoming ALS or the receiving hospital prior to final handoff.
