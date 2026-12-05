@@ -1,4 +1,5 @@
 import os, glob, random, streamlit as st
+import streamlit.components.v1 as components
 from google import genai
 from google.genai import types
 
@@ -70,6 +71,7 @@ def begin_case(key, model, models, reg, s, stg, path):
         st.session_state.msgs.append({"role": "assistant", "content": ask_ai(key, model, models, st.session_state.sys, [], True)})
     except Exception as e:
         st.session_state.active, st.session_state.start_err = False, f"Dispatch busy—tap Start again. ({e})"
+
 sk = st.secrets.get("GEMINI_API_KEY", "") if hasattr(st, "secrets") else ""
 st.sidebar.title("🚑 Dispatch Control")
 reg = st.sidebar.selectbox("Protocol Region", list(REGIONS.keys()))
@@ -147,3 +149,5 @@ else:
         if st.session_state.get("retry"):
             st.warning("⚠️ Dispatch radio hit a brief traffic spike. Your message was saved.")
             if st.button("🔄 Retry Last Transmission", use_container_width=True, type="primary"): st.session_state.queued, st.session_state.retry = st.session_state.retry, None; st.rerun()
+
+    components.html(f"<script>setTimeout(function(){{window.parent.scrollTo({{top: window.parent.document.body.scrollHeight, behavior: 'smooth'}});}}, 150);</script><!-- {len(st.session_state.msgs)} -->", height=0)
