@@ -1,0 +1,23 @@
+SCENARIO ID: US-IND-12
+TITLE: Permian Basin Workover Rig - Traveling Block / Swabbing Line Strike on Rig Floor
+SETTING: Remote oil well servicing / workover lease near Andrews, TX (April afternoon, 78°F / 26°C; you are a standby industrial EMT-Basic stationed in a mobile medical unit 70 yards from the workover rig; county ALS ambulance is 26 minutes out; air medical helicopter dispatch available)
+RESPONDER ROLE: Industrial Standby EMT-Basic (NREMT Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 14:45 during well swabbing and tubing work, a sharp snap echoes from the derrick followed by a heavy crash on the rig floor and the rig operator hitting the emergency horn. Over the site radio, the toolpusher shouts: "Medic to the rig floor now—the traveling block two-blocked and dropped heavy rigging onto a floorhand!" What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: **OVERHEAD SUSPENDED RIGGING & HIGH-PRESSURE WELLHEAD:** Confirm drawworks brake is locked out and overhead rigging/tubing is secured before stepping onto the rig floor; slick oil-base workover fluid on steel grating; steep narrow rig stairs requiring coordinated scoop/backboard extraction.
+- MECHANISM & INJURIES: High-force falling steel traveling block/swivel assembly striking a 31-year-old male floorhand across the right shoulder, chest, and pelvis.
+  * Hidden Pathology: Unstable open-book pelvic fracture with severe retroperitoneal internal hemorrhage, right clavicle/scapular fracture, right-sided simple pneumothorax, and suspected thoracolumbar spinal trauma.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Responsive to verbal stimuli (GCS 13 — E3 V4 M6), groaning in severe hip and back pain; Airway patent; RR 28/min, shallow; SpO2 89% on room air; HR 138 bpm (weak, thready radial); BP 84/50 mmHg; Lung sounds: diminished on right side, clear on left; Pelvis: obvious asymmetry/instability if visually/gently assessed once (do NOT rock pelvis repeatedly!); Skin pale, cool, diaphoretic.
+  * Progression: Decompensated hemorrhagic shock—if **pelvic binder**, high-flow O2 (15 LPM NRB), careful scoop extraction off rig floor, and urgent **Air Medical / ALS** activation are delayed past 6 minutes, BP falls to 64/36 mmHg and GCS drops to 8.
+- CRITICAL EMT-BASIC INTERVENTIONS:
+  1. **Scene safety FIRST:** Verify drawworks/overhead rigging is locked out before stepping onto rig floor, don PPE/gloves, bring trauma bag + O2 + pelvic binder + scoop/backboard + AED, and call emergency services for **Air Medical helicopter + ALS** immediately.
+  2. **Immediate XABCDE:** Manual C-spine/spinal motion restriction, apply **high-flow O2 (15 LPM NRB)** immediately, expose FR coveralls to inspect chest/abdomen/pelvis, and apply a **commercial pelvic binder** centered over the greater trochanters + bind legs together.
+  3. Scoop/log-roll carefully off rig floor into air-conditioned/sheltered medical unit, cover with warm blanket (shock prevention), obtain baseline vitals/BGL, and deliver structured **MIST/SBAR radio patch** to Air Medical / ALS.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: Documented OSHA Oil & Gas Well Servicing / Workover Rig Two-Blocking & Falling Object Fatality Investigations (Permian Basin, Texas; OSHA Oil & Gas Well Drilling & Servicing Standard).
+  * What Happened: During well servicing/swabbing operations, the traveling block contacted the crown block ("two-blocking") without a functioning crown-o-matic safety shutoff, snapping the wireline and dropping heavy steel rigging onto the rig floor.
+  * Actual Outcome: OSHA data identifies struck-by falling rigging and two-blocking as leading causes of fatal trauma on workover rigs, emphasizing crown-saver devices and strict exclusion zones beneath hoisted loads.
