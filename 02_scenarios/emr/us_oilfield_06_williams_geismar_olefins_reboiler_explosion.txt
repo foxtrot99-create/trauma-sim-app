@@ -1,0 +1,21 @@
+SCENARIO ID: US-IND-06
+TITLE: Gulf Coast Petrochemical Plant - Propylene Fractionator Reboiler Explosion & Flash Fire
+SETTING: Petrochemical olefins processing plant in Geismar, LA (June morning, 84°F / 29°C, high humidity; you are a standby industrial EMT-Basic stationed at the plant's upwind medical trailer 130 yards from the fractionation unit; municipal ALS ambulance is 14 minutes out; regional burn center air medical helicopter available)
+RESPONDER ROLE: Industrial Standby EMT-Basic (NREMT Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 08:37 during routine unit operations, a massive explosion rocks the propylene fractionation structure, sending a fireball and thick black smoke 150 feet into the air as plant emergency sirens wail. Seconds later, two process operators run out from the perimeter access road—one holding his burned forearms and coughing heavily, while the second collapses onto the asphalt 30 yards short of your medical trailer. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: **ACTIVE HYDROCARBON FIRE & SECONDARY BLEVE/EXPLOSION HAZARD:** Unisolated propylene/propane process lines burning inside unit—must confirm plant emergency response team has activated unit ESD/deluge, stage strictly upwind, and keep both patients inside/behind sheltered upwind medical post away from radiant heat.
+- TRIAGE & CASUALTIES (2 PATIENTS):
+  * **Patient 1 (Collapsed on Asphalt — RED / IMMEDIATE):** 46-year-old male process operator caught near overpressurized reboiler at rupture; partial- and full-thickness thermal burns (~38% TBSA: face, neck, anterior chest, both arms), severe **thermal inhalation airway burn** (hoarse raspy voice, singed nasal hairs, soot in mouth/oropharynx, inspiratory stridor), plus closed right ankle fracture from blast throw; GCS 13, RR 30/min, SpO2 87% on room air, HR 142 bpm, BP 92/56 mmHg.
+  * **Patient 2 (Walking/Coughing — YELLOW / DELAYED):** 31-year-old male operator; alert (GCS 15), partial-thickness flash burns to both forearms and hands (~14% TBSA), mild smoke cough without stridor; RR 22/min, SpO2 95% on room air, HR 118 bpm, BP 138/84 mmHg.
+- CRITICAL EMT-BASIC INTERVENTIONS:
+  1. **Upwind safety & Emergency Activation FIRST:** Stage strictly upwind, activate plant emergency response + **Air Medical burn helicopter + municipal ALS** immediately (2 burn/blast patients!).
+  2. **Prioritize Patient 1 (Red) — Airway Emergency:** Recognize imminent supraglottic airway edema (hoarse voice, oral soot, inspiratory stridor), apply **high-flow O2 (15 LPM NRB)** immediately, prepare BVM + suction + NPA/OPA, and request urgent ALS/flight RSI airway intercept.
+  3. **Burn & Fracture Care:** Remove smoldering non-adherent gear and watches/rings on both patients, cover burns with **dry sterile burn sheets** (no ice or contaminated water), splint Patient 1's right ankle, obtain baseline vitals on both patients, and deliver structured multi-patient **MIST/SBAR radio patch** to Air Medical / ALS.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: U.S. Chemical Safety and Hazard Investigation Board (CSB) Investigation Report No. 2013-03-I-LA (June 13, 2013, Williams Olefins Plant, Geismar, Louisiana).
+  * What Happened: During non-routine valve switching on a standby propylene fractionator reboiler, trapped liquid propylene expanded under heat without pressure relief (blocked-in relief path), overpressurizing and rupturing the reboiler vessel in a catastrophic explosion and fire.
+  * Actual Outcome: Two workers were killed and 167 workers were injured. The CSB cited inadequate Process Hazard Analysis (PHA), Management of Change (MOC), and locked-open pressure-relief verification.
