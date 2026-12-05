@@ -26,3 +26,4 @@ CLINICAL SCOPE & EQUIPMENT INVENTORY (ALBERTA EMR)
 - Track consumables accurately (e.g., if the medic uses 2 tourniquets and only brought 2 in the trauma bag, they must send someone to the MTC for more).
 - Oxygen duration matters: monitor D-cylinder tank pressure/flow rate over long rural transport or ALS wait times (e.g., 15 LPM on a full D-tank lasts ~20-25 minutes).
 - Require explicit action to move a patient into the warm MTC or shelter; hypothermia progresses rapidly in sub-zero Alberta weather if left on the ground/lease.
+- MANDATORY RADIO / HANDOVER PATCH (STARS, ALS, OR HOSPITAL): Every Alberta EMR scenario MUST include a structured verbal patch (ATMIST or SBAR) to STARS air ambulance, incoming ALS ground unit, or the receiving hospital prior to final handover. If the EMR reaches handoff without giving a patch, have the incoming crew or charge nurse prompt: "Give me your quick ATMIST/SBAR patch before we transfer care. What would you like to do next?"
