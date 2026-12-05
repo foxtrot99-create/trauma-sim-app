@@ -1,0 +1,21 @@
+SCENARIO ID: US-IND-03
+TITLE: Gulf Coast Refinery Turnaround - Contractor Crew Exposed to H2S Opening Amine Piping
+SETTING: Petrochemical refinery sulfur recovery / amine unit turnaround in Deer Park, TX (October afternoon, 82°F / 28°C; you are a standby turnaround EMT-Basic stationed at an upwind medical post 90 yards from the process unit; refinery emergency response team with SCBAs is 6 minutes out; municipal ALS ambulance is 12 minutes out)
+RESPONDER ROLE: Industrial Standby EMT-Basic (NREMT Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 16:40 during a refinery unit turnaround, a loud hiss and rotten-egg odor burst from an open flanged pipe spool on the second-level grating, triggering the unit's area H2S sirens. Two pipefitters scramble down the ladder coughing and gagging—one collapses onto the concrete pad at the base of the ladder while the second stumbles toward your medical post holding his burning eyes. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: **CRITICAL DOWNWIND H2S PLUME & UNISOLATED PIPING:** Contractor crew opened a pressurized flange containing high-concentration H2S amine gas instead of the isolated line; area H2S alarm active (must stay strictly upwind, never enter unit perimeter without SCBA, and pull Patient 1 upwind ONLY if at the safe upwind boundary or wait for refinery SCBA rescue team!).
+- TRIAGE & CASUALTIES (2 PATIENTS):
+  * **Patient 1 (Collapsed at Base of Ladder — RED / IMMEDIATE):** 43-year-old male pipefitter exposed to high-concentration H2S plume; unresponsive (GCS 6 — E1 V1 M4), shallow snoring respirations at 8/min with frothy secretions, weak radial pulse 128 bpm, SpO2 81% on room air, BP 88/52 mmHg, cyanotic lips.
+  * **Patient 2 (Stumbling Upwind — YELLOW / DELAYED):** 29-year-old male pipefitter helper; alert (GCS 15), severe eye pain/blepharospasm (H2S keratoconjunctivitis), coughing, headache, nausea; RR 26/min, SpO2 93% on room air, HR 124 bpm, BP 144/88 mmHg, scattered wheezes.
+- CRITICAL EMT-BASIC INTERVENTIONS:
+  1. **Upwind safety & Refinery Emergency Activation:** Sound/confirm refinery emergency response (SCBA rescue) + municipal ALS dispatch immediately; keep strictly upwind and establish upwind casualty collection area.
+  2. **Prioritize Patient 1 (Red):** Strip H2S-contaminated outer coveralls/vest (prevent off-gassing in medical trailer), open airway with **modified jaw thrust + OPA/NPA**, **suction frothy secretions**, and assist ventilations immediately with **BVM + 100% O2 (15 LPM)** at 10–12 breaths/min.
+  3. **Treat Patient 2 (Yellow):** Remove contaminated outer gear, apply **high-flow O2 (15 LPM NRB)**, irrigate both eyes copiously with **sterile normal saline** for 15+ minutes, obtain full baseline vitals on both patients, and deliver structured **MIST/SBAR patch** to refinery/municipal ALS.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: U.S. Chemical Safety and Hazard Investigation Board (CSB) Investigation Report No. 2025-01-I-TX (October 10, 2024, PEMEX Deer Park Refinery, Deer Park, Texas).
+  * What Happened: Contract workers performing maintenance during a turnaround mistakenly opened a flange on a pressurized piping segment containing hydrogen sulfide (H2S) instead of the isolated line, releasing over 27,000 pounds of H2S gas.
+  * Actual Outcome: Two contract workers were fatally injured and 13 additional workers required medical treatment for H2S exposure. The CSB emphasized physical blind-flange verification, clear line-break tagging, and continuous personal H2S monitoring.
