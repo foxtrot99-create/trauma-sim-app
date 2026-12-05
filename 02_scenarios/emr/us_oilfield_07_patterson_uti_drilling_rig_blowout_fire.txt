@@ -1,0 +1,23 @@
+SCENARIO ID: US-IND-07
+TITLE: West Texas Drilling Rig - Gas Kick Blowout & Derrick Fire During Trip-Out
+SETTING: Remote Permian Basin drilling rig near Gardendale / Odessa, TX (November afternoon, 66°F / 19°C, brisk wind; you are a standby industrial EMT-Basic stationed in a mobile medical unit 100 yards upwind from the rig substructure; county ALS ambulance is 24 minutes out; air medical helicopter dispatch available)
+RESPONDER ROLE: Industrial Standby EMT-Basic (NREMT Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 14:20 while tripping drill pipe out of the hole, drilling mud suddenly erupts out of the rotary table, igniting instantly in a roaring flash fire across the rig floor. As the crew scrambles off the rig floor, a 30-year-old derrickhand/floorhand slides down the emergency escape line / stairs and collapses hard onto the caliche pad with his FR coveralls smoking and his right leg bent awkwardly beneath him. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: Active natural gas well blowout fire at the rig floor + falling burning debris from derrick (must NOT approach rig substructure; have rig hands/toolpush drag/assist patient upwind to safe perimeter or stage upwind at safe distance before treating!).
+- MECHANISM & INJURIES: Sudden gas-kick flash fire combined with high-impact fall from rig stairs/escape line onto compacted caliche gravel.
+  * Hidden Pathology: Partial-thickness flash burns to face, neck, and hands (~15% TBSA) with mild soot inhalation, closed unstable **right mid-shaft femur fracture** with internal thigh hemorrhage, and suspected cervical/lumbar spinal trauma.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Alert, agitated, grimacing in severe leg and burn pain (GCS 14); mildly hoarse voice with singed eyebrows (no severe stridor yet, but airway swelling risk present); RR 26/min; SpO2 91% on room air; HR 136 bpm (weak radial); BP 90/56 mmHg; Lung sounds: clear with faint scattered wheezes; Right thigh: swollen, deformed, shortened, tense; Skin pale, cool, diaphoretic.
+  * Progression: Progressive hypovolemic shock from internal femur bleeding + potential airway edema—if high-flow O2 (15 LPM NRB), right femur splinting (Sager/traction splint once pelvis confirmed stable, or board/vacuum splint), warmth, and early **Air Medical / ALS** activation are delayed past 7 minutes, BP drops to 72/44 mmHg.
+- CRITICAL EMT-BASIC INTERVENTIONS:
+  1. **Scene safety & upwind perimeter FIRST:** Stay clear of burning rig substructure, confirm patient is safely upwind, don PPE/gloves, and call emergency services for **Air Medical helicopter + ALS + Fire** immediately.
+  2. **Immediate XABCDE:** Manual C-spine stabilization, apply **high-flow O2 (15 LPM NRB)** immediately (watching closely for airway swelling), remove smoldering non-adherent gear/rings, and cover face/hand burns with **dry sterile burn sheets**.
+  3. Assess pelvis stability -> splint right femur (Sager/traction splint if pelvis intact and no knee/ankle injury, or rigid splint + bind legs together; recheck pedal pulse/CSM), scoop onto backboard into medical unit, cover with warm blanket (shock prevention), obtain full baseline vitals/BGL, and deliver structured **MIST/SBAR radio patch** to Air Medical / ALS.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: U.S. Chemical Safety and Hazard Investigation Board (CSB) Investigation Report No. 2008-01-I-TX & OSHA Drilling Rig Blowout Enforcement (Gardendale, Texas).
+  * What Happened: Failure to keep the wellbore full of heavy drilling mud while tripping pipe out of the hole allowed high-pressure formation gas to enter the well (swabbing/gas kick), blowing out onto the rig floor and igniting.
+  * Actual Outcome: Multiple crew members suffered fatal or critical thermal and escape-fall trauma. The CSB emphasized continuous trip-tank mud volume monitoring, early blowout preventer (BOP) closure, and safe escape-line landing zones.
