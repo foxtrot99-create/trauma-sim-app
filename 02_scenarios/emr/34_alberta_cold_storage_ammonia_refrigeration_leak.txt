@@ -1,0 +1,21 @@
+SCENARIO ID: EMR-34
+TITLE: Industrial Cold-Storage & Ice Plant - Anhydrous Ammonia (NH3) Compressor Leak
+SETTING: Commercial refrigerated warehouse & ice plant in Red Deer / Lethbridge, AB (July afternoon, 27°C outside / -10°C inside cold storage; you are an industrial standby EMR covering plant ammonia compressor maintenance from your medical post outside the mechanical room; municipal Fire Hazmat with Level-A suits/SCBAs is 7 minutes out; municipal ALS ambulance is 9 minutes out)
+RESPONDER ROLE: Industrial Standby Emergency Medical Responder (Alberta EMR Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 13:45 during refrigeration maintenance, a sharp pungent ammonia odor and white vapor cloud blast from the mechanical compressor room doorway, setting off the plant's strobe alarms! One refrigeration mechanic sprints out the door coughing violently and holding his burning eyes, while a second mechanic collapses face-down just inside the foggy mechanical room threshold. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: **CRITICAL TOXIC & CORROSIVE ANHYDROUS AMMONIA (NH3) IDLH PLUME:** Anhydrous ammonia is intensely corrosive to moist eyes, lungs, and sweaty skin—entering the mechanical room without an **SCBA and chemical splash protection** causes instant laryngeal spasm, corneal blindness, and responder death! Must **NOT enter the vapor cloud without SCBA**, stage strictly upwind, activate **Municipal Fire Hazmat + ALS** immediately, and treat Patient 1 upwind while waiting for Hazmat SCBA team to extract Patient 2 at ~7:00 min!
+- TRIAGE & CASUALTIES (2 PATIENTS):
+  * **Patient 2 (Extracted From Mechanical Room by Fire Hazmat at 7:00 min — RED / IMMEDIATE):** 53-year-old male chief refrigeration operator; unresponsive (GCS 5 — E1 V1 M3), severe **chemical airway burns & laryngeal edema** (loud inspiratory stridor, copious frothy secretions), RR 8/min shallow, SpO2 76% on room air, HR 140 bpm, BP 84/50 mmHg, chemical burns to face/eyes/forearms.
+  * **Patient 1 (Sprinted Upwind — YELLOW / DELAYED):** 29-year-old male apprentice; alert (GCS 15), severe eye pain/tearing, burning throat, hoarse cough, chemical erythema on neck/hands; RR 26/min, SpO2 91% on room air, HR 128 bpm, BP 146/90 mmHg, diffuse wheezes.
+- CRITICAL ALBERTA EMR INTERVENTIONS:
+  1. **Zero Unprotected Ammonia Entry & Hazmat Activation FIRST:** Stay strictly upwind outside the ammonia plume, prevent anyone from entering the mechanical room without SCBA, and call **Municipal Fire Hazmat + Multi-Unit ALS** immediately.
+  2. **Immediate Decon, Eye Irrigation & Airway Care for Patient 1:** Wearing chemical-resistant gloves/splash shield, strip ammonia-contaminated outer clothing, **irrigate both eyes copiously with sterile normal saline/water for 15–20 minutes**, and apply **high-flow O2 (15 LPM NRB)** (monitoring closely for delayed airway stridor!).
+  3. **Receive & Ventilate Patient 2 Upon SCBA Extraction:** Strip contaminated clothing outside enclosed cab, open airway with **modified jaw thrust + OPA/NPA**, **suction frothy secretions thoroughly**, ventilate immediately via **BVM + 15 LPM O2**, irrigate eyes/chemical skin burns with copious saline/water, obtain baseline vitals on both patients, and deliver structured multi-patient **ATMIST/SBAR patch** to ALS.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: Documented Western Canadian Anhydrous Ammonia Refrigeration Fatality Investigations (including the 2017 Fernie Memorial Arena tragedy & Alberta industrial cold-storage OHS investigations).
+  * What Happened: Anhydrous ammonia leaked from a compromised refrigeration chiller/compressor system inside an enclosed mechanical room, overcoming workers who lacked supplied-air respiratory protection.
+  * Actual Outcome: Investigators enforced mandatory remote emergency shutdown switches outside mechanical rooms, continuous ammonia detection alarms, and strict zero-entry protocols for responders without SCBA.
