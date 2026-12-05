@@ -1,0 +1,23 @@
+SCENARIO ID: US-IND-19
+TITLE: Gulf Coast Chemical Plant - Butadiene Tower Explosion & Flying Shrapnel Trauma
+SETTING: Petrochemical processing facility in Port Neches, TX (November night, 01:00, 54°F / 12°C; you are a standby industrial EMT-Basic stationed at the plant's upwind gate medical post 180 yards from the butadiene unit; plant fire brigade is 4 minutes out; county ALS ambulance is 12 minutes out)
+RESPONDER ROLE: Industrial Standby EMT-Basic (NREMT Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 01:00 during night shift operations, a massive explosion rocks the butadiene processing unit—lighting up the night sky with a towering fireball and showering steel shrapnel across the plant roadways! Moments later, a 47-year-old night-shift operator stumbles toward your gate post holding a heavily bleeding left thigh while coughing smoke and complaining of chest pain. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: **CRITICAL IMMINENT BLEVE (BOILING LIQUID EXPANDING VAPOR EXPLOSION) & CARCINOGENIC BUTADIENE PLUME:** Secondary pressure vessels inside the unit are engulfed in flame and at imminent risk of a catastrophic BLEVE fireball! Responder MUST **immediately load the patient and evacuate upwind outside the plant blast zone** while activating Plant Emergency + County ALS + Air Medical!
+- MECHANISM & INJURIES: Blast wave throw and high-velocity steel shrapnel impact during petrochemical tower rupture.
+  * Hidden Pathology: Deep penetrating shrapnel wound to left lateral/anterior thigh with **brisk arterial hemorrhage**, closed left rib fractures (ribs 4–6) with simple pneumothorax, and mild smoke inhalation.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Alert, anxious, pale, limping badly (GCS 15); **bright red pulsatile arterial bleeding** soaking through left FR pant leg; Airway patent (no stridor); RR 26/min, painful; SpO2 90% on room air; HR 138 bpm (weak right radial); BP 86/52 mmHg; Lung sounds: diminished on left side, clear on right; Skin cool, pale, clammy.
+  * Progression: Exsanguination from left thigh arterial wound + imminent secondary BLEVE hazard—if a **high-and-tight CAT tourniquet** is NOT applied on the left proximal thigh within **4:00 min** and the responder stays inside the blast perimeter, patient progresses to profound hemorrhagic shock (BP 62/34 mmHg) and faces secondary explosion injury!
+- CRITICAL EMT-BASIC / PREHOSPITAL INTERVENTIONS:
+  1. **Bleeding Control & Upwind Evacuation FIRST:** Don PPE/gloves, immediately apply a **high-and-tight CAT tourniquet** on the left proximal thigh (noting exact time) to stop arterial hemorrhage, load patient into mobile medical unit/vehicle, and **relocate upwind outside the plant BLEVE perimeter** while calling **Plant Emergency + County ALS + Air Medical**!
+  2. **Breathing & Chest Assessment:** Apply **high-flow O2 (15 LPM NRB)** immediately, expose left chest wall to inspect for penetrating shrapnel/flail segment, and monitor breath sounds closely for tension pneumothorax development.
+  3. Keep patient warm (54°F/12°C night air + hemorrhagic shock), obtain full baseline vitals (right-arm BP, radial/carotid pulse, SpO2, lung sounds, BGL), and deliver structured **MIST/SBAR radio patch** to County ALS / Air Medical.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: U.S. Chemical Safety and Hazard Investigation Board (CSB) Investigation Report No. 2020-03-I-TX (November 27, 2019, TPC Group Port Neches Operations, Port Neches, Texas).
+  * What Happened: Polymer buildup ("popcorn polymer") ruptured piping inside a butadiene distillation tower, triggering a massive explosion followed hours later by a secondary BLEVE fireball that forced the evacuation of 50,000 residents.
+  * Actual Outcome: Three workers were injured on site and over $450 million in damage occurred. The CSB cited dead-leg polymer management, remotely operated emergency isolation valves, and immediate upwind evacuation protocols.
