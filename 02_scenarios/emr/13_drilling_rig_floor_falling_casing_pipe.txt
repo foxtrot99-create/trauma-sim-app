@@ -1,0 +1,23 @@
+SCENARIO ID: EMR-13
+TITLE: Service / Drilling Rig Floor - Falling Casing Pipe Joint Strike
+SETTING: Active well servicing / hydrocarbon storage well lease near Fort Saskatchewan / Redwater, AB (October afternoon, 6C; you are in your MTC parked near the lease gate; ground ALS 25 minutes away)
+RESPONDER ROLE: Industrial Standby Emergency Medical Responder (Alberta EMR Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+Sitting in your MTC watching rig pipe-handling operations, you hear a sharp metallic snap from the derrick followed by a heavy crash on the rig floor and the driller hitting the emergency horn. Over the radio, the toolpush shouts: "Medic to the rig floor now—a casing joint dropped out of the elevators and hit a roughneck!" What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: Overhead suspended pipe/elevators on rig floor (must confirm pipe-handling equipment is locked out/secured before stepping onto rig floor); slippery drilling mud/invert on steel grating; awkward steep stairs to rig floor requiring coordinated backboard/basket stretcher extraction.
+- MECHANISM & INJURIES: While pulling casing pipe from a hydrocarbon storage well, a heavy steel pipe joint separated from the handling plug/elevators and struck a 26-year-old male roughneck across the left shoulder, back, and pelvis.
+  * Hidden Pathology: Unstable open-book pelvic fracture with severe retroperitoneal internal hemorrhage, left scapular/clavicle fracture, and suspected thoracolumbar spinal injury.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Responsive to verbal stimuli (GCS 13 — E3 V4 M6), groaning in severe lower back/hip pain; Airway patent; RR 26/min; SpO2 93% on room air; HR 134 bpm (weak, thready radial); BP 88/54 mmHg; Lung sounds clear bilaterally; Pelvis: obvious asymmetry/instability if visually inspected or gently assessed once (must NOT rock/spring pelvis repeatedly!); Lower extremities: pale, cool, delayed cap refill (4 sec), weak pedal pulses.
+  * Progression: Decompensated hemorrhagic shock—if pelvic binder is NOT applied, patient is moved roughly without spinal/pelvic stabilization, or rapid ALS/hospital transport is delayed past 8 minutes, BP drops to 68/40 mmHg, HR 152 bpm, GCS drops to 8 (unresponsive).
+- CRITICAL ALBERTA EMR INTERVENTIONS:
+  1. Scene size-up/PPE, confirm overhead rig hoisting gear is secured before entering rig floor, bring trauma bag + O2 + pelvic binder/scoop/backboard.
+  2. Manual C-spine/spinal motion restriction, high-flow O2 (15 LPM NRB), expose FR coveralls to inspect chest/abdomen/pelvis without aggressive pelvic rocking, and apply a **commercial pelvic binder** centered over the greater trochanters (or improvised sheet wrap) + secure legs together.
+  3. Scoop/log-roll carefully off rig floor into heated MTC, prevent hypothermia aggressively (lethal triad of trauma), obtain full baseline vitals, and activate rapid ALS/STARS intercept with clear ATMIST handover.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: Alberta OHS Fatality Investigation Report F-OHS-050759 (October 2013, Alberta).
+  * What Happened: While removing casing pipe from a hydrocarbon storage well, a pipe joint separated from the handling plug, fell, and struck a worker on the rig floor.
+  * Actual Outcome: The worker was fatally injured from massive blunt-force trauma. Alberta OHS emphasized positive mechanical latching/inspection of handling plugs and strict exclusion zones beneath suspended tubulars.
