@@ -11,12 +11,7 @@ SCOPES = {
     "Standard / Intermediate First Aid Level C": {"brain": "02_scope_first_aid_c.txt", "folder": "first_aid", "cap": "Canadian Red Cross & Alberta OHS Standard First Aid Level C • Strict Sensory-Only Simulation"},
     "Alberta EMR (Emergency Medical Responder)": {"brain": "02_scope_alberta_emr.txt", "folder": "emr", "cap": "Alberta EMR Scope • Real-World Field & Standby Simulation"}
 }
-SETTINGS = {
-    "All Alberta EMR Scenarios (Mixed)": "all",
-    "Oilfield & Industrial Standby (MTC / Lease)": "oilfield",
-    "Non-Emergency Medical Transport (NEMT)": "nemt",
-    "Event & Community Medical Standby (Solo EMR)": "event"
-}
+SETTINGS = {"All Alberta EMR Scenarios (Mixed)": "all", "Oilfield & Industrial Standby (MTC / Lease)": "oilfield", "Non-Emergency Medical Transport (NEMT)": "nemt", "Event & Community Medical Standby (Solo EMR)": "event"}
 
 def load_brain(s):
     return "\n\n===\n\n".join(open(os.path.join(BRAIN_DIR, f), encoding="utf-8").read() for f in ["01_examiner_rules.txt", SCOPES[s]["brain"], "03_debrief_rubric.txt"] if os.path.exists(os.path.join(BRAIN_DIR, f)))
@@ -40,13 +35,9 @@ def ask_ai(key, primary, all_models, sys_prompt, msgs, is_start=False):
     for m in ([primary] + [x for x in all_models if x != primary][:4]):
         try:
             g = "gemma" in m.lower()
-            if is_start:
-                pr = ("SYSTEM RULES & SCENARIO:\n" + sys_prompt + "\n\nBegin simulation now. Deliver ONLY initial dispatch/scene alert and ask What would you like to do next?") if g else "Begin simulation now. Deliver ONLY initial dispatch/scene alert and ask What would you like to do next?"
-                r = client.models.generate_content(model=m, contents=pr, config=None if g else types.GenerateContentConfig(system_instruction=sys_prompt, temperature=0.3))
-            else:
-                h = [types.Content(role="user", parts=[types.Part.from_text(text="FOLLOW STRICTLY:\n" + sys_prompt)]), types.Content(role="model", parts=[types.Part.from_text(text="Understood.")])] if g else []
-                for x in msgs: h.append(types.Content(role="user" if x["role"] == "user" else "model", parts=[types.Part.from_text(text=x["content"])]))
-                r = client.models.generate_content(model=m, contents=h, config=None if g else types.GenerateContentConfig(system_instruction=sys_prompt, temperature=0.3))
+            pr = ("SYSTEM RULES & SCENARIO:\n" + sys_prompt + "\n\nBegin simulation now. Deliver ONLY initial dispatch/scene alert and ask What would you like to do next?") if g else "Begin simulation now. Deliver ONLY initial dispatch/scene alert and ask What would you like to do next?"
+            h = ([types.Content(role="user", parts=[types.Part.from_text(text="FOLLOW STRICTLY:\n" + sys_prompt)]), types.Content(role="model", parts=[types.Part.from_text(text="Understood.")])] if g else []) + [types.Content(role="user" if x["role"] == "user" else "model", parts=[types.Part.from_text(text=x["content"])]) for x in msgs]
+            r = client.models.generate_content(model=m, contents=pr if is_start else h, config=None if g else types.GenerateContentConfig(system_instruction=sys_prompt, temperature=0.3))
             if r and r.text:
                 st.session_state.working_model = m
                 return r.text
@@ -91,8 +82,7 @@ mode = st.sidebar.radio("Dispatch Mode", ["Random Dispatch (Blind)", "Select Spe
 sel = paths[names.index(st.sidebar.selectbox("Choose Scenario", names))] if (mode == "Select Specific Case" and paths) else (random.choice(paths) if paths else None)
 
 if st.sidebar.button("🚨 Start / Reset Simulation", use_container_width=True, type="primary") and api_key and model and paths:
-    pool = [p for p in paths if p != st.session_state.get("last_path")] or paths
-    begin_case(api_key.strip(), model, models, scope, sb_stg, random.choice(pool) if mode == "Random Dispatch (Blind)" else sel)
+    begin_case(api_key.strip(), model, models, scope, sb_stg, random.choice([p for p in paths if p != st.session_state.get("last_path")] or paths) if mode == "Random Dispatch (Blind)" else sel)
     st.rerun()
 
 cur_scope, cur_stg = st.session_state.get("active_scope", scope), st.session_state.get("active_setting", sb_stg)
@@ -136,3 +126,7 @@ else:
             st.rerun()
     else:
         txt = st.text_input("Your Response (press Enter or click Send Action):", key=f"box_{st.session_state.get('case_num', 0)}_{len(st.session_state.msgs)}", on_change=on_enter, placeholder="State your exact actions, assessments, and tools...")
+        if st.button("📡 Send Action", use_container_width=True, type="primary") and txt.strip():
+            st.session_state.queued = txt.strip()
+            st.rerun()
+        c1, c2 = st.columns(2)
