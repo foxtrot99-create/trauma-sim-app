@@ -1,0 +1,23 @@
+SCENARIO ID: EMR-35
+TITLE: Highway Overpass Construction - Steel Bridge Girder Rolls & Traps Ironworker
+SETTING: Major highway overpass construction project near Edmonton / Red Deer, AB (October morning, 3C; you are an industrial construction standby EMR stationed in a site medical trailer 60 metres from the bridge abutment; municipal Fire Technical Rescue & ALS ambulance are 10 minutes out)
+RESPONDER ROLE: Industrial Standby Emergency Medical Responder (Alberta EMR Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 09:30 during crane placement of a massive steel bridge girder, a loud metallic groan echoes across the site followed by a deafening crash as the girder rolls sideways onto the temporary falsework! Over the site radio, the crane superintendent shouts: "Medic to Pier 2 immediately—an ironworker is pinned from the waist down under the flange of the rolled girder!" What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: **CRITICAL UNSTABLE SUSPENDED STEEL GIRDER & SECONDARY SHIFT HAZARD:** A 40-ton steel girder resting on buckled temporary shoring can shift or roll further at any second—must **confirm crane/rigging crew has tensioned/cribbed the girder safely** before kneeling underneath, keep non-essential workers clear, and activate **Fire Heavy Rescue + ALS** immediately!
+- MECHANISM & INJURIES: Prolonged heavy steel flange compression across the pelvis and both proximal thighs (**pelvic crush + crush syndrome + internal hemorrhage**), freed once Fire Heavy Rescue lifts the girder with pneumatic airbags/cribbing at ~10 minutes.
+  * Hidden Pathology: Unstable lateral-compression pelvic fracture with retroperitoneal hemorrhage, bilateral thigh crush injury (**high risk for sudden hyperkalemic cardiac arrest upon girder lift!**), and 3C ground hypothermia.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–10:00 min (Pinned Under Girder): Alert, anxious, in severe pain (GCS 14); Airway patent; RR 26/min; SpO2 93% on room air; HR 134 bpm (weak radial); BP 94/60 mmHg; Skin pale, cold.
+  * 10:00 min (Immediately Upon Airbag Lift/Extrication): Drowsy, dizzy (GCS 12 — E3 V3 M6), BP drops sharply to **76/44 mmHg**, HR 142 bpm (irregular/premature beats palpable), SpO2 88% on room air, pelvis unstable/asymmetric.
+- CRITICAL ALBERTA EMR INTERVENTIONS:
+  1. **Rigging/Cribbing Safety & Heavy Rescue Activation FIRST:** Verify crane/cribbing has stabilized the rolled girder before approaching, don PPE/gloves, and call **emergency services Fire Heavy Rescue + ALS** immediately (explicitly alerting ALS to **prolonged crush injury / crush syndrome** so they prepare IV fluids, calcium, and sodium bicarbonate prior to lift!).
+  2. **Pre-Lift Stabilization:** Apply **high-flow O2 (15 LPM NRB)**, cover upper body with thermal blankets (3C ground cold), and stage **pelvic binder + scoop stretcher + AED** right beside the extrication zone.
+  3. **Immediate Post-Lift Care:** Hold manual C-spine precautions, immediately apply **commercial pelvic binder** centered over greater trochanters + bind legs together, keep supine inside **heated medical trailer**, monitor pulse/SpO2 continuously with AED on standby for hyperkalemic dysrhythmia, obtain baseline vitals/BGL, and deliver structured **ATMIST/SBAR patch** to ALS.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: Documented Alberta OHS Bridge Construction & Structural Steel Erection Collapse Investigations (Edmonton & Calgary highway corridor projects).
+  * What Happened: Inadequate temporary bracing/falsework allowed a hoisted steel bridge girder to roll sideways during erection, pinning workers on the deck below.
+  * Actual Outcome: Alberta OHS cited engineered temporary bracing verification and strict exclusion zones beneath suspended/unbraced girders, alongside coordinated heavy-rescue crush-syndrome protocols.
