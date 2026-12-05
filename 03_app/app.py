@@ -2,50 +2,50 @@ import os, glob, random, streamlit as st
 from google import genai
 from google.genai import types
 
-st.set_page_config(page_title="TrauMax • Alberta First Aid & Paramedicine Simulator", page_icon="🚑", layout="centered")
+st.set_page_config(page_title="TrauMax Simulator", page_icon="🚑", layout="centered")
 st.markdown("<style>[data-testid='InputInstructions'] { display: none; }</style>", unsafe_allow_html=True)
-BASE_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
-BRAIN_DIR, SCENARIOS_DIR = os.path.join(BASE_DIR, "01_brain"), os.path.join(BASE_DIR, "02_scenarios")
+BASE = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+BRAIN, SCEN = os.path.join(BASE, "01_brain"), os.path.join(BASE, "02_scenarios")
 
 SCOPES = {
-    "Standard / Intermediate First Aid Level C": {"brain": "02_scope_first_aid_c.txt", "folder": "first_aid", "cap": "Canadian Red Cross & Alberta OHS Standard First Aid Level C • Strict Sensory-Only Simulation"},
-    "Alberta EMR (Emergency Medical Responder)": {"brain": "02_scope_alberta_emr.txt", "folder": "emr", "cap": "Alberta EMR Scope • Real-World Field & Standby Simulation"}
+    "Standard / Intermediate First Aid Level C": ("02_scope_first_aid_c.txt", "first_aid", "Canadian Red Cross & Alberta OHS Standard First Aid Level C"),
+    "Alberta EMR (Emergency Medical Responder)": ("02_scope_alberta_emr.txt", "emr", "Alberta EMR Scope • Real-World Field & Standby Simulation")
 }
 SETTINGS = {"All Alberta EMR Scenarios (Mixed)": "all", "Oilfield & Industrial Standby (MTC / Lease)": "oilfield", "Non-Emergency Medical Transport (NEMT)": "nemt", "Event & Community Medical Standby (Solo EMR)": "event"}
 
 def load_brain(s):
-    return "\n\n===\n\n".join(open(os.path.join(BRAIN_DIR, f), encoding="utf-8").read() for f in ["01_examiner_rules.txt", SCOPES[s]["brain"], "03_debrief_rubric.txt"] if os.path.exists(os.path.join(BRAIN_DIR, f)))
+    return "\n\n===\n\n".join(open(os.path.join(BRAIN, f), encoding="utf-8").read() for f in ["01_examiner_rules.txt", SCOPES[s][0], "03_debrief_rubric.txt"] if os.path.exists(os.path.join(BRAIN, f)))
 
 def get_paths(s, stg="all"):
-    p = sorted(glob.glob(os.path.join(SCENARIOS_DIR, SCOPES[s]["folder"], "*.txt")))
+    p = sorted(glob.glob(os.path.join(SCEN, SCOPES[s][1], "*.txt")))
     if s != "Alberta EMR (Emergency Medical Responder)" or stg == "all": return p
     if stg in ("nemt", "event"): return [x for x in p if os.path.basename(x).lower().startswith(stg + "_")]
     return [x for x in p if not os.path.basename(x).lower().startswith(("nemt_", "event_"))]
 
 @st.cache_data(ttl=120, show_spinner=False)
 def fetch_models(k):
-    client = genai.Client(api_key=k, http_options=types.HttpOptions(timeout=11000))
-    u = [m.name.replace("models/", "") for m in client.models.list() if ("gemini" in m.name.lower() or "gemma" in m.name.lower()) and not any(x in m.name.lower() for x in ["embedding", "imagen", "veo", "tts", "audio", "robotics", "computer", "deep-research", "2.0"])]
+    c = genai.Client(api_key=k, http_options=types.HttpOptions(timeout=11000))
+    u = [m.name.replace("models/", "") for m in c.models.list() if ("gemini" in m.name.lower() or "gemma" in m.name.lower()) and not any(x in m.name.lower() for x in ["embedding", "imagen", "veo", "tts", "audio", "robotics", "computer", "deep-research", "2.0"])]
     u.sort(key=lambda x: (0 if x == "gemini-2.5-flash" else 1 if x == "gemini-2.5-flash-lite" else 2 if "2.5-flash" in x else 3 if "gemma-3-27b" in x else 4, x))
     return u
 
-def ask_ai(key, primary, all_models, sys_prompt, msgs, is_start=False):
-    client = genai.Client(api_key=key, http_options=types.HttpOptions(timeout=12000))
-    last_err = None
-    for m in ([primary] + [x for x in all_models if x != primary][:4]):
+def ask_ai(key, primary, all_m, sys_p, msgs, start=False):
+    c = genai.Client(api_key=key, http_options=types.HttpOptions(timeout=12000))
+    err = None
+    for m in ([primary] + [x for x in all_m if x != primary][:4]):
         try:
             g = "gemma" in m.lower()
-            pr = ("SYSTEM RULES & SCENARIO:\n" + sys_prompt + "\n\nBegin simulation now. Deliver ONLY initial dispatch/scene alert and ask What would you like to do next?") if g else "Begin simulation now. Deliver ONLY initial dispatch/scene alert and ask What would you like to do next?"
-            h = ([types.Content(role="user", parts=[types.Part.from_text(text="FOLLOW STRICTLY:\n" + sys_prompt)]), types.Content(role="model", parts=[types.Part.from_text(text="Understood.")])] if g else []) + [types.Content(role="user" if x["role"] == "user" else "model", parts=[types.Part.from_text(text=x["content"])]) for x in msgs]
-            r = client.models.generate_content(model=m, contents=pr if is_start else h, config=None if g else types.GenerateContentConfig(system_instruction=sys_prompt, temperature=0.3))
+            pr = ("SYSTEM RULES & SCENARIO:\n" + sys_p + "\n\nBegin simulation now. Deliver ONLY initial dispatch/scene alert and ask What would you like to do next?") if g else "Begin simulation now. Deliver ONLY initial dispatch/scene alert and ask What would you like to do next?"
+            h = ([types.Content(role="user", parts=[types.Part.from_text(text="FOLLOW STRICTLY:\n" + sys_p)]), types.Content(role="model", parts=[types.Part.from_text(text="Understood.")])] if g else []) + [types.Content(role="user" if x["role"] == "user" else "model", parts=[types.Part.from_text(text=x["content"])]) for x in msgs]
+            r = c.models.generate_content(model=m, contents=pr if start else h, config=None if g else types.GenerateContentConfig(system_instruction=sys_p, temperature=0.3))
             if r and r.text:
                 st.session_state.working_model = m
                 return r.text
         except Exception as e:
-            last_err = e
-            if any(c in str(e).upper() for c in ["404", "NOT_FOUND", "503", "504", "500", "502", "UNAVAILABLE", "DEADLINE", "TIMEOUT", "429", "RESOURCE_EXHAUSTED"]): continue
+            err = e
+            if any(k in str(e).upper() for k in ["404", "NOT_FOUND", "503", "504", "500", "502", "UNAVAILABLE", "DEADLINE", "TIMEOUT", "429", "RESOURCE_EXHAUSTED"]): continue
             raise e
-    raise last_err
+    raise err
 
 def has_debrief(t):
     u = t.upper()
@@ -65,17 +65,18 @@ def on_enter():
     v = st.session_state.get(f"box_{st.session_state.get('case_num', 0)}_{len(st.session_state.get('msgs', []))}", "").strip()
     if v: st.session_state.queued = v
 
-secret_key = st.secrets.get("GEMINI_API_KEY", "") if hasattr(st, "secrets") else ""
+
+sk = st.secrets.get("GEMINI_API_KEY", "") if hasattr(st, "secrets") else ""
 st.sidebar.title("🚑 Dispatch Control")
 scope = st.sidebar.selectbox("Responder Certification Scope", list(SCOPES.keys()))
 sb_lbl = st.sidebar.selectbox("EMR Practice Setting", list(SETTINGS.keys())) if scope == "Alberta EMR (Emergency Medical Responder)" else "All Alberta EMR Scenarios (Mixed)"
 sb_stg = SETTINGS[sb_lbl]
-api_key = secret_key if secret_key else st.sidebar.text_input("Gemini API Key", type="password")
-if secret_key: st.sidebar.success("✅ Examiner Connected")
+api_key = sk if sk else st.sidebar.text_input("Gemini API Key", type="password")
+if sk: st.sidebar.success("✅ Examiner Connected")
 
 models = fetch_models(api_key.strip()) if api_key.strip() else []
 idx = models.index(st.session_state.working_model) if st.session_state.get("working_model") in models else 0
-model = models[idx] if (secret_key and models) else (st.sidebar.selectbox("Engine", models, index=idx) if models else None)
+model = models[idx] if (sk and models) else (st.sidebar.selectbox("Engine", models, index=idx) if models else None)
 paths = get_paths(scope, sb_stg)
 names = [os.path.basename(p).replace(".txt", "").replace("_", " ").title() for p in paths]
 mode = st.sidebar.radio("Dispatch Mode", ["Random Dispatch (Blind)", "Select Specific Case"])
@@ -87,7 +88,7 @@ if st.sidebar.button("🚨 Start / Reset Simulation", use_container_width=True, 
 
 cur_scope, cur_stg = st.session_state.get("active_scope", scope), st.session_state.get("active_setting", sb_stg)
 st.title("🚨 TrauMax Simulator")
-st.caption(SCOPES[cur_scope]["cap"])
+st.caption(SCOPES[cur_scope][2])
 
 if not st.session_state.get("active"):
     st.markdown("### Ready for Dispatch")
@@ -107,7 +108,7 @@ else:
         try:
             reply = ask_ai(api_key.strip(), model, models, st.session_state.sys, st.session_state.msgs)
             if ("DEBRIEF COMPLETE" in reply.upper() or "TAKE OVER FROM HERE" in reply.upper() or ui == "END SCENARIO") and not has_debrief(reply):
-                forced = st.session_state.msgs + [{"role": "assistant", "content": reply}, {"role": "user", "content": "Now print the COMPLETE Structured Debrief from 03_debrief_rubric.txt with all sections. Do NOT skip any section."}]
+                forced = st.session_state.msgs + [{"role": "assistant", "content": reply}, {"role": "user", "content": "Print the COMPLETE Structured Debrief from 03_debrief_rubric.txt with all sections. Do NOT skip any section."}]
                 reply = reply.replace("Debrief complete. Click 🚨 Next Scenario whenever you are ready for your next scenario.", "").strip() + "\n\n---\n\n" + ask_ai(api_key.strip(), model, models, st.session_state.sys, forced)
             st.session_state.msgs.append({"role": "assistant", "content": reply})
             if has_debrief(reply) or "DEBRIEF COMPLETE" in reply.upper() or ui == "END SCENARIO": st.session_state.debriefed = True
@@ -126,7 +127,14 @@ else:
             st.rerun()
     else:
         txt = st.text_input("Your Response (press Enter or click Send Action):", key=f"box_{st.session_state.get('case_num', 0)}_{len(st.session_state.msgs)}", on_change=on_enter, placeholder="State your exact actions, assessments, and tools...")
-        if st.button("📡 Send Action", use_container_width=True, type="primary") and txt.strip():
-            st.session_state.queued = txt.strip()
-            st.rerun()
+        if st.button("📡 Send Action", use_container_width=True, type="primary") and txt.strip(): st.session_state.queued = txt.strip(); st.rerun()
         c1, c2 = st.columns(2)
+        if c1.button("💡 Field Hint", use_container_width=True): st.session_state.queued = "FIELD HINT"; st.rerun()
+        if c2.button("📋 End & Debrief", use_container_width=True): st.session_state.queued = "END SCENARIO"; st.rerun()
+        if st.button("⏭️ Skip to Different Scenario", use_container_width=True):
+            c_paths = get_paths(cur_scope, cur_stg)
+            begin_case(api_key.strip(), model, models, cur_scope, cur_stg, random.choice([p for p in c_paths if p != st.session_state.get("last_path")] or c_paths))
+            st.rerun()
+        if st.session_state.get("retry"):
+            st.warning("⚠️ Dispatch radio hit a brief traffic spike. Your message was saved.")
+            if st.button("🔄 Retry Last Transmission", use_container_width=True, type="primary"): st.session_state.queued, st.session_state.retry = st.session_state.retry, None; st.rerun()
