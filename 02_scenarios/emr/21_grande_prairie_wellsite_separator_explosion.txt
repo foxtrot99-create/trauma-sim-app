@@ -1,0 +1,21 @@
+SCENARIO ID: EMR-21
+TITLE: Grande Prairie Gas Wellsite - Well Fluids Separator Building Explosion
+SETTING: Remote low-producing natural gas wellsite near Grande Prairie, AB (October morning, 2C; you are stationed in your parked MTC 85 metres upwind from a well fluids separator building where two service technicians are performing routine well maintenance; ground ALS ambulance is 34 minutes away; STARS dispatch available)
+RESPONDER ROLE: Industrial Standby Emergency Medical Responder (Alberta EMR Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 10:15 during a quiet morning maintenance check, a sharp hissing roar erupts from the well fluids separator building, followed two seconds later by a violent explosion that blows the metal cladding off the shack walls. One technician stumbles out through the smoke holding his burned forearms and yelling for help, while the second worker remains down inside the damaged doorway. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: **CRITICAL SECONDARY EXPLOSION & SOUR/FLAMMABLE VAPOUR HAZARD:** Unisolated gas/condensate line inside the separator shack—must verify site ESD (emergency shutdown) and gas/LEL/H2S clearance with site operator/monitors before entering or reaching into the doorway; rapid heat loss at 2C once burned FR gear is removed.
+- TRIAGE & CASUALTIES (2 PATIENTS):
+  * **Patient 1 (Down in Doorway — RED / IMMEDIATE, Fatal Blast/Thermal Trauma):** 39-year-old male technician caught directly beside separator vessel at ignition; severe blunt blast trauma + deep full-thickness thermal burns (>60% TBSA) + severe inhalation airway burn; unresponsive (GCS 3), apneic, weak carotid pulse 42 bpm -> arrests at 4:00 min unless airway/BVM + rapid STARS/ALS extraction are initiated immediately.
+  * **Patient 2 (Stumbling Out — YELLOW / DELAYED):** 32-year-old male technician knocked backward outside doorway; alert (GCS 15), coughing with mild soot around nostrils, partial-thickness flash burns to face/neck and both forearms (~16% TBSA); RR 24/min, SpO2 93% on room air, HR 122 bpm, BP 138/84 mmHg, scattered wheezes.
+- CRITICAL ALBERTA EMR INTERVENTIONS:
+  1. **Scene safety & ESD first:** Never enter the separator building until ESD/gas isolation is confirmed clear; stage upwind, activate site emergency + **STARS air ambulance + ground ALS** immediately (2 blast/burn patients!), and move both patients safely upwind into heated MTC.
+  2. **Triage & Airway Priority:** Prioritize **Patient 1 (Red)**—open airway (jaw thrust/OPA), suction soot/secretions, ventilate immediately with **BVM + 15 LPM O2** (ready with AED/CPR if carotid pulse is lost), and cover burns with dry sterile burn sheets.
+  3. **Manage Patient 2 (Yellow):** Apply **high-flow O2 (15 LPM NRB)** (watching closely for delayed airway edema from soot inhalation), cover forearm/face burns with dry sterile dressings (no cold wet packs in 2C), obtain baseline vitals on both patients, and deliver structured multi-patient **ATMIST/SBAR patch** to STARS / ALS.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: Alberta OHS Fatality Investigation Report F-OHS-156200-7C395 (October 23, 2018, Mojek Resources Inc. wellsite near Grande Prairie, Alberta) [1.1.2, 1.3.1, 1.4.2].
+  * What Happened: Two workers arrived at a low-producing wellsite for routine maintenance and servicing; they heard a loud hissing sound coming from the well fluids separator building immediately before flammable vapours ignited in an explosion [1.4.2].
+  * Actual Outcome: One worker suffered fatal blast and thermal injuries and the second worker was hospitalized [1.4.2]. Alberta OHS cited failure to isolate pressure sources, control ignition hazards, and monitor flammable atmospheres inside enclosed process buildings.
