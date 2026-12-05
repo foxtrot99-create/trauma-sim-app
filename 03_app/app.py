@@ -150,5 +150,6 @@ else:
             st.warning("⚠️ Dispatch radio hit a brief traffic spike. Your message was saved.")
             if st.button("🔄 Retry Last Transmission", use_container_width=True, type="primary"): st.session_state.queued, st.session_state.retry = st.session_state.retry, None; st.rerun()
 
-            components.html(f"<div id='end'></div><script>[100,350,700].forEach(t=>setTimeout(()=>{{let d=window.parent.document;['[data-testid=\"stMain\"]','[data-testid=\"stAppViewContainer\"]','section.main'].forEach(s=>{{let e=d.querySelector(s);if(e)e.scrollTop=e.scrollHeight;}});window.parent.scrollTo(0,999999);window.frameElement.scrollIntoView({{behavior:'smooth',block:'end'}});}},t));</script><!-- {len(st.session_state.msgs)} -->", height=1)
+                components.html(f"<script>[150,500,900].forEach(t=>setTimeout(()=>{{let d=window.parent.document;let el=window.frameElement;while(el&&el.parentElement){{el=el.parentElement;if(el.scrollHeight>el.clientHeight)el.scrollTop=el.scrollHeight;}}let inp=d.querySelector('input[type=\"text\"]');if(inp){{inp.scrollIntoView({{block:'center'}});inp.focus({{preventScroll:true}});}}}},t));</script><!-- {len(st.session_state.msgs)} -->", height=0)
+
 
