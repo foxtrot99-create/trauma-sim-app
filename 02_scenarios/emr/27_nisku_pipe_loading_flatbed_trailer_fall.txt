@@ -1,0 +1,23 @@
+SCENARIO ID: EMR-27
+TITLE: Nisku Oilfield Pipe Yard - Worker Falls From Flatbed Truck Trailer While Loading Pipe
+SETTING: Oilfield pipe supply & staging yard in Nisku, AB (November morning, -6C; you are stationed in your parked MTC providing standby medical coverage during heavy pipe-yard loading operations; municipal ALS ambulance is 11 minutes away)
+RESPONDER ROLE: Industrial Standby Emergency Medical Responder (Alberta EMR Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 09:25 during pipe-loading operations, the yard loader operator hits his air horn and shouts over the yard radio: "Medic to Bay 3 flatbed right now—a swamper just fell off the top of the pipe load onto the concrete apron!" Arriving 45 seconds later, you see a 45-year-old male worker lying twisted beside the flatbed trailer wheels with blood pooling beneath his head and his right leg bent at an unnatural angle. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: **CRITICAL UNSECURED PIPE LOAD & LOADER TRAFFIC HAZARD:** Unstrapped steel pipe joints resting on flatbed bolsters above the patient could roll off at any moment—must halt loader immediately and ensure pipe load is chocked/secured before kneeling beside trailer; icy patches on concrete apron.
+- MECHANISM & INJURIES: ~3-metre fall from top of stacked pipe load on a flatbed trailer onto frozen concrete apron, striking head, right chest, and right leg.
+  * Hidden Pathology: Severe closed head injury with basilar skull fracture signs (blood/clear fluid draining from right ear, bilateral periorbital bruising developing—**NPA strictly contraindicated!**), right-sided simple pneumothorax (ribs 4–6), and open right mid-shaft femur fracture with moderate venous/arterial oozing.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Unresponsive to voice, withdraws weakly to trapezius pinch (GCS 8 — E2 V2 M4); snoring respirations; blood-tinged clear fluid draining from right ear; RR 12/min, shallow; Pupils: **right pupil 6 mm sluggish**, left 3 mm reactive; SpO2 87% on room air; HR 128 bpm (weak radial); BP 94/60 mmHg; Lung sounds: diminished on right side, clear on left; Right thigh: open laceration over deformed mid-shaft femur with steady dark/bright bleeding; Skin pale, cool.
+  * Progression: **BASILAR SKULL FRACTURE / NPA TRAP:** Inserting a nasopharyngeal airway (NPA) with blood/CSF draining from the ear risks intracranial catheter passage! Must use **modified jaw thrust + gentle suction + OPA (if no gag) + BVM with 15 LPM O2**, control right thigh bleeding, splint femur, and activate emergent ALS transport!
+- CRITICAL ALBERTA EMR INTERVENTIONS:
+  1. **Scene safety FIRST:** Halt loader and ensure flatbed pipe load is chocked/secured before approaching; don PPE/gloves, bring trauma bag + O2 + suction + BVM + splints + scoop/backboard + AED, and activate emergency services ALS immediately.
+  2. **Airway, C-Spine & Bleeding Control:** Hold manual C-spine stabilization, open airway with **modified jaw thrust**, suction mouth gently, avoid NPA (basilar skull fracture sign—use **OPA** if gag reflex absent), ventilate via **BVM + 15 LPM O2**, and control right thigh hemorrhage (sterile pressure dressing / CAT tourniquet if bleeding persists).
+  3. Apply cervical collar, splint right femur (rigid/board splint + bind legs together), scoop carefully into **heated MTC** (-6C), obtain full baseline vitals/BGL, and deliver structured **ATMIST/SBAR patch** to arriving municipal ALS crew.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: Alberta OHS Fatality Investigation Report F-OHS-312950 (November 18, 2024, Nisku / Edmonton area, Alberta) [1.5.4].
+  * What Happened: A worker was loading pipe onto a truck trailer in Nisku when the worker fell from the trailer onto the yard surface [1.5.4].
+  * Actual Outcome: The worker sustained fatal fall injuries [1.5.4]. Alberta OHS cited lack of fall protection/engineered loading platforms when working atop pipe loads on flatbed trailers.
