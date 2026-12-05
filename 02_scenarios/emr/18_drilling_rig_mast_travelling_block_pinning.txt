@@ -1,0 +1,23 @@
+SCENARIO ID: EMR-18
+TITLE: Drilling Rig Mast - Worker Pinned in Travelling Block While Re-Stringing Lines
+SETTING: Remote drilling rig lease near Fox Creek / Grande Prairie corridor, AB (May morning, 7C; you are stationed in your MTC 60 metres from the rig substructure; ground ALS 50 minutes out; STARS dispatch available)
+RESPONDER ROLE: Industrial Standby Emergency Medical Responder (Alberta EMR Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 07:50 during rig-up operations, the driller hits the emergency stop horn and shouts over the site radio: "Medic to the derrick floor immediately! A crew hand got pinned in the mast/travelling block while re-stringing the drilling line!" Running up to the rig floor with your bags, you see the crew has just backed off the drawworks winch and lowered a 35-year-old roughneck onto the rig floor planking, where he lies pale and gasping. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: Overhead travelling block/drilling lines (must confirm drawworks brake is locked out and crown/block is mechanically secured before working underneath); slick invert mud on steel rig floor; narrow rig stairs requiring coordinated scoop/basket stretcher extraction.
+- MECHANISM & INJURIES: While re-stringing wire lines on the rig's travelling block, unexpected line movement pinned a 35-year-old male rig hand's upper torso/shoulders between two structural sections of the mast/travelling block.
+  * Hidden Pathology: Severe blunt thoracic crush injury (bilateral multiple rib fractures, traumatic asphyxia / pulmonary contusion, left tension pneumothorax developing), bilateral clavicular/scapular fractures, and suspected cervical/thoracic spine trauma.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Alert but panicked and air-hungry (GCS 14); facial/neck petechiae and conjunctival hemorrhage (classic traumatic asphyxia sign if inspected); Airway patent; RR 32/min, shallow and painful; SpO2 84% on room air; HR 138 bpm (weak radial); BP 90/56 mmHg; Lung sounds: markedly absent on left, coarse crackles on right; Skin pale, cool, clammy.
+  * Progression: Rapid hypoxic and obstructive decompensation—if high-flow O2 (15 LPM NRB -> BVM assisted ventilations) and early STARS/ALS activation (for needle thoracostomy/chest tube) are delayed past 6 minutes, SpO2 drops to 76%, BP falls to 70/40 mmHg, and patient progresses toward hypoxic cardiac arrest.
+- CRITICAL ALBERTA EMR INTERVENTIONS:
+  1. Scene size-up/PPE, confirm drawworks/travelling block is locked out overhead, bring trauma bag + O2 + AED/monitor + scoop/spine board.
+  2. Immediate airway & oxygenation: Manual C-spine stabilization, apply **15 LPM O2 via non-rebreather mask** immediately, prepare to assist ventilations with **BVM** if respiratory effort fatigues or SpO2 remains <88%, and expose FR coveralls to inspect chest wall mechanics.
+  3. Extract safely off rig floor using scoop/basket stretcher with full spinal motion restriction into heated MTC, prevent hypothermia, obtain full baseline vitals, and call **STARS air ambulance + ground ALS** immediately with clear ATMIST patch.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: Alberta OHS Fatality Investigation Report F-OHS-144318 (May 2018, Alberta) [1.3.5].
+  * What Happened: A worker was pinned between two sections of a drilling rig mast while in the process of re-stringing the lines on the travelling block of a rig [1.3.5].
+  * Actual Outcome: The worker died from severe crush injuries [1.3.5]. Alberta OHS emphasized positive mechanical lockout/blocking of travelling blocks and zero line-of-fire positioning during rigging operations.
