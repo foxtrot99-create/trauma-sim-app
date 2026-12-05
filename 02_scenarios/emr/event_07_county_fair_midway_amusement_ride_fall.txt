@@ -1,0 +1,21 @@
+SCENARIO ID: EMR-EVENT-07
+TITLE: Summer County Fair Midway - Teenager Falls From Spinning Ride Platform Onto Steel Deck
+SETTING: Regional agricultural fairgrounds midway near Camrose / Wetaskiwin, AB (August evening, 23C; you are the solo standby EMR stationed at the fairgrounds first aid trailer 60 metres from the midway rides with trauma bag, O2, suction, AED, splints, scoop stretcher, and spine board; local ground ALS ambulance is 14 minutes away through fair traffic)
+RESPONDER ROLE: Solo Event Standby Emergency Medical Responder (Alberta EMR Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 20:15 during peak evening midway crowds, a loud metallic clank and screaming erupt from the spinning swing/platform ride. Fair security calls over your event radio: "First aid to the Zipper/Scrambler platform—a 15-year-old girl slipped under the lap bar as the ride was slowing down and hit the steel deck!" Arriving 45 seconds later, you find her lying twisted on the metal ride floor surrounded by screaming friends and onlookers. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS & CROWD CONTROL: **CRITICAL MECHANICAL LOCKOUT & CROWD TRAP:** Ride operator must shut down main power and engage mechanical brake/lockout so the ride cannot restart or drift while responder is on the deck; panicked teenagers/crowd crowding platform stairs (have fair security clear platform and guide arriving EMS through fairground gate).
+- MECHANISM & INJURIES: Ejected ~2.5 metres from rotating ride gondola onto steel diamond-plate deck, landing on left side and outstretched left arm.
+  * Hidden Pathology: Unstable left lateral-compression pelvic fracture with internal retroperitoneal bleeding, closed left mid-shaft humerus fracture, suspected lumbar/cervical spine injury, and brief concussion (GCS 14).
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Alert but dazed and crying in severe hip/arm pain (GCS 14 — E4 V4 M6); Airway patent; RR 26/min; SpO2 94% on room air; HR 134 bpm (weak radial); BP 88/54 mmHg; Lung sounds clear bilaterally; Pelvis: obvious hip pain/asymmetry if visually/gently assessed once (do NOT rock pelvis repeatedly!); Left upper arm: swollen, angulated, intact radial pulse/sensation; Skin pale, cool, clammy.
+  * Progression: Decompensated hemorrhagic shock from internal pelvic bleeding—if **pelvic binder**, high-flow O2 (15 LPM NRB), spinal motion restriction, and rapid ALS activation are delayed past 6 minutes, BP drops to 68/42 mmHg and GCS falls to 10.
+- CRITICAL ALBERTA EMR INTERVENTIONS:
+  1. **Mechanical lockout & crowd control FIRST:** Confirm ride power is locked out/braked, have fair security clear onlookers and hold open the ambulance gate, don PPE/gloves, and call **emergency services ALS** immediately.
+  2. **Immediate XABCDE & Pelvic Stabilization:** Manual C-spine/spinal motion restriction, apply **high-flow O2 (15 LPM NRB)**, expose hip/torso area modestly to inspect pelvis/abdomen without rocking the pelvis, and apply a **commercial pelvic binder** centered over the greater trochanters + bind legs together.
+  3. Splint left humerus (recheck distal CSM), scoop/log-roll carefully off steel platform into first aid trailer, keep warm (prevent lethal triad), obtain baseline vitals/BGL, and deliver structured **ATMIST/SBAR patch** to arriving paramedics.
+- REAL-WORLD CLINICAL CONNECTION (FOR DEBRIEF ONLY):
+  * Fairground and midway standbys feature dense crowds, loud noise, and mechanical hazards. Locking out the ride first, using security to clear an EMS lane, and applying an early **pelvic binder** for internal pelvic hemorrhage are critical solo EMR priorities.
