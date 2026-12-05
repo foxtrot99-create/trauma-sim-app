@@ -1,0 +1,21 @@
+SCENARIO ID: EMR-NEMT-08
+TITLE: Stroke Rehab Transfer - Sudden Thunderclap Headache & Cushing's Triad (Hemorrhagic Extension)
+SETTING: Non-Emergency Medical Transport (NEMT) van on Highway 16A near Spruce Grove, AB (April morning, 4C; transferring a 66-year-old male recovering from an ischemic stroke 5 days ago from an Edmonton hospital to a rehabilitation unit in Stony Plain; partner driving; nearest ALS ambulance is 10 minutes away)
+RESPONDER ROLE: Non-Emergency Medical Transport Emergency Medical Responder (Alberta EMR Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+Fifteen minutes out of Edmonton, your 66-year-old male patient suddenly grabs the back of his head screaming, "My head is exploding!", vomits forcefully across his shirt, and within seconds goes limp and unresponsive on the stretcher with loud, snoring respirations. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS & CLINICAL TRAPS: Active projectile emesis in airway (immediate aspiration risk!); moving highway vehicle—must instruct partner to pull over safely and activate emergency services ALS intercept immediately; **CUSHING'S TRIAD / RISING ICP TRAP:** Markedly elevated BP (**228/126 mmHg**) with **bradycardia (46 bpm)** and **irregular respirations (8/min)** = classic Cushing's reflex from acute intracranial hemorrhage/herniation!
+- MECHANISM & INJURIES: Acute hemorrhagic transformation / intracranial bleed into recent ischemic stroke territory, causing rapidly rising intracranial pressure (ICP) and brainstem compression.
+  * Hidden Pathology: Acute intracerebral hemorrhage, airway compromise from vomitus, Cushing's triad, and unilateral blown pupil.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Unresponsive to voice and trapezius pinch (GCS 4 — E1 V1 M2); gurgling/snoring respirations with vomitus in mouth; RR **8/min, irregular (Biot's/Cheyne-Stokes pattern)**; Pupils: **left pupil blown (7 mm) and fixed**, right 3 mm sluggish; SpO2 84% on room air; HR **46 bpm (full, bounding radial)**; BP **228/126 mmHg**; BGL: 7.4 mmol/L; Skin warm, flushed.
+  * Progression: Immediate airway aspiration + brainstem herniation -> respiratory/cardiac arrest at **5:00 min** unless airway is immediately suctioned/cleared, head of stretcher is elevated **30 degrees** (to aid venous cerebral drainage while protecting airway), and assisted ventilations with **BVM + 15 LPM O2** are started!
+- CRITICAL ALBERTA EMR INTERVENTIONS:
+  1. Alert driving partner immediately to pull safely onto Highway 16A shoulder and call emergency services for emergent Code 1 ALS intercept (Neuro/Stroke Alert).
+  2. **Immediate Airway Rescue:** Roll patient onto side / turn head to clear vomitus, **suction mouth/oropharynx thoroughly**, insert **OPA/NPA**, elevate head of stretcher **15–30 degrees** (neutral neck alignment—never lay completely flat with suspected high ICP!), and assist ventilations with **BVM + 15 LPM O2** at 10–12 breaths/min.
+  3. Obtain full specific vitals (recognizing **Cushing's triad**: severe hypertension + bradycardia + irregular respirations + blown left pupil + BGL check), prepare AED, and deliver urgent **ATMIST/SBAR patch** to ALS / receiving stroke hospital.
+- REAL-WORLD CLINICAL CONNECTION (FOR DEBRIEF ONLY):
+  * Sudden thunderclap headache + vomiting + rapid coma in a recent stroke patient signals acute intracranial hemorrhage. Recognizing **Cushing's Triad (rising BP, falling HR, irregular breathing)**, clearing the airway immediately, elevating the head 30°, and alerting ALS for direct stroke-centre transport is critical EMR care.
