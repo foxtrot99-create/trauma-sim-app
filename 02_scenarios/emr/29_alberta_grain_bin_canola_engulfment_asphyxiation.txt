@@ -1,0 +1,23 @@
+SCENARIO ID: EMR-29
+TITLE: Commercial Grain Elevator / Seed Plant - Worker Engulfed in Flowing Canola Bin
+SETTING: Commercial grain elevator & seed cleaning plant near Camrose / Wetaskiwin, AB (October afternoon, 6C; you are an industrial standby EMR covering plant turnaround/maintenance from your mobile medical truck 60 metres away; local Fire/Confined-Space Rescue with grain-tube cofferdams is 15 minutes out; ground ALS ambulance is 18 minutes out)
+RESPONDER ROLE: Industrial Standby Emergency Medical Responder (Alberta EMR Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 14:15 during bin unload operations, a plant operator runs toward your medic truck yelling, "Medic to Bin 4 right now—Dave went inside the top hatch to knock down bridged canola seed while the bottom auger was running and got sucked waist-deep into the funnel!" Looking up the steel bin ladder, you see a coworker preparing to climb through the top hatch to pull him out by hand. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: **CRITICAL FLOWING GRAIN QUICKSAND & CONFINED-SPACE TRAP:** Flowing canola/grain acts like quicksand—even with the bottom auger shut off, stepping onto bridged grain collapses the crust and buries rescuers instantly! Must **STOP the coworker from entering the bin**, verify the **bottom unload auger and conveyors are shut down and locked out (LOTO)** immediately so the victim doesn't sink deeper, and call **emergency services Fire/Grain-Engulfment Rescue + ALS** immediately!
+- MECHANISM & INJURIES: Lower-body and chest compression from high-density canola seed + fine grain dust inhalation (**traumatic asphyxia + crush syndrome**), freed once Fire/Rescue installs a grain rescue tube (cofferdam) and vacuums/scoops seed out at ~15 minutes.
+  * Hidden Pathology: Severe **traumatic asphyxia** (facial/neck petechiae, conjunctival hemorrhage), fine canola dust airway irritation/bronchospasm, lower-extremity compartment/crush syndrome risk, and hypothermia from cold grain contact.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–5:00 min (Trapped Chest-Deep in Bin): Alert, terrified, gasping against grain pressure compressing ribcage (GCS 14); RR 30/min, shallow; HR 142 bpm.
+  * 15:00 min (Upon Grain-Tube Rescue Extraction): Drowsy, confused (GCS 12 — E3 V3 M6), coughing fine dust; Airway patent with wheezing; RR 26/min; SpO2 86% on room air; HR 132 bpm (weak radial); BP 88/54 mmHg; Lung sounds: diffuse expiratory wheezes/rhonchi; Skin pale, cold (6C grain), mottled lower legs.
+- CRITICAL ALBERTA EMR INTERVENTIONS:
+  1. **Zero Unprotected Bin Entry & Auger Lockout FIRST:** Halt coworker from climbing into the bin, confirm **bottom unload augers are locked out/de-energized**, and dispatch **Fire/Technical Grain Rescue + ALS** immediately.
+  2. **Pre-Extrication Support (From Safe Top Hatch / Exterior):** Maintain verbal reassurance, lower high-flow O2 mask (15 LPM NRB) via line if reachable without entering bin, and stage trauma bag + suction + scoop stretcher + blankets at bin base.
+  3. **Post-Extrication Care:** Hold manual C-spine precautions, wipe/suction dust from mouth/nose, maintain **high-flow O2 (15 LPM NRB)**, move into **heated medic truck** (prevent hypothermia), obtain full baseline vitals (SpO2, BP, HR, lung sounds, distal pedal pulses, BGL), alert ALS to **prolonged lower-body crush compression**, and deliver structured **ATMIST/SBAR patch**.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: Documented Alberta OHS Commercial Grain Handling & Agricultural Engulfment Investigations (Central Alberta grain elevators & seed plants; Alberta OHS Code Part 5 Confined Spaces).
+  * What Happened: A worker entered an active grain/canola bin without lockout of bottom augers or fall-arrest retrieval gear to clear bridged seed and was engulfed by the collapsing grain funnel.
+  * Actual Outcome: Alberta OHS emphasizes absolute Lockout/Tagout of unload augers prior to bin entry, fall-arrest lifelines, and specialized grain-tube cofferdam rescue rather than pulling victims by rope (which exerts >400 lbs of spinal/joint tension).
