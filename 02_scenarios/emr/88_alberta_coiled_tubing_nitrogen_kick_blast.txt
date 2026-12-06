@@ -1,0 +1,67 @@
+SCENARIO 88: COILED TUBING NITROGEN KICK / IRON WHIP (WHITECOURT, AB)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Gas well stimulation / cleanout pad near Whitecourt, Alberta.
+- Weather & Conditions: -11°C, light snow, icy lease matting beside flowback 
+  manifold and flare stack.
+- EMS Response Times: Ground ALS out of Whitecourt is 23 minutes away.
+- Initial Alert: Flowback supervisor yells on site radio: "Medic to Flowback 
+  Manifold! Nitrogen slug hit the returns line—choke manifold jumper blew 
+  apart and knocked the operator down!" Medic starts 50m away in heated MTC.
+- Site Hazards: Wellhead master valve and hydraulic choke must be shut in, 
+  flowback line pressure confirmed bled to 0 PSI, and LEL/H2S gas monitor 
+  verified 0% before medic approaches manifold. (Flowback supervisor confirms 
+  well shut in, zero pressure, and 0% LEL/H2S.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Cole", 32-year-old male well-testing / flowback operator wearing 
+  winter FR coveralls, hard hat (knocked off), safety glasses, and insulated 
+  boots.
+- Mechanism: A high-pressure nitrogen gas slug returning through flowback 
+  piping caused a temporary hammer-union jumper to separate at 2,200 PSI, 
+  striking the worker across his right flank/abdomen and right upper arm, 
+  throwing him 3 meters onto frozen rig matting.
+- Hidden Injuries:
+  1. Blunt right-sided thoracoabdominal trauma with suspected liver laceration 
+     and retroperitoneal bleeding (~1,000 mL occult internal hemorrhage; 
+     marked right upper quadrant guarding, flank bruising, Kehr's sign).
+  2. Closed displaced fracture of right mid-shaft humerus with intact radial 
+     pulse.
+  3. Decompensating Class III hemorrhagic shock + -11°C hypothermia.
+- Baseline Vitals (at T+02:00):
+  * Mental Status: Alert, pale, shivering, groaning in severe right belly 
+    and arm pain (GCS 15); becomes lethargic and confused (GCS 12) by 
+    T+09:00 as internal bleeding progresses.
+  * Airway: Patent.
+  * Breathing: RR 26 shallow/guarded; SpO2 93% on room air, rising to 99% 
+    on 15 LPM NRB.
+  * Circulation: HR 132 thready/rapid; BP 90/56 initially, dropping to 
+    74/44 by T+09:00.
+  * Skin: Pale, cold, diaphoretic.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Occult Internal Hemorrhage + Rapid Transport Priority (CRITICAL):
+  * Because internal abdominal bleeding cannot be stopped in the field, 
+    medic MUST recognize decompensating Class III shock early (HR 132, BP 
+    90/56, RUQ guarding), apply C-spine stabilization, move patient via 
+    scoop stretcher into warm MTC (+21°C), administer 15 LPM NRB O2, apply 
+    active warming blankets (hypothermia destroys clotting factors!), splint 
+    right humerus gently with padded sling-and-swathe (re-checking radial 
+    pulse), and initiate immediate load-and-go rendezvous with Whitecourt ALS!
+- Deterioration Timer: Staying on scene beyond 8 minutes without initiating 
+  warm transport drops BP to 68/40 by T+12:00.
+- Bystanders: Flowback supervisor ("Brad") and night hand ("Tyler") are ready 
+  to carry scoop stretcher and drive/guide ALS rendezvous.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: January 2020 — Well testing / flowback site near 
+  Whitecourt, Alberta.
+- Official Reference: Alberta OHS Incident Investigation Summary & Energy 
+  Safety Canada Alert (Flowback Choke Manifold Temporary Piping Failure).
+- What Actually Happened: During nitrogen-assisted well cleanout, a pressure 
+  surge caused a temporary flowback jumper to separate, striking an operator 
+  in the torso and arm.
+- Actual Real-World Outcome: The worker survived following immediate high-flow 
+  oxygen, hypothermia prevention, and rapid ALS/air transfer to Edmonton 
+  for trauma surgery. Regulators enforced engineered whip-restraint cables 
+  on all flowback iron.
