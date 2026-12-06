@@ -1,0 +1,62 @@
+SCENARIO 36: YOUTH BASEBALL LINE-DRIVE FACIAL IMPACT / EPISTAXIS (BALL DIAMOND)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Community little league baseball dugout / infield dirt.
+- Weather & Conditions: +22°C (72°F), sunny afternoon, dry dirt infield, 
+  team first-aid kit (nitrile gloves, gauze pads, cold pack) on dugout bench.
+- EMS Response Times: Local EMS / paramedics are 9 minutes away upon call.
+- Initial Alert: Coach waves you over from the bleachers: "Hey, can you help? 
+  Our 12-year-old shortstop took a bad-hop grounder right off the bridge of 
+  his nose—it's gushing blood and he's swallowing a ton of it!"
+- Site Hazards: Pause game play so no balls or bats are swung near the dugout.
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Ethan", 12-year-old boy wearing baseball jersey, pants, and helmet 
+  (removed by coach), sitting on dugout bench with head tilted backward.
+- Mechanism: Blunt impact from a hard baseball off the nasal bridge causing 
+  brisk anterior/posterior epistaxis (nosebleed) and localized nasal bridge 
+  swelling/tenderness (alert, oriented, no loss of consciousness, denies 
+  neck pain or vision changes).
+- Hidden Clinical State:
+  1. Brisk nasal hemorrhage (~200 mL blood loss) complicated by the coach 
+     telling him to tilt his head backward—blood is draining down his throat, 
+     causing gagging and nausea (vomiting risk!).
+  2. Probable closed nasal bone fracture (swelling/bruising over nasal bridge, 
+     intact airway, normal pupils/vision, no clear fluid drainage).
+- Baseline Observations (at T+01:30):
+  * Responsiveness: Alert, anxious, gagging on blood dripping down throat, 
+    holding bloody towel loosely under chin (GCS 15).
+  * Airway & Breathing: Patent airway, coughing/spitting blood; breathing 
+    ~22/min through mouth.
+  * Circulation: Rapid radial pulse (~112 bpm from adrenaline/anxiety); warm, 
+    slightly pale skin.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Nosebleed Positioning + Direct Pinch Pressure (CRITICAL):
+  * Immediately put on nitrile gloves and have Ethan **sit upright and lean 
+    slightly FORWARD** (NEVER tilt head backward or lie flat supine—blood 
+    draining into the stomach triggers vomiting and airway aspiration!).
+  * Instruct Ethan (or hold with gloved fingers) to **pinch the soft lower 
+    part of his nostrils firmly together** just below the bony bridge and 
+    breathe calmly through his mouth for **10 to 15 continuous minutes** 
+    without letting go early to peek!
+  * Tell him to **spit out** any blood in his mouth rather than swallowing it; 
+    place a wrapped cold pack gently over the bridge of his nose/cheeks to 
+    reduce swelling and discomfort.
+- Resolution vs. Deterioration Branch:
+  * After 10–12 minutes of continuous firm nostril pinching while leaning 
+    forward, bleeding stops completely! Advise parents/coach not to let him 
+    blow or pick his nose for several hours and to have a doctor check for a 
+    nasal fracture (or call emergency services if bleeding lasts >15–20 mins, 
+    he feels dizzy/faint, or breathing becomes compromised).
+  * If responder lets him tilt his head back or lie flat, Ethan vomits 
+    swallowed blood at T+05:00.
+- Bystanders: Coach ("Mike") and Ethan's dad ("Paul") are present to grab 
+  gloves/gauze from the team kit and assist.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Clinical Guideline: Canadian Red Cross & AHA/American Red Cross First Aid 
+  Guidelines (Nosebleeds / Epistaxis & Facial Trauma).
+- Key Teaching Point: Always lean nosebleed patients upright and slightly 
+  forward, pinch the soft lower nostrils continuously for 10–15 minutes, 
+  and never tilt the head back.
