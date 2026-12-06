@@ -1,0 +1,61 @@
+SCENARIO 49: SKATEPARK CONCRETE BOWL FALL / CHEST & COLLARBONE INJURY (PARK)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Neighborhood concrete skatepark bowl deck.
+- Weather & Conditions: +18°C (64°F), partly cloudy, dry concrete apron 
+  beside skate bowl, vehicle first-aid kit 20 meters away.
+- EMS Response Times: Local EMS / paramedics are 8 minutes away upon call.
+- Initial Alert: Skateboarders wave you over from the bowl rim: "Hey! Our 
+  friend caught his wheel on the coping and slammed hard onto his right side 
+  on the concrete—he can barely catch his breath!"
+- Site Hazards: Ask nearby skaters to pause riding in the bowl so nobody 
+  collides with you or the injured skater.
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Devon", 19-year-old male skateboarder wearing t-shirt, jeans, 
+  helmet (scratched on right side, chinstrap intact), and skate shoes.
+- Mechanism: High-impact fall (~2 meters / 6.5 feet) onto right shoulder 
+  and right lateral ribcage against concrete, causing closed rib fractures 
+  with developing pneumothorax and closed right collarbone fracture (alert, 
+  denies loss of consciousness or neck pain, though high-impact fall warrants 
+  spinal caution).
+- Hidden Injuries:
+  1. Right-sided closed rib fractures (ribs 4–6) with developing simple 
+     pneumothorax (sharp right chest pain on inspiration, shallow guarded 
+     breathing, progressive shortness of breath).
+  2. Closed right clavicle (collarbone) fracture (local swelling/tenderness, 
+     intact distal radial pulse and finger movement).
+- Baseline Observations (at T+01:30):
+  * Responsiveness: Alert, anxious, pale, holding his right side and leaning 
+    slightly toward the injured right ribs (GCS 15).
+  * Airway & Breathing: Patent airway; rapid, shallow, painful breathing 
+    (~28/min), speaking in short 3–4 word phrases.
+  * Circulation: Rapid radial pulse (~118 bpm); pale, cool, slightly sweaty 
+    skin; intact right hand pulse/sensation.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Chest Injury Positioning + Strict Contraindications (CRITICAL):
+  * Have a friend call emergency services immediately (worsening shortness of 
+    breath after blunt chest trauma requires urgent paramedic evaluation!).
+  * **Positioning Rule:** Allow Devon to stay in a **position of comfort** 
+    that makes breathing easiest—typically **sitting upright or leaning 
+    slightly toward the injured right side** (which helps splints the broken 
+    ribs and lets the uninjured left lung expand fully!). Support his right 
+    arm gently against his chest with a soft jacket/pillow or loose sling 
+    (do NOT wrap tight bandages around his chest!).
+  * **STRICT CONTRAINDICATIONS (HARM RULES):**
+    - **NEVER wrap, tape, or bind tight elastic bandages around the ribcage** 
+      (restricts chest expansion and worsens hypoxia/lung collapse!).
+    - **DO NOT give pain medication or water** (possible internal chest/
+      abdominal injury requiring hospital care).
+  * Cover him with a light jacket/blanket to prevent chill/shock and monitor 
+    breathing rate/color continuously until paramedics arrive.
+- Bystanders: Friends ("Kyle" and "Sam") are calm and ready to call emergency 
+  services, bring your first-aid kit/blanket, and flag paramedics at the lot.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Clinical Guideline: Canadian Red Cross & AHA/American Red Cross First Aid 
+  Guidelines (Chest Injuries & Rib Fractures).
+- Key Teaching Point: Position blunt chest injury patients in a comfortable 
+  upright/injured-side-down posture to aid breathing, support the arm gently, 
+  activate emergency services for dyspnea, and never wrap or bind the chest.
