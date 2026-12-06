@@ -1,0 +1,68 @@
+SCENARIO 63: BACKYARD GARDENING EXERTIONAL HEAT STROKE / CONFUSION (YARD)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Residential backyard vegetable garden during a severe summer 
+  heatwave.
+- Weather & Conditions: +36°C (97°F), blazing afternoon sun, high humidity; 
+  garden hose with spray nozzle 4 meters away, air-conditioned house (+21°C / 
+  70°F) 10 meters away.
+- EMS Response Times: Local EMS / paramedics are 9 minutes away upon call.
+- Initial Alert: A neighbor yells over the backyard fence: "Help! My dad 
+  was digging garden beds in the sun for two hours—he started talking total 
+  nonsense, dropped his shovel, and collapsed onto the grass! His skin is 
+  burning hot!"
+- Site Hazards: Extreme +36°C (97°F) sun exposure—must begin **immediate 
+  aggressive cooling ("Cool First")** and move into shade/air-conditioning!
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Walter", 64-year-old male wearing damp t-shirt, shorts, and 
+  sneakers.
+- Mechanism: Prolonged heavy outdoor labor in +36°C (97°F) heat overwhelmed 
+  body cooling, causing **life-threatening heat stroke** (confusion/delirium, 
+  hot flushed skin, rapid bounding pulse, high risk of seizures and cardiac 
+  arrest!).
+- Hidden Clinical State:
+  1. Life-Threatening Heat Stroke: Confused, mumbling incoherently, drowsy/
+     agitated, unable to follow commands or swallow safely, skin radiating 
+     intense heat ("hot to the touch"), rapid pulse (~146 bpm), rapid panting 
+     breathing (~30/min).
+  2. **CRITICAL ASPIRATION TRAP:** Because Walter is confused and semi-
+     conscious, **NEVER pour water or sports drinks into his mouth** (causes 
+     lethal choking/aspiration)!
+- Baseline Observations (at T+01:30):
+  * Responsiveness: Semi-conscious, confused, mumbling nonsense, moaning, 
+    unable to answer questions or drink safely.
+  * Airway & Breathing: Patent airway (place on side in recovery position 
+    in case of vomiting!); rapid panting breathing (~30/min).
+  * Circulation: Rapid bounding pulse (~146 bpm); hot, flushed skin.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Call Emergency Services + Immediate Aggressive Cooling + Oral Ban (CRITICAL):
+  * Immediately instruct the neighbor/family member to **call emergency 
+    services** on speakerphone (heat stroke is a true life-threatening 
+    medical emergency!).
+  * **Aggressive Rapid Cooling ("Cool First"):**
+    1. Move Walter out of direct sun into **deep shade or inside the air-
+       conditioned house** and remove excess outer shirt/shoes/socks.
+    2. **Douse his entire body continuously with cool water from the garden 
+       hose / wet towels while fanning vigorously**, and pack **wrapped ice 
+       packs / cold-water bottles** into his **neck, armpits (axillae), and 
+       groin**!
+    3. Place him **on his side in the recovery position** so his airway stays 
+       clear if he vomits or seizes.
+  * **STRICT CONTRAINDICATIONS (HARM RULES):**
+    - **NEVER force fluids into the mouth** of a confused or semi-conscious 
+      heat-stroke victim!
+    - **NEVER give Aspirin, ibuprofen, or acetaminophen** (does not work for 
+      environmental heat stroke and worsens organ injury!).
+- Bystanders: Neighbor ("Dan") and Walter's wife ("Helen") are anxious—give 
+  them clear roles (Dan calls emergency services and brings ice packs/towels; 
+  Helen sprays cool hose water while you fan and monitor breathing).
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Clinical Guideline: Canadian Red Cross & AHA/American Red Cross First Aid 
+  Guidelines (Heat Stroke Management).
+- Key Teaching Point: Confusion or altered mental status with hot skin in 
+  high heat signals life-threatening heat stroke; call emergency services, 
+  cool aggressively with cold water/ice packs/fanning, keep in recovery 
+  position, and never force oral fluids.
