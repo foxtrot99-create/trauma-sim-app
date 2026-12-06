@@ -1,0 +1,70 @@
+SCENARIO 40: UNDERGROUND GOLD MINE DRIFT RIB SLAB CRUSH / FEMUR (ELKO, NV)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Underground gold mine haulage drift refuge bay / portal transfer 
+  station near Elko, Nevada (mine rescue crew already extricated patient 
+  from active heading to safe, bolted refuge bay 200 yards from portal).
+- Weather & Conditions: 62°F (17°C) damp underground drift; surface portal 
+  ambulance staged 3 minutes away at mine surface clinic.
+- Initial Alert: Underground shift boss calls on mine leaky-feeder radio: 
+  "Mine Medic to Refuge Bay 4! Loose rock slab sloughed off the drift rib 
+  and pinned a driller's right thigh—mine rescue team barred the rock off, 
+  scaled the back safe, and brought him into Refuge Bay 4! He's pale and 
+  in severe pain!"
+- Site Hazards: Confirm patient is inside the **roof-bolted, scaled-safe 
+  Refuge Bay 4** with fresh ventilation air and ground support verified before 
+  treating. (Shift boss confirms Refuge Bay 4 rock-bolted and safe.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Garrett", 32-year-old male underground jumbo driller wearing 
+  high-vis coveralls, mining helmet with cap lamp, self-rescuer belt, and 
+  metatarsal rubber mining boots (pinned under ~600-lb rock slab for ~5 mins).
+- Mechanism: Lateral rock-rib slab impact to right mid-thigh caused a 
+  **closed displaced fracture of the right mid-shaft femur** with severe 
+  internal thigh hematoma (~950 mL occult blood loss) and intact pelvic ring!
+- Hidden Injuries:
+  1. Closed displaced fracture of right mid-shaft femur (swollen, tense, 
+     shortened, externally rotated right thigh; **intact distal right dorsalis 
+     pedis pulse**; pelvic ring intact/stable on gentle check!).
+  2. Minor 4 cm right forehead laceration (minimal oozing; helmet took main 
+     glancing blow, alert GCS 15, denies neck pain though spinal caution 
+     warranted).
+  3. Decompensating Class II–III hemorrhagic shock.
+- Baseline Vitals (at T+01:30, in Refuge Bay 4):
+  * Mental Status: GCS 15 — alert, pale, sweating, screaming in agonizing 
+    10/10 right thigh pain.
+  * Airway & Breathing: Patent airway; RR 26 rapid; SpO2 95% on room air, 
+    rising to 99% on 15 LPM NRB.
+  * Circulation: HR 130 weak/rapid; BP 94/58 initially, dropping to 80/48 
+    by T+08:30 if femur is not realigned/immobilized.
+  * Skin: Pale, cool, clammy/diaphoretic.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Femur Traction Splint Priority + Spinal & Shock Care (CRITICAL):
+  * Verify pelvis is stable first (pelvic ring intact!), check baseline distal 
+    **right pedal pulse and CMS**, and apply a **commercial traction splint 
+    (Sager or Hare)** to pull mechanical inline traction on the isolated 
+    closed mid-shaft femur fracture! Pulling traction realigns bone ends, 
+    relieves excruciating spasm pain, and decreases thigh compartment volume 
+    to tamponade internal bleeding!
+  * **Re-check distal right pedal pulse and CMS immediately after applying 
+    traction!**
+  * Maintain **C-spine precautions** (rockfall impact), dress forehead laceration 
+    gently, wrap in **warm blankets**, administer **15 LPM NRB O2**, and 
+    transport smoothly via portal rescue truck to the surface clinic / **Elko 
+    ALS / Air Medical**!
+- Bystanders: Underground shift boss ("Hank") and two mine rescue techs ("Sam" 
+  and "Cole") are calm and ready to hold manual ankle traction while you apply 
+  the splint and load the scoop stretcher onto the portal truck.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: October 2020 — Underground gold mine, Carlin Trend, near 
+  Elko, NV.
+- Official Reference: U.S. MSHA Serious Fall-of-Ground / Rib Sloughing 
+  Investigation Summary.
+- What Actually Happened: During underground development operations, a slab 
+  of rock sloughed from a drift rib and pinned a driller's upper leg before 
+  coworkers pried the rock free.
+- Actual Real-World Outcome: Mine rescue personnel moved the worker to a 
+  safe refuge bay, applied a traction splint and oxygen, and transported him 
+  to surface EMS for surgery in Elko/Salt Lake City. The worker survived.
