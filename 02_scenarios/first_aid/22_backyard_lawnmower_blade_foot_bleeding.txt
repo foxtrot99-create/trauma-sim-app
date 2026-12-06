@@ -1,0 +1,62 @@
+SCENARIO 22: ROTARY LAWNMOWER BLADE FOOT / ANKLE HEMORRHAGE (BACKYARD)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Residential backyard grass lawn beside a sloped garden bed.
+- Weather & Conditions: +24°C (75°F), sunny afternoon, damp grass after 
+  morning rain.
+- EMS Response Times: Local EMS / paramedics are 9 minutes away upon call.
+- Initial Alert: Neighbor yells over the backyard fence: "Help! My husband 
+  slipped on the wet grass pulling the mower backward and ran over his foot! 
+  There's blood everywhere!" You have a vehicle first-aid kit (gloves, trauma 
+  dressings, CAT windlass tourniquet) 15 meters away.
+- Site Hazards: Gas push-mower engine must be shut off and blade completely 
+  stopped before approaching patient (spouse confirms engine stalled out 
+  and is off).
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "David", 48-year-old male homeowner wearing t-shirt, shorts, and 
+  canvas sneakers (right shoe sliced open across midfoot/ankle).
+- Mechanism: Homeowner slipped on wet slope while pulling an operating rotary 
+  lawnmower backward; spinning steel blade sliced across his right ankle and 
+  dorsum of foot.
+- Hidden Injuries:
+  1. Deep 11 cm ragged laceration across anterior/medial right ankle severing 
+     the dorsalis pedis and posterior tibial arterial branches (life-threatening 
+     spurting bright-red arterial hemorrhage, >700 mL blood pooling on grass).
+  2. Open fractures of right distal tibia/talus with exposed bone fragments.
+  3. Decompensating hemorrhagic shock (pale, cold sweat, dizziness).
+- Baseline Observations (at T+01:30):
+  * Responsiveness: Alert, pale, terrified, groaning in severe pain; becomes 
+    dizzy and confused by T+06:30 if arterial bleeding is not stopped.
+  * Airway & Breathing: Patent airway; rapid breathing (~26/min).
+  * Circulation: Weak, rapid radial pulse (~128 bpm); bright-red blood 
+    pulsing steadily through his shredded sock/shoe.
+  * Skin: Pale, cool, clammy/sweaty.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Hemorrhage Control Priority (CRITICAL):
+  * Don nitrile gloves immediately, have spouse call emergency services and 
+    bring first-aid kit, expose the right lower leg/ankle, and apply firm 
+    direct pressure with trauma dressings.
+  * Because direct pressure over an open fracture/shredded ankle fails to 
+    stop pulsatile arterial bleeding, responder MUST apply a **commercial 
+    windlass tourniquet (CAT)** 5–8 cm (2–3 inches) proximal to the wound on 
+    the right lower leg (above the ankle, avoiding the knee joint—or high 
+    and tight on the right thigh) and tighten the windlass until bright-red 
+    bleeding stops completely; note exact application time!
+- Untreated Hemorrhage Timer: If tourniquet is not applied within 6 minutes, 
+  patient becomes unresponsive from severe blood loss by T+08:00.
+- Shock & Wound Care: Once bleeding stops, cover open ankle wound with sterile 
+  dressings (do not push protruding bone back in), keep patient lying flat 
+  supine on grass/blanket, cover with blanket to prevent chill/shock, and 
+  monitor breathing/responsiveness until EMS arrives.
+- Bystanders: Spouse ("Karen") is panicked initially but can call emergency 
+  services on speakerphone and fetch your first-aid kit when given clear 
+  instructions.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Clinical Guideline: Canadian Red Cross & AHA/American Red Cross Stop the 
+  Bleed / First Aid Guidelines (Life-Threatening Extremity Hemorrhage).
+- Key Teaching Point: Never pull a rotary mower backward on wet slopes; when 
+  direct pressure fails to control severe arterial extremity bleeding, apply 
+  a commercial windlass tourniquet proximal to the injury immediately.
