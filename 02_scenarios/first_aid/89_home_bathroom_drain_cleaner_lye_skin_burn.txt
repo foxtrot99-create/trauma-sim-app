@@ -1,0 +1,66 @@
+SCENARIO 89: HOME BATHROOM DRAIN CLEANER (LYE) CHEMICAL SKIN SPLASH (HOME)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Residential home bathroom beside sink and bathtub/shower.
+- Weather & Conditions: +21°C (70°F) indoors, bright bathroom lighting; 
+  overturned bottle of liquid caustic drain opener (sodium hydroxide / lye) 
+  on sink counter.
+- EMS Response Times: Local EMS / paramedics are 8 minutes away upon call.
+- Initial Alert: A homeowner yells from the bathroom: "Help! The cap popped 
+  off a bottle of liquid drain cleaner while I was shaking it—it splashed 
+  all over my bare forearm and hand and feels slippery and burning!"
+- Site Hazards (CRITICAL): Concentrated sodium hydroxide (lye) causes deep, 
+  ongoing liquefactive chemical burns on contact with bare skin! Responder 
+  MUST put on **thick nitrile/rubber household gloves** BEFORE touching the 
+  patient's wet forearm/shirt so you do not burn your own hands!
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Gregory", 48-year-old male wearing short-sleeve cotton shirt 
+  (lower right sleeve soaked with drain cleaner) and jeans, holding his 
+  right arm over the sink.
+- Mechanism: Splashed concentrated liquid sodium hydroxide (alkali) across 
+  right forearm, wrist, and dorsal hand (~5% TBSA; eyes and face spared—
+  wore eyeglasses and looked away).
+- Hidden Injuries:
+  1. Acute Alkali Chemical Skin Burn (~5% TBSA on right forearm/hand): Red, 
+     slippery/"soapy"-feeling skin with escalating deep burning pain—alkali 
+     continues dissolving deeper tissue layers until flushed with copious 
+     water for **at least 20 continuous minutes**!
+  2. Tight silver wristwatch and wedding ring on splashed right hand/wrist.
+- Baseline Observations (at T+01:00):
+  * Responsiveness: Alert, anxious, grimacing in worsening burning pain in 
+    right forearm/hand (GCS 15).
+  * Airway & Breathing: Patent airway, clear voice; normal-to-rapid breathing 
+    (~22/min).
+  * Circulation: Rapid radial pulse on left wrist (~112 bpm); warm skin.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Provider PPE + Garment/Jewelry Removal + 20-Minute Water Flush (CRITICAL):
+  * **PPE & Clothing Removal:** Put on **nitrile/rubber gloves** immediately, 
+    gently cut/remove Gregory's chemical-soaked shirt sleeve (do NOT pull 
+    contaminated fabric over his head/face!), and slide off his **wristwatch 
+    and ring** immediately!
+  * **Prolonged Copious Water Irrigation:** Immediately flush his right 
+    forearm and hand under **cool/lukewarm running tap water** (aiming runoff 
+    straight down the sink/tub drain away from unburned skin!) for **at least 
+    20 full continuous minutes** until all burning and slippery "soapy" feel 
+    is completely gone!
+  * **STRICT CONTRAINDICATIONS (HARM RULES):**
+    - **NEVER pour vinegar, lemon juice, or weak acids** onto an alkali burn 
+      (triggers an exothermic heat reaction that causes severe thermal burns!)!
+    - **NEVER apply butter, ointments, or creams**!
+  * **EMS / Poison Control:** Have his spouse **call emergency services / 
+    Poison Control** with the exact drain-cleaner bottle label in hand, 
+    loosely cover the flushed burn with **clean, dry, non-stick sterile 
+    dressings**, and arrange immediate ER/medical evaluation!
+- Bystanders: Wife ("Karen") is calm and ready to bring rubber/nitrile gloves, 
+  read the drain cleaner label to emergency services / Poison Control, and 
+  fetch sterile gauze dressings.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Clinical Guideline: Canadian Red Cross & AHA/American Red Cross First Aid 
+  Guidelines (Chemical Skin Burns).
+- Key Teaching Point: Wear gloves to protect yourself, remove contaminated 
+  clothing and jewelry immediately, flush chemical skin burns with copious 
+  running water for at least 20 minutes, never attempt acid-base neutralization, 
+  and contact emergency services and Poison Control.
