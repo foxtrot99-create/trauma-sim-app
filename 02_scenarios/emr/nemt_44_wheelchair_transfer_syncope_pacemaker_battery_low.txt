@@ -1,0 +1,66 @@
+SCENARIO 44: OUTPATIENT CLINIC PICKUP / ORTHOSTATIC SYNCOPE & GI DEHYDRATION (CLINIC)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Outpatient gastroenterology clinic covered drop-off vestibule 
+  picking up a 71-year-old male after a routine colonoscopy prep & procedure 
+  (patient had 24 hours of bowel prep + fasting, received minimal IV fluids, 
+  and stood up quickly to transfer into the NEMT wheelchair).
+- Weather & Conditions: +19°C (66°F), sunny; +21°C (70°F) inside NEMT van 
+  parked at vestibule curb.
+- EMS Response Times: Acute Hospital ER is 6 minutes away; municipal ALS is 
+  6 minutes away upon emergency services call.
+- Initial Alert: As the clinic aide walks the patient out to your wheelchair, 
+  his knees buckle, he turns ghost-white, and he slumps down onto the 
+  vestibule bench sweating profusely: "Ugh... everything went grey... I feel 
+  like I'm going to throw up!"
+- Site Hazards: Keep patient safe on the bench / transfer directly onto 
+  your flat cot (do NOT try to sit him upright in a narrow transport 
+  wheelchair while hypotensive!).
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Walter", 71-year-old male wearing sweater and slacks (history 
+  of hypertension taking morning ACE-inhibitor blood pressure pill despite 
+  24-hour colonoscopy fasting/bowel prep!).
+- Mechanism: Severe **volume-depletion orthostatic hypotension (BP 78/46)** 
+  compounded by taking morning blood pressure medication while dehydrated 
+  from colonoscopy prep—causing presyncope, nausea, and mild bradycardia 
+  (**HR 56**)!
+- Hidden Clinical State:
+  1. Acute Volume-Depletion Orthostatic Hypotension: Dizzy/lightheaded when 
+     upright (GCS 14), alert (GCS 15) when laid flat supine! **BP 78/46**, 
+     **HR 56 regular**, pale cool clammy skin, nausea, Blood Glucose **4.8 
+     mmol/L (86 mg/dL)**.
+  2. **CRITICAL TRANSFER TRAP:** Loading a BP 78/46 presyncopal patient 
+     upright into a wheelchair van seat causes recurrent fainting and head 
+     injury—must use a **flat supine stretcher/cot** and return to the ER / 
+     acute clinic bay for IV fluid bolus!
+- Baseline Vitals (at T+01:30):
+  * Mental Status: GCS 14 (E4 V4 M6) while seated — dizzy, pale, nauseous; 
+    improves to GCS 15 within 60 seconds of lying flat supine!
+  * Airway & Breathing: Patent airway (have emesis bag/suction ready); RR 20; 
+    SpO2 95% on room air, rising to 99% on nasal cannula / NRB O2.
+  * Circulation: **HR 56 regular**; **BP 78/46 (hypotensive!)**; BGL **4.8 
+    mmol/L (86 mg/dL)**.
+  * Skin: Pale, cool, clammy/diaphoretic.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Supine Positioning + Cot Transfer + Acute ER Diversion (CRITICAL):
+  * **Immediate Positioning:** Immediately assist Walter from the bench onto 
+    your **flat supine ambulance cot/stretcher** (elevate legs slightly if 
+    tolerated—NEVER sit him upright in a wheelchair!), administer **Oxygen 
+    (4–15 LPM)**, check **capillary blood glucose (4.8 mmol/L)**, cover with 
+    warm blankets, and keep emesis bag ready.
+  * **Disposition:** Because Walter has persistent hypotension (**BP 78/46**) 
+    after outpatient colonoscopy prep and blood pressure medication, **do 
+    NOT transport him home**—notify dispatch / clinic staff and **transport 
+    directly to the Acute-Care Hospital ER / summon ALS** for IV normal 
+    saline resuscitation and cardiac monitoring!
+- Bystanders: Clinic aide ("Linda") and driving partner ("Dan") are calm 
+  and ready to bring the supine stretcher/cot and notify the clinic nurse.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- NEMT & Internal Medicine Standard: Post-Procedure Volume Depletion & 
+  Orthostatic Hypotension.
+- Key Teaching Point: Never transport a hypotensive, presyncopal patient 
+  upright in a wheelchair; lay flat supine on a cot, check blood glucose, 
+  give O2, and transport to the ER for IV fluid resuscitation.
