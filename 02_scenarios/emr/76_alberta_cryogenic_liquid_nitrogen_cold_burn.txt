@@ -1,0 +1,65 @@
+SCENARIO 76: CRYOGENIC LIQUID NITROGEN HOSE RUPTURE (FORT SASKATCHEWAN, AB)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Petrochemical / industrial gas purging pad near Fort Saskatchewan, 
+  Alberta.
+- Weather & Conditions: -6°C, light wind, outdoor pipe-rack manifold beside 
+  cryogenic nitrogen pumper truck (white vapor cloud dissipating).
+- EMS Response Times: Ground ALS out of Fort Saskatchewan is 11 minutes away.
+- Initial Alert: Nitrogen operator yells over site radio: "Medic to Rack 4! 
+  Cryo hose split while purging—helper took liquid nitrogen across his legs 
+  and hands! We shut the truck down!" Medic starts 50m away in heated MTC.
+- Site Hazards: Cryogenic tanker discharge valves must be shut off and 
+  oxygen-deficient vapor cloud dissipated (verify O2 >19.5% on personal 
+  multi-gas monitor) before medic approaches manifold. (Operator confirms 
+  valves closed, patient dragged 15m upwind, and O2 sensor reads 20.9%.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Nolan", 27-year-old male industrial service technician wearing 
+  frozen/stiff FR coveralls, cryogenic apron (torn), fleece gloves (frozen 
+  stiff to fingers), and insulated work boots.
+- Mechanism: A braided stainless cryogenic transfer hose carrying liquid 
+  nitrogen (-196°C) ruptured during pipeline purging, splashing cryogenic 
+  liquid onto the worker's anterior thighs, knees, and hands.
+- Hidden Injuries:
+  1. Severe deep cryogenic frostbite / cold thermal contact burns (full-
+     thickness waxy, pale, rock-hard frozen tissue) to bilateral anterior 
+     thighs (~10% TBSA) and bilateral hands/fingers (~4% TBSA).
+  2. Systemic mild hypothermia (-6°C ambient + cryogenic heat sink).
+- Baseline Vitals (at T+02:00):
+  * Mental Status: Alert, pale, shivering, initially numb in hands/thighs 
+    but escalating to excruciating throbbing pain as surface thaws (GCS 15).
+  * Airway: Patent (vapor dissipated quickly outdoors; SpO2 normal).
+  * Breathing: RR 24 rapid; SpO2 96% on room air.
+  * Circulation: HR 122 regular; BP 138/84.
+  * Skin: Waxy white, hard, frozen plaques on anterior thighs and fingers; 
+    clothes frozen rigid like cardboard.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Cryogenic Cold Burn Rules (CRITICAL):
+  * Move patient immediately inside heated MTC (+21°C) out of the wind.
+  * Gently cut away frozen coveralls and boots (if gloves or fabric are 
+    frozen solid to skin, DO NOT rip or pull them off—warm gently or cut 
+    around adhered cloth to avoid tearing frozen tissue!).
+  * Contraindications: NEVER rub, massage, or apply snow/ice to frostbitten/
+    cryogenic burns; NEVER apply dry radiant heat (heat lamps/heaters) 
+    directly to frozen skin (causes severe thermal burns on numb tissue); 
+    DO NOT rewarm hands/legs in the field if there is any risk of refreezing 
+    before hospital arrival!
+  * Cover frozen extremities loosely with bulky dry sterile dressings, 
+    separate frozen fingers with dry sterile gauze pads, administer 15 LPM 
+    NRB O2, and wrap torso in warm blankets for rapid ALS/burn unit transfer.
+- Bystanders: Nitrogen pumper operator ("Brad") and plant operator ("Ken") 
+  are ready to fetch trauma/burn supplies and guide Fort Saskatchewan ALS.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: November 2020 — Industrial gas purging operation near 
+  Fort Saskatchewan, Alberta.
+- Official Reference: Alberta OHS Incident Investigation Summary & Energy 
+  Safety Canada Alert (Cryogenic Liquid Nitrogen Transfer Hose Failure).
+- What Actually Happened: During high-rate nitrogen purging of process 
+  piping, a cryogenic transfer hose failed, spraying liquid nitrogen onto 
+  a technician's lower body and hands.
+- Actual Real-World Outcome: The worker survived and retained all digits 
+  following rapid removal from the cold zone, careful non-traumatic dressing 
+  of frozen tissue, and specialized burn center rewarming in Edmonton.
