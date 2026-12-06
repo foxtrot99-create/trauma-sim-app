@@ -1,0 +1,74 @@
+SCENARIO 60: FRAC ACIDIZING LINE RUPTURE / HCl BURN (FOX CREEK, AB)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Multi-well hydraulic fracturing spread near Fox Creek, Alberta.
+- Weather & Conditions: -8°C, brisk wind, noisy frac pad (now shut down), 
+  steaming acidic puddle near acid transport and chemical blender unit.
+- EMS Response Times: Ground ALS out of Fox Creek is 27 minutes away; STARS 
+  Air Ambulance out of Grande Prairie is 42 minutes away.
+- Initial Alert: Frac supervisor yells on site radio: "Medic to the acid 
+  van! Treating hose blew—chemical hand got sprayed with hydrochloric acid! 
+  He's running toward the decon shower!" Medic starts 60m away in MTC.
+- Site Hazards: Acid pumps must be shut down, line pressure bled to zero, 
+  and medic MUST don chemical-resistant nitrile/neoprene gloves, splash 
+  goggles/face shield, and gown/apron before touching acid-soaked patient 
+  to prevent secondary provider chemical burns. (Supervisor confirms pumps 
+  shut off and wind blowing fumes away from decon area.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Brayden", 25-year-old male frac chemical operator wearing acid-
+  resistant slicker suit (torn at shoulder), hard hat with face shield 
+  (knocked askew), neoprene gloves, and rubber boots.
+- Mechanism: A 2-inch treating hose carrying 15% inhibited hydrochloric acid 
+  (HCl) ruptured during acid spearhead pumping, spraying corrosive acid and 
+  vapor onto the worker's face/eyes, neck, right shoulder, and chest.
+- Hidden Injuries:
+  1. Corrosive chemical burns (partial- and full-thickness) to face, neck, 
+     right shoulder, and upper chest (~14% TBSA; white/grey coagulative 
+     eschar on skin, severe burning pain).
+  2. Bilateral ocular chemical acid exposure (severe blepharospasm, tearing, 
+     corneal clouding/pain—immediate sight-threatening emergency).
+  3. Acute HCl acid vapor inhalation irritation (coughing, throat burning, 
+     wheezing, mild laryngeal edema).
+- Baseline Vitals (at T+02:00):
+  * Mental Status: Alert, panicked, screaming that he cannot open his eyes 
+    or see, coughing violently (GCS 15).
+  * Airway: Patent currently, raspy/coughing from acid mist inhalation.
+  * Breathing: RR 28 rapid/wheezing; SpO2 91% on room air, rising to 97% 
+    on 15 LPM NRB.
+  * Circulation: HR 132 regular; BP 146/88.
+  * Skin: Pale/cold where wet in -8°C air; erythematous and blanched chemical 
+    burn patches on neck, shoulder, and chest.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Immediate Copious Irrigation + Hypothermia Prevention (CRITICAL):
+  * Eyes FIRST: Immediately begin continuous, copious sterile normal saline 
+    or clean tepid water irrigation of both eyes (holding eyelids open gently, 
+    flushing from medial to lateral canthus for at least 15–20 minutes).
+  * Skin Decon: Cut off all acid-contaminated clothing/slicker suit while 
+    wearing chemical PPE, flush burned skin thoroughly with copious tepid 
+    water, then immediately move patient inside heated MTC (+21°C) and wrap 
+    in dry sterile burn sheets and warm blankets (preventing -8°C hypothermia!).
+- Contraindications: NEVER attempt to neutralize acid with alkaline solutions 
+  (causes exothermic heat reaction and worsens tissue destruction); NEVER 
+  apply ointments or creams.
+- Deterioration Timer: If continuous eye irrigation is delayed >5 minutes, 
+  patient suffers permanent corneal scarring/vision loss; if wet clothing 
+  is not removed in -8°C weather by T+08:00, severe shivering/hypothermia 
+  sets in.
+- Bystanders: Frac supervisor ("Clint") and safety tech ("Sarah") bring the 
+  Safety Data Sheet (SDS) for 15% HCl and assist with holding saline bags 
+  for continuous eye flushing.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: February 2020 — Hydraulic fracturing pad near Fox Creek, AB.
+- Official Reference: Alberta OHS Incident Investigation Summary & Energy 
+  Safety Canada Alert (Hydrochloric Acid Treating Line Failure).
+- What Actually Happened: During acidizing operations on a well stimulation 
+  pad, a pressurized acid transfer hose failed, spraying hydrochloric acid 
+  onto a nearby chemical operator.
+- Actual Real-World Outcome: Coworkers and the on-site medic immediately 
+  initiated continuous eye/skin irrigation, removed contaminated PPE, and 
+  warmed the worker in the MTC prior to EMS transfer. The worker survived 
+  with preserved eyesight and recovered from skin burns. Regulators mandated 
+  secondary containment sleeves and exclusion barriers on acid lines.
