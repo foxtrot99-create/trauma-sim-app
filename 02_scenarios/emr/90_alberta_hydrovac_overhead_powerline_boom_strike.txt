@@ -1,0 +1,72 @@
+SCENARIO 90: HYDROVAC BOOM OVERHEAD POWERLINE CONTACT (COLD LAKE, AB)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Rural oilfield lease access road / ditch daylighting near Cold 
+  Lake, Alberta.
+- Weather & Conditions: -5°C, light snow, wet ditch beside hydrovac truck 
+  with articulated vacuum boom touching an overhead 14.4kV distribution wire 
+  (rear dual tire smoldering).
+- EMS Response Times: Ground ALS out of Cold Lake is 18 minutes away.
+- Initial Alert: Hydrovac swamper calls on emergency radio: "Medic to Lease 
+  Road 4! Vacuum boom swung up into the overhead powerline—operator holding 
+  the wireless remote belly-pack got shocked and thrown into the ditch! 
+  Driver is still inside the cab!" Medic starts 70m away in heated MTC.
+- Site Hazards (LETHAL TRAP): Energized 14.4kV overhead line grounding 
+  through hydrovac truck! Medic MUST stay at least **10 meters (33 feet) 
+  clear** of the hydrovac truck and boom, yell to the cab driver to stay 
+  inside the cab until utility de-energizes line (unless fire forces jump-
+  and-bunny-hop escape), and confirm ATCO Electric emergency dispatch has 
+  locked out feeder before approaching within 10m! (Swamper/operator was 
+  thrown 11 meters clear onto snow outside the 10m zone; ATCO confirms 
+  breaker locked out at T+05:00.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Kyle", 30-year-old male hydrovac operator wearing wet rain gear 
+  over winter FR coveralls, wireless remote harness, hard hat, and rubber 
+  boots (left boot blown open at heel).
+- Mechanism: High-voltage (14.4kV) current arced from truck chassis/boom 
+  through damp ground/remote tether into the operator's left hand and exited 
+  through his left heel, throwing him 3 meters into the snowbank.
+- Hidden Injuries:
+  1. High-voltage electrical entry burn on left hand/wrist (3 cm charred 
+     crater) and exit burn on left heel (4 cm deep crater) with deep muscle/
+     compartment injury.
+  2. Transient ventricular arrhythmia / risk of delayed VF cardiac arrest.
+  3. Mild concussion + suspected cervical/lumbar spine strain from tetanic 
+     contraction and 3m fall + -5°C hypothermia.
+- Baseline Vitals (at T+02:00, outside 10m zone):
+  * Mental Status: GCS 13 (E3 V4 M6) — confused, dazed, complaining of 
+    chest tightness and numbness in left arm and leg.
+  * Airway: Patent.
+  * Breathing: RR 24 shallow; SpO2 94% on room air, rising to 99% on 15 LPM 
+    NRB.
+  * Circulation: HR 138 irregular (frequent PVCs); BP 144/88.
+  * Skin: Pale, wet, cold; shivering on snowbank.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Exclusion Zone + Cardiac Monitoring + Hypothermia Rules (CRITICAL):
+  * Maintain strict >10m exclusion zone around hydrovac truck until ATCO 
+    confirms power dead.
+  * Immediately apply AED/defibrillator pads onto patient's dry chest! At 
+    T+06:00, patient suffers a brief **ventricular fibrillation (VF) cardiac 
+    arrest** (unresponsive, apneic, pulseless)—medic MUST deliver immediate 
+    CPR + 1 AED shock (achieves ROSC after 1 shock + 2 minutes CPR, HR 116).
+  * Maintain C-spine stabilization, move via scoop stretcher into heated 
+    MTC (+21°C), strip wet outer rain gear, apply warm blankets, dress 
+    entry/exit burns with dry sterile dressings, and alert Cold Lake ALS 
+    for 12-lead ECG and aggressive IV fluids (rhabdomyolysis prevention).
+- Bystanders: Hydrovac swamper ("Jake") is uninjured outside the 10m zone 
+  and ready to assist with CPR compressions, scoop stretcher, and flagging 
+  Cold Lake ALS.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: November 2020 — Oilfield road excavation near Cold Lake, AB.
+- Official Reference: Alberta OHS Incident Investigation Summary & Energy 
+  Safety Canada Alert (Hydrovac Boom Overhead Powerline Contact).
+- What Actually Happened: While positioning a hydrovac boom near an access 
+  road, the boom contacted an energized overhead distribution line, injuring 
+  an operator standing near the truck.
+- Actual Real-World Outcome: Coworkers maintained a 10m safe perimeter, 
+  performed immediate CPR/AED defibrillation, and transferred the worker to 
+  Edmonton burn/trauma care. The worker survived with full neurological 
+  recovery.
