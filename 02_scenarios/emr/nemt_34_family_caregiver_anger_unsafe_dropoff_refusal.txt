@@ -1,0 +1,64 @@
+SCENARIO 34: DISCHARGE TRANSFER / ANGRY CAREGIVER & UNSAFE DROP-OFF TRAP (HOME)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Suburban residential driveway arriving to drop off an 84-year-old 
+  female after an inpatient pneumonia hospitalization.
+- Weather & Conditions: +10°C (50°F), overcast; inside NEMT van parked in 
+  driveway; nearest Hospital ER is 10 minutes away.
+- Initial Alert: When you knock on the front door to confirm someone is home 
+  to receive the bedbound patient, her exhausted, angry adult son opens the 
+  door yelling: "Look, I have to leave for work in 5 minutes! Just wheel her 
+  inside onto the couch and leave—I don't care that she's running a fever 
+  again and breathing fast, I'm not taking her back to the hospital!"
+- Site Hazards: Behavioral safety + patient abandonment / unsafe discharge 
+  trap! Stay calm at the doorway (do NOT argue angrily with the son), and 
+  return to assess your patient thoroughly inside the warm van!
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Evelyn", 84-year-old female wearing hospital gown and cardigan 
+  (bedbound, non-ambulatory, requires 2-person care; developed **recurrent 
+  hospital-acquired pneumonia / early sepsis** during the 30-minute ride 
+  home!).
+- Mechanism: Unresolved pneumonia + early sepsis (**Temp 38.7°C / 101.7°F**, 
+  **SpO2 86%** on room air, **RR 28**, **HR 118**, **BP 94/56**, drowsy/
+  confused GCS 13)—leaving her unattended on a couch with a caregiver walking 
+  out the door would be **patient abandonment and lethal respiratory failure**!
+- Hidden Clinical State:
+  1. Recurrent Pneumonia & Early Sepsis: Drowsy/lethargic (GCS 13), coarse 
+     right basilar lung crackles, **SpO2 86%** on room air (rises to 95% on 
+     oxygen), **RR 28**, **HR 118**, **BP 94/56**, **Temp 38.7°C (101.7°F)**.
+  2. Unsafe Home Environment: Caregiver explicitly refusing to stay with a 
+     bedbound, acutely hypoxic, febrile senior.
+- Baseline Vitals (at T+01:30, inside NEMT van):
+  * Mental Status: GCS 13 (E3 V4 M6) — drowsy, lethargic, weak cough.
+  * Airway & Breathing: Patent airway; **RR 28 labored**; right lower lobe 
+    crackles; **SpO2 86%** on room air.
+  * Circulation: **HR 118 regular**; **BP 94/56**; Temp **38.7°C (101.7°F)**; 
+    BGL 6.1 mmol/L (110 mg/dL).
+  * Skin: Hot, flushed torso, cool hands.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Patient Advocacy + De-escalation + Hospital ER Return (CRITICAL):
+  * **Clinical & Ethical Trap:** **NEVER unload or leave an acutely hypoxic 
+    (SpO2 86%), febrile, hypotensive, bedbound patient unattended on a couch** 
+    just because an angry caregiver demands it! That constitutes medical 
+    abandonment and puts the patient's life in immediate danger!
+  * **De-escalation with Caregiver:** Speak calmly and empathetically without 
+    judging him ("I can see how overwhelmed you are and that you need to get 
+    to work—you don't have to miss work or take her inside. Her oxygen has 
+    dropped to 86% and she has a high fever, so medically we cannot leave 
+    her home safely. We are going to take her right back to the ER and 
+    notify the hospital social worker so you can get to your job").
+  * **Medical Care:** Keep Evelyn inside the warm van on the cot **semi-
+    upright (45 degrees)**, administer **Oxygen (15 LPM NRB or titrated to 
+    SpO2 >=94%)**, contact **dispatch / medical control / emergency services**, and **transport 
+    emergently back to the Hospital ER**!
+- Bystanders: Driving partner ("Sam") is calm and ready to contact dispatch 
+  and drive safely back to the Hospital ER.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- NEMT & EMS Ethics/Clinical Standard: Unsafe Discharge Prevention, 
+  Caregiver De-escalation & Sepsis/Hypoxia Recognition.
+- Key Teaching Point: Never leave an unstable, hypoxic, or unattended 
+  dependent patient in an unsafe home environment; de-escalate overwhelmed 
+  caregivers calmly, treat hypoxia/sepsis, and return to the ER.
