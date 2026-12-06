@@ -1,0 +1,63 @@
+SCENARIO 84: HOME KITCHEN FRYING PAN HOT OIL SPLASH BURN (KITCHEN)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Residential home kitchen beside stove and double kitchen sink.
+- Weather & Conditions: +21°C (70°F) indoors, bright lighting; home first-aid 
+  kit (nitrile gloves, sterile non-stick gauze dressings, roller bandages) 
+  under bathroom sink 8 meters away.
+- EMS Response Times: Local EMS / paramedics are 8 minutes away upon call.
+- Initial Alert: A roommate screams from the kitchen: "Help! I dropped wet 
+  chicken into a pan of sizzling cooking oil and boiling oil splashed all 
+  over my right hand, wrist, and forearm! It hurts so bad!"
+- Site Hazards: Turn off stove burner immediately and slide hot oil pan onto 
+  a cold back burner so nobody knocks it over!
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Megan", 26-year-old female wearing short-sleeve t-shirt and jeans, 
+  standing at the sink holding her blistered red right forearm/hand.
+- Mechanism: Splattering ~190°C (375°F) vegetable cooking oil caused 
+  **partial-thickness (2nd-degree) thermal burns** across the entire right 
+  dorsal hand, fingers, wrist, and anterior forearm (~5% TBSA—critical hand/
+  joint burn location!).
+- Hidden Injuries:
+  1. Partial-Thickness (2nd-Degree) Hand & Forearm Thermal Burn: Intense 
+     erythema, rapidly forming fluid-filled blisters across fingers, knuckles, 
+     wrist, and forearm; tight silver ring and wristwatch on burned right 
+     hand/wrist (time-critical swelling constriction hazard!).
+  2. **CRITICAL BURN LOCATION RULE:** Even though total body surface area 
+     is ~5%, **burns completely encircling or covering the hands, fingers, 
+     or major joints require urgent medical/burn evaluation** to prevent 
+     permanent loss of hand function!
+- Baseline Observations (at T+01:00):
+  * Responsiveness: Alert, crying in severe 9/10 burning pain (GCS 15).
+  * Airway & Breathing: Patent airway; rapid breathing (~24/min) from pain.
+  * Circulation: Rapid radial pulse (~116 bpm); unburned skin warm.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Cool Water + Early Jewelry Removal + Non-Stick Sterile Dressing (CRITICAL):
+  * Turn off the stove burner first, then immediately run **clean, cool 
+    (NEVER ice-cold!) tap water** continuously over Megan's burned hand, 
+    wrist, and forearm for **15 to 20 full minutes** until burning pain eases!
+  * **CRITICAL JEWELRY RULE:** Gently slide off her **ring and wristwatch** 
+    immediately while cooling under water BEFORE hand/finger swelling traps 
+    them and cuts off finger circulation!
+  * **STRICT CONTRAINDICATIONS (HARM RULES):**
+    - **NEVER apply butter, cooking oil, toothpaste, honey, or greasy creams**!
+    - **NEVER use ice or ice water** (causes frostbite injury on burned tissue)!
+    - **NEVER pop or drain blisters**!
+  * After 15–20 minutes of cool water, loosely cover the burn with **clean, 
+    dry, non-stick sterile dressings** (placing **dry sterile gauze pads 
+    between burned fingers** so blistered fingers do not fuse/stick together!), 
+    keep her warm, and call **emergency services / arrange immediate ER care** 
+    because burns involving the hands/joints require specialist evaluation!
+- Bystanders: Roommate ("Chloe") is anxious—give her the clear task of 
+  fetching the first-aid kit, helping remove the ring gently, and calling 
+  emergency services / driving to ER if advised.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Clinical Guideline: Canadian Red Cross & AHA/American Red Cross First Aid 
+  Guidelines (Thermal Burns & Hand Burn Care).
+- Key Teaching Point: Cool thermal burns with clean cool water for 15–20 
+  minutes, remove rings/watches immediately before swelling, separate burned 
+  fingers with sterile non-stick dressings, never pop blisters or apply 
+  grease/ice, and seek medical care for hand burns.
