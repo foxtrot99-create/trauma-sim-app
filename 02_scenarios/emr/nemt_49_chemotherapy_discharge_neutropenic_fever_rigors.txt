@@ -1,0 +1,65 @@
+SCENARIO 49: ONCOLOGY CHEMOTHERAPY DISCHARGE / NEUTROPENIC SEPSIS RIGORS (VAN)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Suburban highway transfer returning a 52-year-old female home 
+  after an outpatient oncology infusion clinic visit (15 minutes from home).
+- Weather & Conditions: +14°C (57°F), cloudy; +21°C (70°F) inside NEMT 
+  ambulance cabin.
+- EMS Response Times: Originating Cancer Center / Acute Hospital ER is 11 
+  minutes behind you; municipal ALS is 9 minutes away upon emergency services call.
+- Initial Alert: Ten minutes into the drive, the patient begins shaking 
+  uncontrollably with teeth chattering, turns flushed and sweaty, and snaps 
+  irritably when you offer a blanket: "I'm fine, just turn the heater up! 
+  I finished chemo last week and I am NOT going back to the ER—just take 
+  me home so I can sleep!"
+- Site Hazards: Have driving partner pull safely onto a wide highway shoulder 
+  to check temperature and full vitals immediately!
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Melissa", 52-year-old female wearing knit beanie hat, sweater, 
+  and sweatpants (implanted chest port under right clavicle; 8 days post-
+  chemotherapy nadir—**neutropenic fever = life-threatening medical emergency**!).
+- Mechanism: Chemotherapy-induced neutropenia (zero white blood cell defense) 
+  complicated by **acute bacteremia / neutropenic sepsis**—presenting with 
+  uncontrollable rigors, **Temp 39.2°C (102.6°F)**, **HR 134**, **RR 26**, 
+  and early septic hypotension (**BP 90/54**)!
+- Hidden Clinical State:
+  1. Neutropenic Sepsis Emergency: Alert and defensive (GCS 15), violent 
+     shaking rigors, **Temp 39.2°C (102.6°F)**, **HR 134**, **RR 26**, **BP 
+     90/54**, **SpO2 92%** on room air.
+  2. **CRITICAL ONCOLOGY RULE:** A fever >=38.0°C (100.4°F) in a chemotherapy 
+     patient is an **immediate life-threatening emergency** requiring IV 
+     broad-spectrum antibiotics within 60 minutes—dropping her off at home to 
+     "sleep it off" can be fatal within hours!
+- Baseline Vitals (at T+01:30, once pulled onto shoulder):
+  * Mental Status: GCS 15 — alert, irritable, stubborn ("I'm just chilled, 
+    take me home!").
+  * Airway & Breathing: Patent airway; **RR 26 rapid**; **SpO2 92%** on room 
+    air, rising to 98% on 15 LPM NRB.
+  * Circulation: **HR 134 regular (tachycardia!)**; **BP 90/54 (septic 
+    hypotension!)**; **Temp 39.2°C (102.6°F)**; BGL 5.8 mmol/L (104 mg/dL).
+  * Skin: Hot, flushed torso, cool hands/feet.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Empathetic Persuasion + Sepsis Protocol + Hospital ER Diversion (CRITICAL):
+  * **Persuasion & Education:** Acknowledge her exhaustion calmly without 
+    arguing ("Melissa, I know how exhausting chemo is and how badly you want 
+    to be in your own bed. Because your white blood cells are low from chemo, 
+    a temperature of 39.2°C (102.6°F) with a heart rate of 134 and low blood 
+    pressure means a bloodstream infection that needs emergency IV antibiotics 
+    right away. Taking you home right now isn't safe—let's get you straight 
+    to the ER so they can protect you").
+  * **Immediate Interventions:** Keep Melissa **lying flat/semi-reclined** on 
+    the cot (prevents hypotensive fainting), administer **Oxygen (15 LPM NRB 
+    or titrated to SpO2 >=94%)**, cover lightly for comfort during rigors 
+    (avoid heavy overheating), and **call emergency services / divert emergently back to the 
+    Acute Hospital ER / ALS intercept with a "Neutropenic Sepsis Alert"**!
+- Bystanders: Driving partner ("Sam") is calm and ready to call emergency services/dispatch 
+  and return emergent to the Hospital ER.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- NEMT & Oncology Standard: Chemotherapy-Induced Neutropenic Fever & Sepsis 
+  Diversion.
+- Key Teaching Point: Fever (>=38.0°C / 100.4°F) with tachycardia and hypotension 
+  in a chemotherapy patient is neutropenic sepsis; overcome patient denial 
+  with calm, honest explanation, give O2, keep supine, and divert to the ER.
