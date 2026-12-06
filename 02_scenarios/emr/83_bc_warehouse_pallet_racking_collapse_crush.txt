@@ -1,0 +1,73 @@
+SCENARIO 83: HIGH-BAY WAREHOUSE PALLET RACK COLLAPSE (DELTA, BC)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Cold-storage logistics distribution warehouse in Delta, BC.
+- Weather & Conditions: +4°C inside chilled dry-goods warehouse bay, 
+  concrete floor covered in spilled beverage cases and bent steel upright 
+  racking.
+- EMS Response Times: BC EHS ground ALS out of Delta is 9 minutes away.
+- Initial Alert: Warehouse supervisor calls emergency line / site medic: 
+  "Medic to Aisle 6! Reach truck clipped an upright and two bays of racking 
+  came down—order picker is pinned from the waist down under pallets and 
+  steel beams! Crew just lifted the steel off his legs!" Medic starts 50m 
+  away at warehouse first-aid room.
+- Site Hazards: Adjacent leaning pallet racks and overhead damaged beams 
+  pose severe secondary collapse hazard! Medic MUST direct warehouse crew 
+  to drag/slide patient 6 meters clear into the wide main cross-aisle away 
+  from leaning racks (maintaining spinal alignment) before kneeling to 
+  assess. (Supervisor and 3 workers slide patient on cardboard/pallet wrap 
+  6m into clear main aisle within 90 seconds when directed.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Kevin", 29-year-old male warehouse order picker wearing fleece 
+  jacket, jeans, high-vis vest, and steel-toe shoes (pinned under ~800 kg 
+  of beverage pallets and steel rack beams for ~9 minutes).
+- Mechanism: Impact from a reach truck collapsed a 6-meter steel storage rack, 
+  burying the worker's pelvis and bilateral lower extremities under heavy 
+  pallets and steel crossbeams for 9 minutes before coworkers lifted the load.
+- Hidden Injuries:
+  1. Bilateral thigh and lower-leg crush syndrome with severe soft-tissue 
+     swelling, tense compartments, and impending reperfusion hyperkalemia 
+     upon release.
+  2. Closed displaced fracture of left mid-shaft femur + closed right tibial 
+     shaft fracture.
+  3. Mild hypothermia (+4°C chilled warehouse concrete) + Class II–III shock.
+- Baseline Vitals (at T+02:00, in safe main aisle):
+  * Mental Status: Alert, pale, shivering, complaining of severe pain and 
+    numbness/tingling in both legs (GCS 15).
+  * Airway: Patent.
+  * Breathing: RR 26 rapid; SpO2 94% on room air, rising to 99% on 15 LPM 
+    NRB.
+  * Circulation: HR 128 weak/rapid; BP 96/60 initially, trending to 84/52 
+    by T+09:00.
+  * Skin: Pale, cool, clammy; both legs markedly swollen and bruised.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Crush Syndrome + Bilateral Fracture Management (CRITICAL):
+  * Because the patient was pinned for 9 minutes and now has bilateral crush 
+    injuries, alert Delta ALS immediately for **12-lead ECG cardiac monitoring 
+    and aggressive IV normal saline resuscitation** (reperfusion of crushed 
+    muscle releases potassium and myoglobin, risking lethal hyperkalemic 
+    arrhythmias!).
+  * Apply AED/cardiac monitor pads proactively in case peaked T-waves / 
+    ventricular arrhythmia develop.
+  * Splint both legs gently with padded box/vacuum splints (do NOT apply 
+    a traction splint when bilateral lower extremities and knee/tibia are 
+    crushed!), insulate from cold concrete on scoop stretcher with warm 
+    blankets, and give 15 LPM NRB O2.
+- Bystanders: Warehouse supervisor ("Dan") and two reach-truck operators 
+  ("Mike" and "Raj") are available to block off Aisle 6, bring warm blankets, 
+  and guide BC EHS to the bay door.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: September 2020 — Distribution warehouse in Lower Mainland, 
+  BC.
+- Official Reference: WorkSafeBC Incident Investigation Report Summary 
+  (Notice of Incident No. 2020183140058, Industrial Storage Rack Collapse).
+- What Actually Happened: A lift truck struck an unprotected pallet rack 
+  upright, causing a progressive collapse of loaded shelving onto an order 
+  picker working in the aisle.
+- Actual Real-World Outcome: Coworkers lifted the fallen racking off the 
+  worker and moved him clear of unstable bays. He survived following trauma 
+  and renal/orthopedic management in New Westminster. WorkSafeBC enforced 
+  heavy-duty column guards and rack load-capacity inspections.
