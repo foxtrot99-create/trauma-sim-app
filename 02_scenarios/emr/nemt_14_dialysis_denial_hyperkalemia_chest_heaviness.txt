@@ -1,0 +1,65 @@
+SCENARIO 14: MISSED DIALYSIS TRANSFER / DENIAL & HYPERKALEMIC ARRHYTHMIA (VAN)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Urban arterial road transfer picking up a 59-year-old male from 
+  home for a "routine" outpatient hemodialysis appointment (patient missed 
+  his last 2 dialysis sessions because he felt "fine" and went fishing).
+- Weather & Conditions: +18°C (64°F), dry afternoon; nearest hospital ER 
+  is 7 minutes away, emergent ALS 6 minutes away.
+- Initial Alert: As you load the patient onto the stretcher/chair in the back 
+  of the NEMT unit, he insists angrily: "Stop fussing over me! I skipped 
+  Friday and Monday dialysis and I feel totally fine—just a little heavy 
+  in my legs and chest. Drive me to the clinic, NOT the hospital!"
+- Site Hazards: Pull safely to curb / parking lot immediately if patient 
+  deteriorates; keep AED/defibrillator pads within arm's reach.
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Raymond", 59-year-old male wearing t-shirt and sweatpants (end-
+  stage renal disease on hemodialysis, missed 5 days of dialysis, strong 
+  denial of illness).
+- Mechanism: Severe **hyperkalemia (high blood potassium)** and fluid 
+  overload from 5 missed days of dialysis—causing **bradycardic conduction 
+  block (HR 44 irregular)**, profound muscle weakness, chest heaviness, and 
+  imminent **sine-wave / ventricular fibrillation cardiac arrest**!
+- Hidden Clinical State:
+  1. Life-Threatening Hyperkalemia: Slow, irregular pulse (**HR 44 bpm**), 
+     hypotension (**BP 88/52**), heavy generalized muscle weakness ("my legs 
+     feel like lead"), chest heaviness, and mild basilar lung crackles from 
+     fluid overload (SpO2 91% on room air).
+  2. High risk of sudden cardiac arrest at T+07:30 unless diverted immediately 
+     to an **Emergency Department / ALS intercept** (outpatient dialysis 
+     clinics are NOT equipped to resuscitate unstable bradycardic hyperkalemia!).
+- Baseline Vitals (at T+01:30):
+  * Mental Status: GCS 15 — alert, defensive/in denial, irritated ("Don't 
+    you dare take me to the ER, I'm not waiting 8 hours!").
+  * Airway & Breathing: Patent airway; RR 24; mild basilar crackles; SpO2 
+    91% on room air, rising to 97% on 15 LPM NRB.
+  * Circulation: **HR 44 irregular (dangerous bradycardia!)**; **BP 88/52**; 
+    Blood Glucose 6.0 mmol/L (108 mg/dL).
+  * Skin: Pale, cool, slightly clammy; pitting ankle edema.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Empathetic Persuasion + Hospital/ALS Diversion (CRITICAL):
+  * **Clinical Trap:** Never take a missed-dialysis patient with **HR 44, 
+    BP 88/52, and chest heaviness** to an outpatient dialysis chair! If you 
+    continue to the clinic, he arrests in the van at T+07:30!
+  * **De-escalation & Persuasion:** Acknowledge his frustration calmly and 
+    transparently without lecturing ("Raymond, I get why you hate the ER, 
+    and I wouldn't suggest it unless it were serious. Right now your heart 
+    rate has dropped to 44 and your blood pressure is dangerously low from 
+    the missed dialysis—if we go to the clinic, they won't have the heart 
+    medications you need right this second. Let's get you straight to the ER 
+    so they can protect your heart").
+  * **Immediate Interventions:** Keep Raymond **lying semi-reclined/supine** 
+    (prevents hypotensive syncope while HR is 44), administer **15 LPM NRB O2**, 
+    apply **AED / cardiac monitor pads proactively**, and **call emergency services / divert 
+    emergently to the nearest Hospital ER / ALS intercept**!
+- Bystanders: Driving partner ("Alex") is calm and ready to activate lights/
+  divert to the nearest ER or meet ALS on route.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- NEMT & Renal/Cardiology Standard: Missed Dialysis Hyperkalemia & Patient 
+  Denial Management.
+- Key Teaching Point: Missed dialysis + bradycardia (HR <50) + muscle weakness/
+  chest heaviness equals life-threatening hyperkalemia; use calm, honest 
+  communication to overcome denial and divert immediately to the ER/ALS.
