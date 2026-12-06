@@ -1,0 +1,60 @@
+SCENARIO 16: ARENA CONCERT PANIC ATTACK VS. SVT TACHYCARDIA (CONCOURSE)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Indoor hockey/concert arena main concourse outside Section 114.
+- Weather & Conditions: +21°C (70°F) indoors, loud bass vibrations from bowl, 
+  busy concourse; quiet arena first-aid room 35 meters away.
+- EMS Response Times: Dedicated on-site ALS transport unit staged at event 
+  tunnel (3 minutes upon radio call).
+- Initial Alert: Arena usher calls on radio: "Event Medic to Section 114 
+  Concourse! Young woman came out of the crowd hyperventilating, crying, and 
+  clutching her chest—looks like a classic concert panic attack!"
+- Site Hazards: High noise and crowd bottleneck on concourse—move patient 
+  into the quiet, calm first-aid room immediately.
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Sophia", 23-year-old female concertgoer wearing sleeveless top, 
+  jeans, and sneakers (zero alcohol or recreational drug use; took two 
+  energy drinks earlier).
+- Mechanism: Sudden-onset **Supraventricular Tachycardia (SVT)** at 210 bpm 
+  triggered secondary panic and hyperventilation—classic trap where dismissal 
+  as "just anxiety/panic attack" misses a sustained cardiac arrhythmia!
+- Hidden Clinical State:
+  1. Acute Supraventricular Tachycardia (SVT): Regular, rapid heart rate 
+     **210 bpm** (too fast to count easily at radial wrist; clear on apical/
+     carotid/pulse-ox/cardiac monitor), chest fluttering/tightness, lightheadedness, 
+     and secondary anxiety/hyperventilation with tingling fingers.
+  2. Becomes presyncopal/hypotensive (BP drops from 104/68 to 82/50) if 
+     left standing or stressed without ALS 12-lead ECG / vagal/adenosine care.
+- Baseline Vitals (at T+01:30):
+  * Mental Status: GCS 15 — alert, crying, frightened, saying "My heart is 
+    hammering out of my chest and I can't catch my breath!"
+  * Airway & Breathing: Patent airway; RR 28 rapid/shallow; clear lung sounds; 
+    SpO2 98% on room air.
+  * Circulation: **HR 210 regular (narrow-complex SVT on monitor)**; weak, 
+    fluttering radial pulse; BP 104/68 initially.
+  * Skin: Pale, cool, slightly diaphoretic.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Diagnostic Bias Trap + Cardiac Priority (CRITICAL):
+  * **Trap:** Do NOT dismiss a 23-year-old with HR >180–210 bpm as "just a 
+    panic attack" and tell her to breathe into a paper bag! (**NEVER use a 
+    paper bag** for hyperventilation—causes dangerous hypoxia!)
+  * **Correct Actions:** Move Sophia via wheelchair/cot into the **quiet 
+    first-aid room**, lay her semi-reclined/supine (prevents syncope), check 
+    full vitals including **pulse oximetry, blood pressure, and cardiac 
+    monitor/AED pads**, reassure her calmly with slow coached breathing, 
+    and **call on-site ALS immediately for 12-lead ECG and cardioversion/
+    medication management**!
+  * Note: Under EMR scope, do NOT perform carotid sinus massage (stroke risk); 
+    if local medical control/ALS approves, a simple coached Valsalva (blowing 
+    hard into a blocked 10 mL syringe barrel for 15 seconds while supine) may 
+    be attempted only if alert and stable, while awaiting ALS.
+- Bystanders: Sophia's friend ("Emma") and arena usher ("Paul") are calm 
+  and ready to wheel her to the first-aid room and flag ALS.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Event Medicine Standard: Altered Breathing / Panic Attack vs. SVT Differential.
+- Key Teaching Point: Always measure full vitals (including heart rate >180 
+  bpm) before labeling panic/hyperventilation; never use a paper bag, keep 
+  patient supine/semi-reclined, and activate ALS early for sustained tachycardia.
