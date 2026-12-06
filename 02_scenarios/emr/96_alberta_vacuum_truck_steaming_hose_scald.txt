@@ -1,0 +1,68 @@
+SCENARIO 96: VACUUM TRUCK HOT WATER / STEAM LINE SCALD (BONNYVILLE, AB)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Heavy oil steaming & tank-cleaning lease near Bonnyville, AB.
+- Weather & Conditions: -12°C, light snow, icy lease pad beside combo 
+  steamer/vacuum truck and production tank.
+- EMS Response Times: Ground ALS out of Bonnyville is 23 minutes away.
+- Initial Alert: Steamer operator yells over site radio: "Medic to Tank 2! 
+  Hot-wash hose coupling popped—swamper got soaked with boiling water on 
+  his legs and groin! We got him inside the truck cab!" Medic starts 50m 
+  away in heated MTC.
+- Site Hazards: Steamer boiler burner and high-pressure water pump must be 
+  shut off and line pressure bled to zero before anyone approaches rear 
+  hose reel. (Operator confirms boiler off, pump stopped, and patient 
+  sitting in warm truck cab 20m clear.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Brady", 26-year-old male vacuum/steamer swamper wearing winter 
+  FR coveralls (waist down soaked with 95°C hot water), thermal long johns, 
+  and rubber boots (water pooled inside boots!).
+- Mechanism: While thawing a frozen tank valve with a high-pressure hot-water 
+  wash wand, a faulty camlock coupling separated, drenching the worker's 
+  groin, bilateral thighs, lower legs, and feet inside his boots.
+- Hidden Injuries:
+  1. Partial-thickness (2nd-degree) and focal full-thickness (3rd-degree) 
+     thermal scald burns to perineum/groin (~2% TBSA), bilateral anterior/
+     medial thighs (~9% TBSA), and bilateral lower legs/feet (~9% TBSA) = 
+     ~20% total TBSA burn (including circumferential/deep foot scalds from 
+     boiling water trapped inside rubber boots!).
+  2. Rapid heat-loss / hypothermia risk once soaked winter gear is removed 
+     in -12°C weather.
+- Baseline Vitals (at T+02:00):
+  * Mental Status: Alert, agitated, screaming in severe pain (GCS 15).
+  * Airway: Patent (liquid splash stayed below waist).
+  * Breathing: RR 26 rapid; SpO2 96% on room air.
+  * Circulation: HR 132 regular; BP 140/86 initially, trending down to 
+    104/66 by T+12:00 as fluid shift begins.
+  * Skin: Blistering, sloughing epidermis on thighs, groin, lower legs, and 
+    feet; unburned upper torso pale and shivering.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Rapid Boot/Clothing Removal + Hypothermia Prevention (CRITICAL):
+  * Move patient immediately from truck cab into heated MTC (+21°C) with 
+    heater on maximum!
+  * Immediately cut off soaked coveralls, thermal underwear, AND pull/cut 
+    off rubber boots and socks (hot water trapped inside boots continues 
+    burning deep tissue until removed!). Gently cut around any adhered cloth.
+  * Cover burned legs, groin, and feet with **dry sterile burn sheets** 
+    (separate burned toes with dry sterile gauze pads; DO NOT apply cold 
+    water, wet dressings, or ice to a 20% TBSA burn in -12°C weather!), 
+    layer warm dry blankets over top, give 15 LPM NRB O2, and alert Bonnyville 
+    ALS / burn center early (groin/perineal and foot burns require specialized 
+    burn unit care!).
+- Deterioration Timer: Leaving boots/wet coveralls on beyond T+05:00 deepens 
+  foot burns to full-thickness and triggers severe shivering/hypothermia.
+- Bystanders: Steamer operator ("Clint") and lease operator ("Dave") are 
+  ready to carry scoop stretcher, hold warm blankets, and flag ALS at gate.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: January 2020 — Oilfield battery lease near Bonnyville, AB.
+- Official Reference: Alberta OHS Incident Investigation Summary & Energy 
+  Safety Canada Alert (Hot-Water Steaming Hose Coupling Separation).
+- What Actually Happened: During winter valve-thawing operations, a pressurized 
+  hot-water hose coupling detached, soaking a worker's lower body and filling 
+  his boots with scalding water.
+- Actual Real-World Outcome: The worker survived with partial- and full-
+  thickness lower-extremity scald burns following rapid boot/garment removal, 
+  dry sterile burn dressings, warming, and burn unit care in Edmonton.
