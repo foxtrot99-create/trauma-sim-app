@@ -1,0 +1,64 @@
+SCENARIO 41: HIGHWAY TRANSFER RADIATOR OVERHEAT / ROADSIDE DYSPNEA (HIGHWAY)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Rural two-lane highway rest pullout 28 km (17 miles) outside 
+  town during a pulmonary clinic return transfer.
+- Weather & Conditions: +29°C (84°F), bright sun; NEMT van engine temperature 
+  spiked into the red zone with steam billowing from under the hood—driver 
+  pulled safely into a shaded gravel rest pullout and shut off the engine 
+  (air conditioning is off, cabin warming up to +27°C / 81°F).
+- EMS Response Times: Backup NEMT / emergent ALS ambulance out of town is 
+  17 minutes away upon emergency services / dispatch call.
+- Initial Alert: Your partner calls back from the cab: "Engine overheated 
+  and popped a coolant hose—we're safely off the road in the shaded pullout, 
+  but I had to kill the engine and A/C. Check on Mr. Vance, the heat and 
+  breakdown are making him breathe fast!"
+- Site Hazards (CRITICAL): **NEVER open a steaming/overheated radiator cap** 
+  (explosive boiling coolant scald hazard!); keep rear van doors/windows 
+  open on the shaded ditch side for cross-ventilation away from highway traffic.
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Arthur", 72-year-old male wearing lightweight shirt and slacks 
+  (severe COPD on 2 LPM continuous nasal cannula oxygen; portable E-cylinder 
+  in cabin reads **1,400 PSI**; acute heat + anxiety bronchospasm dropping 
+  SpO2 from 91% down to **85%**!).
+- Mechanism: Sudden heat/humidity + anxiety triggered acute **COPD bronchospasm 
+  and hypoxemia (SpO2 85%)**—patient also carries his prescribed **salbutamol/
+  albuterol rescue inhaler + spacer** in his coat bag!
+- Hidden Clinical State:
+  1. Heat- & Anxiety-Triggered COPD Exacerbation: Upright posture, audible 
+     expiratory wheezes, **SpO2 85%** on 2 LPM nasal cannula (rises to **91%** 
+     when oxygen is titrated up to 4–6 LPM / Venturi / simple mask + rescue 
+     inhaler administered!), RR 28, HR 118, BP 154/88.
+  2. **OXYGEN CONSERVATION CHECK:** At 4 LPM, a 1,400 PSI E-cylinder lasts 
+     >100 minutes—plenty of oxygen until ALS arrives in 17 minutes!
+- Baseline Vitals (at T+01:30):
+  * Mental Status: GCS 15 — alert, anxious, leaning forward ("It's getting 
+    stuffy in here... I can't catch my breath...").
+  * Airway & Breathing: Patent airway; **RR 28 labored** with prolonged 
+    expiratory wheezes; **SpO2 85%** on 2 LPM nasal cannula.
+  * Circulation: HR 118 regular; BP 154/88; Blood Glucose 5.9 mmol/L (106 
+    mg/dL).
+  * Skin: Warm, flushed, mildly sweaty.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Radiator Safety + Cross-Ventilation + Titrated O2 & Inhaler + ALS Upgrade (CRITICAL):
+  * **Scene & Radiator Safety:** Instruct driving partner **not to touch the 
+    hot radiator cap**, place warning triangles on the safe ditch shoulder, 
+    and open the rear/side van doors on the shaded ditch side for fresh 
+    cross-breeze!
+  * **Respiratory Care:** Position Arthur **upright (high-Fowler 75–90 
+    degrees)**, increase his **oxygen flow rate (e.g., 4–6 LPM nasal cannula 
+    or simple mask, targeting SpO2 88–92% in severe COPD)**, assist with his 
+    prescribed **salbutamol/albuterol rescue inhaler + spacer** (2–4 puffs), 
+    apply cool damp cloths to his forehead/neck, and **call emergency services / dispatch 
+    to upgrade to an emergent ALS ambulance** with exact highway mile/km marker!
+- Bystanders: Driving partner ("Dan") is calm and ready to call emergency services/dispatch, 
+  place ditch-side warning triangles, and flag arriving ALS.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- NEMT & Operational EMS Standard: Vehicle Overheating Breakdown & Acute 
+  COPD Exacerbation.
+- Key Teaching Point: Never open an overheated radiator cap; provide shaded 
+  cross-ventilation, position COPD patients upright, titrate oxygen to 
+  88–92%, assist with prescribed rescue inhalers, and upgrade to ALS.
