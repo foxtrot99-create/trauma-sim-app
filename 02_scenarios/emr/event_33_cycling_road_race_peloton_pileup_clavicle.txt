@@ -1,0 +1,60 @@
+SCENARIO 33: CRITERIUM BICYCLE RACE PELOTON PILEUP / PNEUMOTHORAX (COURSE)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Downtown closed-circuit asphalt criterium cycling race Turn 3.
+- Weather & Conditions: +18°C (64°F), dry asphalt roadway, hay-bale corner 
+  barriers; dedicated on-site ALS ambulance staged at Start/Finish (2 mins).
+- Initial Alert: Course marshal waves red flag and yells on race radio: 
+  "Event Medic to Turn 3! Five-bike crash in the sprint—four riders are up 
+  with road rash, one rider took a handlebar end straight into his left 
+  chest and isn't getting up!"
+- Site Hazards: Confirm race marshals are diverting the oncoming peloton / 
+  neutralizing the lap before stepping onto the asphalt apex! (Marshal 
+  confirms course neutralized and riders diverted.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Julien", 29-year-old male competitive cyclist wearing tight 
+  lycra skinsuit, cycling helmet (scratched, chinstrap intact), and cleated 
+  shoes.
+- Mechanism: High-speed (~45 km/h / 28 mph) side impact onto asphalt with 
+  bicycle handlebar end driven into left lateral ribcage, causing fractured 
+  ribs and a rapidly developing **left tension pneumothorax**!
+- Hidden Injuries:
+  1. Left-sided blunt chest trauma (fractured left ribs 4–6) with developing 
+     **tension pneumothorax** (absent breath sounds on left, hyperresonant 
+     percussion, progressive severe dyspnea, jugular venous distension, and 
+     falling blood pressure).
+  2. Closed left clavicle fracture + extensive left hip/shoulder road rash.
+- Baseline Vitals (at T+01:30):
+  * Mental Status: GCS 15 — alert, anxious, gasping in severe left chest 
+    pain ("I can't get air in... my chest feels tight..."); becomes agitated 
+    and confused (GCS 12) by T+07:30 as intrathoracic pressure rises.
+  * Airway: Patent; short 2-word gasps.
+  * Breathing: RR 32 labored; absent breath sounds on left; SpO2 84% on room 
+    air, rising only to 90% on 15 LPM NRB.
+  * Circulation: HR 138 weak/rapid; BP 92/60 initially, dropping to 76/48 
+    by T+08:00 (obstructive shock).
+  * Skin: Pale, cool, diaphoretic, cyanotic nailbeds.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Obstructive Shock Recognition + Immediate ALS Intercept (CRITICAL):
+  * Because EMR scope does not permit needle chest decompression, medic MUST 
+    immediately recognize classic **tension pneumothorax** (absent left breath 
+    sounds + severe dyspnea + JVD + dropping BP), administer **15 LPM NRB O2**, 
+    maintain **C-spine precautions** (high-speed bike crash), leave helmet on, 
+    and call **on-site ALS immediately for emergent needle decompression and 
+    trauma center transport**!
+  * **Ventilation Trap:** Do NOT apply positive-pressure BVM ventilation while 
+    Julien is breathing spontaneously (forcing air into a tension pneumothorax 
+    accelerates fatal cardiac arrest!).
+  * Immobilize left clavicle/arm gently with sling-and-swathe, keep warm with 
+    thermal blanket, and prep for immediate load-and-go upon ALS arrival.
+- Bystanders: Course marshal ("Dave") and team mechanic ("Alex") are calm 
+  and ready to hold C-spine, bring trauma bag/scoop stretcher, and guide ALS.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Event Medicine & Cycling Trauma Standard: Blunt Chest Trauma & Tension 
+  Pneumothorax.
+- Key Teaching Point: Recognize absent unilateral breath sounds, JVD, and 
+  hypotension as tension pneumothorax; give high-flow NRB O2, avoid unnecessary 
+  positive-pressure BVM, and expedite ALS needle decompression.
