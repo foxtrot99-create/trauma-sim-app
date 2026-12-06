@@ -1,0 +1,71 @@
+SCENARIO 69: PULP MILL CAUSTIC BLACK LIQUOR LINE SPRAY (KAMLOOPS, BC)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Kraft pulp mill recovery boiler / evaporator area in Kamloops, BC.
+- Weather & Conditions: +16°C outdoors; concrete walkway outside evaporator 
+  building near emergency safety shower/eyewash station.
+- EMS Response Times: BC EHS ground ALS out of Kamloops is 11 minutes away.
+- Initial Alert: Mill emergency line / radio calls: "First Aid / Medic to 
+  Evaporator Pad West! Black liquor sample valve blew—operator got sprayed 
+  with hot caustic liquor! He's under the safety shower right now!" Medic 
+  starts 55m away at mill health center.
+- Site Hazards: Process sample line must be isolated by mill operators and 
+  medic MUST don chemical-resistant gloves, splash goggles/face shield, 
+  and chemical apron before assisting patient under shower (caustic alkali 
+  causes deep liquefactive necrosis on contact with provider skin!). (Shift 
+  engineer confirms line isolated and area safe.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Heather", 37-year-old female pulp mill process operator wearing 
+  wet chemical-soaked coveralls, hard hat with face shield (pushed up while 
+  sampling), safety glasses, and rubber boots.
+- Mechanism: While drawing a hot (85°C) concentrated alkaline "black liquor" 
+  (sodium hydroxide / sodium sulfide) process sample, a plugged valve 
+  cleared suddenly, spraying corrosive hot alkali across the worker's face, 
+  eyes, neck, and anterior arms/chest.
+- Hidden Injuries:
+  1. Severe ocular alkali chemical exposure to both eyes (intense pain, 
+     blepharospasm, conjunctival injection, corneal clouding—alkali causes 
+     rapid deep liquefactive penetration!).
+  2. Combined thermal + alkali chemical burns (partial- and full-thickness) 
+     to face, neck, anterior chest, and forearms (~15% TBSA; soapy/slippery 
+     alkali feel on skin).
+  3. Mild upper airway aerosol irritation (coughing, throat soreness).
+- Baseline Vitals (at T+02:00, at safety shower):
+  * Mental Status: Alert, panicked, screaming in severe eye and skin pain, 
+    rubbing eyes (GCS 15).
+  * Airway: Patent, coughing intermittently.
+  * Breathing: RR 26 rapid; SpO2 95% on room air, rising to 99% on 15 LPM 
+    NRB.
+  * Circulation: HR 128 regular; BP 144/88.
+  * Skin: Erythematous, blistering, slippery alkali-coated skin on face, 
+    neck, chest, and forearms.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Prolonged Copious Irrigation Rule (CRITICAL):
+  * Stop patient from rubbing eyes! Immediately begin continuous, copious 
+    sterile saline / clean tepid water flushing of BOTH eyes (holding lids 
+    open gently, flushing away from unaffected tissue) for at least **20–30 
+    full minutes** continuously—alkali burns require much longer flushing 
+    than acid burns because alkali saponifies fats and keeps penetrating!
+  * While wearing chemical PPE, cut off all contaminated coveralls/shirt/
+    gloves and continue flushing skin thoroughly with tepid water until 
+    "soapy" feeling disappears, then cover with dry sterile burn sheets and 
+    warm blankets to prevent shivering.
+- Contraindications: NEVER attempt to neutralize alkali with vinegar or weak 
+  acid (exothermic heat reaction destroys eye/skin tissue).
+- Deterioration Timer: If continuous eye irrigation is interrupted or delayed 
+  >4 minutes, irreversible corneal perforation/blindness occurs.
+- Bystanders: Shift engineer ("Dan") and safety tech ("Sarah") bring extra 
+  sterile saline irrigation bags, SDS for Kraft black liquor, and meet BC EHS.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: June 2020 — Kraft pulp mill in interior BC.
+- Official Reference: WorkSafeBC Incident Investigation Report Summary 
+  (Notice of Incident No. 2020183140033, Hot Black Liquor Alkali Exposure).
+- What Actually Happened: A process operator sampling hot alkaline black 
+  liquor was sprayed in the face and upper body when a pressurized sample 
+  line cleared unexpectedly.
+- Actual Real-World Outcome: Immediate safety-shower decontamination and 
+  continuous sterile eye irrigation by mill first aid attendants saved the 
+  worker's eyesight and minimized burn depth prior to hospital transfer.
