@@ -1,0 +1,70 @@
+SCENARIO 91: UNDERGROUND SHOTCRETE HOSE KICKBACK / SCAFFOLD FALL (KITIMAT, BC)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Hydroelectric tunnel access portal / rock cavern near Kitimat, BC.
+- Weather & Conditions: +10°C inside damp underground rock heading (200m 
+  from portal), uneven shotcrete-coated floor beside scissor-lift platform.
+- EMS Response Times: Portal truck takes 3 minutes to surface; BC EHS ground 
+  ALS out of Kitimat is 19 minutes away at portal.
+- Initial Alert: Underground shift boss yells on radio: "Medic to Heading 2! 
+  Shotcrete nozzle plugged and kicked the nozzleman off the scissor lift 
+  deck—fell 10 feet onto the rock invert!" Medic starts at portal first-aid 
+  bay 60m away.
+- Site Hazards: Shotcrete pump must be shut down, air/concrete pressure 
+  bled to zero, scissor lift lowered/locked out, and overhead rock rib 
+  checked for loose ground before medic approaches. (Shift boss confirms 
+  pump off, lift locked, and overhead scaled safe.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Mitch", 33-year-old male underground nozzleman wearing rain 
+  gear coated in wet alkaline shotcrete, full-body harness (lanyard was 
+  unclipped while shifting), hard hat, safety glasses (knocked askew), and 
+  rubber boots.
+- Mechanism: While spraying high-velocity alkaline accelerator-mixed 
+  shotcrete from a 3-meter scissor lift, a line plug cleared suddenly, 
+  whipping the nozzle into the worker's face and knocking him 3 meters onto 
+  the rock tunnel floor.
+- Hidden Injuries:
+  1. Bilateral ocular alkaline shotcrete exposure (caustic Portland cement 
+     + sodium silicate accelerator trapped under eyelids—rapid corneal 
+     liquefactive burn risk!).
+  2. Closed right-sided rib fractures (ribs 5–7) with simple pneumothorax 
+     (diminished right breath sounds, pleuritic chest pain).
+  3. Suspected cervical/lumbar spine injury + closed right calcaneus (heel) 
+     fracture from 3m fall onto rock invert.
+- Baseline Vitals (at T+02:00):
+  * Mental Status: Alert, panicked, squeezing eyes shut in severe eye pain, 
+    complaining of chest and back pain (GCS 15).
+  * Airway: Patent; spitting alkaline shotcrete grit.
+  * Breathing: RR 26 shallow; diminished right breath sounds; SpO2 89% on 
+    room air, rising to 96% on 15 LPM NRB.
+  * Circulation: HR 128 regular; BP 118/76.
+  * Skin: Cool, damp, coated in wet grey shotcrete; shivering in +10°C air.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Spinal Precautions + Continuous Ocular Irrigation (CRITICAL):
+  * Maintain strict C-spine stabilization (3m fall onto rock) while 
+    simultaneously initiating **continuous, copious sterile normal saline 
+    irrigation of BOTH eyes** (gently everting eyelids to sweep out gritty 
+    cement/accelerator particles) for at least **20–30 minutes** continuously 
+    through portal transport!
+  * Rinse shotcrete grit out of mouth (have patient spit—never swallow), 
+    strip soaked outer gear, move via scoop stretcher into warm portal 
+    ambulance (+21°C), administer 15 LPM NRB O2, apply warm blankets, and 
+    splint right ankle/heel gently.
+- Deterioration Timer: If eye irrigation is delayed >4 minutes, irreversible 
+  corneal ulceration/blindness occurs; without 15 LPM O2, SpO2 falls to 83%.
+- Bystanders: Tunnel shift boss ("Carl") and miner ("Pete") are ready to 
+  hold C-spine/saline bags during portal transport and flag Kitimat ALS.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: September 2021 — Tunneling construction project near 
+  Kitimat, BC.
+- Official Reference: WorkSafeBC Incident Investigation Report Summary 
+  (Notice of Incident No. 2021189040044, Shotcrete Hose Kickback & Fall).
+- What Actually Happened: An underground shotcrete nozzleman was thrown from 
+  an elevated work platform when a delivery hose cleared a blockage abruptly, 
+  sustaining eye exposure and fall trauma.
+- Actual Real-World Outcome: Immediate continuous eye irrigation and spinal 
+  immobilization by underground first aid attendants saved the worker's 
+  vision and prevented neurological deficit prior to hospital surgery.
