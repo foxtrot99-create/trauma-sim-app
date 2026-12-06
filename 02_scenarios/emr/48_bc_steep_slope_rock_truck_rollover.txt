@@ -1,0 +1,73 @@
+SCENARIO 48: ARTICULATED ROCK TRUCK ROLLOVER (REVELSTOKE, BC)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Mountain highway widening / civil construction cut near 
+  Revelstoke, BC.
+- Weather & Conditions: +4°C, light drizzle, muddy haul bench with steep 
+  rock embankment; truck cab resting on its left (driver) side.
+- EMS Response Times: BC EHS ground ambulance out of Revelstoke is 24 
+  minutes away; helicopter landing zone available 400m down haul road.
+- Initial Alert: Radio call from grade foreman: "Medic to Bench 3! Articulated 
+  rock truck tipped onto its side—driver is stuck inside the cab!" Medic 
+  starts 150 meters away in emergency response truck.
+- Site Hazards: Truck engine must be shut off, battery disconnect/master 
+  switch isolated, cribbing placed against cab/chassis to prevent further 
+  roll, and uphill rock face checked for loose rockfall before medic enters 
+  cab. (Foreman and excavator crew stabilize cab with timber cribbing and 
+  confirm engine off within 2 minutes when requested.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Gord", 52-year-old male heavy equipment operator wearing high-vis 
+  vest, shirt, work pants, steel-toe boots (seatbelt was worn, saving him 
+  from ejection, though left side of cab crushed inward).
+- Mechanism: Soft outer shoulder of haul road gave way under loaded 40-ton 
+  articulated dump truck; rear dump box stayed upright via oscillating hitch 
+  while front tractor cab rolled 90 degrees onto driver's side.
+- Hidden Injuries:
+  1. Left flail chest segment (anterior-lateral ribs 3–6 fractured in two 
+     places) with paradoxical chest wall motion and underlying pulmonary 
+     contusion.
+  2. Closed left clavicle fracture and left shoulder dislocation/contusion 
+     from impacting driver's door window frame.
+  3. Mild-to-moderate head laceration (4 cm left temporal scalp bleed) with 
+     brief loss of consciousness (<1 minute), currently GCS 14.
+- Baseline Vitals (at T+02:00):
+  * Mental Status: GCS 14 (E4 V4 M6) — dazed, anxious, complaining of severe 
+    left chest pain and difficulty catching his breath.
+  * Airway: Patent; speaking in short, clipped 2–3 word sentences.
+  * Breathing: RR 30 shallow/labored; paradoxical movement of left anterior 
+    chest wall; diminished breath sounds on left; SpO2 87% on room air, 
+    rising to 95% on 15 LPM NRB.
+  * Circulation: HR 126 regular; BP 106/70; radial pulse strong on right.
+  * Skin: Pale, cool, diaphoretic.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Respiratory Failure Progression: Pulmonary contusion and flail segment 
+  rapidly worsen hypoxia. Without high-flow O2 (15 LPM NRB) by T+05:00, 
+  SpO2 drops to 81% with cyanosis and exhaustion, requiring assisted BVM 
+  ventilations (positive pressure splints the flail segment internally).
+- Contraindicated Treatments: DO NOT wrap, tape, or sandbag the chest wall 
+  (restricts ventilation and worsens hypoxia); maintain C-spine stabilization 
+  and extricate via right-side/roof escape hatch onto scoop stretcher/board 
+  once cab is cribbed.
+- Monitor for Tension Pneumothorax: Reassess breath sounds, trachea, and 
+  neck veins every 5 minutes; if breath sounds vanish completely with 
+  dropping BP (<90 systolic), alert responding ALS immediately for needle 
+  decompression.
+- Bystanders: Grade foreman ("Neil") and two laborers ("Sam" and "Kurt") are 
+  available to crib the cab, unlock the upper passenger door, and assist 
+  with controlled extrication.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: October 2022 — Highway construction project near 
+  Revelstoke, BC.
+- Official Reference: WorkSafeBC Incident Investigation Report Summary 
+  (Notice of Incident No. 2022189040019, Articulated Haul Truck Rollover).
+- What Actually Happened: While hauling rock along an elevated construction 
+  bench, the outer edge of the roadway gave way, causing the tractor cab of 
+  an articulated rock truck to roll 90 degrees onto its driver's side while 
+  the operator was restrained inside.
+- Actual Real-World Outcome: The operator survived with serious chest and 
+  shoulder trauma after coworkers stabilized the cab, assisted with roof-hatch 
+  extrication, and met BC EHS paramedics. WorkSafeBC emphasized haul-road 
+  berm integrity and mandatory three-point seatbelt use.
