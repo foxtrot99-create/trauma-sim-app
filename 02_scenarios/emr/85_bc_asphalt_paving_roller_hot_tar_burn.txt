@@ -1,0 +1,67 @@
+SCENARIO 85: HOT LIQUID ASPHALT / TACK OIL SPRAY BURN (ABBOTSFORD, BC)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Highway resurfacing / asphalt paving spread near Abbotsford, BC.
+- Weather & Conditions: +18°C, sunny, closed highway lane beside asphalt 
+  distributor tack truck and paving crew.
+- EMS Response Times: BC EHS ground ALS out of Abbotsford is 11 minutes away.
+- Initial Alert: Paving foreman yells on radio / phone: "Medic to Station 14! 
+  Distributor spray-bar hose blew hot tack oil all over the lute man's arms, 
+  neck, and face! We got him sitting on the tailgate!" Medic starts 60m away 
+  in mobile first-aid truck.
+- Site Hazards: Asphalt distributor truck pump and burner must be shut off 
+  and line pressure bled to zero before anyone approaches rear spray bar. 
+  (Foreman confirms truck shut down and patient 25m clear on tailgate.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Jordan", 31-year-old male asphalt paving laborer wearing high-vis 
+  shirt, jeans, hard hat, safety glasses (coated in black tar), and boots.
+- Mechanism: A pressurized hose feeding liquid emulsified asphalt tack coat 
+  at 160°C ruptured, coating the worker's face, neck, bilateral forearms, 
+  and hands in hot, sticky, rapidly cooling black bitumen.
+- Hidden Injuries:
+  1. Partial-thickness (2nd-degree) and focal full-thickness (3rd-degree) 
+     thermal contact burns to face, neck, and bilateral forearms/hands (~15% 
+     TBSA) covered in adherent hardened black asphalt tar.
+  2. Bilateral eyelid/periorbital tar splash (eyes swollen shut, mild 
+     corneal irritation—no inhalation burn as exposure was liquid splash).
+- Baseline Vitals (at T+02:00):
+  * Mental Status: Alert, agitated, screaming in severe burning pain (GCS 15).
+  * Airway: Patent (no soot in mouth/nose, clear voice).
+  * Breathing: RR 26 rapid from pain; SpO2 97% on room air.
+  * Circulation: HR 128 regular; BP 146/88.
+  * Skin: Thick black tar adhered firmly to burned skin on forearms, hands, 
+    neck, and cheeks.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Adherent Hot Asphalt / Tar Burn Rules (CRITICAL):
+  * Immediately cool the hot tar on skin with copious cool/tepid sterile 
+    water or saline for 10–15 minutes to stop ongoing thermal transfer!
+  * **STRICT CONTRAINDICATION:** DO NOT peel, scrape, or pull hardened tar 
+    off the skin in the field (rips away full-thickness epidermis and causes 
+    massive bleeding/infection!), and **NEVER use gasoline, diesel, kerosene, 
+    or industrial solvents** to dissolve tar (causes severe chemical burns 
+    and systemic toxicity!).
+  * Flush eyes gently with sterile saline, remove rings/watch immediately 
+    before hand edema swells fingers, cover tar-coated burns loosely with 
+    moist/dry sterile burn dressings (or apply sterile petrolatum/bacitracin 
+    ONLY if directed by medical control/hospital burn protocol—standard EMR 
+    care is cool, cover loosely with sterile burn dressings, and transport 
+    to burn center where hospital teams dissolve tar safely with medical 
+    emollients).
+  * Administer 15 LPM NRB O2 and keep patient warm against evaporative chill.
+- Bystanders: Paving foreman ("Tony") and roller operator ("Sam") are ready 
+  to hold water/saline bottles for cooling and flag Abbotsford ALS at lane 
+  closure.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: August 2020 — Highway paving project in Fraser Valley, BC.
+- Official Reference: WorkSafeBC Incident Investigation Report Summary 
+  (Notice of Incident No. 2020183140047, Hot Liquid Asphalt Spray Burn).
+- What Actually Happened: During highway tack-coat application, a pressurized 
+  asphalt hose ruptured, spraying hot liquid bitumen onto a paving worker's 
+  upper body and face.
+- Actual Real-World Outcome: Coworkers immediately cooled the tar with water 
+  without attempting to peel it off, and paramedics transported the worker to 
+  the Vancouver General Hospital burn unit where the tar was safely removed 
+  with medical emulsifiers. The worker survived with minimal scarring.
