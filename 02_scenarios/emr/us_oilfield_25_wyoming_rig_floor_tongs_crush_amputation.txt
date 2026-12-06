@@ -1,0 +1,68 @@
+SCENARIO 25: DRILLING RIG FLOOR ROTARY TONGS CRUSH / HAND TRAUMA (GILLETTE, WY)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Land drilling rig floor in the Powder River Basin near Gillette, 
+  Wyoming.
+- Weather & Conditions: 22°F (-6°C), brisk wind, heated doghouse / rig floor 
+  12 feet above ground matting beside rotary table and make-up tongs.
+- EMS Response Times: Campbell County ground ALS out of Gillette is 21 
+  minutes away upon calling emergency services.
+- Initial Alert: Driller yells over rig intercom / radio: "Site Medic to the 
+  Rig Floor! Make-up tong snub line parted—tongs swung around and crushed a 
+  floorhand's right hand and forearm against the mousehole! Bleeding heavy!" 
+  Medic starts 50 yards away in heated mobile medical trailer.
+- Site Hazards: Rotary table and hydraulic tong power unit must be locked 
+  out, driller's brake chained down, and wellhead secure before medic climbs 
+  rig stairs. (Toolpusher confirms power locked out and floor safe.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Cody", 24-year-old male drilling rig floorhand wearing winter FR 
+  coveralls, torn impact glove on right hand, hard hat, and steel-toe boots.
+- Mechanism: Parted snub line allowed heavy steel rotary tongs to swing 
+  violently across the rig floor, crushing the worker's right hand and distal 
+  forearm against a steel pipe joint.
+- Hidden Injuries:
+  1. Severe mangling crush/avulsion injury to right hand and distal wrist 
+     (open comminuted fractures of metacarpals and distal radius/ulna, 
+     traumatic partial amputation of right index/middle fingers, brisk 
+     arterial bleeding from lacerated radial/ulnar arch ~650 mL).
+  2. Early Class II–III hemorrhagic shock + 22°F (-6°C) cold exposure.
+- Baseline Vitals (at T+01:30):
+  * Mental Status: GCS 15 — alert, pale, sweating, hyperventilating, 
+    screaming in severe 10/10 right hand pain.
+  * Airway & Breathing: Patent airway; RR 28 rapid; SpO2 95% on room air, 
+    rising to 99% on 15 LPM NRB.
+  * Circulation: HR 132 weak/rapid; BP 92/56 initially, dropping to 76/44 
+    by T+08:00 without tourniquet.
+  * Skin: Pale, cold, clammy/diaphoretic.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Tourniquet + Amputated Tissue Care + Warm Extrication (CRITICAL):
+  * Direct pressure fails to control brisk arterial spurting from the mangled 
+    palmar/wrist arch. Medic MUST immediately apply a **CAT windlass tourniquet** 
+    2–3 inches (5–8 cm) proximal to the wrist on the right forearm (avoiding 
+    the elbow joint) and tighten until all bright-red arterial bleeding stops 
+    completely; log exact application time!
+  * Wrap partially amputated digits gently in **moist sterile saline gauze**, 
+    cover the entire crushed hand in a bulky sterile trauma dressing, and 
+    splint the forearm/hand in position of function. (If any completely 
+    detached digit tissue is recovered, wrap in moist sterile gauze, seal 
+    inside a watertight plastic bag, and place **on top of ice/cold water**—
+    NEVER directly on ice or submerged in water!)
+  * Move Cody carefully down the rig stairs into your **heated medical trailer 
+    (70°F / 21°C)**, lay him supine with warm blankets, administer **15 LPM 
+    NRB O2**, and expedite **emergency services / Gillette ALS** handover for hand microsurgery!
+- Bystanders: Toolpusher ("Buck") and derrickhand ("Jake") are calm and ready 
+  to hold dressings, carry trauma bags, and guide Gillette ALS at the lease gate.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: February 2020 — Drilling rig operation, Powder River 
+  Basin, WY.
+- Official Reference: U.S. OSHA Fatality and Catastrophe Investigation 
+  Summary (Rotary Make-Up Tong Snub-Line Failure Crush).
+- What Actually Happened: During pipe-tripping operations on a drilling rig, 
+  a snub line failed, allowing rotary tongs to swing and crush a floorhand's 
+  hand against adjacent equipment.
+- Actual Real-World Outcome: Coworkers locked out the tongs, applied an 
+  emergency tourniquet, and transported the worker to meet EMS. He survived 
+  following reconstructive hand surgery in Casper.
