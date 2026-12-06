@@ -1,0 +1,68 @@
+SCENARIO 54: SHIPYARD DOUBLE-BOTTOM TANK WELDING FUME TOXICITY (NANAIMO, BC)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Marine drydock / vessel repair yard in Nanaimo, BC.
+- Weather & Conditions: +10°C, coastal breeze outside; confined lower hull 
+  ballast tank (ventilation blower tripped off 20 minutes earlier).
+- EMS Response Times: BC EHS ground ALS out of Nanaimo is 11 minutes away.
+- Initial Alert: Confined space safety watch yells on radio: "Medic to Drydock 
+  2! Welder inside Tank 4 got dizzy and collapsed near the manhole—rescue 
+  team is hauling him out on the tripod right now!" Medic starts 50m away.
+- Site Hazards: Medic MUST stay outside the confined space hatch on open 
+  deck; confined space rescue team wearing SCBAs extracts worker via tripod 
+  winch within 90 seconds. (Safety watch confirms rescue team has patient 
+  clear on open deck when medic arrives.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Victor", 44-year-old male marine welder wearing flame-resistant 
+  leathers, welding helmet (flipped up), respirator (hung around neck), 
+  and steel-toe boots.
+- Mechanism: Welder was flux-core welding on galvanized/primed steel inside 
+  a confined hull compartment after local exhaust ventilation failed, 
+  inhaling high concentrations of zinc oxide, nitrogen oxides, and carbon 
+  monoxide fumes.
+- Hidden Injuries:
+  1. Acute chemical pneumonitis / metal fume fever and nitrogen dioxide 
+     (NO2) airway irritation (bronchospasm, coughing, substernal chest 
+     burning, developing non-cardiogenic pulmonary edema).
+  2. Concomitant mild-to-moderate carbon monoxide / hypoxic exposure 
+     (headache, confusion, nausea).
+- Baseline Vitals (at T+02:00, on open deck):
+  * Mental Status: GCS 13 (E3 V4 M6) — confused, coughing spasmodically, 
+    complaining of metallic taste, burning chest, and severe dyspnea.
+  * Airway: Patent, coughing clear/frothy sputum; audible expiratory wheezes.
+  * Breathing: RR 28 labored; diffuse expiratory wheezes and fine basilar 
+    crackles; SpO2 86% on room air, rising to 94% on 15 LPM NRB.
+  * Circulation: HR 128 regular; BP 152/90.
+  * Skin: Pale, warm, diaphoretic.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Respiratory Positioning & High-Flow O2: Place patient upright in high-
+  Fowler position (NEVER flat supine, which worsens pulmonary edema and 
+  bronchospasm) and immediately administer 15 LPM NRB O2.
+- Medication / ALS Coordination: Under Alberta/Canadian EMR protocols where 
+  bronchodilator (salbutamol MDI/nebulizer) is indicated/authorized for 
+  severe bronchospasm or via ALS intercept, prepare airway/suction and 
+  alert ALS immediately for bronchodilator therapy and delayed pulmonary 
+  edema monitoring (nitrogen dioxide causes delayed flash pulmonary edema 
+  up to 6–12 hours post-exposure).
+- Deterioration Timer: If kept supine or without high-flow O2 by T+06:00, 
+  SpO2 drops to 80% with worsening wheezing and cyanosis, requiring assisted 
+  BVM ventilations.
+- Bystanders: Confined space watch ("Paul") and drydock supervisor ("Mike") 
+  are available to record tank gas readings (to hand off to EMS/ER) and 
+  guide BC EHS to the drydock gangway.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: August 2021 — Marine vessel repair yard in coastal BC.
+- Official Reference: WorkSafeBC Incident Investigation Report Summary 
+  (Notice of Incident No. 2021189040028, Confined Space Welding Fume 
+  Exposure).
+- What Actually Happened: A welder working inside an enclosed vessel hull 
+  compartment experienced acute respiratory distress and near-syncope after 
+  exhaust ventilation failed during welding on coated steel.
+- Actual Real-World Outcome: The confined space attendant activated rescue, 
+  extracting the worker via tripod to fresh air. The worker survived after 
+  high-flow oxygen, bronchodilator therapy, and hospital observation for 
+  chemical pneumonitis. WorkSafeBC enforced continuous air monitoring and 
+  interlocked ventilation alarms.
