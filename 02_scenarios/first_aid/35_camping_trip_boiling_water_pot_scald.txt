@@ -1,0 +1,59 @@
+SCENARIO 35: CAMPGROUND BOILING WATER POT SPILL SCALD BURN (CAMPSITE)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Drive-in forest campground picnic area with water spigot 10 
+  meters away.
+- Weather & Conditions: +15°C (59°F), crisp mountain evening, dirt campsite 
+  beside picnic table and camp stove.
+- EMS Response Times: Local EMS / paramedics are 16 minutes away upon call.
+- Initial Alert: A camper at the next site yells: "Help! Our camp stove leg 
+  collapsed and dumped a pot of boiling pasta water right onto my wife's 
+  lap and legs! She's screaming in pain!" You have a camping first-aid kit 
+  and clean water jugs.
+- Site Hazards: Confirm camp stove propane burner is turned off and pot 
+  moved clear so nobody else gets burned.
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Natalie", 38-year-old female wearing synthetic fleece leggings 
+  (soaked with scalding hot water from waist to knees) and wool socks.
+- Mechanism: Pot of boiling water spilled directly across her anterior 
+  thighs and lap, soaking through synthetic leggings and retaining heat 
+  against skin.
+- Hidden Injuries:
+  1. Partial-thickness (2nd-degree) thermal scald burns across bilateral 
+     anterior thighs and lower abdomen (~12% TBSA; severe erythema and 
+     forming blisters).
+  2. High risk of chill/hypothermia in +15°C (59°F) evening air if cooled 
+     too long or left in wet clothing.
+- Baseline Observations (at T+01:30):
+  * Responsiveness: Alert, agitated, crying in severe 9/10 burning pain 
+    (GCS 15).
+  * Airway & Breathing: Patent airway; rapid breathing (~24/min) from pain.
+  * Circulation: Rapid radial pulse (~116 bpm); unburned skin warm/slightly 
+    sweaty.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Stop-the-Burning + Cool-Then-Cover Protocol (CRITICAL):
+  * Immediately remove or cut away the scalding wet leggings/clothing (gently 
+    cutting around any fabric adhered to blistered skin—never pull stuck 
+    cloth off!) and remove rings/watch/belt before swelling starts.
+  * Immediately cool the burned thighs with **clean, cool (not ice-cold!) 
+    running or poured water** for **10 to 20 minutes** until pain subsides.
+  * **STRICT CONTRAINDICATIONS:**
+    - DO NOT apply ice, ice water, butter, oil, toothpaste, or burn creams!
+    - DO NOT pop or break blisters!
+  * Because burns cover ~12% TBSA (both thighs = major burn requiring medical 
+    evaluation), have her husband call emergency services, then loosely cover 
+    cooled burns with **clean, dry, non-stick sterile dressings** (or clean 
+    plastic wrap / dry sheet) and wrap her unburned upper body in a warm 
+    sleeping bag/blanket to prevent hypothermia.
+- Bystanders: Husband ("Mark") is anxious—give him the clear task of 
+  turning off the stove, bringing clean cool water jugs, and calling 
+  emergency services.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Clinical Guideline: Canadian Red Cross & AHA/American Red Cross First Aid 
+  Guidelines (Thermal Scald Burns).
+- Key Teaching Point: Remove hot wet clothing immediately, cool thermal 
+  burns with clean cool water for 10–20 minutes (never ice or home remedies), 
+  leave blisters intact, cover loosely with sterile dressings, and keep warm.
