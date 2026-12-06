@@ -1,0 +1,57 @@
+SCENARIO 21: INDOOR SOCCER TOURNAMENT KNEE / PATELLAR DISLOCATION (TURF)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Indoor multi-field soccer complex synthetic turf Field 2.
+- Weather & Conditions: +19°C (66°F) indoors, bright arena lighting, padded 
+  synthetic turf; facility first-aid room and AED 25 meters away.
+- EMS Response Times: Municipal ground ALS is 9 minutes away upon call.
+- Initial Alert: Tournament referee blows whistle and waves you onto Field 2: 
+  "Event Medic to Field 2! Midfielder planted hard to cut and went down 
+  screaming—his kneecap is popped way over to the outside of his knee!"
+- Site Hazards: Pause match play on Field 2 and keep teammates/spectators 
+  back off the turf around the player.
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Liam", 24-year-old male amateur soccer player wearing jersey, 
+  shorts, knee-high soccer socks, shin guards, and turf cleats.
+- Mechanism: Non-contact twisting/pivoting force on planted right leg caused 
+  an acute lateral patellar dislocation (kneecap visibly displaced laterally 
+  with knee locked in ~30 degrees flexion, severe pain, NO popliteal artery 
+  compromise—distal pedal pulse is strong and foot is warm!).
+- Hidden Injuries:
+  1. Isolated lateral dislocation of the right patella (intact distal pedal 
+     pulse, normal capillary refill <2 seconds, intact sensation and toe 
+     movement).
+  2. Severe acute pain-driven anxiety/hyperventilation (no head, neck, or 
+     torso impact).
+- Baseline Vitals (at T+01:30):
+  * Mental Status: GCS 15 — alert, grimacing in severe 9/10 knee pain, 
+    breathing fast from pain.
+  * Airway & Breathing: Patent airway; RR 24 rapid; SpO2 98% on room air.
+  * Circulation: HR 118 regular; BP 138/84; strong right dorsalis pedis 
+    pulse and warm pink toes.
+  * Skin: Warm, slightly sweaty from exertion.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Joint Dislocation Splinting Rules (CRITICAL):
+  * Check baseline distal circulation, sensation, and movement (CMS) in the 
+    right foot immediately!
+  * **STRICT CONTRAINDICATION (EMR SCOPE):** Because distal foot perfusion 
+    is intact and EMR scope prohibits forceful manipulation/reduction of 
+    joint dislocations in the field, **DO NOT attempt to push or pop the 
+    kneecap back into place** (risks tearing cartilage/vessels or trapping 
+    soft tissue!).
+  * **Correct Immobilization:** Cut/slide down the right soccer sock and 
+    shin guard gently without jarring the knee, **splint the knee/leg in the 
+    exact flexed position found** using rolled blankets/pillows tucked under 
+    the knee and a rigid/vacuum splint, apply a wrapped cold pack gently 
+    over the knee to ease swelling/pain, re-check distal CMS after splinting, 
+    and transfer via scoop stretcher/cot for EMS/hospital evaluation.
+- Bystanders: Team captain ("Devon") and tournament coordinator ("Sarah") 
+  are calm and ready to fetch pillows/blankets/splint bag and flag ALS.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Event Medicine & Sports Trauma Standard: Acute Joint Dislocation Care.
+- Key Teaching Point: Always document distal CMS before and after splinting, 
+  never attempt field reduction of joint dislocations when distal circulation 
+  is intact, and splint in the position found.
