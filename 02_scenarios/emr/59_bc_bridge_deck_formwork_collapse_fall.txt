@@ -1,0 +1,71 @@
+SCENARIO 59: BRIDGE FALSEWORK COLLAPSE & REBAR IMPALEMENT (SURREY, BC)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Highway overpass construction project in Surrey, BC.
+- Weather & Conditions: +13°C, light rain, muddy embankment beneath 4.5-meter 
+  elevated concrete bridge deck formwork.
+- EMS Response Times: BC EHS ground ALS out of Surrey is 8 minutes away.
+- Initial Alert: Construction safety coordinator yells on radio: "Medic to 
+  Pier 3! Edge formwork gave way—carpenter fell 15 feet onto the lower 
+  footing! He's conscious but hurt bad!" Medic starts 60m away at site shack.
+- Site Hazards: Overhead unstable timber/steel falsework and wet concrete 
+  dripping from deck edge; crane/rigging crew must clear overhead loose 
+  timbers and verify falsework stable before medic steps under bridge edge. 
+  (Superintendent confirms overhead cleared and spotter watching deck.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Jordan", 34-year-old male bridge carpenter wearing tool belt, 
+  safety harness (lanyard was unhooked while transitioning), high-vis vest, 
+  hard hat (chinstrap held), and work boots.
+- Mechanism: Perimeter deck formwork failed during concrete placement, 
+  dropping the worker 4.5 meters (15 feet) onto a lower concrete footing 
+  with protruding vertical #6 steel rebar dowels (capped, but one plastic 
+  cap sheared off on impact).
+- Hidden Injuries:
+  1. Uncapped vertical steel rebar impaled 12 cm deep into left posterior-
+     lateral thigh/buttock (patient is pinned upright/angled on the rebar 
+     dowel; moderate dark venous bleeding around entry site).
+  2. Closed burst/compression fracture of L1 lumbar vertebra from 4.5m fall 
+     (severe mid-back pain, intact distal motor/sensation in both feet 
+     initially).
+  3. Closed left calcaneus (heel) fracture from initial foot-first landing 
+     before pitching backward onto rebar.
+- Baseline Vitals (at T+02:00):
+  * Mental Status: Alert, oriented, grimacing in severe back and thigh pain, 
+    supported by two coworkers so he doesn't slump further onto rebar (GCS 15).
+  * Airway: Patent.
+  * Breathing: RR 24 shallow; SpO2 96% on room air.
+  * Circulation: HR 122 regular; BP 114/76.
+  * Skin: Pale, cool, damp from light rain.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Impaled Rebar + Spinal Extrication Rule (CRITICAL): DO NOT lift the patient 
+  off the vertical steel rebar! Lifting him off in the field risks tearing 
+  the deep femoral/gluteal vessels and causing fatal hemorrhage. Keep 
+  coworkers supporting his torso so his weight does not push him deeper 
+  onto the bar, pack bulky sterile dressings around the rebar entry, apply 
+  C-spine stabilization, and coordinate with site ironworkers/fire rescue 
+  using a **hydraulic rebar cutter / cold-cut shear** (NOT an abrasive saw 
+  or torch, which conducts lethal heat down the steel rod into tissue!) 
+  to sever the rebar near the concrete footing so patient + cut bar can be 
+  extricated together on a scoop stretcher.
+- Deterioration Trap: If medic orders patient lifted off the rebar or uses 
+  an abrasive grinder/torch to cut the bar, severe arterial bleeding or 
+  deep thermal tissue necrosis occurs (BP drops to 82/48).
+- Supportive Care: Administer 15 LPM NRB O2, protect from rain/hypothermia 
+  with thermal blankets, document baseline distal CMS in both feet before 
+  and after cutting rebar, and hand off to arriving Surrey ALS/Fire Rescue.
+- Bystanders: Ironworker foreman ("Rick") has hydraulic rebar cutters 
+  nearby; two carpenters ("Al" and "Ben") are supporting patient's shoulders.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: May 2021 — Bridge construction site in Lower Mainland, BC.
+- Official Reference: WorkSafeBC Incident Investigation Report Summary 
+  (Notice of Incident No. 2021177910019, Formwork Failure & Rebar Fall).
+- What Actually Happened: A carpenter working near the edge of bridge deck 
+  formwork fell ~4.5 meters when a ledger gave way, landing on a lower 
+  footing where rebar dowels were protruding.
+- Actual Real-World Outcome: Coworkers supported the worker while fire rescue 
+  and ironworkers cut the rebar cold, allowing trauma surgeons to remove 
+  the steel safely in the OR. The worker survived with full neurological 
+  recovery. WorkSafeBC enforced 100% tie-off and steel-reinforced rebar caps.
