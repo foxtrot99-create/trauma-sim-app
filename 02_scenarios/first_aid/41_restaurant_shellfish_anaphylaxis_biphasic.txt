@@ -1,0 +1,62 @@
+SCENARIO 41: SEVERE SHELLFISH ANAPHYLAXIS / SECOND EPINEPHRINE DOSE (RESTAURANT)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Casual seafood/grill restaurant dining room during lunch rush.
+- Weather & Conditions: +21°C (70°F) indoors, carpeted floor beside booth, 
+  wall-mounted AED near host stand 15 meters away.
+- EMS Response Times: Local EMS / paramedics are 11 minutes away upon call.
+- Initial Alert: A diner waves urgently from a corner booth: "Help! My friend 
+  has a severe shrimp allergy and accidentally ate a spring roll with shrimp 
+  in it—her face is swelling up and she's starting to wheeze!" Her purse is 
+  on the booth seat beside her.
+- Site Hazards: Clear plates/drinks away from booth edge in case she needs 
+  to lie down or vomits.
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Maya", 28-year-old female wearing casual sweater and jeans.
+- Mechanism: Accidental ingestion of shrimp triggered rapid, severe multi-system 
+  anaphylactic shock (airway swelling, bronchospasm, hypotension/dizziness, 
+  and generalized hives).
+- Hidden Clinical State:
+  1. Severe anaphylaxis: Swollen lips and tongue, hoarse voice, audible 
+     expiratory wheezing, widespread red hives on neck/chest, and severe 
+     dizziness/lightheadedness from falling blood pressure.
+  2. Two prescribed epinephrine auto-injectors (0.3 mg adult dose) are inside 
+     her zippered purse pocket (symptoms partially improve after the first 
+     dose at T+03:00, then rebound at T+08:30 requiring a **second dose**!).
+- Baseline Observations (at T+01:30):
+  * Responsiveness: Alert, anxious, frightened, feeling faint/dizzy, speaking 
+    in strained hoarse phrases ("Throat... feels tight... so dizzy...").
+  * Airway & Breathing: Swollen lips, raspy voice, rapid labored breathing 
+    (~28/min) with audible wheezing.
+  * Circulation: Rapid, weak radial pulse (~132 bpm); flushed/blotchy skin 
+    with raised hives.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Epinephrine Auto-Injector + Positioning + Second-Dose Rule (CRITICAL):
+  * Immediately instruct the friend/server to **call emergency services** and 
+    bring the restaurant AED.
+  * Assist Maya in administering her **first prescribed 0.3 mg epinephrine 
+    auto-injector** into the **outer mid-thigh** (can go right through jeans—
+    avoid seams/pockets; hold firmly in place per device instructions—3 to 10 
+    seconds depending on brand—and massage site briefly if appropriate/note 
+    exact time!).
+  * **Positioning Rule:** Help Maya **lie flat supine with legs elevated** 
+    (if dizzy/hypotensive) OR sit slightly propped up ONLY if breathing 
+    distress makes lying flat intolerable—**NEVER let an anaphylaxis patient 
+    stand up or walk** (sudden upright posture causes "empty ventricle 
+    syndrome" and fatal cardiac arrest!).
+  * **Second-Dose Rebound Rule:** At T+08:30 (5+ minutes after the first dose), 
+    Maya's wheezing and throat tightness return sharply while paramedics are 
+    still 3 minutes away—responder MUST assist with her **second epinephrine 
+    auto-injector** in the opposite outer thigh!
+- Bystanders: Friend ("Chloe") and restaurant manager ("Dave") are ready to 
+  call emergency services, fetch the AED, and flag paramedics at the door.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Clinical Guideline: Canadian Red Cross & AHA/American Red Cross First Aid 
+  Guidelines (Anaphylaxis & Epinephrine Auto-Injectors).
+- Key Teaching Point: Administer epinephrine into the outer mid-thigh 
+  immediately, keep the patient lying down (never standing/walking), activate 
+  emergency services, and give a second dose after 5–15 minutes if symptoms 
+  persist or return.
