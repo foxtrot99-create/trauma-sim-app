@@ -3,6 +3,18 @@ from google import genai
 from google.genai import types
 
 st.set_page_config(page_title="TrauMax • Free Interactive First Aid, Alberta EMR & US EMT Simulator", page_icon="🚑", layout="centered")
+st.markdown(
+    """
+    <style>
+    [data-testid="stChatInput"] textarea {
+        font-size: 1.1rem !important;
+        line-height: 1.45 !important;
+    }
+    </style>
+    """,
+    unsafe_allow_html=True,
+)
+
 BASE = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 BRAIN, SCEN = os.path.join(BASE, "01_brain"), os.path.join(BASE, "02_scenarios")
 FEEDBACK_URL = "https://forms." + "gle/KFQzbCztRwSjy5jb6"
