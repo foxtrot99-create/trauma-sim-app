@@ -1,0 +1,59 @@
+SCENARIO 11: CONCERT FRONT-BARRICADE CROWD SURGE COMPRESSION (FESTIVAL GROUNDS)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Outdoor summer music festival main-stage medical pit behind 
+  front steel crowd barricade.
+- Weather & Conditions: +28°C (82°F), humid evening, loud stage audio, 
+  well-lit medical tent 30 meters behind stage left.
+- EMS Response Times: Dedicated on-site ALS transport ambulance staged 100m 
+  away at North Gate (3 minutes upon radio call).
+- Initial Alert: Festival security supervisor yells over medical channel: 
+  "Event Medic to Front Pit Center! Crowd surged against the barrier—security 
+  just pulled a young woman over the rail, she's blue in the face and 
+  gasping!"
+- Site Hazards: Security team forms a human buffer behind the steel barricade 
+  and carries patient 10m back into the clear backstage medical lane so 
+  medic is protected from crowd surge. (Security lead confirms patient is 
+  in clear backstage lane.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Chloe", 21-year-old female festival attendee wearing tank top, 
+  shorts, and sneakers (compressed tightly against steel barricade for ~45 
+  seconds during crowd surge).
+- Mechanism: Severe thoracic compression against metal crowd barrier causing 
+  traumatic asphyxia syndrome and right-sided rib contusions/simple 
+  pneumothorax.
+- Hidden Injuries:
+  1. Traumatic asphyxia syndrome (deep violaceous/purple petechiae across 
+     face, neck, and upper chest; bilateral subconjunctival hemorrhages in 
+     eyes—looks alarming, survivable with immediate airway/O2 support!).
+  2. Right-sided rib fractures (ribs 3–5) with developing simple pneumothorax 
+     (diminished right breath sounds, pleuritic pain).
+- Baseline Vitals (at T+01:30):
+  * Mental Status: GCS 13 (E3 V4 M6) — confused, frightened, coughing, 
+    complaining of sharp right chest pain and blurry vision.
+  * Airway: Patent; speaking in short 3–4 word phrases.
+  * Breathing: RR 28 shallow/labored; diminished right breath sounds; SpO2 
+    86% on room air, rising to 96% on 15 LPM NRB.
+  * Circulation: HR 132 regular; BP 104/68.
+  * Skin: Violaceous petechial discoloration above nipple line; warm/sweaty.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Hypoxia + Positioning Priority (CRITICAL):
+  * Immediately administer 15 LPM NRB O2, apply C-spine precautions (crowd-
+    crush neck/torso trauma), and move via scoop stretcher into the shaded, 
+    air-conditioned backstage medical tent (+20°C / 68°F).
+  * Elevate head of cot slightly (20–30 degrees with spinal alignment) to 
+    ease breathing and reduce facial/cranial venous congestion, monitor breath 
+    sounds/trachea every 5 minutes for tension pneumothorax, and hand off 
+    to on-site ALS ambulance.
+- Deterioration Timer: Without high-flow O2 by T+05:00, SpO2 drops to 79% 
+  with worsening confusion (GCS 9).
+- Bystanders: Two festival security guards ("Mike" and "Devon") are calm 
+  and ready to carry scoop stretcher and keep crowd out of backstage lane.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Event Medicine Standard: Crowd-Surge Traumatic Asphyxia & Thoracic Trauma.
+- Key Teaching Point: Differentiate survivable traumatic asphyxia (pulse 
+  present, breathing) from cardiac arrest, apply high-flow O2 immediately, 
+  and monitor closely for developing pneumothorax.
