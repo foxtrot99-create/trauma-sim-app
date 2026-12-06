@@ -1,0 +1,70 @@
+SCENARIO 15: RURAL TRANSFER ENGINE STALL / LOW PORTABLE O2 TANK MANAGEMENT
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Rural two-lane highway rest-area pullout 25 km (15 miles) from 
+  town during a pulmonary clinic transfer.
+- Weather & Conditions: -11°C (12°F) outside, calm cold air; NEMT van 
+  alternator/electrical fault just stalled the engine on the highway pullout 
+  (cabin heat dropping gradually, portable D-cylinder O2 tank gauge showing 
+  only **400 PSI** remaining!).
+- EMS Response Times: Backup NEMT / emergent ALS ambulance out of town is 
+  16 minutes away upon emergency services / dispatch call.
+- Initial Alert: Your partner calls back from the driver's seat: "Alternator 
+  died and the engine stalled right in the rest-area pullout—battery is too 
+  dead to restart, heater fan is off, and dispatch says backup is 16 minutes 
+  out! How is Mrs. Miller's oxygen looking?"
+- Site Hazards: Vehicle safely off highway in paved rest-area pullout with 
+  4-way flashers on; watch cabin temperature drop in -11°C (12°F) cold and 
+  conserve remaining oxygen cylinder supply carefully!
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Eleanor", 74-year-old female wearing winter coat over sweater 
+  and slacks (severe pulmonary fibrosis / COPD on continuous oxygen; anxious 
+  when she hears the engine stall).
+- Mechanism: Cold ambient exposure (-11°C / 12°F) + anxiety hyperventilation 
+  + limited portable oxygen reserve (**400 PSI** on D-cylinder—at 15 LPM NRB 
+  it will run completely empty in ~2.5 minutes, whereas titrated via nasal 
+  cannula at 2–3 LPM it lasts >15 minutes until ALS arrives!).
+- Hidden Clinical State:
+  1. Chronic hypoxemic lung disease requiring continuous low-flow oxygen 
+     to keep SpO2 **90–93%**: Currently SpO2 **91%** on 2 LPM nasal cannula, 
+     dropping to **83%** if O2 runs empty or is turned off!
+  2. Acute anxiety-driven tachypnea (RR 26) and early cold stress as cabin 
+     cools down.
+- Baseline Vitals (at T+01:30):
+  * Mental Status: GCS 15 — alert, anxious, asking "Why did the engine stop? 
+    Am I going to run out of air?!"
+  * Airway & Breathing: Patent airway; RR 26 shallow/anxious; bilateral fine 
+    end-inspiratory crackles; **SpO2 91%** on 2 LPM nasal cannula (D-cylinder 
+    at **400 PSI**; backup E-cylinder in rear compartment reads **1,800 PSI** 
+    if medic checks the rear storage cabinet!).
+  * Circulation: HR 108 regular; BP 146/86.
+  * Skin: Warm centrally, cool hands.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Oxygen Conservation + Equipment Check + Hypothermia Prevention (CRITICAL):
+  * **Equipment Trap:** If medic panics and cranks the 400 PSI D-cylinder up 
+    to 15 LPM NRB unnecessarily, the tank runs completely dry in **2.5 minutes** 
+    and Eleanor becomes severely hypoxic (SpO2 81%)!
+  * **Correct Actions:**
+    1. Reassure Eleanor calmly ("We are safely pulled over, you have plenty 
+       of oxygen, and another unit is already on the way"), coach slow 
+       pursed-lip breathing, and keep oxygen **titrated at 2–3 LPM via nasal 
+       cannula** (maintaining SpO2 90–93% while conserving tank pressure!).
+    2. Check the rear equipment compartment for the **spare E-cylinder** 
+       (reads 1,800 PSI—switch regulator over smoothly before the D-tank hits 
+       200 PSI safe residual!).
+    3. Prevent hypothermia in the unheated cabin (-11°C outside): close all 
+       doors/windows tightly, layer **warm blankets and an aluminum survival/
+       space blanket** over Eleanor (including head/shoulders), and keep her 
+       reclined comfortably until backup/ALS arrives at T+16:00.
+- Bystanders: Driving partner ("Sam") is calm and ready to call emergency services/dispatch 
+  with exact pullout location and help fetch extra blankets from the rear 
+  compartment.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- NEMT & Operational EMS Standard: Roadside Mechanical Failure, Oxygen 
+  Cylinder Calculation/Conservation & Cold Protection.
+- Key Teaching Point: Calculate and conserve oxygen flow rates based on 
+  target SpO2 (88–92% in chronic lung disease), verify backup cylinders early, 
+  and prevent hypothermia during cold-weather vehicle breakdowns.
