@@ -1,0 +1,65 @@
+SCENARIO 47: COILED TUBING INJECTOR CHAIN PINCH / CRUSH (DRAYTON VALLEY, AB)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Multi-well servicing pad near Drayton Valley, Alberta.
+- Weather & Conditions: -9°C, light snow, deck of coiled tubing unit 1.8m 
+  above ground level.
+- EMS Response Times: Ground ALS out of Drayton Valley is 26 minutes away.
+- Initial Alert: Coiled tubing supervisor yells over site channel: "Medic to 
+  the injector head! Hand caught in the gripper blocks—we got him freed, 
+  bleeding bad!" Medic starts in MTC parked 45 meters away.
+- Site Hazards: Coiled tubing injector hydraulics must be locked out / bled 
+  to zero pressure and BOPs secured before medic climbs onto work platform. 
+  (Supervisor confirms hydraulic lockout and zero well pressure on arrival.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Jesse", 29-year-old male coiled tubing operator wearing winter 
+  FR coveralls, hard hat, safety glasses, and torn leather/impact gloves.
+- Mechanism: While guiding coiled tubing into the injector head without a 
+  tag line/hands-free tool, worker's right hand was drawn into the hydraulic 
+  gripper chain assembly before emergency stop was hit.
+- Hidden Injuries:
+  1. Severe mangling crush/degloving injury to right hand and distal wrist 
+     (open fractures of 2nd–4th metacarpals, dorsal skin avulsion, partial 
+     traumatic amputation of right index finger at proximal phalanx).
+  2. Brisk arterial/venous hemorrhage from radial/palmar arch branches 
+     (~450 mL blood loss onto rig deck).
+  3. Early neurogenic/pain-induced presyncope + cold exposure (-9°C).
+- Baseline Vitals (at T+02:00):
+  * Mental Status: Alert, pale, hyperventilating, severe 10/10 pain (GCS 15); 
+    becomes lightheaded/presyncopal (GCS 13) if kept standing/sitting upright.
+  * Airway: Patent.
+  * Breathing: RR 28 rapid/shallow; SpO2 95% on room air.
+  * Circulation: HR 128 rapid; BP 98/62 initially, dropping to 84/50 by 
+    T+08:00 if active forearm/hand bleeding is not controlled.
+  * Skin: Pale, cold, clammy; right hand severely deformed and bleeding 
+    steadily through a soaked rag.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Hemorrhage Control: Direct pressure and elevation alone fail to stop brisk 
+  bleeding from crushed palmar arch vessels. Medic MUST apply a CAT 
+  tourniquet 5–8 cm proximal to the wrist on the right forearm (avoiding 
+  elbow joint) and log the exact time.
+- Preserving Amputated Tissue: Wrap partially amputated index finger gently 
+  in moist sterile saline gauze, cover entire crushed hand in bulky sterile 
+  trauma dressing, and splint forearm/hand in position of function. (If any 
+  detached tissue is recovered, seal in dry plastic bag on top of ice—never 
+  directly on ice or submerged in water.)
+- Extrication & Shock Care: Move patient carefully down rig stairs into warm 
+  MTC (+21°C), place supine with legs slightly elevated, administer 15 LPM 
+  NRB O2, and prevent hypothermia.
+- Bystanders: Coiled tubing supervisor ("Wade") and floorhand ("Cole") are 
+  ready to hold direct pressure, carry trauma bags, and guide ALS to lease.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: February 2020 — Well servicing lease near Drayton Valley, AB.
+- Official Reference: Alberta OHS Incident Investigation Summary & Energy 
+  Safety Canada Alert (Coiled Tubing Injector Head Pinch-Point Crush).
+- What Actually Happened: During coiled tubing rig-in operations, a worker's 
+  gloved hand was caught between the moving gripper blocks and tubing string 
+  at the injector head before the unit was stopped.
+- Actual Real-World Outcome: The worker survived and underwent reconstructive 
+  hand surgery at the University of Alberta Hospital after coworkers hit 
+  the emergency stop, applied an emergency tourniquet/pressure dressing, and 
+  transported him to meet EMS. Industry issued mandatory hands-free guiding 
+  and physical guarding alerts.
