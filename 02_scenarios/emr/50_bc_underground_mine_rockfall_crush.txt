@@ -1,0 +1,71 @@
+SCENARIO 50: UNDERGROUND DRIFT SCALING ROCKFALL PINNING (SMITHERS, BC)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Underground mine decline ramp (400m from portal) near Smithers, BC.
+- Weather & Conditions: +9°C underground, 95% humidity, damp uneven rock 
+  floor, illuminated by cap lamps and scooptram headlights.
+- EMS Response Times: Surface mine rescue/MTC staged at portal (4 minutes 
+  away); BC EHS ground ALS out of Smithers is 32 minutes away at surface.
+- Initial Alert: Underground leaky-feeder radio crackles: "Mine rescue and 
+  medic to 420 Drift! Slab came off the back—pinned a miner's legs! Crew 
+  used air bags to lift it off!" Medic arrives in underground ambulance.
+- Site Hazards: Back (ceiling) and ribs (walls) must be scaled/sounded safe 
+  by shift boss and scooptram positioned as overhead canopy/shield before 
+  medic treats patient in drift. (Underground shift boss confirms loose 
+  ground barred down and canopy set when requested.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Kieran", 36-year-old male underground miner wearing miner's 
+  coveralls, reflective stripes, hard hat with cap lamp, self-rescuer on 
+  belt, and metatarsal rubber mining boots (pinned for ~12 minutes before 
+  release).
+- Mechanism: A 600-kg slab of loose rock sloughed from the drift wall/back 
+  during bolting prep, pinning the miner's pelvis and bilateral thighs 
+  against the rock floor for 12 minutes before coworkers lifted it with 
+  pneumatic lifting bags.
+- Hidden Injuries:
+  1. Unstable open-book pelvic fracture with severe retroperitoneal internal 
+     hemorrhage (~1,200 mL occult blood loss).
+  2. Bilateral thigh crush injuries with early reperfusion / crush syndrome 
+     risk (tense, swollen thighs, ecchymosis, pain on passive stretch).
+  3. Moderate hypothermia accelerated by damp rock floor and shock.
+- Baseline Vitals (at T+02:00 post-release):
+  * Mental Status: Alert, anxious, complaining of severe pelvic and thigh 
+    pain and numbness in feet (GCS 15); progresses to confusion/lethargy 
+    (GCS 12) by T+10:00 as internal pelvic bleeding continues.
+  * Airway: Patent.
+  * Breathing: RR 26 shallow; SpO2 93% on room air, rising to 98% on 15 LPM 
+    NRB.
+  * Circulation: HR 130 thready/rapid; BP 92/58 initially, dropping to 78/48 
+    by T+09:00 unless pelvic binder is applied.
+  * Skin: Pale, cold, clammy, mottled knees.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Pelvic Binder Critical Action: Medic MUST recognize mechanism + hypotension 
+  + pelvic pain and apply a commercial pelvic binder (e.g., SAM Pelvic Sling) 
+  centered over the greater trochanters (hips, NOT the iliac crests/waist) 
+  and bind knees/ankles together to stabilize the clot and tamponade venous 
+  bleeding.
+- Pelvic Exam Contraindication: DO NOT spring or rock the pelvis to test 
+  for instability (disrupts fragile retroperitoneal clots and causes lethal 
+  hemorrhage).
+- Extrication & Transport: Scoop stretcher lift (minimal log-rolling) onto 
+  underground transport stretcher, passive/active warming blankets, 15 LPM 
+  NRB O2, and rapid haul to surface portal to meet BC EHS ALS / medevac.
+- Bystanders: Underground shift boss ("Hank") and two miners ("Pete" and 
+  "Ray") are trained in mine rescue and ready to assist with scoop lift, 
+  pelvic binder positioning, and rapid portal transport.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: April 2021 — Underground metal mine in northern BC.
+- Official Reference: BC Ministry of Energy, Mines and Low Carbon Innovation 
+  (EMLI) Mines Incident Investigation Summary (Underground Fall of Ground 
+  Crush Injury).
+- What Actually Happened: During ground support preparation in an 
+  underground heading, an unexpected slab of rock detached from the wall, 
+  pinning a miner's lower body. Coworkers used pneumatic lifting equipment 
+  to free the worker within minutes.
+- Actual Real-World Outcome: The miner survived following rapid underground 
+  first aid, pelvic/extremity stabilization, surface ambulance transfer, 
+  and orthopedic surgery. Regulators issued directives on ground-sounding 
+  protocols and keeping workers out of unsupported ground.
