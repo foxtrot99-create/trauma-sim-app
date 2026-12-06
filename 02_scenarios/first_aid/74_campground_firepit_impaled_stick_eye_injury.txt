@@ -1,0 +1,65 @@
+SCENARIO 74: CAMPSITE EVENING IMPALED WOODEN STICK IN EYE (CAMPGROUND)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Drive-in forest campground picnic area beside campfire ring at dusk.
+- Weather & Conditions: +14°C (57°F), calm evening, lantern lighting; 
+  camping first-aid kit (nitrile gloves, sterile gauze, paper cups, roller 
+  bandages) on picnic table 3 meters away.
+- EMS Response Times: Local EMS / paramedics are 15 minutes away upon call.
+- Initial Alert: A camper yells from the neighboring site: "Help! My 14-year-
+  old son tripped in the dark carrying a wooden roasting stick and fell onto 
+  it—the stick is sticking straight out of his right eye! Should I pull it 
+  out?!"
+- Site Hazards: Keep patient away from the campfire pit and seat/lay him 
+  down calmly in well-lit area so he doesn't trip or bump the protruding stick.
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Liam", 14-year-old boy wearing hoodie, jeans, and sneakers, 
+  sitting on a camp chair shaking and crying in pain.
+- Mechanism: Slender wooden stick penetrated ~2.5 cm into right orbit/globe, 
+  protruding 10 cm outward from right eye (alert, oriented, denies head/
+  neck trauma, no loss of consciousness).
+- Hidden Clinical State:
+  1. Penetrating / Impaled Object in Right Eye: Sight-threatening ocular 
+     emergency! Any movement of the left (uninjured) eye causes **sympathetic 
+     movement** of the injured right eye, tearing the globe further around 
+     the impaled stick!
+  2. **LETHAL TRAP:** Pulling the stick out or pressing a flat bandage directly 
+     over the eye crushes the eyeball and destroys vision permanently!
+- Baseline Observations (at T+01:30):
+  * Responsiveness: Awake, frightened, crying, holding hands near face without 
+    touching stick (GCS 15).
+  * Airway & Breathing: Patent airway; rapid breathing (~24/min) from fear/pain.
+  * Circulation: Rapid radial pulse (~118 bpm); warm skin; minor blood-tinged 
+    tears around right eyelid.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Leave Impaled Stick In Place + Cup Shield + Cover BOTH Eyes (CRITICAL):
+  * **STRICT CONTRAINDICATIONS (HARM RULES):**
+    - **NEVER pull out, twist, or push on an impaled object in the eye**!
+    - **NEVER apply direct pressure onto an injured eyeball**!
+  * **Correct Impaled Eye First Aid:**
+    1. Have the parent **call emergency services immediately** (penetrating 
+       eye injury requires urgent ophthalmic surgery!).
+    2. Help Liam **lie flat supine** on a camp mat/blanket with his head 
+       supported still so he does not move or bump the stick.
+    3. Put on nitrile gloves, build up **bulky sterile gauze/cloth padding 
+       around the base of the protruding stick**, and place a **protective 
+       rigid paper cup / cone** over the injured right eye and protruding 
+       stick (so nothing can touch or bump the stick!) and tape/bandage the 
+       cup gently in place!
+    4. **Cover the UNINJURED left eye lightly with a sterile gauze pad/bandage** 
+       (prevents sympathetic eye tracking movement!) and reassure Liam calmly 
+       so he knows why both eyes are covered!
+    5. Cover him with a warm blanket to prevent chill/shock and stay right 
+       beside him holding his hand until paramedics arrive.
+- Bystanders: Father ("Paul") is panicked—reassure him firmly not to touch 
+  the stick, have him call emergency services, and bring paper cups and 
+  the first-aid kit.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Clinical Guideline: Canadian Red Cross & AHA/American Red Cross First Aid 
+  Guidelines (Eye Injuries & Impaled Objects).
+- Key Teaching Point: Never remove an impaled object from the eye or press on 
+  the eyeball; shield the object with a paper cup/bulky dressing, cover the 
+  uninjured eye to stop sympathetic eye movement, lay supine, and call EMS.
