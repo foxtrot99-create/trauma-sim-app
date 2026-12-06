@@ -1,0 +1,62 @@
+SCENARIO 40: SUMMER AIRSHOW PEDIATRIC STATUS ASTHMATICUS / SILENT CHEST (TENT)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Outdoor regional airport airshow family zone near dry dusty taxiway.
+- Weather & Conditions: +28°C (82°F), dry gusty wind kicking up dust/grass 
+  pollen; air-conditioned event medical tent 30m away; on-site ALS unit 2 mins.
+- Initial Alert: A father runs up to the medical tent carrying his 9-year-old 
+  son: "Event Medic, help! My son has severe asthma—the dust out by the 
+  runway set him off! He used his blue inhaler twice ten minutes ago, he 
+  was wheezing super loud, and now he's barely making any sound at all!"
+- Site Hazards: Dusty outdoor air—bring child immediately inside the clean, 
+  air-conditioned medical tent away from wind and dust.
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Ethan", 9-year-old male (~30 kg / 66 lbs) wearing t-shirt and 
+  shorts, limp/exhausted in his father's arms, leaning forward with nasal 
+  flaring and deep rib retractions.
+- Mechanism: Severe dust/pollen-triggered **status asthmaticus (near-fatal 
+  asthma exacerbation)** progressing from loud wheezing to a **"silent chest"** 
+  (critically reduced airflow—a classic pre-arrest red flag!).
+- Hidden Clinical State:
+  1. Near-Fatal Asthma / "Silent Chest": Exhausted, drowsy/anxious (GCS 13), 
+     unable to speak even 1 word (nods head weakly), severe suprasternal and 
+     intercostal retractions, **diminished/nearly absent breath sounds with 
+     minimal wheezing ("silent chest")**, severe hypoxemia (**SpO2 83%**), 
+     and tachycardia (**HR 156**).
+  2. High risk of imminent respiratory arrest within 5–7 minutes without 
+     high-flow O2, bronchodilator, and immediate ALS epinephrine/airway intervention!
+- Baseline Vitals (at T+01:30):
+  * Mental Status: GCS 13 (E4 V3 M6) — exhausted, frightened, struggling 
+    for every breath, unable to speak.
+  * Airway & Breathing: Patent airway; **RR 36 shallow/exhausted**; deep 
+    chest wall retractions; **silent chest (almost zero air movement on 
+    auscultation)**; **SpO2 83%** on room air, rising to 91% on 15 LPM NRB.
+  * Circulation: HR 156 regular; BP 108/68.
+  * Skin: Pale, sweaty, circumoral cyanosis (bluish lips).
+
+3. PROGRESSION & DETERIORATION RULES:
+- Recognizing "Silent Chest" + Immediate ALS + Oxygen/Inhaler Care (CRITICAL):
+  * **Diagnostic Trap:** Do NOT mistake a **quiet chest** in a struggling 
+    asthmatic for improvement! A silent chest means almost zero air is moving—
+    respiratory arrest is imminent!
+  * Keep Ethan **sitting upright** (never lay flat!), immediately administer 
+    **15 LPM NRB O2**, call **on-site ALS immediately for emergent nebulized 
+    bronchodilators, IM epinephrine (0.15 mg pediatric / 0.3 mg per weight), 
+    and airway management**, assist with his prescribed **salbutamol/albuterol 
+    MDI + spacer** (4–6 puffs via spacer if authorized by EMR protocol/ALS), 
+    and have **pediatric BVM + OPA/NPA + suction** powered on and ready at 
+    bedside!
+  * Deterioration Timer: At T+06:30 (just as ALS arrives), Ethan tires out 
+    and drops to RR 10 with SpO2 78%—medic must immediately assist ventilations 
+    gently with **pediatric BVM + 15 LPM O2** (allowing long exhalation times 
+    to avoid air-trapping!).
+- Bystanders: Father ("David") is terrified—keep him calm holding Ethan's 
+  hand while tent volunteer ("Sarah") preps pediatric BVM/suction and flags ALS.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Event Medicine & Pediatric Respiratory Standard: Status Asthmaticus & 
+  "Silent Chest" Recognition.
+- Key Teaching Point: A silent chest in severe asthma signals impending 
+  respiratory arrest, not improvement; keep upright, give high-flow O2, 
+  activate ALS immediately, and prepare BVM airway support.
