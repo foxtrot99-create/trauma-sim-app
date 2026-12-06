@@ -1,0 +1,62 @@
+SCENARIO 49: OUTDOOR SYMPHONY CONCERT ELDERLY SUDDEN APHASIA / STROKE (LAWN)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Outdoor botanical garden summer pops symphony concert lawn.
+- Weather & Conditions: +20°C (68°F), pleasant dry evening; event medical 
+  tent 45 meters away; municipal ground ALS 8 minutes away.
+- Initial Alert: Concert usher flags down your medic team: "Event Medic to 
+  Lawn Section 2! A 76-year-old man sitting with his wife suddenly stopped 
+  making sense—he's awake and looking right at us, but every word coming out 
+  of his mouth is total word salad, and his right hand went weak!"
+- Site Hazards: Clear folding lawn chairs and picnic baskets around patient 
+  for safe stretcher access.
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Bernard", 76-year-old male wearing button-down shirt and slacks 
+  (history of atrial fibrillation taking blood thinner/anticoagulant; exact 
+  symptom onset witnessed 3 minutes ago!).
+- Mechanism: Acute left middle cerebral artery (MCA) **cardioembolic ischemic 
+  stroke** causing **expressive/fluent aphasia (garbled speech), right facial 
+  droop, and right arm pronator drift**—witnessed within golden 3-minute 
+  window for hospital thrombectomy/stroke center care!
+- Hidden Clinical State:
+  1. Acute Stroke (FAST Positive): Marked right-sided facial droop, right 
+     arm drift/weakness, severe aphasia ("word salad" / unable to name simple 
+     objects, though awake and frustrated), elevated blood pressure (**BP 
+     176/96**—normal compensatory brain perfusion response in acute stroke!), 
+     and irregular pulse (**HR 94 irregularly irregular**—atrial fibrillation).
+  2. Blood Glucose **5.9 mmol/L (106 mg/dL)** (rules out hypoglycemia stroke 
+     mimic!).
+- Baseline Vitals (at T+01:30):
+  * Mental Status: GCS 13 (E4 V3 M6 — alert, eye contact intact, speech 
+    garbled/incomprehensible, follows simple visual gestures).
+  * Airway & Breathing: Patent airway, mild drooling from right lip corner; 
+    RR 18; SpO2 96% on room air (oxygen NOT required unless SpO2 <94%).
+  * Circulation: HR 94 irregularly irregular; **BP 176/96**; Blood Glucose 
+    **5.9 mmol/L (106 mg/dL)**.
+  * Skin: Warm, dry, normal color.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Stroke Protocol + Exact "Last Known Well" + Strict Contraindications (CRITICAL):
+  * Perform **FAST / Cincinnati Prehospital Stroke Scale**, verify **capillary 
+    blood glucose** (5.9 mmol/L—rules out hypoglycemia), and document the 
+    **exact "Last Known Well" time** (witnessed 3 minutes ago) + his blood-
+    thinner medication list from his wife!
+  * **STRICT CONTRAINDICATIONS (HARM RULES):**
+    - **NEVER give Aspirin (ASA)** to a suspected stroke patient!
+    - **NEVER give water, juice, or food** (high silent aspiration risk!).
+    - **DO NOT try to lower his elevated BP (176/96)** in the field (permissive 
+      hypertension keeps blood flowing to ischemic brain tissue!).
+  * **Correct EMR Care:** Keep Bernard **NPO (nothing by mouth)**, position 
+    him on the cot with **head elevated 15–30 degrees** (or side-lying if 
+    drooling), keep suction ready, and **call municipal ALS immediately with 
+    a "Stroke Alert"** for rapid transport to a Primary Stroke Center!
+- Bystanders: Wife ("Eleanor") is anxious—reassure her calmly, confirm exact 
+  time symptoms started and his medications, and have usher ("Dan") flag ALS.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Event Medicine & Neurology Standard: Acute Stroke Recognition, Glucose 
+  Rule-Out & Stroke Center Prenotification.
+- Key Teaching Point: Check blood glucose to rule out stroke mimics, record 
+  exact symptom onset time, strictly withhold Aspirin and oral fluids, 
+  elevate head 15–30 degrees, and trigger an immediate ALS Stroke Alert.
