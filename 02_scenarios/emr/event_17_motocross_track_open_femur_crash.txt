@@ -1,0 +1,58 @@
+SCENARIO 17: AMATEUR MOTOCROSS JUMP CRASH / OPEN FEMUR FRACTURE (TRACK)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Outdoor dirt motocross track landing apron after a tabletop jump.
+- Weather & Conditions: +23°C (73°F), sunny, dusty dirt track; medical UTV 
+  and on-site ALS ambulance staged at pit lane (2 minutes away).
+- Initial Alert: Track flagger waves yellow/red flags and yells over race 
+  radio: "Event Medic to Triple Jump Landing! Rider cased the landing and 
+  went down hard—his thigh is bent and bleeding through his riding pants!"
+- Site Hazards: Race director MUST throw red flag / halt track traffic and 
+  flaggers must hold incoming bikes before medic steps onto the dirt track! 
+  (Race control confirms red flag thrown and track stopped when requested.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Brayden", 20-year-old male motocross rider wearing full-face MX 
+  helmet with goggles, neck brace, chest protector, jersey, padded MX pants, 
+  and rigid motocross boots.
+- Mechanism: High-energy motocross jump landing impact drove motorcycle 
+  handlebars/frame into rider's right thigh, causing a mid-shaft open femur 
+  fracture with significant hemorrhage.
+- Hidden Injuries:
+  1. Open displaced right mid-shaft femur fracture (5 cm laceration on 
+     anterior-lateral thigh with bone fragment visible and brisk arterial/
+     venous bleeding ~750 mL).
+  2. Suspected cervical/thoracic spinal injury from high-speed ejection.
+  3. Decompensating Class II–III hemorrhagic shock.
+- Baseline Vitals (at T+01:30):
+  * Mental Status: Alert, pale, screaming in severe 10/10 thigh pain (GCS 15).
+  * Airway & Breathing: Patent airway (helmet visor open); RR 26 rapid; 
+    SpO2 95% on room air, rising to 99% on 15 LPM NRB.
+  * Circulation: HR 130 weak/rapid; BP 94/58 initially, dropping to 80/48 
+    by T+08:00 without hemorrhage control.
+  * Skin: Pale, cool, diaphoretic.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Hemorrhage Control + Helmet/C-Spine + Splinting Rules (CRITICAL):
+  * Confirm red flag / track cold first, maintain **manual C-spine stabilization** 
+    (leave full-face MX helmet on unless airway/breathing is compromised!), 
+    cut away padded MX pants around the right thigh, and control brisk 
+    bleeding immediately!
+  * Because direct pressure fails to stop arterial bleeding from the open 
+    femur fracture, apply a **CAT tourniquet high and tight on the right 
+    upper thigh** (proximal to the fracture) until bleeding ceases; note time.
+  * **Traction Splint Contraindication:** Because this is an **open femur 
+    fracture** with exposed bone ends, **DO NOT pull mechanical traction** 
+    (pulls contaminated bone ends back into deep tissue and damages vessels!); 
+    instead dress the open wound with moist sterile trauma dressings and 
+    splint gently in position found with padded box/vacuum splints or secure 
+    to scoop stretcher, give 15 LPM NRB O2, and hand off to on-site ALS.
+- Bystanders: Track flagger ("Jake") and pit mechanic ("Sam") are calm and 
+  ready to hold C-spine, bring trauma kit/scoop stretcher, and guide ALS.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Event Medicine & Motorsports Trauma Standard: Open Femur Fracture & Helmet 
+  Management.
+- Key Teaching Point: Never enter a live racetrack until red-flagged, leave 
+  helmets on if airway is clear, use a tourniquet for uncontrolled open-femur 
+  hemorrhage, and avoid traction splints on open fractures.
