@@ -1,0 +1,65 @@
+SCENARIO 71: SUPERMARKET CHECKOUT CHEST PAIN / FRIEND'S NITROGLYCERIN TRAP
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Neighborhood supermarket front checkout aisle beside bench.
+- Weather & Conditions: +21°C (70°F) indoors, bright store lighting, wall-
+  mounted public AED cabinet 15 meters away at customer service desk.
+- EMS Response Times: Local EMS / paramedics are 8 minutes away upon call.
+- Initial Alert: A shopper waves you over urgently: "Excuse me! My husband 
+  suddenly grabbed his chest, turned ghost-white, and broke out in a cold 
+  sweat—my friend right here offered to give him one of her nitroglycerin 
+  pills, should he take it?!"
+- Site Hazards: Scene is safe indoors; clear shopping carts back so he can 
+  sit or lie down comfortably with space for the AED.
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Walter", 65-year-old male wearing sweater and slacks (history 
+  of high blood pressure and high cholesterol; does NOT have his own 
+  prescribed nitroglycerin; has NOT taken any ED medications; no Aspirin 
+  allergy, no stomach ulcers/bleeding, has not taken Aspirin today).
+- Mechanism: Acute **myocardial infarction (heart attack)** causing crushing 
+  substernal chest pressure (8/10) radiating to left shoulder and jaw, 
+  cold clammy sweat, nausea, and mild shortness of breath.
+- Hidden Clinical State:
+  1. Acute Heart Attack (ACS): Alert, pale, diaphoretic, clutching chest, 
+     rapid pulse (~116 bpm), normal-to-rapid breathing (~22/min).
+  2. **CRITICAL MEDICATION TRAP:** A well-meaning bystander ("Linda") is 
+     trying to hand Walter **her own prescription nitroglycerin**! Under First 
+     Aid rules, **NEVER give anyone else's prescription medication** (can 
+     cause sudden fatal blood pressure collapse!)—instead give **chewable 
+     uncoated Aspirin (ASA)**!
+- Baseline Observations (at T+01:00):
+  * Responsiveness: Alert, anxious, pale, sweating heavily, rubbing center 
+    of chest ("Feels like a heavy weight pressing right in the middle of 
+    my chest...").
+  * Airway & Breathing: Patent airway; slightly rapid breathing (~22/min).
+  * Circulation: Rapid radial pulse (~116 bpm); pale, cool, clammy/sweaty skin.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Stop Bystander Nitro + Call Emergency Services + Chewable Aspirin + AED (CRITICAL):
+  * **Stop Unsafe Medication:** Immediately stop the bystander from giving 
+    Walter her prescription nitroglycerin ("Thank you for wanting to help, 
+    but we can never give someone else's prescription heart medication—it 
+    can drop his blood pressure dangerously low!").
+  * **Cardiac Emergency Sequence:**
+    1. Have Walter **stop all activity and sit/recline comfortably** on the 
+       bench or floor against a support (do NOT let him walk!).
+    2. Point directly to the store clerk: **"Call emergency services immediately 
+       for a suspected heart attack and bring the wall AED from customer 
+       service!"**
+    3. Screen quickly for Aspirin contraindications (no allergy, no active 
+       bleeding, no stroke signs) and assist Walter in **chewing and swallowing 
+       uncoated Aspirin (ASA) — 160–325 mg** (two to four 81 mg chewable 
+       tablets, or one 325 mg tablet—never enteric-coated swallowed whole!).
+    4. Loosen tight collar clothing, keep him calm and warm, and keep the 
+       AED right beside him until paramedics arrive.
+- Bystanders: Wife ("Helen"), neighbor ("Linda"), and store manager ("Sam") 
+  are calm and ready to call emergency services, bring the AED, and grab 
+  chewable Aspirin from the store pharmacy shelf.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Clinical Guideline: Canadian Red Cross & AHA/American Red Cross First Aid 
+  Guidelines (Heart Attack Recognition & Aspirin Protocol).
+- Key Teaching Point: Never administer someone else's prescription nitroglycerin; 
+  keep suspected heart attack victims at rest, call emergency services, stage 
+  an AED, and give 160–325 mg of chewable uncoated Aspirin.
