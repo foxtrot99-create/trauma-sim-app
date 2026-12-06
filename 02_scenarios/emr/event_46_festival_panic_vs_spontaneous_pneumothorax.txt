@@ -1,0 +1,56 @@
+SCENARIO 46: SUMMER FESTIVAL PANIC ATTACK VS. SPONTANEOUS PNEUMOTHORAX (TENT)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Outdoor summer music & arts festival shaded medical tent.
+- Weather & Conditions: +24°C (75°F), sunny afternoon; on-site ALS ambulance 
+  staged 40 meters away at medical lane.
+- Initial Alert: Event volunteer escorts a tall, thin 20-year-old male up to 
+  the medical tent: "Event Medic, this guy started feeling sudden sharp 
+  chest pain and shortness of breath while walking past the speakers—he's 
+  super anxious and hyperventilating, says he's never had a panic attack 
+  before!"
+- Site Hazards: Scene is safe inside shaded medical tent; seat patient 
+  comfortably on cot.
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Ethan", 20-year-old tall, slender male wearing t-shirt, shorts, 
+  and sneakers (non-smoker/vaper, zero trauma, zero drug/alcohol use).
+- Mechanism: **Primary Spontaneous Pneumothorax (right lung)**—sudden-onset 
+  pleuritic right chest pain and dyspnea in a tall, slender young adult, 
+  triggering secondary panic and rapid breathing (classic diagnostic trap 
+  where lung auscultation and pulse oximetry catch a collapsed lung!).
+- Hidden Clinical State:
+  1. Right-sided Primary Spontaneous Pneumothorax: **Absent/markedly diminished 
+     breath sounds on the right chest**, hyperresonant percussion on right, 
+     asymmetric chest rise, hypoxemia (**SpO2 88%** on room air), sharp right 
+     pleuritic pain, and secondary anxiety/tachypnea (**RR 28**).
+  2. Trachea midline currently (simple spontaneous pneumothorax, NOT yet 
+     tension, though must monitor closely!).
+- Baseline Vitals (at T+01:30):
+  * Mental Status: GCS 15 — alert, anxious, frightened, holding right chest 
+    ("It hurts every time I breathe in... I feel like I can't get a full 
+    breath!").
+  * Airway & Breathing: Patent airway; RR 28 shallow; **absent breath sounds 
+    over right upper/middle lung field**; **SpO2 88%** on room air, rising to 
+    96% on 15 LPM NRB.
+  * Circulation: HR 122 regular; BP 128/78.
+  * Skin: Warm, slightly pale/sweaty.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Auscultation + Pulse Oximetry + Oxygen Priority (CRITICAL):
+  * **Diagnostic Trap:** Never label sudden chest pain and shortness of breath 
+    in a young adult as "just anxiety/hyperventilation" without **auscultating 
+    bilateral lung sounds and checking SpO2**! (**NEVER use a paper bag!**)
+  * **Correct Actions:** Position Ethan **upright (semi-Fowler / high-Fowler)** 
+    to ease breathing, immediately administer **15 LPM NRB O2** (high-flow O2 
+    both treats hypoxemia AND accelerates pleural air reabsorption!), monitor 
+    breath sounds/trachea/BP every 5 minutes for tension signs, and **call 
+    on-site ALS immediately for hospital chest X-ray/thoracic care**!
+- Bystanders: Tent volunteer ("Sarah") is calm and ready to flag on-site ALS.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Event Medicine & Respiratory Standard: Primary Spontaneous Pneumothorax 
+  vs. Anxiety/Hyperventilation Differential.
+- Key Teaching Point: Always auscultate bilateral breath sounds and check 
+  pulse oximetry before attributing sudden dyspnea/chest pain to anxiety; 
+  never use a paper bag, position upright, and give high-flow O2.
