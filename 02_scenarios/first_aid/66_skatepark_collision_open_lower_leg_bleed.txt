@@ -1,0 +1,58 @@
+SCENARIO 66: NEIGHBORHOOD BIKE PATH COLLISION / LOWER LEG ARTERIAL BLEED
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Paved multi-use community park trail beside grassy berm.
+- Weather & Conditions: +19°C (66°F), sunny afternoon, dry asphalt trail; 
+  your vehicle first-aid kit (nitrile gloves, trauma gauze, roller bandages, 
+  CAT windlass tourniquet) 20 meters away at parking lot.
+- EMS Response Times: Local EMS / paramedics are 8 minutes away upon call.
+- Initial Alert: A jogger flags you down frantically on the trail: "Help! 
+  Two cyclists clipped handlebars—one guy's sharp metal chainring sliced 
+  deep into his calf and bright-red blood is spurting everywhere!"
+- Site Hazards: Move bicycles off the paved trail onto the grass and ask 
+  bystanders to warn approaching cyclists so nobody rides into the scene.
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Liam", 28-year-old male cyclist wearing helmet (intact, no head 
+  impact), athletic t-shirt, shorts, and sneakers.
+- Mechanism: Jagged bicycle chainring teeth tore an 8 cm deep laceration 
+  across the posterior-medial right calf, severing the posterior tibial 
+  artery (~650 mL blood loss onto asphalt).
+- Hidden Clinical State:
+  1. Life-Threatening Lower-Leg Arterial Hemorrhage: Bright-red blood pulsing 
+     rhythmically from right calf wound, soaking shoe and pooling on pavement.
+  2. Early Hemorrhagic Shock & Vasovagal Presyncope (pale, cold sweat, 
+     lightheadedness when sitting up).
+- Baseline Observations (at T+01:00):
+  * Responsiveness: Alert, pale, frightened, sitting on trail edge clutching 
+    right calf; becomes dizzy and confused by T+06:30 if bleeding is not 
+    stopped.
+  * Airway & Breathing: Patent airway; rapid breathing (~24/min).
+  * Circulation: Weak, rapid radial pulse (~124 bpm); right calf bleeding 
+    briskly.
+  * Skin: Pale, cool, clammy/diaphoretic.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Direct Pressure -> Windlass Tourniquet Escalation + Shock Care (CRITICAL):
+  * Immediately help Liam **lie flat supine** on the grassy verge (prevents 
+    fainting and head strike!) and have the jogger **call emergency services** 
+    on speakerphone and bring your vehicle first-aid kit.
+  * Put on nitrile gloves and apply **firm, continuous direct pressure** over 
+    the calf wound using sterile trauma gauze pads.
+  * Because arterial pressure pushes through saturated gauze after 60 seconds, 
+    responder MUST escalate immediately to applying a **commercial windlass 
+    tourniquet (CAT)** 5–8 cm (2–3 inches) proximal to the wound on the right 
+    leg (below the knee joint—or high and tight on the right thigh) and 
+    tighten until all bright-red bleeding stops completely; note exact time!
+  * Cover Liam with a jacket/blanket to prevent chill/shock and reassure 
+    until paramedics arrive.
+- Bystanders: Jogger ("Ben") and the other cyclist ("Sam", uninjured) are 
+  calm and ready to call emergency services, fetch your kit, and warn path 
+  traffic.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Clinical Guideline: Canadian Red Cross & AHA/American Red Cross Stop the 
+  Bleed / First Aid Guidelines (Severe Extremity Hemorrhage).
+- Key Teaching Point: Lay bleeding victims flat immediately, apply firm 
+  direct pressure, and apply a windlass tourniquet proximal to the wound 
+  promptly when arterial bleeding continues.
