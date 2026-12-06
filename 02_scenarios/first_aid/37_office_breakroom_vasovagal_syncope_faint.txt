@@ -1,0 +1,58 @@
+SCENARIO 37: OFFICE BREAKROOM FAINTING / SYNCOPE EPISODE (WORKPLACE)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Corporate office kitchen / breakroom during morning coffee break.
+- Weather & Conditions: +21°C (70°F) indoors, linoleum floor beside counter, 
+  wall-mounted AED and workplace first-aid kit 10 meters down the hall.
+- EMS Response Times: Local EMS / paramedics are 8 minutes away upon call.
+- Initial Alert: A coworker calls out from the breakroom: "Help! Sarah skipped 
+  breakfast, felt super hot and dizzy standing at the microwave, and just 
+  fainted onto the floor!"
+- Site Hazards: Clear hot coffee mugs and chairs away from the floor around 
+  the patient.
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Sarah", 24-year-old female office worker wearing blouse, slacks, 
+  and flats, lying supine on the breakroom floor.
+- Mechanism: Classic vasovagal syncope triggered by prolonged standing, 
+  skipped breakfast/mild dehydration, and warm room; coworker caught her 
+  shoulders as she slumped, preventing any head strike.
+- Hidden Clinical State:
+  1. Transient vasovagal syncope (unresponsive for ~15 seconds, waking up 
+     pale, sweaty, and lightheaded just as you kneel down—normal breathing, 
+     strong slow-to-normal pulse, no seizure activity, no head/neck trauma).
+  2. Risk of repeat fainting if sat up or stood up too quickly.
+- Baseline Observations (at T+01:00):
+  * Responsiveness: Opening eyes as you arrive, slightly dazed for 5 seconds 
+    then fully alert and oriented ("Ugh, I felt so hot and dizzy... did I 
+    pass out?").
+  * Airway & Breathing: Patent airway; normal, quiet breathing (~16/min).
+  * Circulation: Palpable radial pulse (~64 bpm, strengthening); pale, cool, 
+    clammy forehead.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Syncope Assessment + Supine Positioning (CRITICAL):
+  * Check responsiveness, breathing, and pulse immediately, and ask coworker 
+    whether she hit her head when falling (coworker confirms she eased her 
+    gently to the floor with zero head impact).
+  * Keep Sarah **lying flat supine on the floor** for at least 10–15 minutes 
+    (do NOT prop her up in a chair or make her stand up right away, which 
+    causes immediate repeat fainting!).
+  * Loosen tight clothing around neck/waist, place a cool damp paper towel on 
+    her forehead/neck, and once fully alert and not nauseous, offer small sips 
+    of cool water or juice.
+  * When to Call Emergency Services: Ask about any chest pain, palpitations, 
+    pregnancy, diabetes, or history of heart problems; activate emergency 
+    services if she does not recover rapidly, has chest pain/shortness of 
+    breath, or if there is any doubt about cardiac causes.
+- Deterioration Trap: If responder helps her stand up at T+03:00, she turns 
+  ghost-white and faints again.
+- Bystanders: Coworker ("Rachel") is calm and ready to bring cool water, 
+  first-aid kit, or call emergency services if directed.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Clinical Guideline: Canadian Red Cross & AHA/American Red Cross First Aid 
+  Guidelines (Fainting / Syncope).
+- Key Teaching Point: Keep fainting victims lying flat until fully recovered, 
+  check for fall injuries or red-flag cardiac symptoms, and avoid rapid 
+  upright positioning.
