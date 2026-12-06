@@ -1,0 +1,61 @@
+SCENARIO 70: SCHOOLYARD YELLOWJACKET STING / PEDIATRIC ANAPHYLAXIS (PARK)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Neighborhood park grassy field beside wooden picnic tables and 
+  trash cans.
+- Weather & Conditions: +24°C (75°F), sunny afternoon; your vehicle first-aid 
+  kit (gloves, blanket) 20 meters away.
+- EMS Response Times: Local EMS / paramedics are 8 minutes away upon call.
+- Initial Alert: A babysitter runs toward you carrying a crying 6-year-old 
+  girl: "Help! A yellowjacket wasp stung Lily on the neck by the trash can—
+  she has a severe peanut and bee allergy! Her face is breaking out in hives 
+  and she's wheezing! Her junior EpiPen is in my diaper bag right here!"
+- Site Hazards: Move 15 meters away from the trash cans/wasps onto clear 
+  grass before kneeling to treat.
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Lily", 6-year-old girl (~22 kg / 48 lbs) wearing t-shirt and 
+  shorts.
+- Mechanism: Wasp sting to right side of neck triggered rapid, severe 
+  **pediatric anaphylaxis** (generalized hives, swollen lips/eyelids, 
+  audible expiratory wheezing, hoarse cry, dizziness/weakness).
+- Hidden Clinical State:
+  1. Severe Pediatric Anaphylaxis: Swollen lips, hoarse voice/cry, loud 
+     wheezing, widespread red hives on face/neck/chest, rapid weak pulse 
+     (~142 bpm), dizziness.
+  2. Babysitter's backpack contains Lily's prescribed **pediatric epinephrine 
+     auto-injector (0.15 mg junior dose)**—symptoms improve markedly within 
+     3–4 minutes of injection!
+- Baseline Observations (at T+01:00):
+  * Responsiveness: Awake, frightened, crying hoarsely, wheezing, feeling 
+    dizzy and weak.
+  * Airway & Breathing: Swollen lips, hoarse cry, rapid labored breathing 
+    (~32/min) with loud expiratory wheezes.
+  * Circulation: Rapid, weak radial pulse (~142 bpm); flushed blotchy skin 
+    with raised hives.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Pediatric Epinephrine Auto-Injector (0.15 mg) + Positioning + EMS (CRITICAL):
+  * Immediately instruct the babysitter to **call emergency services** on 
+    speakerphone (every anaphylaxis episode requires immediate emergency 
+    services activation and hospital observation!).
+  * Retrieve Lily's prescribed **0.15 mg pediatric epinephrine auto-injector** 
+    from the bag, remove safety cap, and administer firmly into the **outer 
+    mid-thigh** (can go right through shorts/clothing—avoid seams; hold 
+    firmly in place per device instructions—3 to 10 seconds—and note exact 
+    injection time!).
+  * **Positioning Rule:** Have Lily **lie flat supine** on a jacket/blanket 
+    on the grass (or let her sit propped up ONLY if wheezing makes lying flat 
+    too uncomfortable—**NEVER let an anaphylaxis child stand up or walk**!).
+  * Cover with a light jacket/blanket to prevent chill, reassure her calmly, 
+    and monitor breathing continuously until paramedics arrive.
+- Bystanders: Babysitter ("Chloe") is anxious—give her the clear task of 
+  calling emergency services on speakerphone, holding Lily's hand calmly, 
+  and flagging paramedics at the park entrance.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Clinical Guideline: Canadian Red Cross & AHA/American Red Cross First Aid 
+  Guidelines (Pediatric Anaphylaxis & Epinephrine Auto-Injector Use).
+- Key Teaching Point: Administer a pediatric 0.15 mg epinephrine auto-injector 
+  into the outer mid-thigh immediately for severe allergic reactions, keep 
+  the child lying down, and activate emergency services.
