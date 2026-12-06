@@ -1,0 +1,64 @@
+SCENARIO 42: BAKKEN HOT-OIL / STEAMER TRUCK HOSE RUPTURE SCALD (DICKINSON, ND)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Crude oil production tank battery near Dickinson, North Dakota.
+- Weather & Conditions: 9°F (-13°C), brisk wind, icy lease pad beside 
+  combination hot-oil / steamer truck and production tank.
+- EMS Response Times: Stark County ground ALS out of Dickinson is 19 
+  minutes away upon contacting emergency services.
+- Initial Alert: Steamer operator yells over site radio: "Site Medic to Tank 
+  Battery 7! Hot-water thawing hose popped—swamper got drenched from the 
+  waist down with boiling water! We got him inside the truck cab!" Medic 
+  starts 50 yards away in heated medical trailer.
+- Site Hazards: Steamer boiler burner and high-pressure pump must be shut 
+  off and line pressure bled to zero before anyone approaches rear hose 
+  reel. (Operator confirms boiler off, pump stopped, and patient in cab.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Wyatt", 25-year-old male swamper wearing winter FR coveralls 
+  (waist down soaked with 200°F / 93°C hot water), thermal underwear, and 
+  rubber boots (scalding water pooled inside boots!).
+- Mechanism: Separated camlock coupling on hot-water thawing wand drenched 
+  the worker's groin, bilateral thighs, lower legs, and feet inside boots.
+- Hidden Injuries:
+  1. Partial-thickness (2nd-degree) and focal full-thickness (3rd-degree) 
+     thermal scald burns to perineum/groin (~2% TBSA), bilateral thighs 
+     (~9% TBSA), and bilateral lower legs/feet (~9% TBSA) = **~20% total 
+     TBSA major burn** (including deep foot scalds from boiling water inside 
+     rubber boots!).
+  2. Rapid hypothermia risk once soaked winter coveralls are removed in 
+     9°F (-13°C) cold!
+- Baseline Vitals (at T+01:30):
+  * Mental Status: GCS 15 — alert, agitated, screaming in severe 10/10 pain.
+  * Airway & Breathing: Patent airway (splash stayed below waist); RR 26 
+    rapid; SpO2 96% on room air.
+  * Circulation: HR 132 regular; BP 142/86 initially, trending down to 
+    104/66 by T+11:00 as burn fluid shift begins.
+  * Skin: Blistering, sloughing epidermis on thighs, groin, lower legs, and 
+    feet; unburned torso pale and shivering.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Rapid Boot/Garment Removal + Dry Burn Care + Hypothermia Prevention (CRITICAL):
+  * Move Wyatt immediately into your **heated medical trailer (72°F / 22°C)** 
+    with heater on max!
+  * Immediately cut off soaked FR coveralls, thermal underwear, **AND pull/
+    cut off rubber boots and socks** (scalding water trapped inside boots 
+    continues burning deep foot tissue until removed!). Gently cut around 
+    any adhered cloth.
+  * Cover burned legs, groin, and feet with **dry sterile burn sheets** 
+    (separate burned toes with dry sterile gauze pads; **NEVER apply cold 
+    water, wet dressings, or ice to a 20% TBSA burn in 9°F weather!**), 
+    layer **warm dry blankets** over top, administer **15 LPM NRB O2**, and 
+    alert **emergency services / Dickinson ALS / Regional Burn Center**!
+- Bystanders: Steamer operator ("Hank") and lease operator ("Dan") are calm 
+  and ready to carry scoop stretcher, hold warm blankets, and guide ALS.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: January 2020 — Oilfield battery lease, Williston Basin, ND.
+- Official Reference: U.S. OSHA Fatality and Catastrophe Investigation 
+  Summary (Hot-Water Steaming Hose Coupling Separation).
+- What Actually Happened: During winter valve-thawing operations, a pressurized 
+  hot-water hose detached, soaking a worker's lower extremities and boots.
+- Actual Real-World Outcome: Rapid boot/clothing removal, dry sterile burn 
+  dressings, warming, and burn center care in St. Paul/Minneapolis resulted 
+  in full survival.
