@@ -1,0 +1,67 @@
+SCENARIO 12: FESTIVAL PARANOID DELUSIONS VS. SEVERE HYPOGLYCEMIA (PLAZA)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Downtown summer street & arts festival near beer garden perimeter.
+- Weather & Conditions: +31°C (88°F), bright sun, busy pedestrian plaza; 
+  air-conditioned mobile medical post 40 meters away.
+- EMS Response Times: Municipal ground ALS is 9 minutes away upon call.
+- Initial Alert: Event security calls on medical radio: "Medic to Beer Garden 
+  Gate 2! Security is holding back an agitated guy in his 30s—he's shouting 
+  that government drones are poisoning his water, sweating buckets, and 
+  acting aggressive. Looks like acute psychosis or bad drugs!"
+- Site Hazards: Behavioral safety & de-escalation! Medic MUST stage at a 
+  safe reactionary distance (>2 meters / 6 feet), have security step back 
+  slightly so patient does not feel cornered, check for weapons in hands, 
+  and never turn back on an agitated patient. (Security confirms no weapons 
+  and steps back 3 meters when asked.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Nathan", 32-year-old male wearing t-shirt, cargo shorts, and 
+  sneakers (wearing a faded medical-alert bracelet on left wrist partially 
+  covered by sweatband!).
+- Mechanism: Type 1 diabetic who took his morning insulin, skipped lunch 
+  while walking 3 hours in +31°C (88°F) heat, and developed **severe neuroglycopenic 
+  hypoglycemia** presenting as acute paranoid delusions, combativeness, 
+  and incoherent shouting!
+- Hidden Clinical State:
+  1. Severe hypoglycemia (Blood Glucose = **1.9 mmol/L / 34 mg/dL**): Mimics 
+     acute psychiatric psychosis / stimulant intoxication, but is 100% 
+     reversible within minutes if medic checks blood glucose!
+  2. Mild early heat stress (+31°C sun exposure), NO alcohol or illicit drugs 
+     (zero alcohol odor on breath).
+- Baseline Vitals (at T+01:30):
+  * Mental Status: GCS 13 (E4 V3 M6) — paranoid, shouting incoherent delusions 
+    ("Don't touch me! You're part of the surveillance!"), pulling away when 
+    crowded, but responds to calm, non-confrontational voice.
+  * Airway & Breathing: Patent airway; RR 24 rapid; SpO2 97% on room air.
+  * Circulation: HR 132 bounding/tachycardic; BP 146/88.
+  * Skin: Pale, cool, drenched in cold diaphoresis (classic adrenergic 
+    hypoglycemia sweat vs. hot dry heat stroke!).
+  * Blood Glucose (if checked by EMR): **1.9 mmol/L (34 mg/dL)**.
+
+3. PROGRESSION & DETERIORATION RULES:
+- De-escalation + Medical Differential Diagnosis (CRITICAL):
+  * **Diagnostic Trap:** If medic assumes "psychiatric crisis / drug psychosis" 
+    and skips a physical exam and **point-of-care blood glucose check**, Nathan 
+    suffers a **hypoglycemic tonic-clonic seizure and coma (GCS 6)** at 
+    T+08:00!
+  * **Correct Approach:** Use calm, low-voice verbal de-escalation ("Hi 
+    Nathan, I'm a medic here to help you get out of the heat—nobody is 
+    going to hurt you"), ask security to give space, notice his medical-alert 
+    bracelet and cold sweat, and check **capillary blood glucose**!
+  * **Treatment:** While Nathan is still awake and able to swallow safely, 
+    administer **oral glucose gel (15–20 g)** or juice/glucose tablets; within 
+    4 minutes his paranoia vanishes, he apologizes ("Whoa... what happened? 
+    I'm a Type 1 diabetic"), and repeat BGL rises to **5.4 mmol/L (97 mg/dL)**!
+    (If patient becomes unconscious/seizing before oral glucose is given, 
+    protect airway/recovery position and call ALS immediately for IV dextrose/
+    glucagon—never put oral gel in an unconscious patient's mouth!)
+- Bystanders: Two festival security guards ("Dan" and "Chris") are cooperative 
+  and step back when instructed to reduce stimulation.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Event Medicine & Behavioral Emergency Standard: Altered Mental Status 
+  Differential Diagnosis (Neuroglycopenia vs. Acute Psychosis).
+- Key Teaching Point: Always rule out reversible medical killers—especially 
+  hypoglycemia—before labeling agitation or delusions as psychiatric or 
+  substance intoxication; use calm verbal de-escalation first.
