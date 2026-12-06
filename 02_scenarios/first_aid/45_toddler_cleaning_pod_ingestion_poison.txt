@@ -1,0 +1,63 @@
+SCENARIO 45: TODDLER LAUNDRY DETERGENT POD INGESTION (HOME LAUNDRY AREA)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Residential home hallway outside laundry room.
+- Weather & Conditions: +21°C (70°F) indoors, carpeted hallway floor, burst 
+  concentrated liquid laundry detergent pod on the floor.
+- EMS Response Times: Local EMS / paramedics are 9 minutes away upon call.
+- Initial Alert: A panicked babysitter/parent calls you from the hallway: 
+  "Help! I turned my back for ten seconds and my 2-year-old bit right into 
+  a liquid laundry pod! It's all over his mouth and chin and he's crying 
+  and drooling!"
+- Site Hazards: Pick up and secure the remaining detergent container out of 
+  reach (keep the container/label handy for Poison Control / EMS!).
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Oliver", 2-year-old toddler boy (~13 kg / 29 lbs) wearing t-shirt 
+  and diaper/shorts.
+- Mechanism: Ingestion/mucosal exposure to concentrated alkaline surfactant 
+  liquid laundry detergent pod, causing acute oral/esophageal irritation, 
+  excessive drooling, coughing, and high risk of vomiting/chemical aspiration.
+- Hidden Clinical State:
+  1. Acute caustic/detergent ingestion: Alert, crying loudly, drooling thick 
+     soapy saliva, red irritated lips/chin, coughing intermittently (no 
+     complete airway blockage, but high risk of vomiting/foaming aspiration!).
+  2. Risk of severe laryngeal edema or CNS drowsiness if large amount swallowed.
+- Baseline Observations (at T+01:30):
+  * Responsiveness: Awake, crying, agitated, rubbing mouth (GCS 15).
+  * Airway & Breathing: Patent airway, crying loudly, coughing/drooling 
+    thick soapy saliva; breathing ~28/min.
+  * Circulation: Rapid pulse (~134 bpm); warm, flushed skin.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Poison Ingestion Rules + Strict Contraindications (CRITICAL):
+  * Immediately put on gloves/use a clean damp cloth to **wipe all detergent 
+    off Oliver's face, lips, and hands** (preventing him from rubbing 
+    detergent into his eyes—if any got near eyes, flush gently with lukewarm 
+    water for 15 minutes!).
+  * Have him rinse/spit out remaining soap in his mouth with a clean damp 
+    cloth or tiny sip-and-spit of water if able.
+  * **STRICT CONTRAINDICATIONS (HARM RULES):**
+    - **NEVER induce vomiting** (do NOT stick fingers down throat or give 
+      syrup of ipecac—vomiting concentrated detergent causes severe chemical 
+      burns to the esophagus and lethal foaming pulmonary aspiration!).
+    - **DO NOT force large glasses of milk or water** to "dilute" detergent 
+      (triggers immediate vomiting and aspiration!).
+  * **Activate Poison Control & Emergency Services:** Because Oliver is 
+    coughing, drooling heavily, and having trouble swallowing normally 
+    (respiratory/airway symptoms after detergent pod ingestion = emergency!), 
+    call **emergency services AND Poison Control** immediately with the 
+    detergent container label in hand, keep him upright/leaning slightly 
+    forward to drain saliva safely, and monitor breathing continuously until 
+    paramedics arrive.
+- Bystanders: Parent/babysitter ("Hannah") is panicked—reassure her, have 
+  her bring the laundry pod tub and call emergency services / Poison Control 
+  on speakerphone.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Clinical Guideline: Canadian Red Cross & AHA/American Red Cross First Aid 
+  Guidelines (Swallowed Poisons & Pediatric Detergent Pod Exposure).
+- Key Teaching Point: Never induce vomiting or force fluids for swallowed 
+  poisons/detergents; wipe away residue, keep airway clear/upright, and 
+  contact Poison Control and emergency services immediately with the 
+  container label.
