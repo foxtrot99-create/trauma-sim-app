@@ -1,0 +1,69 @@
+SCENARIO 50: SAN JOAQUIN VALLEY PUMPJACK / WELLHEAD PLATFORM FALL (BAKERSFIELD, CA)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Oilfield beam-pumping unit (pumpjack) wellpad near Bakersfield, 
+  California.
+- Weather & Conditions: 94°F (34°C), sunny afternoon, dusty oilfield pad 
+  beside locked-out pumpjack Samson post and 10-foot maintenance ladder.
+- EMS Response Times: Kern County ground ALS out of Bakersfield is 15 
+  minutes away upon calling emergency services.
+- Initial Alert: Well-servicing lead yells over site radio: "Site Medic to 
+  Lease 18! Mechanic slipped off the 10-foot ladder while greasing the 
+  saddle bearing—landed flat on his back and left side on the gravel pad!" 
+  Medic starts 50 yards away in air-conditioned mobile medical trailer.
+- Site Hazards: Pumpjack motor must be locked out / tagged out with crank 
+  brake set and 4-gas H2S/LEL monitor verified 0% before medic approaches 
+  base! (Well-servicing lead confirms pumpjack locked out and brake set.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Mateo", 38-year-old male oilfield mechanic wearing FR shirt/jeans, 
+  hard hat (cracked on back, chinstrap held), safety glasses, and steel-toe 
+  boots.
+- Mechanism: Vertical/lateral fall of 10 feet (3 meters) onto packed gravel 
+  pad, causing closed left rib fractures with simple pneumothorax, closed 
+  left humeral shaft fracture, and suspected cervical/thoracic spinal trauma.
+- Hidden Injuries:
+  1. Closed fractures of left ribs 4–7 with developing simple pneumothorax 
+     (diminished breath sounds on left, sharp pleuritic chest pain, hypoxemia 
+     **SpO2 87%** on room air).
+  2. Closed displaced fracture of left mid-shaft humerus (intact strong left 
+     radial pulse and warm pink fingers!).
+  3. Suspected cervical/thoracic spinal injury from 10-foot fall onto back/
+     head (alert GCS 15, denies loss of consciousness, midline upper back 
+     tenderness).
+- Baseline Vitals (at T+01:30):
+  * Mental Status: GCS 15 — alert, pale, anxious, complaining of sharp left 
+    chest pain, upper back pain, and left upper arm pain.
+  * Airway & Breathing: Patent airway; **RR 28 shallow/guarded**; diminished 
+    breath sounds on left; **SpO2 87%** on room air, rising to **96%** on 
+    15 LPM NRB.
+  * Circulation: HR 124 regular; BP 114/72; strong left radial pulse.
+  * Skin: Pale, hot/sweaty in 94°F sun.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Spinal Motion Restriction + High-Flow O2 + Humerus Splinting (CRITICAL):
+  * Immediately apply **manual C-spine stabilization and rigid cervical 
+    collar** (10-foot fall with cracked hard hat and upper back pain!), and 
+    administer **15 LPM NRB O2**!
+  * Check baseline distal **left radial pulse and CMS**, immobilize the closed 
+    left humerus gently against his torso using a **padded sling and wide 
+    chest swathe** (avoiding tight pressure over the fractured left ribs—
+    re-check radial pulse after splinting!).
+  * Lift via **scoop stretcher** into your **air-conditioned medical trailer 
+    (70°F / 21°C)** out of 94°F sun, monitor breath sounds/trachea/BP every 
+    5 minutes for tension pneumothorax signs, cover with a light blanket, 
+    and hand off to **emergency services / Kern County ALS**!
+- Bystanders: Well-servicing lead ("Carlos") and roustabout ("Hank") are 
+  calm and ready to hold C-spine, carry scoop stretcher, and guide ALS.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: August 2020 — Oilfield production lease, San Joaquin 
+  Basin, near Bakersfield, CA.
+- Official Reference: Cal/OSHA Oil & Gas Extraction Ladder Fall Investigation 
+  Summary.
+- What Actually Happened: A mechanic greasing an elevated bearing on a 
+  pumping unit fell 10 feet onto a gravel pad, sustaining rib fractures, 
+  a collapsed lung, and an arm fracture.
+- Actual Real-World Outcome: Immediate spinal immobilization, high-flow 
+  oxygen, arm splinting, and trauma care at Kern Medical Center resulted in 
+  full survival.
