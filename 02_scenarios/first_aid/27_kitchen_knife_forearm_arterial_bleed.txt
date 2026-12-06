@@ -1,0 +1,59 @@
+SCENARIO 27: KITCHEN CHEF KNIFE / BROKEN GLASS FOREARM BLEED (HOME KITCHEN)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Residential home kitchen during dinner preparation.
+- Weather & Conditions: +21°C (70°F) indoors, bright lighting, tile floor 
+  with shattered glass mixing bowl and blood near kitchen sink.
+- EMS Response Times: Local EMS / paramedics are 9 minutes away upon call.
+- Initial Alert: Your roommate/friend yells from the kitchen: "Help! I dropped 
+  a heavy glass bowl and tried to catch it—it sliced my arm open and it's 
+  squirting everywhere!" A home first-aid kit (gloves, gauze pads, roller 
+  bandages, CAT tourniquet) is under the bathroom sink 10 meters away.
+- Site Hazards: Broken glass shards on the floor and counter around the sink 
+  (avoid kneeling in glass; wear thick nitrile gloves before touching blood).
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Jordan", 29-year-old adult wearing a short-sleeve t-shirt and 
+  jeans, standing pale and panicked over the sink holding a blood-soaked 
+  dish towel against his right forearm.
+- Mechanism: Deep 7 cm transverse laceration across the anterior/radial aspect 
+  of the distal right forearm from broken tempered glass, severing the radial 
+  artery (no glass embedded in wound, only clean deep arterial laceration).
+- Hidden Clinical State:
+  1. Life-threatening radial artery hemorrhage (bright-red blood pulsing 
+     rhythmically through the soaked dish towel, >600 mL blood loss).
+  2. Early hemorrhagic shock & vasovagal presyncope (pale, cold sweat, 
+     lightheadedness when standing).
+- Baseline Observations (at T+01:00):
+  * Responsiveness: Alert, pale, anxious, feeling dizzy/lightheaded standing 
+    at the sink.
+  * Airway & Breathing: Patent airway; rapid breathing (~24/min).
+  * Circulation: Weak, rapid radial pulse on left wrist (~124 bpm); right 
+    forearm bleeding briskly through towel.
+  * Skin: Pale, cool, clammy/diaphoretic.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Direct Pressure -> Tourniquet Escalation + Positioning (CRITICAL):
+  * Immediately have Jordan sit or lie flat on the clean kitchen floor (away 
+    from broken glass) so he does not faint and hit his head!
+  * Call emergency services on speakerphone, put on gloves, remove the soaked 
+    dish towel, and apply **firm, continuous direct pressure** directly over 
+    the bleeding laceration using sterile gauze pads.
+  * Because radial artery pressure pushes through direct gauze pressure after 
+    60–90 seconds, responder MUST escalate immediately to applying a 
+    **commercial windlass tourniquet (CAT)** 5–8 cm (2–3 inches) proximal to 
+    the wound on the right forearm (below the elbow joint—or upper arm above 
+    elbow if easier) and tighten until bright-red bleeding stops completely; 
+    note exact application time!
+- Untreated Hemorrhage Timer: If bleeding is not controlled within 6 minutes, 
+  Jordan faints and becomes drowsy/confused (GCS ~11) by T+07:30.
+- Shock Care: Once bleeding stops, secure dressing over wound, keep patient 
+  lying flat supine, cover with a blanket to maintain body warmth, and 
+  reassure until paramedics arrive.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Clinical Guideline: Canadian Red Cross & AHA/American Red Cross Stop the 
+  Bleed / First Aid Guidelines (Severe Extremity Hemorrhage).
+- Key Teaching Point: Lay bleeding patients down immediately to prevent syncopal 
+  falls, apply firm direct pressure, and immediately apply a windlass tourniquet 
+  proximal to the wound when direct pressure fails to stop arterial flow.
