@@ -1,0 +1,70 @@
+SCENARIO 79: FORESTRY SKIDDER WINCH CABLE SNAP / FEMUR FRACTURE (WILLIAMS LAKE, BC)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Interior logging cutblock / skid trail landing near Williams 
+  Lake, BC.
+- Weather & Conditions: -4°C, light snow, packed frozen mud and slash 
+  debris beside grapple/line skidder.
+- EMS Response Times: BC EHS ground ambulance out of Williams Lake is 42 
+  minutes up forest service road; BCEHS air ambulance requires 35 minutes.
+- Initial Alert: Skidder operator calls on logging VHF channel: "Medic to 
+  Block 12! Choker cable snapped while winching a turn—choker setter took 
+  the cable across his thigh and hip!" Medic starts in MTC at main landing 
+  70 meters away.
+- Site Hazards: Skidder winch drum must be disengaged with parking brake 
+  set, blade dropped to ground, and remaining tensioned logs chocked on 
+  slope before medic approaches skid trail. (Skidder operator confirms 
+  winch disengaged, blade grounded, and logs stable when requested.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Owen", 29-year-old male forestry choker setter wearing high-vis 
+  winter jacket, logger pants, hard hat with mesh screen, and caulk boots.
+- Mechanism: While winching a heavy Douglas fir log out of a steep draw, 
+  a frayed 3/4-inch steel winch mainline snapped under high tension, 
+  whipping backward and striking the worker's right mid-thigh and knocking 
+  him onto frozen slash.
+- Hidden Injuries:
+  1. Closed displaced right mid-shaft femur fracture with severe internal 
+     thigh hematoma (~900 mL occult blood loss; swollen, tense, shortened, 
+     externally rotated right thigh).
+  2. Deep 10 cm blunt laceration/contusion across lateral right thigh with 
+     moderate venous oozing (~250 mL, controlled with direct pressure).
+  3. Developing Class II–III hemorrhagic shock + -4°C hypothermia.
+- Baseline Vitals (at T+02:00):
+  * Mental Status: Alert, pale, shivering, agonizing 10/10 right thigh pain 
+    (GCS 15).
+  * Airway: Patent.
+  * Breathing: RR 26 rapid; SpO2 94% on room air, rising to 99% on 15 LPM 
+    NRB.
+  * Circulation: HR 126 weak/rapid; BP 98/62 initially, trending down to 
+    84/50 by T+10:00 if femur is not realigned/immobilized.
+  * Skin: Pale, cold, diaphoretic.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Femur Traction Splint Priority (CRITICAL):
+  * Assess pelvis first to verify pelvic ring stability (pelvis is intact), 
+    check baseline distal right pedal pulse and CMS, dress the lateral thigh 
+    laceration, and apply a traction splint (e.g., Sager or Hare) to pull 
+    mechanical traction on the isolated mid-shaft femur fracture! Pulling 
+    traction realigns bone ends, dramatically reduces pain, and reduces 
+    internal thigh compartment volume to tamponade bleeding.
+  * Re-check distal pedal pulse and CMS immediately after applying traction!
+  * Extricate via scoop stretcher into warm MTC (+21°C), apply thermal 
+    blankets, administer 15 LPM NRB O2, and initiate transport to meet 
+    Williams Lake ALS / medevac.
+- Bystanders: Skidder operator ("Hank") and feller-buncher operator ("Dale") 
+  are calm and ready to hold manual ankle traction while medic sizes/applies 
+  the traction splint and carry scoop stretcher.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: November 2020 — Timber harvesting block near Williams 
+  Lake, BC.
+- Official Reference: WorkSafeBC & BC Forest Safety Council Incident 
+  Investigation Summary (Skidder Mainline Cable Failure Struck-By).
+- What Actually Happened: During ground-skidding operations, a tensioned 
+  steel winch line parted and snapped back, striking a choker setter in the 
+  upper leg.
+- Actual Real-World Outcome: The worker survived with a fractured femur 
+  following rapid traction splinting, warming, and air ambulance evacuation 
+  to Kamloops. WorkSafeBC reinforced daily cable inspections and mandatory 
+  stand-clear zones during winching.
