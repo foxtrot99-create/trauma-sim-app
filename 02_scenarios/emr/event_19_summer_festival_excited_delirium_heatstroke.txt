@@ -1,0 +1,71 @@
+SCENARIO 19: FESTIVAL AGITATED DELIRIUM VS. EXERTIONAL HEAT STROKE (GROUNDS)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Outdoor summer electronic/dance festival grassy field during peak 
+  afternoon heat.
+- Weather & Conditions: +35°C (95°F), high humidity, full sun; air-conditioned 
+  medical tent with cold-water immersion tub & ice packs 40 meters away.
+- EMS Response Times: Dedicated on-site ALS transport unit staged at medical 
+  tent (2 minutes away).
+- Initial Alert: Event security calls urgently on radio: "Medic to Stage 2 
+  Lawn! Security just restrained a shirtless guy who was running around 
+  screaming nonsense and fighting staff—he's super hot to the touch and 
+  starting to go limp!"
+- Site Hazards: Behavioral safety + prone restraint asphyxia trap! Security 
+  has him held face-down on the grass—medic MUST immediately instruct 
+  security to **get off his back and roll him onto his side/supine** (prone 
+  restraint restricts breathing and causes sudden cardiac arrest!). (Security 
+  releases back pressure and rolls him onto his side immediately when asked.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Devon", 25-year-old male festivalgoer wearing shorts and sneakers 
+  (shirtless).
+- Mechanism: Vigorous dancing in +35°C (95°F) heat + stimulant ingestion 
+  triggered **life-threatening exertional heat stroke** (core temp ~41.3°C / 
+  106.3°F) presenting initially as acute agitated delirium/combativeness, 
+  now rapidly progressing to CNS shutdown and seizures!
+- Hidden Clinical State:
+  1. Severe exertional heat stroke (hyperthermia >41°C / 106°F): Confusion/
+     delirium progressing to lethargy (GCS 10), hot flushed skin (may still 
+     be sweaty from exertion—do NOT wait for "dry skin" to diagnose heat 
+     stroke!), severe tachycardia (HR 156), and impending hyperthermic 
+     seizure.
+  2. High risk of fatal cardiac arrhythmia and multi-organ failure unless 
+     aggressive rapid cooling starts within minutes!
+- Baseline Vitals (at T+01:30, once rolled off prone position):
+  * Mental Status: GCS 10 (E3 V2 M5) — confused, muttering incoherently, 
+    moaning, no longer combative; develops brief generalized seizure at 
+    T+06:00 if rapid cooling is delayed!
+  * Airway & Breathing: Patent airway (maintain recovery/semi-Fowler position 
+    with suction ready); RR 32 rapid/panting; SpO2 92% on room air, rising 
+    to 98% on 15 LPM NRB.
+  * Circulation: HR 156 regular/bounding; BP 92/54 (vasodilatory heat shock).
+  * Skin: Radiating intense heat ("hot like a radiator"), flushed red, damp.
+  * Blood Glucose (if checked): 5.6 mmol/L (101 mg/dL).
+
+3. PROGRESSION & DETERIORATION RULES:
+- Stop Prone Restraint + Rapid Aggressive Cooling ("Cool First, Transport") (CRITICAL):
+  * **Step 1:** Immediately relieve prone restraint pressure (never leave an 
+    agitated/delirious patient face-down!) and move onto stretcher into the 
+    **air-conditioned medical tent** (+19°C / 66°F).
+  * **Step 2:** Administer **15 LPM NRB O2**, check blood glucose (normal), 
+    and initiate **maximum rapid cooling immediately** ("Cool First"): pack 
+    large **ice packs** into groin, axillae (armpits), and sides of neck, 
+    douse skin continuously with **ice-cold water** while fanning vigorously 
+    (or assist on-site ALS team with cold-water tarp/tub immersion).
+  * **Contraindications:** NEVER force oral fluids into a confused/GCS 10 
+    patient (severe aspiration risk!), and NEVER give Aspirin/acetaminophen 
+    (ineffective for environmental heat stroke and worsens liver/bleeding).
+- Deterioration Timer: If left in the sun or cooling is delayed >5 minutes, 
+  Devon suffers a generalized seizure at T+06:00 (protect airway, suction, 
+  15 LPM O2, alert on-site ALS immediately).
+- Bystanders: Security supervisor ("Rick") and two guards ("Tom" and "Sam") 
+  are cooperative and ready to carry stretcher into medical tent and bring 
+  ice bags/cold water buckets.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Event Medicine & Wilderness/Sports Standard: Exertional Heat Stroke & 
+  Agitated Delirium Management.
+- Key Teaching Point: Never leave a delirious patient restrained prone; 
+  recognize hot skin + CNS dysfunction as exertional heat stroke even if 
+  sweating, and initiate immediate aggressive cooling ("Cool First").
