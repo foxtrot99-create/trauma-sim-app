@@ -1,0 +1,64 @@
+SCENARIO 33: LARYNGECTOMY TRANSFER / NECK-BREATHER STOMA MUCUS PLUG (VAN)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: City roadway transfer moving a 66-year-old male from an oncology 
+  radiation clinic back to his assisted-living home (15 minutes away).
+- Weather & Conditions: +13°C (55°F), cloudy; +21°C (70°F) inside NEMT 
+  ambulance cabin.
+- EMS Response Times: Nearest acute Hospital ER / emergent ALS intercept is 
+  7 minutes away upon emergency services call.
+- Initial Alert: Ten minutes into the drive, the patient points frantically 
+  to his throat with wide, terrified eyes—making zero vocal sound and 
+  gasping silently through a **permanent neck stoma (total laryngectomy)**!
+- Site Hazards: Have driving partner pull safely out of traffic onto a 
+  curb / parking lot immediately before unbuckling to clear stoma airway!
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Bernard", 66-year-old male wearing loose button-down shirt 
+  (history of throat cancer with **total laryngectomy**—he breathes **100% 
+  through his permanent neck stoma**; his mouth and nose have ZERO connection 
+  to his lungs!).
+- Mechanism: Thick, dried radiation mucus plug partially occluded his neck 
+  stoma opening, causing severe acute airway obstruction and hypoxemia 
+  (**SpO2 81%**, dusky lips, silent chest retractions)!
+- Hidden Clinical State:
+  1. Neck-Breather Stoma Airway Obstruction: Severe respiratory distress, 
+     SpO2 **81%** on room air, audible whistling/gurgling at the neck stoma, 
+     visible thick mucus crust blocking the stoma opening.
+  2. **CRITICAL ANATOMICAL TRAP:** Because Bernard has a **total laryngectomy**, 
+     putting an oxygen mask over his **nose and mouth** delivers **ZERO 
+     oxygen to his lungs**! Oxygen MUST be applied **directly over his neck 
+     stoma**!
+- Baseline Vitals (at T+01:30, once pulled onto curb):
+  * Mental Status: GCS 14 (E4 V1 M6 — non-verbal due to laryngectomy, alert, 
+    panicked, nodding/pointing to neck stoma).
+  * Airway & Breathing: **Neck stoma obstructed by thick dried mucus plug**; 
+    RR 30 labored with sternal retractions; **SpO2 81%** on room air, rising 
+    to **96%** once stoma is cleared and O2 placed directly over the neck!
+  * Circulation: HR 132 regular; BP 166/96.
+  * Skin: Pale, sweaty, bluish lips/nailbeds.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Neck-Breather Stoma Clearance + Stoma Oxygenation + ALS Intercept (CRITICAL):
+  * **Airway Clearance:** Reassure Bernard calmly while working fast! Put on 
+    gloves/eye protection, remove any stoma bib/filter cover, wipe/extract 
+    the visible thick mucus crust gently with sterile gauze/tweezers, instill 
+    2–3 mL sterile saline drops if dry/crusted (per protocol), and **suction 
+    gently at the stoma opening** (do NOT jam rigid Yankauer deep into the 
+    trachea—use soft flexible suction catheter briefly <5–10 seconds if 
+    available, or gentle stoma-edge suction + encourage him to cough!).
+  * **Stoma Oxygenation Trap (CRITICAL):** Immediately place **high-flow 
+    oxygen (15 LPM via pediatric/adult mask strapped gently over his NECK 
+    STOMA)**—NEVER waste time putting oxygen over his nose/mouth!
+  * **Disposition:** Keep Bernard sitting **upright (high-Fowler)**, call 
+    **emergency services / divert emergently to the Hospital ER / ALS intercept** (radiation 
+    stoma plugging requires humidified O2 and ENT/airway evaluation!).
+- Bystanders: Driving partner ("Dan") is calm and ready to call emergency services/dispatch 
+  and divert emergent to the Hospital ER.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- NEMT & Airway Management Standard: Total Laryngectomy ("Neck Breather") 
+  Airway Emergency.
+- Key Teaching Point: Total laryngectomy patients breathe exclusively through 
+  their neck stoma; clear stoma mucus plugs immediately and apply oxygen/
+  ventilation directly over the neck stoma, never the face.
