@@ -1,0 +1,67 @@
+SCENARIO 50: TRANSIT SHELTER OPIOID OVERDOSE / NALOXONE & RESCUE BREATHS (STOP)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Suburban bus transit shelter bench on a mild spring evening.
+- Weather & Conditions: +12°C (54°F), dry pavement, wall-mounted public 
+  access AED + Naloxone kit box inside transit hub 15 meters away.
+- EMS Response Times: Local EMS / paramedics are 8 minutes away upon call.
+- Initial Alert: A commuter walking past the bus shelter flags you down: 
+  "Hey! There's a young guy slumped on the bench barely breathing—his lips 
+  are turning blue and there's a small empty baggie beside his hand!"
+- Site Hazards: Check ground/bench around patient carefully for uncapped 
+  needles or loose powder before kneeling; put on thick nitrile gloves and 
+  use a pocket mask / barrier device for rescue breaths.
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Tyler", 26-year-old male wearing hoodie and jeans, slumped 
+  sideways on concrete bench, completely unresponsive.
+- Mechanism: Acute opioid toxicity causing severe central respiratory 
+  depression (respiratory arrest imminent, pulse still present initially!).
+- Hidden Clinical State:
+  1. Severe opioid overdose with life-threatening hypoventilation: Completely 
+     unresponsive to shout/sternal rub, pinpoint pupils, snoring/gurgling 
+     airway obstruction from slumped neck posture, only 3–4 shallow gasps 
+     per minute, blue lips/nailbeds, **carotid pulse still present (~68 bpm 
+     and slowing!)**.
+  2. Responds well to **intranasal naloxone (4 mg) + rescue breathing**, 
+     waking up confused/agitated around 3–4 minutes after naloxone!
+- Baseline Observations (at T+01:00):
+  * Responsiveness: Unresponsive to loud voice and firm shoulder/sternal tap.
+  * Airway & Breathing: Partially obstructed snoring airway from slumped 
+    head; dangerously slow breathing (~4 shallow breaths/min); dusky blue 
+    lips.
+  * Circulation: Palpable carotid pulse (~68 bpm, weakening); cool, pale skin.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Opioid Overdose Resuscitation Sequence (CRITICAL):
+  * Check scene for sharps, put on nitrile gloves, lower Tyler flat onto the 
+    ground/platform, open his airway with a **head-tilt chin-lift**, and 
+    check breathing and carotid pulse for no more than 10 seconds (pulse is 
+    present, breathing is dangerously slow/absent!).
+  * Point to the commuter: **"Call emergency services right now and grab the 
+    AED and Naloxone kit from the transit hub wall!"**
+  * **Rescue Breaths FIRST (CRITICAL):** Because Tyler has a pulse but is 
+    not breathing adequately, immediately begin **rescue breathing** with a 
+    pocket mask / barrier shield (**1 breath every 5–6 seconds**, ~10–12 
+    breaths/min, watching for visible chest rise) while awaiting the kit!
+  * **Administer Intranasal Naloxone (4 mg):** As soon as the kit arrives, 
+    insert the nasal spray nozzle into one nostril and press the plunger 
+    firmly to deliver the full 4 mg dose, then **immediately resume rescue 
+    breaths** (naloxone takes 2–3 minutes to work—do not stop ventilating!).
+    If no response after 2–3 minutes, give a second 4 mg dose in the other 
+    nostril.
+- Recovery & Safety Branch: At T+04:30 (3 minutes after naloxone), Tyler 
+  gasps, coughs, and wakes up startled/confused—immediately roll him into 
+  the **recovery position** (high vomiting risk!), keep a safe arm's-length 
+  distance while speaking calmly, and stay with him until paramedics arrive 
+  (naloxone wears off in 30–60 minutes, risking repeat overdose!).
+- Bystanders: Commuter ("David") is calm and ready to call emergency services, 
+  fetch the Naloxone/AED box, and guide paramedics.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Clinical Guideline: Canadian Red Cross & AHA/American Red Cross First Aid / 
+  BLS Guidelines (Opioid-Associated Life-Threatening Emergencies).
+- Key Teaching Point: When an unresponsive opioid overdose victim has a pulse 
+  but inadequate breathing, open the airway, give rescue breaths (1 every 
+  5–6 seconds), administer intranasal naloxone (4 mg), and place in the 
+  recovery position once breathing returns.
