@@ -1,0 +1,69 @@
+SCENARIO 93: MARINE TERMINAL VEHICLE RAMP HYDRAULIC DROP CRUSH (NANAIMO, BC)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Coastal roll-on/roll-off (Ro-Ro) marine terminal berth in 
+  Nanaimo, BC.
+- Weather & Conditions: +9°C, coastal breeze, wet steel transfer bridge 
+  apron beside hydraulic lifting cylinder pit.
+- EMS Response Times: BC EHS ground ALS out of Nanaimo is 10 minutes away.
+- Initial Alert: Terminal operations supervisor yells on marine VHF: "Medic 
+  to Berth 1 Apron! Hydraulic hose blew on the transfer ramp—steel counter-
+  beam dropped onto a millwright's lower legs! Crew used air bags and timber 
+  cribbing to lift it off!" Medic starts 60m away at terminal first-aid post.
+- Site Hazards: Hydraulic power unit must be locked out, mechanical safety 
+  locking pins engaged in ramp towers, and heavy steel beam verified cribbed 
+  solidly before medic treats patient beside apron. (Supervisor confirms 
+  tower pins locked and hydraulic pack isolated.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Alan", 45-year-old male marine terminal millwright wearing 
+  high-vis rain suit, hard hat, and metatarsal steel-toe boots (pinned 
+  across bilateral lower legs/ankles for ~10 minutes before lifted free).
+- Mechanism: Failure of a hydraulic cylinder check valve allowed a heavy 
+  steel apron edge beam to drop onto the worker's bilateral lower legs 
+  while inspecting under-deck pins, crushing both legs for 10 minutes before 
+  coworkers raised and cribbed the beam.
+- Hidden Injuries:
+  1. Bilateral lower-leg crush syndrome with open comminuted right tibia/
+     fibula fracture (moderate arterial/venous bleeding ~550 mL) and closed 
+     displaced left tibia/fibula fracture.
+  2. Acute bilateral lower-extremity compartment syndrome + reperfusion 
+     hyperkalemia risk after 10-minute heavy crush release.
+  3. Early Class II–III hemorrhagic shock + +9°C wet cold exposure.
+- Baseline Vitals (at T+02:00, once freed):
+  * Mental Status: Alert, pale, shivering, agonizing 10/10 bilateral lower-
+    leg pain (GCS 15).
+  * Airway: Patent.
+  * Breathing: RR 26 rapid; SpO2 94% on room air, rising to 99% on 15 LPM 
+    NRB.
+  * Circulation: HR 130 weak/rapid; BP 94/58 initially, dropping to 80/48 
+    by T+09:00 without bleeding control.
+  * Skin: Pale, wet, cold, diaphoretic.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Hemorrhage Control + Crush Syndrome Priorities (CRITICAL):
+  * Control brisk bleeding from open right tibia/fibula immediately with 
+    sterile trauma dressings and direct pressure (or apply CAT tourniquet 
+    high on right thigh if direct pressure fails to stop arterial flow).
+  * Splint BOTH lower extremities gently with padded box/vacuum splints 
+    (do NOT apply traction splints to tibial/crush injuries!), check bilateral 
+    pedal pulses/CMS every 5 minutes, apply AED/cardiac monitor pads 
+    proactively (10-minute bilateral crush release risks hyperkalemic 
+    arrhythmias!), move into warm station/ambulance (+21°C), remove wet 
+    rain gear, apply warm blankets, give 15 LPM NRB O2, and alert Nanaimo 
+    ALS for 12-lead ECG and aggressive IV normal saline.
+- Bystanders: Terminal supervisor ("Scott") and two dockworkers ("Dan" and 
+  "Pete") are ready to assist with scoop stretcher lift and flag BC EHS.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: October 2021 — Marine ferry/cargo terminal, Vancouver 
+  Island, BC.
+- Official Reference: WorkSafeBC Incident Investigation Report Summary 
+  (Notice of Incident No. 2021189040059, Hydraulic Transfer Ramp Crush).
+- What Actually Happened: During maintenance beneath a marine loading ramp, 
+  a hydraulic failure caused a structural steel component to drop onto a 
+  millwright's lower legs before coworkers raised and blocked the load.
+- Actual Real-World Outcome: The worker survived with limb salvage following 
+  rapid hemorrhage control, bilateral splinting, warming, and trauma surgery 
+  in Victoria. WorkSafeBC enforced positive mechanical blocking pins prior 
+  to under-ramp entry.
