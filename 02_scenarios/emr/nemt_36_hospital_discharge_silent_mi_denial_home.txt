@@ -1,0 +1,68 @@
+SCENARIO 36: HOSPITAL DISCHARGE / HIDDEN CHEST PAIN & STUBBORN DENIAL (VAN)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Suburban highway transfer returning a 67-year-old male home 
+  after a 3-day inpatient stay for pneumonia (currently 15 minutes from his 
+  rural acreage).
+- Weather & Conditions: +11°C (52°F), overcast; +21°C (70°F) inside NEMT 
+  ambulance cabin.
+- EMS Response Times: Originating Hospital ER is 12 minutes behind you; 
+  emergent ALS intercept is 10 minutes away upon emergency services call.
+- Initial Alert: Fifteen minutes into the drive, you notice the patient 
+  quietly rubbing his sternum, sweating on his forehead, and breathing fast—
+  when you ask how he feels, he snaps irritably: "Stop hovering! It's just 
+  heartburn from that awful hospital breakfast! I waited three days to get 
+  out of there—keep driving home, I'm not going back!"
+- Site Hazards: Have driving partner pull safely onto a wide paved highway 
+  shoulder with hazard lights flashing immediately before unbuckling to 
+  check vitals!
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Raymond", 67-year-old male wearing hospital discharge sweatshirt 
+  and sweatpants (history of hypertension, high cholesterol, and smoking; 
+  no Aspirin allergy, no GI bleed, did NOT receive Aspirin today!).
+- Mechanism: Acute **post-pneumonia prothrombotic myocardial infarction 
+  (STEMI)** triggered by discharge stress—classic NEMT trap where a stubborn 
+  patient in denial calls crushing cardiac ischemia "hospital heartburn" to 
+  avoid going back to the ER!
+- Hidden Clinical State:
+  1. Acute Coronary Syndrome (ACS / STEMI): Substernal chest pressure (7/10) 
+     radiating to upper back/jaw, cold diaphoresis, nausea, mild dyspnea 
+     (**SpO2 91%** on room air), tachycardia (**HR 118**), and hypertensive 
+     surge (**BP 166/96**).
+  2. High risk of sudden ventricular fibrillation (VF) arrest if driven to 
+     a remote rural acreage instead of returning to the ER!
+- Baseline Vitals (at T+01:30, once pulled onto shoulder):
+  * Mental Status: GCS 15 — alert, defensive, irritable ("Just drive! It's 
+    acid reflux!").
+  * Airway & Breathing: Patent airway; RR 24; **SpO2 91%** on room air, 
+    rising to 98% on nasal cannula / NRB O2.
+  * Circulation: HR 118 regular; **BP 166/96**; Blood Glucose 6.3 mmol/L 
+    (113 mg/dL).
+  * Skin: Pale, cool, clammy/diaphoretic.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Calm Persuasion + ACS Protocol (ASA + Oxygen + AED Pads) + ER Diversion (CRITICAL):
+  * **De-escalation & Persuasion:** Validate his frustration calmly without 
+    arguing ("Raymond, I completely get why you're sick of the hospital and 
+    want to be in your own bed. Here is what I'm seeing right now: your skin 
+    is cold and sweaty, your oxygen dropped to 91%, and your blood pressure 
+    is 166/96—those are classic warning signs of a heart attack, not heartburn. 
+    If we take you to a rural house and your heart stops, help is 25 minutes 
+    away. Let's get you checked safely at the ER right now").
+  * **ACS Interventions:** Keep Raymond **resting semi-reclined (30–45 degrees)** 
+    on the cot, administer **Oxygen** (titrate to SpO2 >=94%), screen quickly 
+    for allergies/bleeding and administer **chewable uncoated Aspirin (ASA) 
+    160–325 mg** (two to four 81 mg tablets chewed), apply **AED / cardiac 
+    monitor pads proactively**, and **call emergency services / divert emergently back to 
+    the Hospital ER / ALS intercept**!
+- Bystanders: Driving partner ("Sam") is calm and ready to call emergency services/dispatch 
+  and divert emergent back to the Hospital ER.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- NEMT & Cardiology Standard: Post-Discharge Acute Coronary Syndrome & 
+  Patient Denial Management.
+- Key Teaching Point: Sweating, pallor, tachycardia, and "heartburn" in a 
+  recently discharged senior signal acute myocardial infarction; use calm, 
+  transparent persuasion, give chewable ASA and O2, stage AED pads, and 
+  divert to the ER.
