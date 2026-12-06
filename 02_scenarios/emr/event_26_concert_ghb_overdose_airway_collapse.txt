@@ -1,0 +1,60 @@
+SCENARIO 26: ELECTRONIC MUSIC FESTIVAL GHB OVERDOSE / AIRWAY COLLAPSE (TENT)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Outdoor summer electronic dance festival VIP/bar lounge area.
+- Weather & Conditions: +24°C (75°F), warm night, flashing stage lights; 
+  air-conditioned medical tent and on-site ALS ambulance 50 meters away.
+- EMS Response Times: On-site ALS ambulance is 3 minutes away upon radio call.
+- Initial Alert: Event security calls on medical channel: "Event Medic to 
+  South Lounge! Young guy took a sip from a water bottle someone handed him 
+  20 minutes ago—he went from dancing to completely limp and unresponsive!"
+- Site Hazards: Check ground around lounge couch for any remaining unlabeled 
+  liquid bottles/vials (bag them safely to send with EMS; wear nitrile gloves).
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Liam", 22-year-old male wearing t-shirt, shorts, and sneakers, 
+  slumped motionless on a lounge sofa.
+- Mechanism: Acute Gamma-Hydroxybutyrate (GHB) toxicity causing rapid, 
+  profound CNS and respiratory depression (bradycardia, bradypnea, pinpoint/
+  normal pupils, high risk of sudden projectile vomiting!).
+- Hidden Clinical State:
+  1. Severe GHB-induced coma & respiratory depression: Unresponsive GCS 6 
+     (E1 V1 M4), snoring tongue airway obstruction, dangerously slow shallow 
+     respirations (RR 7), bradycardia (HR 52), and hypoxemia (SpO2 83%).
+  2. Not an opioid (normal/mid-size sluggish pupils, though naloxone is safe 
+     if co-ingestion suspected—will NOT reverse GHB; **airway and BVM 
+     ventilation are the primary life-saving interventions!**).
+- Baseline Vitals (at T+01:30):
+  * Mental Status: GCS 6 (E1 V1 M4) — unresponsive to shout, groans weakly 
+    to trapezius pinch.
+  * Airway: Snoring soft-tissue obstruction while slumped (requires jaw 
+     thrust, suction readiness, and OPA/NPA!).
+  * Breathing: RR 7 slow/shallow; SpO2 83% on room air, rising to 98% with 
+     assisted BVM ventilations at 12 breaths/min on 15 LPM O2.
+  * Circulation: HR 52 regular (sinus bradycardia); BP 102/64; Blood Glucose 
+     5.5 mmol/L (99 mg/dL).
+
+3. PROGRESSION & DETERIORATION RULES:
+- Airway + BVM Ventilation Priority (CRITICAL):
+  * Move Liam onto a flat stretcher/cot immediately, open airway with **jaw 
+    thrust + OPA** (have suction powered on and ready—GHB patients frequently 
+    vomit abruptly as they metabolize the drug!), and **actively assist 
+    ventilations via BVM at 10–12 breaths/min with 15 LPM O2**!
+  * Check capillary blood glucose (5.5 mmol/L—rules out hypoglycemia), apply 
+    cardiac monitor/AED pads, and call **on-site ALS immediately for hospital 
+    transport**.
+  * **Vomiting & Awakening Trap:** At T+07:00, Liam suddenly gags on the OPA 
+    and vomits clear liquid—medic MUST immediately roll him onto his side 
+    (recovery position), suction mouth/oropharynx clear, remove the OPA as 
+    gag reflex returns, and switch to 15 LPM NRB O2!
+- Untreated Hypoxia Timer: Without BVM ventilation within 4 minutes, SpO2 
+  drops to 72% with severe bradycardia (HR 36) by T+06:30.
+- Bystanders: Security guard ("Devon") and Liam's friend ("Chris") are 
+  present—Chris confirms Liam took a gulp from a stranger's bottle ~20 
+  minutes ago.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Event Medicine & Toxicology Standard: GHB Overdose & Respiratory Depression.
+- Key Teaching Point: GHB causes sudden coma, bradycardia, and respiratory 
+  arrest without responding to naloxone; prioritize airway patency, BVM 
+  ventilation, suction readiness, and recovery positioning.
