@@ -1,0 +1,72 @@
+SCENARIO 67: HIGHWAY ROCK SLOPE SCALING BOULDER CRUSH (HOPE, BC)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Steep highway rock-cut stabilization project near Hope, BC.
+- Weather & Conditions: +7°C, steady rain, loose talus rock slope 8 meters 
+  above highway shoulder barrier.
+- EMS Response Times: BC EHS ground ALS out of Hope is 15 minutes away.
+- Initial Alert: Traffic control / slope foreman yells on radio: "Medic to 
+  Cut 4! Loose rock sloughed behind the scaler's rope—pinned his leg against 
+  a ledge 25 feet up! Scaling crew is rigging a lowering line now!" Medic 
+  starts 60m away in response truck.
+- Site Hazards: Overhead rockfall hazard! Medic MUST NOT climb unstable 
+  talus slope without fall arrest and until slope scaling lead confirms 
+  loose rock cleared above and rope rescue team lowers patient to the safe 
+  highway shoulder. (Scaling lead confirms overhead cleared and crew lowers 
+  patient to shoulder within 3 minutes when requested.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Toby", 29-year-old male rock scaler wearing climbing harness, 
+  ropes/ascenders, rain jacket, climbing helmet (chinstrap intact), and 
+  mountaineering boots (pinned under 400-kg boulder for ~8 minutes before 
+  coworkers pried rock off with scaling bars).
+- Mechanism: A loosened granite slab shifted above the worker's anchor line, 
+  pinning his right lower leg and knee against a rock ledge for 8 minutes 
+  before coworkers levered it free and lowered him to the shoulder.
+- Hidden Injuries:
+  1. Severe crush injury to right lower leg with open comminuted tibia/fibula 
+     fracture and compromised popliteal/tibial perfusion (pulseless, pale, 
+     cold right foot; tense, rock-hard calf compartments—acute compartment 
+     syndrome + moderate venous/arterial bleeding ~450 mL).
+  2. Closed right knee dislocation / ligamentous disruption.
+  3. Moderate hypothermia (+7°C rain, wet clothing, shock).
+- Baseline Vitals (at T+02:00, on highway shoulder):
+  * Mental Status: Alert, pale, shivering, agonizing 10/10 right leg pain 
+    (GCS 15).
+  * Airway: Patent.
+  * Breathing: RR 26 rapid; SpO2 94% on room air, rising to 99% on 15 LPM 
+    NRB.
+  * Circulation: HR 128 weak/rapid; BP 102/66 initially, trending to 88/54 
+    by T+09:00.
+  * Skin: Pale, wet, cold; right foot pale/cyanotic with absent dorsalis 
+    pedis and posterior tibial pulses.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Limb-Threatening Vascular Compromise + Hemorrhage:
+  * Control active open-fracture bleeding with sterile trauma dressings and 
+    direct pressure (apply CAT tourniquet high on right thigh ONLY if direct 
+    pressure fails to stop arterial spurting).
+  * Because right foot is pulseless and cold, splint the leg gently in a 
+    padded box/vacuum splint in position found (do NOT apply a traction 
+    splint—knee dislocation/proximal crush is a strict contraindication to 
+    traction splinting!), document neurovascular status (absent pedal pulse, 
+    sensory deficit) every 5 minutes, and alert Hope ALS / trauma center 
+    immediately for emergent vascular surgery.
+  * Move patient off wet highway into warm response vehicle/MTC, strip wet 
+    rain gear, and actively warm with dry blankets + 15 LPM NRB O2.
+- Bystanders: Slope lead ("Chris") and two rope scalers ("Pete" and "Matt") 
+  are trained in technical rescue and ready to assist with scoop lift and 
+  traffic control.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: October 2021 — Highway rock-cut slope project in Fraser 
+  Canyon / Hope corridor, BC.
+- Official Reference: WorkSafeBC Incident Investigation Report Summary 
+  (Notice of Incident No. 2021189040051, Rock Slope Scaling Crush Injury).
+- What Actually Happened: During hand-scaling operations on a steep highway 
+  rock face, a rock slab shifted and pinned a suspended scaler's lower leg 
+  before coworkers freed him and lowered him to the roadway.
+- Actual Real-World Outcome: The worker survived and retained his limb after 
+  urgent ambulance transfer, emergency fasciotomy, and vascular/orthopedic 
+  reconstruction in New Westminster. WorkSafeBC reinforced top-down scaling 
+  sequences and rock-fall catchment barriers.
