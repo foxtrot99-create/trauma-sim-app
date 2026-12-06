@@ -1,0 +1,66 @@
+SCENARIO 19: GI BLEED REHAB TRANSFER / HIDDEN MELENA & ORTHOSTATIC SHOCK (VAN)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Inter-facility transfer moving a 69-year-old male from a rural 
+  community clinic to a regional rehab hospital 35 minutes away (currently 
+  20 minutes out of town).
+- Weather & Conditions: +16°C (61°F), sunny; +21°C (70°F) inside NEMT 
+  ambulance cabin.
+- EMS Response Times: Nearest emergency ALS intercept / acute-care hospital 
+  is 14 minutes away upon emergency services call.
+- Initial Alert: During transfer, the patient asks irritably to use a bathroom, 
+  starts to unbuckle his cot straps to stand up, turns ghost-white, and 
+  slumps back onto the cot sweating heavily: "Ugh... don't call an ambulance, 
+  I just stood up too fast... my stomach has been cramping all morning!"
+- Site Hazards: Have driving partner pull safely onto a wide highway shoulder 
+  immediately before unbuckling to assess and treat shock!
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Arthur", 69-year-old male wearing hospital gown and sweatpants 
+  (history of arthritis taking high-dose ibuprofen/NSAIDs daily + history 
+  of stomach ulcers; passed two black, tarry, foul-smelling stools—**melena**—
+  earlier this morning without telling the clinic nurse!).
+- Mechanism: Acute **upper gastrointestinal hemorrhage (bleeding peptic ulcer)** 
+  causing occult internal blood loss (~900 mL) and **decompensating Class II–III 
+  hemorrhagic shock**!
+- Hidden Clinical State:
+  1. Acute Upper GI Hemorrhage & Hemorrhagic Shock: Pale/ashen skin, cold 
+     diaphoresis, epigastric abdominal tenderness, tachycardia (**HR 128**), 
+     hypotension (**BP 88/52**), dizziness/presyncope when elevated, and high 
+     risk of sudden coffee-ground / bright-red hematemesis (vomiting blood)!
+  2. Blood Glucose **5.9 mmol/L (106 mg/dL)**.
+- Baseline Vitals (at T+01:30, once pulled onto shoulder):
+  * Mental Status: GCS 14 (E4 V4 M6) — alert, pale, anxious, dizzy, weak 
+    ("I feel like I'm going to pass out... please don't take me back to 
+    the ER").
+  * Airway & Breathing: Patent airway (high risk of vomiting blood—keep 
+    suction powered on and emesis bag ready!); RR 24 shallow; SpO2 94% on 
+    room air, rising to 99% on 15 LPM NRB.
+  * Circulation: **HR 128 weak/rapid**; **BP 88/52 (hypotensive shock!)**.
+  * Skin: Ashen-pale, cool, drenched in cold sweat.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Shock Positioning + Suction Readiness + Acute ER Diversion (CRITICAL):
+  * **Clinical Trap:** Never continue to a non-acute rehab facility with a 
+    patient in **hypotensive hemorrhagic shock (BP 88/52, HR 128)**! Rehab 
+    hospitals do not have emergency blood transfusions or GI endoscopy!
+  * **Immediate Interventions:** Keep Arthur **lying flat supine** (elevate 
+    legs slightly if tolerated—never let him stand or sit upright!), have 
+    **suction powered on right beside his head** (at T+06:00 he vomits dark 
+    coffee-ground blood—roll immediately onto side/suction airway clear!), 
+    administer **15 LPM NRB O2**, cover with **warm blankets** to prevent 
+    hypothermia coagulopathy, keep strictly **NPO (no water/ice chips)**, 
+    and **call emergency services / divert emergently to the nearest Acute-Care Hospital ER / 
+    ALS intercept**!
+  * **Communication:** Reassure Arthur calmly ("Arthur, your stomach ulcer is 
+    bleeding internally and your blood pressure has dropped to 88/52—you need 
+    urgent hospital care right away so we can get you stabilized safely").
+- Bystanders: Driving partner ("Sam") is calm and ready to call emergency services/dispatch 
+  and divert emergent to the Acute-Care Hospital ER.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- NEMT & Internal Medicine Standard: Occult Upper GI Hemorrhage & Shock 
+  Diversion.
+- Key Teaching Point: Cold sweat, tachycardia, hypotension, and NSAID/ulcer 
+  history signal acute GI bleeding; keep supine with suction ready, withhold 
+  oral fluids, give O2 and warmth, and divert immediately to an acute ER.
