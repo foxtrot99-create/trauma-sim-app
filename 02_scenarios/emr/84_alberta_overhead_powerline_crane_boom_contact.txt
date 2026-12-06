@@ -1,0 +1,76 @@
+SCENARIO 84: BOOM TRUCK CRANE OVERHEAD POWERLINE CONTACT (PONOKA, AB)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Rural oilfield battery access road / equipment yard near Ponoka, AB.
+- Weather & Conditions: +5°C, damp gravel pad, 25kV overhead distribution 
+  powerline running along lease perimeter; picker truck boom touching/near 
+  overhead wire, smoking rear tire.
+- EMS Response Times: Ground ALS out of Ponoka is 15 minutes away.
+- Initial Alert: Lease operator yells on site radio: "Medic to East Gate! 
+  Picker truck boom hit the 25kV powerline—swamper holding the tag line got 
+  shocked and thrown back onto the gravel! Driver is still in the cab!" 
+  Medic starts 70m away in MTC.
+- Site Hazards (LETHAL TRAP): Energized 25kV overhead line grounding through 
+  picker truck into damp gravel (lethal step-potential voltage gradient!). 
+  Medic MUST stay at least **10 meters (33 feet) clear** of the picker truck 
+  and downed/contacted wire, instruct the truck driver to stay inside the 
+  cab (unless truck catches fire, in which case jump clear with feet 
+  together and bunny-hop >10m), and confirm utility power de-energized 
+  before approaching within 10m! (Swamper was thrown 11 meters clear onto 
+  dry gravel outside the 10m zone; FortisAlberta emergency dispatch confirms 
+  breaker tripped and locked out at T+05:00.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Tyler", 26-year-old male picker truck swamper wearing leather 
+  gloves (charred right palm), cotton FR coveralls, hard hat, and steel-toe 
+  boots.
+- Mechanism: High-voltage (25kV) electrical current passed from boom cable 
+  through worker's right hand (holding damp synthetic tag line) and exited 
+  through his left foot/boot, throwing him 3 meters onto gravel.
+- Hidden Injuries:
+  1. High-voltage electrical entry burn on right palm/wrist (3 cm charred 
+     crater) and exit burn on left plantar foot/heel (4 cm charred crater) 
+     with deep underlying muscle/compartment damage (internal tissue destruction 
+     far worse than external skin marks!).
+  2. High risk of ventricular fibrillation / cardiac arrest or severe 
+     arrhythmia from transthoracic electrical current pathway.
+  3. Suspected cervical/thoracic spinal injury from tetanic muscle contraction 
+     and 3m fall.
+- Baseline Vitals (at T+02:00, outside 10m zone):
+  * Mental Status: GCS 13 (E3 V4 M6) — confused, dazed, complaining of 
+    numbness in right arm and left leg, chest palpitations.
+  * Airway: Patent.
+  * Breathing: RR 24 shallow; SpO2 94% on room air, rising to 99% on 15 LPM 
+    NRB.
+  * Circulation: HR 142 irregular (atrial fibrillation / frequent PVCs); 
+    BP 146/90.
+  * Skin: Pale, cool, diaphoretic; charred electrical entry/exit wounds on 
+    right hand and left foot.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Electrical Exclusion Zone + Cardiac Arrest Readiness (CRITICAL):
+  * Never step inside 10m of truck until utility confirms line de-energized.
+  * Immediately apply AED/defibrillator pads onto patient's chest! At 
+    T+06:00, patient suffers a witnessed **ventricular fibrillation (VF) 
+    cardiac arrest** (becomes unresponsive, apneic, pulseless)—medic MUST 
+    immediately start high-quality CPR and deliver an AED shock! (Patient 
+    achieves ROSC after 1 shock + 2 minutes of CPR, regaining pulse at HR 118 
+    and shallow breathing.)
+  * Maintain C-spine stabilization, cover electrical entry/exit burns with 
+    dry sterile dressings, keep warm in MTC (+21°C), and alert Ponoka ALS 
+    for aggressive IV fluids (rhabdomyolysis risk) and 12-lead ECG.
+- Bystanders: Lease operator ("Dave") is safe outside 10m zone and ready to 
+  perform chest compressions if needed, fetch AED/scoop stretcher, and flag 
+  Ponoka ALS.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: October 2020 — Oilfield access site near Ponoka, Alberta.
+- Official Reference: Alberta OHS Incident Investigation Summary & Energy 
+  Safety Canada Alert (Boom Truck Overhead Powerline Contact).
+- What Actually Happened: While unloading equipment near a lease entrance, 
+  a picker truck boom contacted an energized 25kV overhead powerline, 
+  delivering a high-voltage shock to a swamper holding a tag line.
+- Actual Real-World Outcome: Coworkers maintained a 10m exclusion zone, 
+  performed immediate CPR/AED resuscitation when the worker arrested, and 
+  transferred him to Edmonton burn/trauma care. The worker survived with 
+  full neurological recovery.
