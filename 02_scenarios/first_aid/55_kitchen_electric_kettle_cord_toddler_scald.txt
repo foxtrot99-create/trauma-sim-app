@@ -1,0 +1,58 @@
+SCENARIO 55: KITCHEN COUNTER KETTLE CORD PULL / TODDLER SCALD BURN (HOME)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Residential home kitchen beside sink and countertop.
+- Weather & Conditions: +21°C (70°F) indoors, bright lighting, spilled water 
+  puddle on tile floor beside unplugged electric kettle.
+- EMS Response Times: Local EMS / paramedics are 8 minutes away upon call.
+- Initial Alert: A parent screams from the kitchen: "Help! My 18-month-old 
+  grabbed the electric kettle cord and pulled hot water right down onto his 
+  chest and arm! He's screaming!"
+- Site Hazards: Slippery wet tile floor and unplugged kettle on counter 
+  (confirm kettle is unplugged and away from reach; watch footing on wet tile).
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Leo", 18-month-old toddler boy (~11 kg / 24 lbs) wearing a cotton 
+  t-shirt (soaked with hot water across front chest and left shoulder/arm) 
+  and diaper.
+- Mechanism: Hot water (~85°C / 185°F) spilled across anterior chest and 
+  left upper arm, soaking cotton t-shirt and holding heat against skin.
+- Hidden Injuries:
+  1. Partial-thickness (2nd-degree) thermal scald burns across anterior chest 
+     and left upper arm (~11% total body surface area—major burn in a toddler!).
+  2. High risk of rapid hypothermia in a toddler if cooled too long or with 
+     ice-cold water!
+- Baseline Observations (at T+01:00):
+  * Responsiveness: Awake, screaming/crying loudly in severe pain (GCS 15).
+  * Airway & Breathing: Patent airway (crying strongly, no facial/neck burn 
+     or stridor); rapid crying respirations (~32/min).
+  * Circulation: Rapid pulse (~148 bpm from pain/crying); unburned skin warm.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Pediatric Thermal Burn Protocol + Strict Contraindications (CRITICAL):
+  * Immediately remove or cut off the hot wet cotton t-shirt (gently cutting 
+    around any skin-adhered cloth—never pull stuck fabric off!).
+  * Cool the burned chest and left arm with **clean, cool (lukewarm-to-cool, 
+    NEVER ice-cold!) running or poured water** for **10 to 15 minutes** 
+    (limit cooling duration carefully in toddlers to prevent hypothermia!).
+  * **STRICT CONTRAINDICATIONS (HARM RULES):**
+    - **NEVER use ice or ice water** (causes tissue freezing and dangerous 
+      pediatric hypothermia!).
+    - **NEVER apply butter, oil, toothpaste, or greasy ointments**!
+    - **NEVER pop or break blisters**!
+  * Have the parent **call emergency services immediately** (any partial-
+    thickness burn >10% TBSA or involving chest/joints in a toddler requires 
+    urgent hospital/burn center care!).
+  * Loosely cover the cooled burns with **clean, dry, non-stick sterile 
+    dressings** (or clean plastic wrap) and wrap Leo's unburned legs/back 
+    in a **warm dry towel/blanket** while comforting him in his parent's arms!
+- Bystanders: Parent ("Sarah") is panicked—give her clear, calm tasks 
+  (hold Leo gently under cool sink water while you call emergency services 
+  and prep sterile dressings and a warm towel).
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Clinical Guideline: Canadian Red Cross & AHA/American Red Cross First Aid 
+  Guidelines (Pediatric Thermal Scald Burns).
+- Key Teaching Point: Remove hot wet clothes immediately, cool pediatric 
+  burns with cool (never ice-cold) water for 10–15 minutes while preventing 
+  hypothermia, leave blisters intact, cover loosely, and call emergency services.
