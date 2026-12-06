@@ -1,0 +1,70 @@
+SCENARIO 78: COMPRESSOR BUILDING CO2 FIRE SYSTEM DISCHARGE (EDSON, AB)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Natural gas compressor station mechanical building near Edson, AB.
+- Weather & Conditions: -9°C outside; heavy white carbon dioxide (CO2) gas 
+  fog billowing out of open compressor building man-door.
+- EMS Response Times: Ground ALS out of Edson is 19 minutes away.
+- Initial Alert: Station operator yells over site radio: "Medic to Compressor 
+  Building B! Faulty UV sensor tripped the CO2 fire suppression flood—
+  millwright just staggered out the side door and collapsed on the snow!" 
+  Medic starts 60m away in heated MTC.
+- Site Hazards: High-concentration CO2 gas (>10% is immediately lethal/
+  asphyxiating and odorless!) spilling from open building door. Medic MUST 
+  NOT enter building and MUST have operator drag/move patient at least 25m 
+  upwind into clean air (verify O2 20.9% on multi-gas monitor) before 
+  treating. (Operator pulls patient 30m upwind onto clean pad within 60 
+  seconds when directed.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Darrell", 51-year-old male rotating-equipment millwright wearing 
+  winter FR coveralls, hearing protection, hard hat, and steel-toe boots.
+- Mechanism: False optical flame alarm discharged a total-flooding carbon 
+  dioxide fire suppression bank inside a compressor enclosure while worker 
+  was performing vibration checks, causing acute hypercapnic hypoxia and 
+  collapse just outside the exit door.
+- Hidden Injuries:
+  1. Severe acute hypercapnia (CO2 narcosis) and hypoxic brain injury 
+     (unresponsive GCS 7 on arrival in clean air, bradypneic/shallow breathing, 
+     marked respiratory acidosis).
+  2. Minor nasal bridge laceration (2 cm) from falling face-first onto icy 
+     apron as he exited door.
+  3. Mild cold exposure (-9°C snow contact).
+- Baseline Vitals (at T+02:00, 30m upwind in clean air):
+  * Mental Status: Unresponsive GCS 7 (E1 V2 M4 — withdraws weakly to pain, 
+    moans incoherently); wakes rapidly (GCS 13–14) within 4–5 minutes once 
+    ventilated effectively with 100% O2 to blow off trapped CO2!
+  * Airway: Snoring tongue obstruction while unresponsive (requires C-spine 
+    precautions, jaw thrust, suction, and OPA).
+  * Breathing: RR 8 shallow/ineffective; SpO2 81% on room air, rising to 98% 
+    with assisted BVM ventilations at 12–14 breaths/min on 15 LPM O2.
+  * Circulation: HR 132 bounding/tachycardic (hypercapnic sympathetic surge); 
+    BP 158/96 initially, normalizing to 128/80 as CO2 is ventilated off.
+  * Skin: Flushed/cyanotic initially, cold from snow.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Airway & Assisted Ventilation Priority (CRITICAL):
+  * Because CO2 toxicity suppresses respiratory drive and causes severe 
+    acidosis, passive NRB mask alone is insufficient while RR is 8 and 
+    patient is unresponsive! Medic MUST open airway (jaw thrust + OPA) and 
+    actively assist ventilations via BVM at 12–14 breaths/min with 15 LPM O2 
+    to blow off excess CO2 and restore oxygenation.
+- Untreated Hypoxia Timer: Without BVM ventilation within 4 minutes, patient 
+  develops severe bradycardia and hypoxic/acidotic arrest at T+07:00.
+- Recovery & Warming: Once patient wakes up coughing/gagging on the OPA 
+  around T+06:00, remove OPA safely, switch to 15 LPM NRB O2, move into 
+  warm MTC (+21°C), apply thermal blankets, and hand off to Edson ALS.
+- Bystanders: Station operator ("Greg") and control tech ("Alan") are upwind 
+  and ready to carry scoop stretcher and guide Edson ALS to the lease.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: January 2021 — Gas compressor station near Edson, Alberta.
+- Official Reference: Alberta OHS Incident Investigation Summary & Energy 
+  Safety Canada Alert (Accidental CO2 Fire Suppression Discharge).
+- What Actually Happened: A technician working inside a turbine/compressor 
+  enclosure was exposed to an accidental discharge of the CO2 fire suppression 
+  system, collapsing near the exit door before evacuating into fresh air.
+- Actual Real-World Outcome: Coworkers moved the worker upwind and initiated 
+  airway/oxygen resuscitation, leading to full neurological recovery after 
+  hospital observation. Regulators mandated physical lockout pins on CO2 
+  systems during occupied maintenance.
