@@ -1,0 +1,63 @@
+SCENARIO 61: STRUCTURAL STEEL I-BEAM TIP-OVER CRUSH (ABBOTSFORD, BC)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Industrial warehouse structural steel erection site, Abbotsford, BC.
+- Weather & Conditions: +9°C, overcast, damp compacted gravel pad beside 
+  temporary steel staging dunnage.
+- EMS Response Times: BC EHS ground ALS out of Abbotsford is 11 minutes away.
+- Initial Alert: Ironworker foreman yells over site radio: "Medic to Grid B! 
+  Wide-flange beam rolled off the dunnage and pinned a connector's legs and 
+  hips! Forklift just lifted it off him!" Medic starts 50m away at site office.
+- Site Hazards: Overhead crane load must be grounded/secured and adjacent 
+  unstabilized steel beams cribbed/chocked so nothing else tips onto the 
+  rescue zone before medic enters. (Foreman confirms crane parked and beams 
+  chocked when requested.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Connor", 31-year-old male ironworker wearing harness/bolt bag, 
+  high-vis vest, jeans, hard hat, and steel-toe boots (pinned for ~6 minutes).
+- Mechanism: While rigging a 900-kg steel W-beam on uneven timber blocking, 
+  the beam tipped sideways, pinning the worker's pelvis and right thigh 
+  against the gravel before a telehandler lifted it free.
+- Hidden Injuries:
+  1. Unstable vertical-shear / open-book pelvic ring fracture with severe 
+     retroperitoneal internal hemorrhage (~1,100 mL occult blood loss).
+  2. Closed right proximal femur fracture with tense thigh hematoma.
+  3. Early Class III hemorrhagic shock.
+- Baseline Vitals (at T+02:00):
+  * Mental Status: Alert, pale, anxious, complaining of severe hip, groin, 
+    and right thigh pain (GCS 15); becomes lethargic/confused (GCS 12) by 
+    T+09:00 if pelvic bleeding is not tamponaded.
+  * Airway: Patent.
+  * Breathing: RR 26 shallow; SpO2 94% on room air, rising to 99% on 15 LPM 
+    NRB.
+  * Circulation: HR 130 weak/rapid; BP 92/58 initially, dropping to 76/46 
+    by T+09:00 without pelvic binder.
+  * Skin: Pale, cool, clammy.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Pelvic Binder Critical Action: Medic MUST apply a commercial pelvic binder 
+  (e.g., SAM Pelvic Sling) centered directly over the greater trochanters 
+  (hips, NOT high on the iliac crests/abdomen) and secure knees/ankles 
+  together with cravats to stabilize the pelvic volume and tamponade bleeding.
+- Traction Splint Contraindication (CRITICAL): DO NOT apply a traction splint 
+  to the right femur fracture when an unstable pelvic fracture is present! 
+  Pulling traction against an unstable pelvis tears pelvic vessels and causes 
+  fatal hemorrhage—use a padded box/vacuum splint or secure leg to uninjured 
+  leg/scoop stretcher instead.
+- Pelvic Rocking Contraindication: NEVER spring or rock the pelvis on exam.
+- Bystanders: Ironworker foreman ("Rick") and telehandler operator ("Sam") 
+  are ready to assist with scoop stretcher lift (minimal rolling) and flag 
+  BC EHS at the site gate.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: September 2020 — Commercial steel construction site in 
+  Fraser Valley, BC.
+- Official Reference: WorkSafeBC Incident Investigation Report Summary 
+  (Notice of Incident No. 2020183140061, Structural Steel Beam Tip-Over).
+- What Actually Happened: A wide-flange steel beam staged on narrow timber 
+  blocking tipped over while being rigged, pinning an ironworker's lower 
+  body until lifted free with site equipment.
+- Actual Real-World Outcome: The worker survived following rapid pelvic 
+  stabilization, high-flow oxygen, and emergency orthopedic trauma surgery. 
+  WorkSafeBC mandated wide-base engineered dunnage and tag-line control.
