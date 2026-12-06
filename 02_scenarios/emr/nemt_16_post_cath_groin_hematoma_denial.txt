@@ -1,0 +1,69 @@
+SCENARIO 16: CARDIAC CATHETERIZATION DISCHARGE / GROIN BLEED & DENIAL (VAN)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Highway transfer returning a 64-year-old male home 2 hours after 
+  an outpatient femoral-artery coronary angiogram (currently 15 minutes 
+  outside city limits).
+- Weather & Conditions: +12°C (54°F), overcast; +21°C (70°F) inside NEMT 
+  ambulance cabin.
+- EMS Response Times: Nearest emergency ALS / hospital turnaround is 12 
+  minutes away upon emergency services call.
+- Initial Alert: The patient shifts abruptly on the cot to reach his dropped 
+  phone, then winces and snaps irritably: "Don't touch my leg! My groin 
+  just feels warm and wet—it's probably just leftover hospital soap, keep 
+  driving home!"
+- Site Hazards: Have driving partner pull safely onto a wide paved highway 
+  shoulder with hazard lights flashing immediately before unbuckling to 
+  inspect the groin dressing!
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Gregory", 64-year-old male wearing hospital discharge sweatpants 
+  (dark blood spreading rapidly across right inner thigh and cot sheet) and 
+  t-shirt (took daily Aspirin + clopidogrel blood thinners!).
+- Mechanism: Flexing his right hip abruptly popped the arterial puncture 
+  clot at the **right femoral artery catheterization site**, causing brisk 
+  high-pressure arterial bleeding and a rapidly expanding groin hematoma!
+- Hidden Clinical State:
+  1. Acute Femoral Artery Catheterization Site Hemorrhage: Pulsatile bright-
+     red blood soaking through pressure dressing + firm, expanding 10 cm 
+     right inguinal hematoma (>600 mL blood loss and climbing rapidly).
+  2. Early Class II–III hemorrhagic shock + strong denial/stubbornness ("I'm 
+     NOT going back to that hospital!").
+- Baseline Vitals (at T+01:30, once pulled onto shoulder):
+  * Mental Status: GCS 15 — alert, defensive, in denial ("It's nothing, 
+    just drive!"), becoming pale and lightheaded by T+06:30 if bleeding is 
+    not stopped.
+  * Airway & Breathing: Patent airway; RR 24 rapid; SpO2 95% on room air, 
+    rising to 99% on 15 LPM NRB.
+  * Circulation: HR 126 weak/rapid; BP 98/62 initially, dropping to 80/48 
+    by T+07:30 without firm manual groin pressure!
+  * Skin: Pale, cool, clammy/diaphoretic.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Calm Persuasion + Direct Manual Femoral Pressure + Hospital Return (CRITICAL):
+  * **Clinical Trap:** Never ignore a "warm, wet feeling" after femoral heart 
+    catheterization and never keep driving home! A standard limb tourniquet 
+    cannot reach high enough over the femoral puncture site—**continuous, 
+    firm manual direct pressure** directly over the puncture site (1–2 cm 
+    above the skin puncture where the artery enters) is life-saving!
+  * **Communication:** Stay calm, firm, and transparent ("Gregory, I know 
+    you want to go home, and I'm sorry—but your heart catheter artery site 
+    just opened up and is bleeding heavily because of your blood thinners. 
+    I need to press firmly right here and turn back to the ER right now so 
+    you don't bleed out").
+  * **Immediate Interventions:** Have driver pull over and turn back toward 
+    the Hospital ER / summon emergent ALS intercept; lay Gregory **completely 
+    flat supine** (keeps right hip straight—never flex hip!), put on nitrile 
+    gloves, expose the right groin, pack sterile gauze directly over the 
+    bleeding puncture, and apply **uninterrupted, heavy two-handed manual 
+    direct pressure** all the way to ER handover! Administer **15 LPM NRB O2**, 
+    cover with warm blankets, and check right pedal pulse.
+- Bystanders: Driving partner ("Sam") is calm and ready to call emergency services/dispatch 
+  and return emergent to the Hospital ER while you hold continuous pressure.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- NEMT & Cardiology Standard: Post-Cardiac Catheterization Femoral Bleed 
+  & Patient Denial Management.
+- Key Teaching Point: Post-angiogram groin warmth/wetness on blood thinners 
+  is arterial hemorrhage until proven otherwise; lay flat supine, hold 
+  continuous manual direct pressure, and return immediately to the ER.
