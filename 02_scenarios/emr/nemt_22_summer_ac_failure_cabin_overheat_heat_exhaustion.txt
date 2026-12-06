@@ -1,0 +1,67 @@
+SCENARIO 22: SUMMER TRANSFER VAN A/C FAILURE / CABIN HEAT EXHAUSTION (HIGHWAY)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Rural highway transfer moving a 76-year-old female from a rehab 
+  center to her family home 40 minutes away during a peak summer heatwave.
+- Weather & Conditions: +36°C (97°F) outside, blazing afternoon sun; the 
+  NEMT van's rear air-conditioning compressor suddenly failed 15 minutes 
+  ago, and cabin interior temperature has climbed to **+34°C (93°F)**!
+- EMS Response Times: Nearest air-conditioned gas station / rest stop is 2 
+  minutes ahead; emergent ALS ambulance out of town is 14 minutes away.
+- Initial Alert: Your partner calls back from the driver's seat: "Rear A/C 
+  is blowing hot air and won't reset—check on Mrs. Henderson in the back, 
+  she's looking really flushed and complaining of nausea and dizziness!"
+- Site Hazards: Sealed hot van cabin (+34°C / 93°F)—rolling windows down at 
+  highway speed blasts +36°C oven-like air! Medic MUST immediately direct 
+  driver to pull into the **shaded, air-conditioned convenience store / rest 
+  stop 2 minutes ahead** (or shaded overpass) and initiate active cooling!
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Dorothy", 76-year-old female wearing polyester cardigan sweater 
+  and heavy slacks (takes diuretic/"water pill" and beta-blocker for blood 
+  pressure—impairs heat dissipation and blunts maximum heart rate!).
+- Mechanism: Sealed hot vehicle interior (+34°C / 93°F) + diuretic dehydration 
+  caused **acute heat exhaustion** (alert and oriented GCS 15, profuse 
+  sweating, nausea, headache, dizziness, orthostatic borderline BP 96/58, 
+  tympanic temp **38.4°C / 101.1°F**—on the verge of progressing to life-
+  threatening heat stroke if left inside the hot van!).
+- Hidden Clinical State:
+  1. Acute Heat Exhaustion: Alert and oriented (GCS 15), nauseous (has not 
+     vomited), dizzy, headache, flushed profusely sweaty skin, elevated 
+     core temp **38.4°C (101.1°F)**, HR **104** (blunted by beta-blocker), 
+     and BP **96/58**.
+  2. Blood Glucose **5.6 mmol/L (101 mg/dL)**.
+- Baseline Vitals (at T+01:30):
+  * Mental Status: GCS 15 — alert, oriented, uncomfortable, complaining of 
+    throbbing headache, nausea, and feeling faint.
+  * Airway & Breathing: Patent airway; RR 24; SpO2 96% on room air.
+  * Circulation: HR 104 regular; **BP 96/58**; Temp **38.4°C (101.1°F)**; 
+    BGL **5.6 mmol/L (101 mg/dL)**.
+  * Skin: Hot, flushed, drenched in sweat.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Immediate Relocation to Air-Conditioning + Active Cooling + ALS Backup (CRITICAL):
+  * **Immediate Action:** Instruct driving partner to pull immediately into 
+    the **air-conditioned store / rest stop** ahead and move Dorothy on the 
+    cot indoors out of the +34°C hot van!
+  * **Cooling & Positioning:** Lay Dorothy **flat supine** (relieves orthostatic 
+    dizziness), remove her heavy polyester cardigan sweater and socks, apply 
+    **cool wet towels and wrapped ice/cold-drink packs** to her neck, armpits, 
+    and groin while fanning gently, and administer **Oxygen** if dyspneic/
+    weak.
+  * **Hydration & Dispatch:** Because Dorothy is alert (GCS 15) and oriented, 
+    offer **small, slow sips of cool water/electrolyte drink** ONLY if nausea 
+    allows without vomiting; contact **dispatch / emergency services** for a backup air-
+    conditioned ambulance/ALS evaluation (elderly cardiac patients on 
+    diuretics with BP 96/58 and heat exhaustion require medical clearance 
+    and backup transport—NEVER continue in a broken, un-air-conditioned van!).
+- Bystanders: Driving partner ("Dan") is cooperative—assign him to pull into 
+  the air-conditioned rest stop, grab cold water/ice bags from the store, 
+  and call dispatch/emergency services.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- NEMT & Environmental Standard: Vehicle HVAC Failure & Geriatric Heat 
+  Illness Management.
+- Key Teaching Point: Older adults on diuretics rapidly develop heat illness 
+  in un-air-conditioned vehicles; move immediately into air-conditioning, 
+  lay supine, cool actively, and summon backup/ALS transport.
