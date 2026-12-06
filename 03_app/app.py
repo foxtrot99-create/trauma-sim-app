@@ -112,37 +112,10 @@ if not st.session_state.get("active"):
         st.rerun()
     st.link_button("💬 Send Feedback / Request Scenarios", FEEDBACK_URL, use_container_width=True)
 else:
-    typed = st.chat_input("State your exact actions, assessments, and tools...") if not st.session_state.get("debriefed") else None
+    done = st.session_state.get("debriefed", False)
+    hint = "Scenario complete — click Start Next Scenario below." if done else "State your exact actions, assessments, and tools..."
+    typed = st.chat_input(hint, disabled=done, key="main_chat_input")
     ui = typed.strip() if typed else st.session_state.pop("queued", None)
-    if ui:
-        st.session_state.msgs.append({"role": "user", "content": ui})
-        try:
-            reply = ask_ai(api_key.strip(), model, models, st.session_state.sys, st.session_state.msgs)
-            if ("DEBRIEF COMPLETE" in reply.upper() or "TAKE OVER FROM HERE" in reply.upper() or ui == "END SCENARIO") and not has_debrief(reply):
-                forced = st.session_state.msgs + [{"role": "assistant", "content": reply}, {"role": "user", "content": "Print the COMPLETE Structured Debrief from 03_debrief_rubric.txt with all sections. Do NOT skip any section."}]
-                reply = reply.replace("Debrief complete. Click 🚨 Next Scenario whenever you are ready for your next scenario.", "").strip() + "\n\n---\n\n" + ask_ai(api_key.strip(), model, models, st.session_state.sys, forced)
-            st.session_state.msgs.append({"role": "assistant", "content": reply})
-            if has_debrief(reply) or "DEBRIEF COMPLETE" in reply.upper() or ui == "END SCENARIO": st.session_state.debriefed = True
-            st.rerun()
-        except Exception:
-            st.session_state.msgs.pop()
-            st.session_state.retry = ui
-
-    for m in st.session_state.msgs:
-        st.chat_message(m["role"], avatar="🩺" if m["role"] == "assistant" else "🧑‍⚕️").markdown(m["content"])
-
-    if st.session_state.get("debriefed"):
-        st.success("✅ **Scenario Complete!** Ready for another call?")
-        if st.button("🚨 Start Next Scenario", use_container_width=True, type="primary", key="next_done"):
-            c_paths = get_paths(cur_reg, cur_scope, cur_stg)
-            begin_case(api_key.strip(), model, models, cur_reg, cur_scope, cur_stg, random.choice([p for p in c_paths if p != st.session_state.get("last_path")] or c_paths))
-            st.rerun()
-        st.link_button("💬 Send Feedback / Request Scenarios", FEEDBACK_URL, use_container_width=True)
-    else:
-        done = st.session_state.get("debriefed", False)
-        hint = "Scenario complete — click Start Next Scenario below." if done else "State your exact actions, assessments, and tools..."
-        typed = st.chat_input(hint, disabled=done, key="main_chat_input")
-        ui = typed.strip() if typed else st.session_state.pop("queued", None)
     if ui:
         st.session_state.msgs.append({"role": "user", "content": ui})
         try:
@@ -186,4 +159,3 @@ else:
         f"<script>setTimeout(()=>{{const m=window.parent.document.querySelector('section.main');if(m)m.scrollTo({{top:m.scrollHeight,behavior:'smooth'}});}},150);</script><!--{len(st.session_state.msgs)}-->",
         height=0,
     )
-
