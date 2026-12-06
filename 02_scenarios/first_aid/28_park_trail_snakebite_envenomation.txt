@@ -1,0 +1,65 @@
+SCENARIO 28: RATTLESNAKE / VENOMOUS SNAKEBITE ON HIKING TRAIL (PARK TRAIL)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Sunny rocky foothill hiking trail 800 meters (0.5 miles) from 
+  the trailhead parking lot.
+- Weather & Conditions: +26°C (79°F), dry afternoon, dusty dirt trail bordered 
+  by rocks and sagebrush.
+- EMS Response Times: Local EMS / paramedics are 12 minutes away at the 
+  trailhead parking lot.
+- Initial Alert: A fellow hiker sitting on a flat boulder calls out to you: 
+  "Hey! Can you help me? I stepped off the trail to tie my boot and a snake 
+  struck my lower leg—it burns like fire!" You carry a daypack with a basic 
+  first-aid kit and cell phone.
+- Site Hazards: Check surrounding rocks/brush to ensure the snake has retreated 
+  and is no longer a threat (hiker saw a thick patterned snake slither away 
+  into rocks—do NOT attempt to chase, catch, or kill the snake!).
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Elena", 34-year-old female hiker wearing athletic shorts, t-shirt, 
+  crew socks, and trail running shoes.
+- Mechanism: Pit-viper (rattlesnake) bite to the lateral right lower leg 
+  just above the sock line (two distinct puncture marks 1.5 cm apart with 
+    progressive local swelling, redness, and severe burning pain).
+- Hidden Clinical State:
+  1. Venomous pit-viper bite with progressive local tissue swelling, ecchymosis 
+     (bruising), and systemic mild-to-moderate envenomation symptoms (nausea, 
+     metallic taste in mouth, mild dizziness, tachycardia).
+  2. Risk of rapid limb swelling (tight sock/shoe can become a constricting 
+     band if not removed early).
+- Baseline Observations (at T+01:30):
+  * Responsiveness: Alert, anxious, frightened, grimacing in burning leg pain.
+  * Airway & Breathing: Patent airway; slightly rapid breathing (~22/min) 
+    from anxiety/pain.
+  * Circulation: Rapid radial pulse (~112 bpm); warm, slightly sweaty skin; 
+    right lower leg visibly swelling around two fang punctures.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Correct Snakebite First Aid + Strict Contraindications (CRITICAL):
+  * **STRICT CONTRAINDICATIONS (HARM RULES):**
+    - DO NOT apply a tourniquet or tight constricting band!
+    - DO NOT cut the wound or attempt to suck out venom!
+    - DO NOT apply ice, cold packs, or immerse the leg in cold water!
+    - DO NOT give Aspirin, ibuprofen, alcohol, or caffeine!
+  * **Correct First Aid Actions:**
+    - Keep Elena calm, still, and seated/lying down (walking/running speeds 
+      up venom circulation through the lymphatic system—do NOT make her hike 
+      out!).
+    - Call emergency services immediately and give exact trail marker/GPS 
+      location so EMS/park rescue can bring a wheeled stretcher/UTV.
+    - Remove her right shoe, sock, and any tight jewelry/anklets immediately 
+      before swelling progresses.
+    - Wash the bite area gently with clean water/soap if available, cover 
+      loosely with a clean dry sterile dressing, and **keep the injured leg 
+      immobilized at or slightly below heart level** (use a pen/marker if 
+      available to circle the leading edge of swelling with the time).
+- Deterioration Branch: If rescuer makes her walk out or applies ice/tourniquet, 
+  she develops severe nausea/vomiting, dizziness, and worsening tissue damage 
+  by T+07:00.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Clinical Guideline: Canadian Red Cross & AHA/American Red Cross First Aid 
+  Guidelines (Venomous Snakebites).
+- Key Teaching Point: Keep snakebite victims calm and immobilized at or 
+  below heart level, remove constricting items early, call emergency services, 
+  and never use tourniquets, cutting, suction, or ice.
