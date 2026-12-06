@@ -1,0 +1,62 @@
+SCENARIO 47: COMMUNITY POTLUCK ACUTE ISCHEMIC STROKE / FAST EXAM (HALL)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Community center / church basement dining hall during Sunday 
+  luncheon.
+- Weather & Conditions: +21°C (70°F) indoors, carpeted area near folding 
+  tables, wall-mounted AED in lobby 15 meters away.
+- EMS Response Times: Local EMS / paramedics are 9 minutes away upon call.
+- Initial Alert: A guest taps your shoulder near the buffet line: "Hey, 
+  can you look at my uncle? He suddenly dropped his fork, his face looks 
+  droopy on one side, and he's slurring his words!"
+- Site Hazards: Scene is safe indoors; clear chairs slightly so he cannot 
+  fall off his folding chair.
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Arthur", 71-year-old male wearing dress shirt and slacks, sitting 
+  in a folding chair leaning slightly to his left.
+- Mechanism: Sudden-onset right middle cerebral artery (MCA) ischemic stroke 
+  witnessed at T-02:00 (exact "last known well" time is known—critical for 
+  hospital clot-busting / thrombectomy eligibility!).
+- Hidden Clinical State:
+  1. Acute stroke (positive FAST signs): Marked left-sided facial droop, 
+     left arm weakness/drift (left arm drops downward when both arms held 
+     out), and slurred/garbled speech (dysarthria), though awake and able 
+     to understand commands.
+  2. High risk of dysphagia / silent aspiration if given water, food, or 
+     Aspirin!
+- Baseline Observations (at T+01:30):
+  * Responsiveness: Awake, frightened, trying to speak but words are heavily 
+    slurred; understands simple questions and nods/shakes head.
+  * Airway & Breathing: Patent airway, mild drooling from left corner of 
+    mouth; normal breathing (~18/min).
+  * Circulation: Strong, slightly irregular radial pulse (~88 bpm); warm, 
+    normal skin color.
+
+3. PROGRESSION & DETERIORATION RULES:
+- FAST Stroke Recognition + Strict Oral/ASA Contraindications (CRITICAL):
+  * Perform a quick **FAST** check (Face drooping, Arm weakness, Speech 
+    difficulty, Time to call emergency services) and note the **exact time 
+    symptoms started** (witnessed 2 minutes ago) to report to paramedics!
+  * Immediately instruct a bystander to **call emergency services** and 
+    bring the wall AED in case of deterioration.
+  * **STRICT CONTRAINDICATIONS (HARM RULES):**
+    - **NEVER give Aspirin (ASA)** to a suspected stroke patient! (In the 
+      field, you cannot tell an ischemic stroke from a bleeding hemorrhagic 
+      stroke—giving Aspirin to a brain bleed is lethal!)
+    - **NEVER give water, juice, coffee, or food** (stroke paralyzes throat 
+      muscles and causes immediate choking/aspiration!).
+  * **Correct Positioning & Care:** Help Arthur lie down safely on the floor/
+    cushioned bench with his **head and shoulders slightly elevated (~15–30 
+    degrees)**—or in the **recovery position** if drooling/nauseous—loosen 
+    tight collar/tie, keep him calm and warm, and monitor breathing continuously 
+    until paramedics arrive.
+- Bystanders: Niece ("Claire") and event coordinator ("Paul") are present 
+  to call emergency services, confirm exact symptom onset time, and flag EMS.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Clinical Guideline: Canadian Red Cross & AHA/American Red Cross First Aid 
+  Guidelines (Stroke Recognition & FAST Protocol).
+- Key Teaching Point: Use FAST to recognize stroke, record the exact time 
+  symptoms started, call emergency services immediately, and strictly 
+  withhold Aspirin, food, and fluids.
