@@ -1,0 +1,71 @@
+SCENARIO 29: APPALACHIAN COAL PREP PLANT CONVEYOR ROLLER ENTANGLEMENT (BECKLEY, WV)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Coal preparation / screening plant ground-floor transfer gallery 
+  near Beckley, West Virginia.
+- Weather & Conditions: 52°F (11°C) indoors, damp concrete floor beside 
+  belt conveyor take-up pulley (plant alarm sounded, belt shut down).
+- EMS Response Times: Raleigh County ground ALS out of Beckley is 15 minutes 
+  away upon contact with emergency services.
+- Initial Alert: Plant control operator yells over mine/plant radio: "Site 
+  Medic to Belt 4 Take-Up! Mechanic's sleeve caught while greasing an idler 
+  roller—crew hit the pull-cord E-stop and cut his jacket free, his left 
+  arm is mangled and spurting blood!" Medic starts 50 yards away at plant 
+  first-aid clinic.
+- Site Hazards: Conveyor main electrical disconnect MUST be locked out / 
+  tagged out at motor control center and belt tension blocked before medic 
+  approaches pulley frame. (Foreman confirms main breaker locked out and 
+  belt stationary.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Caleb", 36-year-old male plant millwright wearing coal-dusted 
+  coveralls (left sleeve torn away), hard hat with cap lamp, safety glasses, 
+  and metatarsal boots.
+- Mechanism: Left sleeve caught in unguarded conveyor return roller nip point, 
+  pulling left forearm and elbow into steel pulley before pull-cord E-stop 
+  halted belt.
+- Hidden Injuries:
+  1. Severe crush/degloving injury to left forearm with open comminuted 
+     radius/ulna fractures and brisk arterial hemorrhage from severed radial 
+     and ulnar arteries (~750 mL blood loss onto concrete).
+  2. Closed left elbow fracture-dislocation + developing Class III hemorrhagic 
+     shock.
+- Baseline Vitals (at T+01:30):
+  * Mental Status: GCS 15 — alert, pale, sweating, screaming in severe 10/10 
+    left arm pain; becomes dizzy/lethargic (GCS 12) by T+07:30 without 
+    tourniquet.
+  * Airway & Breathing: Patent airway; RR 28 rapid; SpO2 95% on room air, 
+    rising to 99% on 15 LPM NRB.
+  * Circulation: HR 134 weak/rapid; BP 90/54 initially, dropping to 74/44 
+    by T+07:30 without tourniquet.
+  * Skin: Pale, cool, clammy/diaphoretic.
+
+3. PROGRESSION & DETERIORATION RULES:
+- High-and-Tight Tourniquet Priority + Degloving Care (CRITICAL):
+  * Direct pressure fails to stop arterial spurting from the mangled, open 
+    forearm/elbow. Medic MUST immediately apply a **CAT windlass tourniquet 
+    high and tight on the left upper arm** (proximal to the elbow injury, 
+    avoiding the shoulder joint) and tighten until all bright-red arterial 
+    bleeding stops completely; log exact time!
+  * Untreated Hemorrhage Timer: Without tourniquet within 6 minutes, Caleb 
+    progresses to Class IV shock by T+09:30.
+  * Gently lay avulsed forearm skin flaps back over exposed tissue (never 
+    trim or pull off skin flaps!), cover with **moist sterile saline trauma 
+    dressings** and bulky bandage, splint upper extremity gently against chest 
+    in position of comfort, move via scoop stretcher into warm plant clinic 
+    (70°F / 21°C), give **15 LPM NRB O2**, cover with blankets, and call **emergency services / 
+    Beckley ALS**!
+- Bystanders: Plant foreman ("Hank") and electrician ("Paul") are calm and 
+  ready to hold dressings, carry scoop stretcher, and guide Beckley ALS.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: October 2020 — Coal preparation plant, southern WV.
+- Official Reference: U.S. MSHA (Mine Safety and Health Administration) 
+  Serious Powered-Haulage Conveyor Entanglement Investigation Summary.
+- What Actually Happened: A plant mechanic servicing a conveyor belt roller 
+  had his arm drawn into a pinch point before a coworker activated the 
+  emergency pull cord.
+- Actual Real-World Outcome: Coworkers locked out the belt, applied a 
+  tourniquet, and handed off to EMS for trauma surgery in Charleston. The 
+  worker survived with limb salvage. MSHA enforced extended guarding and 
+  zero-energy lockout rules.
