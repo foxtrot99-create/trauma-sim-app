@@ -1,0 +1,66 @@
+SCENARIO 48: ORTHOPEDIC SURGERY DISCHARGE / ANGER, DENIAL & ACUTE PE (VAN)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Highway transfer returning a 57-year-old male home 3 days after 
+  pelvic/hip fracture surgery (currently 18 minutes from his rural home).
+- Weather & Conditions: +13°C (55°F), overcast; +21°C (70°F) inside NEMT 
+  ambulance cabin.
+- EMS Response Times: Originating Hospital ER is 12 minutes behind you; 
+  emergent ALS intercept is 10 minutes away upon emergency services call.
+- Initial Alert: Twelve minutes into the drive, the patient suddenly gasps, 
+  clutches his right ribs, turns pale/sweaty, and yells angrily at you when 
+  you reach for the pulse oximeter: "Get away from me! I just pulled a 
+  muscle coughing—I'm NOT going back to that hospital, keep driving home 
+  right now or I'm reporting you!"
+- Site Hazards: Have driving partner pull safely onto a wide paved highway 
+  shoulder with hazard lights flashing immediately before unbuckling to 
+  de-escalate and assess!
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Raymond", 57-year-old male wearing hospital discharge sweatshirt 
+  and sweatpants (3 days post-hip surgery, high thromboembolic risk; sudden 
+  acute **Pulmonary Embolism [PE]**!).
+- Mechanism: Post-surgical deep vein clot embolized to pulmonary arteries, 
+  causing sudden sharp pleuritic chest pain, severe hypoxemia (**SpO2 83%** 
+  on room air), tachypnea (**RR 30**), unexplained tachycardia (**HR 132**), 
+  clear lung sounds, and hypoxia/fear-driven anger and denial!
+- Hidden Clinical State:
+  1. Acute Post-Operative Pulmonary Embolism (PE): Agitated/angry (GCS 15), 
+     sharp right pleuritic chest pain, **SpO2 83%** on room air (rises to 
+     **95%** on 15 LPM NRB O2!), **RR 30**, **HR 132**, **BP 98/62**, clear 
+     bilateral breath sounds (classic PE presentation!).
+  2. High risk of obstructive shock / cardiac arrest if driven home instead 
+     of returning to the Hospital ER!
+- Baseline Vitals (at T+01:30, once pulled onto shoulder):
+  * Mental Status: GCS 15 — alert, angry, terrified underneath, in denial 
+    ("It's just a pulled muscle! Drive me home!").
+  * Airway & Breathing: Patent airway; **RR 30 labored**; clear bilateral 
+    lung sounds; **SpO2 83%** on room air.
+  * Circulation: **HR 132 regular (tachycardia!)**; **BP 98/62**; Blood 
+    Glucose 6.0 mmol/L (108 mg/dL).
+  * Skin: Pale, cool, clammy/diaphoretic.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Calm De-escalation + High-Flow O2 + Honest Persuasion + ER Return (CRITICAL):
+  * **De-escalation & Persuasion:** Do NOT argue angrily or threaten him—
+    validate his fear and frustration calmly at eye level ("Raymond, I hear 
+    you—you've been through surgery and the last thing you want is going 
+    back to the hospital. Right now your oxygen level has dropped to 83% 
+    and your heart rate is 132, which happens when a blood clot moves to 
+    the lungs after hip surgery. If we drive you home, you could stop 
+    breathing before we get there. Let's put oxygen on right now and get 
+    you safely to the ER").
+  * **Immediate Interventions:** Position Raymond **semi-reclined (30–45 
+    degrees)** on the cot, administer **15 LPM NRB O2**, apply **AED / 
+    cardiac monitor pads proactively**, keep warm with blankets, and **call 
+    emergency services / divert emergently back to the Hospital ER / ALS intercept**!
+- Bystanders: Driving partner ("Sam") is calm and ready to call emergency services/dispatch 
+  and return emergent back to the Hospital ER.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- NEMT & Surgical/Pulmonary Standard: Post-Operative Pulmonary Embolism & 
+  Patient Denial De-escalation.
+- Key Teaching Point: Sudden pleuritic pain, SpO2 <88%, tachycardia, and 
+  clear lungs after orthopedic surgery signal pulmonary embolism; use calm, 
+  transparent persuasion, give 15 LPM NRB O2, apply monitor pads, and divert 
+  immediately to the ER.
