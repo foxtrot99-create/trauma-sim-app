@@ -1,0 +1,61 @@
+SCENARIO 58: DRIVEWAY CAR BATTERY JUMP-START SULFURIC ACID SPLASH (GARAGE)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Residential driveway beside parked car with open hood and garden 
+  hose 6 meters away.
+- Weather & Conditions: +16°C (61°F), dry afternoon; first-aid kit (nitrile 
+  gloves, sterile saline/water, gauze) inside garage.
+- EMS Response Times: Local EMS / paramedics are 9 minutes away upon call.
+- Initial Alert: A neighbor yells from his driveway clutching his face: 
+  "Help! My car battery popped while I was hooking up jumper cables—battery 
+  acid sprayed right into my eyes! I can't open them, they're burning!"
+- Site Hazards: Disconnect jumper cables / step away from the ruptured lead-
+  acid battery (hydrogen gas explosion and additional acid splash hazard!), 
+  and put on nitrile gloves before assisting.
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Walter", 55-year-old male wearing t-shirt, jeans, and work 
+  boots (not wearing safety glasses).
+- Mechanism: Ruptured lead-acid car battery sprayed dilute sulfuric acid 
+  directly into both eyes and across forehead/cheeks.
+- Hidden Clinical State:
+  1. Acute Bilateral Ocular Acid Chemical Burn: Severe burning pain, tight 
+     eyelid spasm (blepharospasm), profuse tearing, photophobia—sight-
+     threatening emergency requiring **immediate, continuous 15–20 minute 
+     water irrigation**!
+  2. Superficial acid splash on forehead/cheeks (no airway inhalation injury—
+     clear voice and normal breathing).
+- Baseline Observations (at T+01:00):
+  * Responsiveness: Awake, panicked, squeezing eyes shut in severe 10/10 
+    burning eye pain, rubbing at his face.
+  * Airway & Breathing: Patent airway, clear voice; rapid breathing (~24/min) 
+    from pain.
+  * Circulation: Rapid radial pulse (~118 bpm); warm skin.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Immediate Prolonged Eye Irrigation + Strict Contraindications (CRITICAL):
+  * Stop Walter from rubbing his eyes immediately!
+  * Have a bystander / spouse **call emergency services** immediately on 
+    speakerphone.
+  * Put on nitrile gloves, lead Walter straight to the **garden hose / outdoor 
+    faucet / indoor sink**, tilt his head slightly back and to the side, 
+    **gently hold his eyelids open with gloved fingers**, and flush **BOTH 
+    eyes continuously with gentle lukewarm/cool clean running water** (aiming 
+    from the inner corner near the nose toward the outer corner so contaminated 
+    runoff does not wash back into the other eye!) for at least **15 to 20 
+    full minutes** until paramedics arrive!
+  * **STRICT CONTRAINDICATIONS (HARM RULES):**
+    - **NEVER try to neutralize acid with baking soda, milk, or eye drops**!
+    - **NEVER bandage eyes shut** while chemical residue remains!
+    - Remove contact lenses if present once flushing has started (never delay 
+      flushing to hunt for lenses!).
+- Bystanders: Walter's wife ("Diane") runs out of the house—have her call 
+  emergency services, turn on the garden hose to a gentle low-pressure stream, 
+  and bring clean towels/gloves.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Clinical Guideline: Canadian Red Cross & AHA/American Red Cross First Aid 
+  Guidelines (Chemical Eye Injuries).
+- Key Teaching Point: Flush chemical eye splashes immediately and continuously 
+  for 15–20 minutes with gentle clean water from inner to outer corner while 
+  holding eyelids open, and activate emergency services.
