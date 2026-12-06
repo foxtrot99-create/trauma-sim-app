@@ -1,0 +1,70 @@
+SCENARIO 77: UNDERGROUND HIGH-VOLTAGE CABLE STRIKE / ARC FLASH (BURNABY, BC)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Urban commercial trenching & duct-bank excavation, Burnaby, BC.
+- Weather & Conditions: +12°C, overcast, damp soil around 1.2m shallow 
+  excavation trench beside hydro duct bank.
+- EMS Response Times: BC EHS ground ALS out of Burnaby is 8 minutes away.
+- Initial Alert: Construction foreman yells on radio / phone: "Medic to East 
+  Trench! Jackhammer hit an unmarked 12kV hydro feeder—huge flash! Worker 
+  got blown out of the ditch!" Medic starts 55m away at site office.
+- Site Hazards (LETHAL TRAP): Energized 12kV underground electrical cable! 
+  Medic MUST maintain at least a **10-meter (33-foot) exclusion zone** from 
+  the trench/jackhammer until BC Hydro / utility emergency crew confirms 
+  feeder locked out and de-energized! (Foreman confirms worker was thrown 
+  12 meters clear onto dry asphalt sidewalk outside the 10m hazard zone, and 
+  BC Hydro is en route to de-energize trench.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Marco", 35-year-old male civil laborer wearing melted synthetic 
+  high-vis vest over cotton shirt, jeans, hard hat (scorched), safety 
+  glasses (pitted), and insulated work boots.
+- Mechanism: Pneumatic jackhammer bit pierced an energized 12.5kV concrete-
+  encased feeder cable, triggering a massive electrical arc flash and blast 
+  wave that burned the worker's face, hands, and chest and threw him 4 meters 
+  clear of the trench.
+- Hidden Injuries:
+  1. Partial-thickness (2nd-degree) and focal full-thickness (3rd-degree) 
+     arc-flash thermal burns to face, neck, anterior chest, and bilateral 
+     hands/forearms (~18% TBSA; melted synthetic vest adhered to shirt).
+  2. High risk of occult cardiac arrhythmia (ventricular ectopy / atrial 
+     fibrillation) from electrical/arc surge.
+  3. Suspected cervical/thoracic spine injury from 4m blast ejection + mild 
+     upper airway thermal irritation (singed facial hair, hoarse cough).
+- Baseline Vitals (at T+02:00, outside 10m zone):
+  * Mental Status: GCS 14 (E3 V5 M6) — dazed, ringing ears, coughing, 
+    complaining of severe burning pain in hands and face.
+  * Airway: Patent currently, raspy voice from hot arc gas inhalation.
+  * Breathing: RR 26 shallow; SpO2 93% on room air, rising to 98% on 15 LPM 
+    NRB.
+  * Circulation: HR 136 irregular (frequent premature ventricular contractions); 
+    BP 148/90.
+  * Skin: Blistering, charred burns on face, neck, chest, and hands; melted 
+    plastic vest fibers stuck to chest shirt.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Scene Safety + Cardiac + Airway Priorities:
+  * Stay strictly >10m clear of trench until BC Hydro confirms power dead.
+  * Maintain C-spine precautions (blast ejection), administer 15 LPM NRB O2, 
+    apply AED/monitor pads immediately in anticipation of ventricular 
+    fibrillation/arrest, and alert Burnaby ALS early for 12-lead ECG and 
+    early airway intubation!
+  * Cut away smoldering clothing around melted synthetic fabric (NEVER pull 
+    melted plastic off burned skin!), remove rings/watch immediately, and 
+    cover burns with dry sterile burn sheets.
+- Deterioration Timer: At T+08:00, if high-flow O2 and calm supine care are 
+  delayed, patient develops sustained ventricular tachycardia with pulse 
+  (HR 170, BP 84/50) requiring immediate ALS cardioversion/antiarrhythmics.
+- Bystanders: Foreman ("Tony") and traffic flagger ("Sam") are ready to 
+  keep crew >10m back from trench and flag BC EHS / BC Hydro at the street.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: July 2021 — Urban utility excavation site, Lower Mainland, BC.
+- Official Reference: WorkSafeBC & Technical Safety BC Incident Investigation 
+  Summary (Underground High-Voltage Cable Contact & Arc Flash).
+- What Actually Happened: A worker breaking concrete in an excavation struck 
+  an energized underground distribution cable, causing a severe arc flash 
+  and blast wave that threw him clear of the trench.
+- Actual Real-World Outcome: The worker survived with severe flash burns 
+  and transient cardiac ectopy following strict exclusion-zone management, 
+  early airway protection, and burn unit surgery.
