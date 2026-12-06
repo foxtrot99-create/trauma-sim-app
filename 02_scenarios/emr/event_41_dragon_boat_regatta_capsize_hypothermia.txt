@@ -1,0 +1,62 @@
+SCENARIO 41: DRAGON BOAT REGATTA COLD-WATER CAPSIZE / HYPOTHERMIA (DOCK)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Municipal riverfront / lake marina floating wooden dock during 
+  spring dragon boat regatta.
+- Weather & Conditions: +9°C (48°F) air, brisk wind (25 km/h / 15 mph), 
+  +10°C (50°F) cold river water; heated medical tent 40m up dock ramp; 
+  on-site ALS unit 3 minutes away.
+- Initial Alert: Safety rescue boat yells over marine/event radio: "Event 
+  Medic to South Floating Dock! Boat 6 swamped in the wind—we pulled a 
+  58-year-old paddler out after 6 minutes in the water! He's shivering 
+  violently, slurring words, and fumbling his hands!"
+- Site Hazards: Wet, rocking floating dock—keep crew back off the narrow 
+  finger dock and transfer patient smoothly to the heated medical tent.
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Raymond", 58-year-old male paddler wearing soaked synthetic 
+  racing jersey, wet fleece vest, shorts, and water shoes (wearing PFD).
+- Mechanism: Cold-water immersion (+10°C / 50°F) + wind chill caused **mild-to-
+  moderate systemic hypothermia** (core temp ~34.2°C / 93.6°F) with early 
+  "afterdrop" risk if handled roughly or stood upright!
+- Hidden Clinical State:
+  1. Mild-to-Moderate Hypothermia (Swiss Stage I–II): Shivering intensely, 
+     slurred speech (dysarthria), clumsy/ataxic movements ("the umbles"—
+     stumbles, mumbles, fumbles), pale cold skin, tachycardia (**HR 112**), 
+     and normal blood glucose (**5.4 mmol/L / 97 mg/dL**).
+  2. High risk of core temperature "afterdrop" and ventricular arrhythmia if 
+     made to walk, rubbed vigorously, or given hot shower/immersion!
+- Baseline Vitals (at T+01:30):
+  * Mental Status: GCS 14 (E4 V4 M6) — alert, slurring words, clumsy, 
+    shivering violently.
+  * Airway & Breathing: Patent airway; RR 22; SpO2 94% on room air (cold 
+    fingers cause poor pulse-ox waveform—check forehead/earlobe or warm 
+    hand!), rising to 99% on 15 LPM NRB.
+  * Circulation: HR 112 regular (vasoconstricted radial pulse—check brachial/
+    carotid if faint); BP 134/84; Tympanic/Core Temp **34.2°C (93.6°F)**; 
+    BGL **5.4 mmol/L (97 mg/dL)**.
+  * Skin: Pale, ice-cold, wet.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Gentle Horizontal Handling + Passive/Active External Rewarming (CRITICAL):
+  * **Afterdrop & Arrhythmia Prevention:** Keep Raymond **lying flat horizontal** 
+    (do NOT make him walk up the dock ramp—carry gently via stretcher/cot 
+    into the **heated medical tent (+24°C / 75°F)**!).
+  * Cut/remove all wet clothing gently, pat skin dry with warm towels, wrap 
+    in **dry insulated blankets / vapor barrier** (head covered!), and apply 
+    **active external heat packs** (wrapped in cloth—never directly on bare 
+    skin!) strictly to the **core trunk (chest, back, armpits, groin—NOT 
+    hands and feet, which sends cold peripheral blood back to the heart!)**.
+  * **Strict Contraindications:** NEVER rub or massage cold limbs, NEVER give 
+    alcohol or caffeine, and NEVER force hot drinks if slurring/drowsy.
+  * Administer **15 LPM NRB O2**, apply cardiac monitor/AED pads proactively, 
+    and call **on-site ALS for warm IV fluids and hospital rewarming**.
+- Bystanders: Safety boat crew ("Jake" and "Dan") are calm and ready to 
+  carry cot up ramp and bring warm blankets/heat packs.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Event Medicine & Marine Rescue Standard: Cold-Water Immersion Hypothermia 
+  & Afterdrop Prevention.
+- Key Teaching Point: Handle hypothermic patients gently and horizontally, 
+  strip wet clothes, insulate the head/body, apply wrapped heat packs to the 
+  core trunk only, and avoid rubbing extremities.
