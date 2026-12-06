@@ -1,0 +1,62 @@
+SCENARIO 69: APARTMENT STOVE SMOKE INHALATION / AIRWAY THERMAL BURN (HALLWAY)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Apartment building carpeted corridor outside Apt 3B (smoke alarm 
+  blaring, hallway clear of heavy smoke, apartment door closed behind victim).
+- Weather & Conditions: +21°C (70°F) indoors; building fire alarm pulled, 
+  first-aid kit in hallway cabinet.
+- EMS Response Times: Local EMS / paramedics & Fire Department are 7 minutes 
+  away upon call.
+- Initial Alert: A neighbor helps a coughing 34-year-old man into the hallway 
+  as smoke seeps under Apt 3B's closed door: "Help! He tried to carry a 
+  burning frying pan to the sink and breathed in a blast of flame and thick 
+  smoke—his voice sounds super raspy and he's coughing up black soot!"
+- Site Hazards: Active apartment kitchen fire behind closed door! **NEVER 
+  re-enter the burning apartment**, ensure the apartment door is pulled closed 
+  (not locked), pull the building fire alarm if not active, and move the 
+  patient toward the fresh-air stairwell/exit lobby if smoke thickens!
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Devon", 34-year-old male wearing t-shirt and jeans.
+- Mechanism: Superheated grease-fire flare-up and thick smoke inhalation 
+  caused **acute upper-airway thermal inhalation injury** (singed eyebrows/
+  nasal hairs, soot around nostrils/mouth, hoarse raspy voice, dry barking 
+  cough, developing laryngeal swelling!) plus superficial facial erythema 
+  and minor partial-thickness scald/flash burn on right forearm (~4% TBSA).
+- Hidden Clinical State:
+  1. Life-Threatening Upper-Airway Inhalation Burn: Hoarse voice, singed nasal 
+     hairs, black soot in sputum, rapid labored breathing (~28/min), high risk 
+     of rapid throat swelling and airway closure within 8–10 minutes!
+  2. Minor superficial/partial-thickness burn on right forearm (~4% TBSA).
+- Baseline Observations (at T+01:30):
+  * Responsiveness: Awake, anxious, sitting against hallway wall coughing 
+    hoarsely, speaking in strained raspy 2–3 word phrases ("Throat... burning... 
+    hard to breathe...").
+  * Airway & Breathing: Threatened airway — hoarse voice, singed nasal hairs, 
+    soot around mouth; rapid breathing (~28/min).
+  * Circulation: Rapid radial pulse (~128 bpm); flushed/sweaty skin.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Immediate Emergency Services + Upright Positioning + Burn Care (CRITICAL):
+  * **Immediate Emergency Activation:** Have a neighbor **call emergency services** 
+    immediately and report **both an apartment fire AND a burn victim with 
+    hoarse voice / smoke inhalation airway swelling**!
+  * **Airway Positioning:** Move Devon out of any hallway smoke into clean 
+    fresh air (stairwell landing / building lobby), keep him **sitting upright 
+    in a comfortable leaning-forward posture** (NEVER force him to lie flat 
+    supine, which worsens airway swelling and breathing distress!), loosen 
+    tight collar clothing, and monitor breathing continuously (be ready for 
+    CPR/AED if airway closes before paramedics arrive).
+  * **Forearm Burn Care:** Remove watch/rings from his right wrist/hand 
+    immediately before swelling starts, cool the minor right forearm burn 
+    with **clean cool water** for 10–15 minutes if available without delaying 
+    airway monitoring, and cover loosely with a dry sterile dressing.
+- Bystanders: Neighbor ("Sam") is calm and ready to call emergency services, 
+  alert building residents to evacuate, and guide Fire/EMS to the lobby.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Clinical Guideline: Canadian Red Cross & AHA/American Red Cross First Aid 
+  Guidelines (Inhalation Burns & Smoke Exposure).
+- Key Teaching Point: Singed nasal hairs, soot around the mouth, and a hoarse 
+  voice signal life-threatening airway swelling; move to fresh air, keep 
+  sitting upright, and activate emergency services immediately.
