@@ -1,0 +1,67 @@
+SCENARIO 34: UTICA SHALE WELLPAD CRANE OUTRIGGER FLOAT CRUSH (ST. CLAIRSVILLE, OH)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Multi-well natural gas drilling/completion pad near St. Clairsville, 
+  Ohio.
+- Weather & Conditions: 54°F (12°C), light drizzle, soft rain-soaked gravel 
+  pad beside 90-ton mobile hydraulic crane.
+- EMS Response Times: Belmont County ground ALS out of St. Clairsville is 
+  13 minutes away upon calling emergency services.
+- Initial Alert: Crane rigger yells over site radio: "Site Medic to Crane 
+  Pad West! Soft gravel gave way under the front outrigger pad—steel float 
+  slipped and pinned a rigger's right foot and ankle! Operator retracted the 
+  jack and freed him a minute ago, bleeding bad through his boot!"
+- Site Hazards: Crane boom must be stowed/grounded, hydraulic outrigger 
+  controls locked out, and area around soft gravel outrigger blocked off 
+  before medic approaches! (Crane operator confirms boom stowed and hydraulics 
+  locked out when requested.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Tyler", 28-year-old male rigger wearing rain jacket, jeans, 
+  hard hat, and crushed metatarsal steel-toe boot (pinned under outrigger 
+  float for ~3 minutes).
+- Mechanism: Steel outrigger float sank and shifted sideways onto worker's 
+  right ankle and midfoot, causing an open comminuted crush injury and 
+  severing the dorsalis pedis / posterior tibial arterial branches!
+- Hidden Injuries:
+  1. Severe open crush injury to right ankle and midfoot (open fractures of 
+     distal tibia/talus/metatarsals, brisk pulsatile bright-red arterial 
+     bleeding ~700 mL soaking boot/gravel).
+  2. Early Class II–III hemorrhagic shock + 54°F (12°C) wet cold stress.
+- Baseline Vitals (at T+01:30):
+  * Mental Status: GCS 15 — alert, pale, sweating, screaming in severe 10/10 
+    right foot/ankle pain; becomes dizzy/confused (GCS 12) by T+07:30 
+    without tourniquet.
+  * Airway & Breathing: Patent airway; RR 26 rapid; SpO2 95% on room air, 
+    rising to 99% on 15 LPM NRB.
+  * Circulation: HR 132 weak/rapid; BP 92/56 initially, dropping to 76/44 
+    by T+07:30 without tourniquet.
+  * Skin: Pale, wet, cold, diaphoretic.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Tourniquet Priority + Open Crush Splinting (CRITICAL):
+  * Cut/remove the crushed boot and sock carefully to expose the bleeding 
+    right ankle/foot; direct pressure fails to control high-pressure arterial 
+    bleeding from the crushed midfoot/ankle arch.
+  * Medic MUST immediately apply a **CAT windlass tourniquet** 2–3 inches 
+    (5–8 cm) proximal to the ankle on the right lower leg (above the ankle, 
+    avoiding the knee joint—or high and tight on the right thigh) and tighten 
+    until all bright-red arterial bleeding stops completely; log exact time!
+  * Cover open mangled ankle/foot with **moist sterile saline trauma dressings** 
+    (do NOT push protruding bone ends back in!), splint gently in a padded 
+    box/pillow splint, move via scoop stretcher into warm medical truck 
+    (70°F / 21°C), strip wet rain gear, wrap in **warm blankets**, administer 
+    **15 LPM NRB O2**, and hand off to **emergency services / St. Clairsville ALS**!
+- Bystanders: Crane operator ("Dan") and signalman ("Sam") are calm and 
+  ready to fetch trauma kit/scoop stretcher and guide St. Clairsville ALS.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: September 2020 — Oil & gas completion pad, Utica Shale, OH.
+- Official Reference: U.S. OSHA Fatality and Catastrophe Investigation 
+  Summary (Mobile Crane Outrigger Cribbing Shift Crush).
+- What Actually Happened: Soft rain-saturated soil caused a crane outrigger 
+  pad to shift during setup, pinning a rigger's lower leg/foot before the 
+  operator retracted the cylinder.
+- Actual Real-World Outcome: Coworkers applied an emergency tourniquet and 
+  transferred the worker to Wheeling/Pittsburgh trauma surgery. The worker 
+  survived with limb salvage. OSHA enforced engineered ground-bearing mats.
