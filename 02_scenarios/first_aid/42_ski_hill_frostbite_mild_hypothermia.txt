@@ -1,0 +1,63 @@
+SCENARIO 42: WINTER TRAIL / SKI LOT FROSTBITE & HYPOTHERMIA (PARKING LOT)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Outdoor snow-covered trailhead / ski area parking lot beside 
+  your warm parked SUV/car.
+- Weather & Conditions: -14°C (7°F), brisk wind, snow on ground; warm heated 
+  vehicle interior (+21°C / 70°F) 5 meters away.
+- EMS Response Times: Local EMS / paramedics are 14 minutes away upon call.
+- Initial Alert: A hiker/snowshoer stumbles toward your car holding his bare 
+  hands under his armpits: "Hey, I lost my mittens an hour ago when I got 
+  turned around on the ridge—my fingers are completely numb and hard, and I 
+  can't stop shivering!"
+- Site Hazards: Freezing wind exposure (-14°C / 7°F) — must move patient 
+  into warm shelter immediately before removing wet gloves/socks.
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Liam", 31-year-old male wearing damp fleece jacket, snow pants, 
+  wool hat, and wet boots (bare hands/fingers exposed to wind).
+- Mechanism: Prolonged cold/wind exposure caused mild systemic hypothermia 
+  (uncontrollable shivering, slurred/fumbling speech, clumsy hands) and 
+  deep frostbite to all fingers on both hands (waxy white, hard, completely 
+  numb digits).
+- Hidden Clinical State:
+  1. Mild hypothermia (shivering vigorously, alert/oriented though slightly 
+     slowed, pale/cold skin).
+  2. Deep frostbite of bilateral fingers (white/greyish-yellow waxy skin, 
+     hard/wooden feel, zero sensation—tissue still frozen).
+- Baseline Observations (at T+01:30):
+  * Responsiveness: Alert and oriented (GCS 15), shivering uncontrollably, 
+    clumsy/fumbling with zippers.
+  * Airway & Breathing: Patent airway; slightly rapid breathing (~22/min).
+  * Circulation: Rapid radial pulse (~110 bpm); pale, cold skin; fingers 
+    white, waxy, and rock-hard.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Warm Shelter + Strict Frostbite Contraindications (CRITICAL):
+  * Immediately move Liam out of the wind into your **warm vehicle (+21°C / 
+    70°F)** and have a bystander/yourself call emergency services (or transport 
+    to nearby medical clinic if EMS delayed and warm vehicle ready—calling EMS 
+    is standard first-aid priority).
+  * Remove wet jacket/hat/gloves gently, remove any rings/watch from his 
+    fingers immediately before swelling begins, and wrap his torso/core in 
+    **dry warm blankets/coats**.
+  * **STRICT FROSTBITE CONTRAINDICATIONS (HARM RULES):**
+    - **NEVER rub, massage, or slap frostbitten skin** (ice crystals inside 
+      cells shred tissue like broken glass!).
+    - **NEVER apply snow/ice** or expose frozen fingers to **direct dry 
+      radiant heat** (such as car heater vents, campfires, or heating pads—
+      causes severe burns on numb tissue!).
+    - **DO NOT thaw frozen digits** in warm water unless guaranteed zero 
+      chance of refreezing before hospital care (refreezing thawed tissue 
+      causes catastrophic necrosis!).
+  * **Correct Frostbite Care:** Gently place **dry sterile gauze pads** 
+    between his frozen fingers to prevent skin-to-skin friction, wrap hands 
+    loosely in bulky dry dressings/mittens, and offer warm sweet non-alcoholic, 
+    non-caffeinated drinks if fully alert and not nauseous.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Clinical Guideline: Canadian Red Cross & AHA/American Red Cross First Aid 
+  Guidelines (Frostbite & Hypothermia).
+- Key Teaching Point: Move cold-emergency victims to warm shelter, insulate 
+  the core, separate frostbitten digits with dry sterile gauze, and never rub 
+  frozen tissue or apply direct heater-vent heat.
