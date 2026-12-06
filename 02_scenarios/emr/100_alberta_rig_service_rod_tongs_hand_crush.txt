@@ -1,0 +1,72 @@
+SCENARIO 100: SERVICE RIG HYDRAULIC ROD TONGS CRUSH (DRAYTON VALLEY, AB)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Workover / well-servicing rig pad near Drayton Valley, Alberta.
+- Weather & Conditions: -9°C, light snow, icy workover rig floor 1.5m above 
+  rig matting beside hydraulic sucker-rod tongs.
+- EMS Response Times: Ground ALS out of Drayton Valley is 22 minutes away.
+- Initial Alert: Service rig driller yells over site radio: "Medic to the 
+  rig floor! Floorhand's hand got caught in the hydraulic rod tongs—crew 
+  reversed the jaws and got him free, bleeding bad!" Medic starts 45m away 
+  in heated MTC.
+- Site Hazards: Hydraulic power pack to rod tongs must be shut off/locked 
+  out, wellhead BOPs closed, and rig floor walkway sanded/safe before medic 
+  climbs stairs. (Driller confirms hydraulics locked out and well secure.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Tyler", 23-year-old male service rig floorhand wearing winter 
+  FR coveralls, hard hat, safety glasses, torn leather/impact glove on 
+  right hand, and winter boots.
+- Mechanism: While latching hydraulic sucker-rod tongs onto a rod string 
+  without keeping hands on the safety handles, the tong jaws rotated and 
+  crushed the worker's right hand and wrist against the backup wrench.
+- Hidden Injuries:
+  1. Severe mangling crush/degloving injury to right hand and distal wrist 
+     (open comminuted fractures of 2nd–5th metacarpals and distal radius, 
+     traumatic partial amputation of right ring and little fingers, brisk 
+     arterial/venous hemorrhage from palmar/ulnar arteries ~650 mL).
+  2. Acute pain-driven presyncope / early Class II–III hemorrhagic shock + 
+     -9°C cold exposure.
+- Baseline Vitals (at T+02:00):
+  * Mental Status: Alert, pale, sweating, hyperventilating, agonizing 10/10 
+    right hand pain (GCS 15); becomes dizzy/presyncopal (GCS 13) by T+08:00 
+    if bleeding continues.
+  * Airway: Patent.
+  * Breathing: RR 28 rapid; SpO2 95% on room air, rising to 99% on 15 LPM 
+    NRB.
+  * Circulation: HR 130 weak/rapid; BP 94/58 initially, dropping to 78/46 
+    by T+08:00 without tourniquet.
+  * Skin: Pale, cold, clammy; right hand severely deformed and spurting 
+    bright-red blood through soaked rag.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Tourniquet + Amputated Tissue Care Priority (CRITICAL):
+  * Direct pressure fails to stop brisk arterial bleeding from the crushed 
+    palmar/ulnar arch. Medic MUST apply a CAT tourniquet 5–8 cm proximal to 
+    the wrist on the right forearm (avoiding elbow joint) until all arterial 
+    bleeding stops completely; record exact time.
+  * Wrap partially amputated digits gently in moist sterile saline gauze, 
+    cover entire crushed hand in bulky sterile trauma dressing, and splint 
+    forearm/hand in position of function. (If any completely detached digit 
+    tissue is recovered, wrap in moist sterile gauze, seal in watertight 
+    plastic bag, and place on top of ice—never directly on ice or submerged!)
+  * Move patient carefully down rig stairs into heated MTC (+21°C), place 
+    supine with warm blankets, administer 15 LPM NRB O2, and expedite ALS 
+    handover for hand microsurgery transfer.
+- Untreated Hemorrhage Timer: Without tourniquet within 8 minutes, patient 
+  progresses to Class IV shock by T+12:00.
+- Bystanders: Rig driller ("Wade") and derrickhand ("Cole") are ready to 
+  hold dressings, carry trauma bags, and drive/guide Drayton Valley ALS.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: February 2021 — Well-servicing rig pad near Drayton 
+  Valley, Alberta.
+- Official Reference: Alberta OHS Incident Investigation Summary & Energy 
+  Safety Canada Alert (Hydraulic Sucker-Rod Tongs Hand Crush).
+- What Actually Happened: During rod-running operations on a service rig, 
+  a floorhand's hand was caught between closing hydraulic rod tongs and 
+  the backup assembly before the driller reversed controls.
+- Actual Real-World Outcome: Coworkers locked out hydraulics, applied an 
+  emergency tourniquet/pressure dressing, and transported the worker to 
+  meet EMS. He survived and underwent reconstructive hand surgery in 
+  Edmonton.
