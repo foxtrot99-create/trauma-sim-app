@@ -1,0 +1,69 @@
+SCENARIO 85: PATIO SLIDING GLASS DOOR COLLISION / NECK LACERATION (HOME)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Residential living room beside shattered tempered glass patio 
+  doorway.
+- Weather & Conditions: +20°C (68°F) indoors, bright lighting, shattered 
+  glass granules on hardwood floor; home first-aid kit (nitrile gloves, 
+  sterile trauma gauze, roller bandages) on kitchen counter 5 meters away.
+- EMS Response Times: Local EMS / paramedics are 8 minutes away upon call.
+- Initial Alert: A homeowner yells from the living room: "Help! My brother 
+  didn't see the clean patio glass door was closed and walked straight 
+  through it—a shard sliced the side of his neck and it's bleeding steady!"
+- Site Hazards: Broken glass scattered across floor around doorway (clear 
+  a safe glass-free patch of floor or step onto clean carpet before kneeling; 
+  put on nitrile gloves before touching blood).
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Lucas", 30-year-old male wearing t-shirt and jeans, sitting 
+  against living room sofa clutching a blood-soaked kitchen towel to the 
+  left side of his neck (no glass shard embedded in wound).
+- Mechanism: Deep 5 cm laceration across left lateral lower neck lacerating 
+  the **external jugular vein** (~500 mL dark-red continuous venous bleeding—
+  **high risk of fatal air embolism** if neck vein is left open to air while 
+  sitting upright!).
+- Hidden Clinical State:
+  1. Left Lateral Neck Venous Hemorrhage + Air Embolism Risk: Steady dark-red 
+     bleeding soaking through towel, pale sweaty skin, rapid weak pulse 
+     (~124 bpm), lightheadedness.
+  2. **LETHAL NECK BANDAGE TRAP:** **NEVER wrap a circular bandage or 
+     tourniquet around the neck** (strangles airway and bilateral carotid 
+     arteries to the brain!).
+- Baseline Observations (at T+01:00):
+  * Responsiveness: Alert, pale, terrified, speaking clearly (airway intact) 
+    but feeling dizzy sitting upright.
+  * Airway & Breathing: Patent airway, clear voice; rapid breathing (~24/min) 
+    from panic.
+  * Circulation: Weak, rapid radial pulse (~124 bpm); steady dark-red bleeding 
+    from left side of neck.
+  * Skin: Pale, cool, clammy/diaphoretic.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Flat Supine Positioning + Occlusive Direct Manual Pressure (CRITICAL):
+  * Immediately have the homeowner **call emergency services** on speakerphone 
+    and bring your first-aid kit!
+  * Help Lucas **lie flat supine** on the clean living room floor/rug away 
+    from broken glass (lying flat prevents fainting AND raises venous pressure 
+    in the neck so air cannot be sucked into the open neck vein!).
+  * Put on nitrile gloves, place **sterile gauze + an airtight/non-porous 
+    occlusive dressing** (such as plastic wrap, foil wrapper, or gloved hand 
+    over gauze) directly over the left neck laceration, and maintain **firm, 
+    continuous manual direct pressure** with your gloved fingers until 
+    paramedics arrive!
+  * **STRICT CONTRAINDICATION (HARM RULE):** **NEVER wrap a bandage tightly 
+    around the neck**! (If dressing must be secured while freeing hands, 
+    tape/wrap diagonally under the **opposite armpit/axilla**, never around 
+    the neck!)
+  * Cover Lucas with a warm blanket to prevent shock/chill and monitor 
+    breathing continuously until paramedics arrive.
+- Bystanders: Brother ("Mark") is shaken—give him the clear task of calling 
+  emergency services, bringing the first-aid kit and a blanket, and flagging 
+  paramedics at the front door.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Clinical Guideline: Canadian Red Cross & AHA/American Red Cross First Aid 
+  Guidelines (Neck Lacerations & Life-Threatening Bleeding).
+- Key Teaching Point: Never wrap circumferential bandages around the neck; 
+  lay neck-bleed victims flat supine to prevent air embolism and fainting, 
+  cover with occlusive dressing and gauze, and hold continuous direct manual 
+  pressure.
