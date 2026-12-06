@@ -1,0 +1,61 @@
+SCENARIO 24: HIGHWAY REAR-END COLLISION / OCCULT INTERNAL BLEEDING (ROADSIDE)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Paved suburban highway shoulder after a high-speed T-bone / rear-end 
+  intersection collision.
+- Weather & Conditions: +14°C (57°F), dry pavement, hazard lights flashing, 
+  airbags deployed inside compact sedan pulled onto wide gravel shoulder.
+- EMS Response Times: Local EMS / paramedics are 10 minutes away upon call.
+- Initial Alert: You pull over safely behind a two-car collision; a 36-year-old 
+  driver has unbuckled himself and is standing beside his crumpled driver's 
+  door holding his left side: "I'm okay, just got the wind knocked out of 
+  me... actually I'm feeling really dizzy."
+- Site Hazards: Park well off roadway with hazards on, confirm both vehicle 
+  ignitions are off and traffic is clear of the shoulder before approaching.
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Brian", 36-year-old male driver wearing a t-shirt and jeans.
+- Mechanism: Side-impact / high-energy collision deployed side curtain airbags 
+  and drove the lap/shoulder seatbelt forcefully into his left upper abdomen 
+  and ribs.
+- Hidden Injuries:
+  1. Blunt splenic laceration with significant occult internal abdominal 
+     bleeding (left upper abdominal tenderness/guarding, diagonal seatbelt 
+     bruising across chest/abdomen, left shoulder-tip pain).
+  2. Closed fractures of left lower ribs (ribs 8–10) + possible spinal strain.
+  3. Decompensating internal hemorrhagic shock (looks "walkie-talkie" at 
+     T+01:00, then crashes rapidly by T+06:00!).
+- Baseline Observations (at T+01:30):
+  * Responsiveness: Alert initially, pale, anxious, rubbing left upper belly 
+    and left shoulder; becomes dizzy, yawn-prone, and confused by T+06:30.
+  * Airway & Breathing: Patent airway; shallow, guarded breathing (~24/min) 
+    due to left rib pain.
+  * Circulation: Rapid, progressively weaker radial pulse (~124 bpm); no 
+    external bleeding visible.
+  * Skin: Pale, cool, clammy/diaphoretic.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Recognizing Occult Internal Bleeding + Shock Care (CRITICAL):
+  * Even though there is zero external blood, responder MUST recognize classic 
+    signs of internal bleeding and shock (high-energy crash + seatbelt sign + 
+    abdominal tenderness + pale/cool/sweaty skin + rapid weak pulse + dizziness).
+  * Immediately have bystander call emergency services and report suspected 
+    internal bleeding/shock.
+  * Help patient lie down flat supine on a blanket/jacket on the safe shoulder 
+    (prevents fainting/head strike and supports brain perfusion), keep head/neck 
+    still (spinal motion restriction), cover with a blanket/coat to maintain 
+    body warmth, and **strictly withhold all food, water, or Aspirin/pain pills** 
+    (patient will likely need emergency surgery, and ASA worsens internal 
+    bleeding!).
+- Deterioration Trap: If responder lets patient stay standing or gives him 
+  water/Aspirin, patient faints at T+06:00 and deteriorates into severe shock.
+- Bystanders: The other driver ("Lisa", uninjured) is calm and willing to 
+  call emergency services, fetch your car first-aid kit/blanket, and watch 
+  for oncoming traffic.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Clinical Guideline: Canadian Red Cross & AHA/American Red Cross First Aid 
+  Guidelines (Internal Bleeding & Shock Recognition).
+- Key Teaching Point: Post-collision patients can harbor life-threatening 
+  internal hemorrhage despite zero external blood; recognize shock early, 
+  lay supine, keep warm, and give nothing by mouth.
