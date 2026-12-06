@@ -1,0 +1,63 @@
+SCENARIO 38: SKATEBOARD VERT RAMP FALL / OPEN TIBIA-FIBULA FRACTURE (PARK)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Outdoor action-sports festival concrete bowl / vert ramp bottom.
+- Weather & Conditions: +20°C (68°F), dry afternoon; event first-aid tent 
+  30m away; municipal ground ALS 8 minutes away.
+- Initial Alert: Competition announcer / judge calls on event radio: "Event 
+  Medic to the Big Bowl! Skater bailed from 10 feet onto the flat bottom—
+  his lower leg is bent sideways with bone poking through his jeans and 
+  bleeding heavy!"
+- Site Hazards: Pause competition heat immediately so no other skaters drop 
+  into the bowl while medic works on the flat bottom. (Event director 
+  confirms heat paused and bowl clear.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Marcus", 21-year-old male skateboarder wearing helmet (intact, 
+  no head strike), t-shirt, ripped jeans, and skate shoes.
+- Mechanism: High-impact landing onto left lower leg caused an open 
+  comminuted mid-shaft fracture of the left tibia and fibula with brisk 
+  arterial/venous bleeding (~650 mL) and **compromised distal foot perfusion**!
+- Hidden Injuries:
+  1. Open displaced fracture of left tibia/fibula (4 cm open laceration on 
+     anterior-medial shin with exposed bone fragment and steady pulsatile 
+     bleeding).
+  2. Compromised distal perfusion (left foot pale, cool, sluggish capillary 
+     refill >4 seconds, faint/absent dorsalis pedis pulse).
+  3. Early Class II hemorrhagic shock + acute pain hyperventilation.
+- Baseline Vitals (at T+01:30):
+  * Mental Status: GCS 15 — alert, pale, screaming in severe 10/10 left 
+    leg pain, denies head/neck pain.
+  * Airway & Breathing: Patent airway; RR 26 rapid; SpO2 96% on room air, 
+    rising to 99% on 15 LPM NRB.
+  * Circulation: HR 128 weak/rapid; BP 96/62 initially, dropping to 82/50 
+    by T+08:00 without hemorrhage control; **left foot pale/cool with faint 
+    pedal pulse**.
+  * Skin: Pale, cool, sweaty.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Hemorrhage Control + Open Fracture Splinting Rules (CRITICAL):
+  * Cut away jeans around the left lower leg, control brisk arterial/venous 
+    bleeding immediately with sterile trauma dressings and firm direct 
+    pressure around (not directly pressing down on) the protruding bone end—
+    if bleeding persists through saturated gauze beyond 90 seconds, apply a 
+    **CAT tourniquet high and tight on the left thigh** and note exact time!
+  * **Open Fracture & Traction Contraindications:** DO NOT push protruding 
+    bone ends back inside the wound, and **DO NOT apply a traction splint** 
+    (tibia/fibula fracture + open fracture are strict contraindications to 
+    traction splinting!).
+  * Cover exposed bone/wound with **moist sterile saline gauze dressings**, 
+    check baseline distal CMS, **splint the lower leg gently in the exact 
+    position found** using a padded vacuum or rigid box splint, re-check 
+    distal CMS after splinting, administer **15 LPM NRB O2**, keep warm with 
+    blankets, and expedite **municipal ALS transport**!
+- Bystanders: Event judge ("Kyle") and fellow skater ("Devon") are calm 
+  and ready to help hold splint steady, carry scoop stretcher out of bowl, 
+  and flag ALS.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Event Medicine & Orthopedic Trauma Standard: Open Tibia-Fibula Fracture 
+  & Vascular Compromise.
+- Key Teaching Point: Control bleeding first (escalating to a thigh tourniquet 
+  if needed), cover open fractures with moist sterile dressings, avoid 
+  traction splints on lower-leg/open fractures, and splint in position found.
