@@ -1,0 +1,69 @@
+SCENARIO 31: DENVER BASIN PIPELINE TRENCH CAVE-IN / CRUSH SYNDROME (GREELEY, CO)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Gathering pipeline excavation trench near Greeley, Colorado.
+- Weather & Conditions: 41°F (5°C), overcast, damp clay soil around an 
+  unshored 8-foot (2.4m) deep trench; backhoe idling nearby.
+- EMS Response Times: Weld County ground ALS + Technical Trench Rescue out 
+  of Greeley is 14 minutes away upon calling emergency services.
+- Initial Alert: Pipeline foreman yells over site radio: "Site Medic to 
+  Trench Mile 3! East trench wall sloughed in—buried a pipefitter up to his 
+  waist! Crew dug his upper body and legs free with hand shovels a minute 
+  ago, he's screaming in pain!" Medic starts 50 yards away in heated medical truck.
+- Site Hazards (LETHAL TRAP): Unshored trench walls with high secondary 
+  cave-in hazard! Backhoe engine MUST be shut off (eliminates ground vibration!), 
+  ground plates/shoring laid at trench edge, and medic MUST **NEVER enter an 
+  unshored trench**—have crew assist patient smoothly up the access ladder 
+  onto safe ground matting 15 feet back from the trench edge! (Foreman shuts 
+  down backhoe and crew brings patient onto safe matting 15 feet back.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Logan", 31-year-old male pipefitter wearing mud-caked FR coveralls, 
+  hard hat, safety glasses, and steel-toe boots (pinned from waist down under 
+  wet clay for ~7 minutes before dug free).
+- Mechanism: High-weight wet soil compression across pelvis and bilateral 
+  thighs/lower legs for 7 minutes, causing **bilateral lower-extremity crush 
+  syndrome** and **unstable lateral-compression pelvic fracture**!
+- Hidden Injuries:
+  1. Unstable lateral-compression pelvic ring fracture with occult retroperitoneal 
+     hemorrhage (~950 mL internal blood loss).
+  2. Bilateral thigh/calf crush syndrome (rock-hard swollen thighs, reperfusion 
+     hyperkalemia and rhabdomyolysis risk upon release!).
+  3. Decompensating Class II–III hemorrhagic shock + 41°F (5°C) wet cold stress.
+- Baseline Vitals (at T+01:30, on safe matting 15 ft back):
+  * Mental Status: GCS 15 — alert, pale, shivering, agonizing 10/10 hip and 
+    bilateral leg pain; becomes lethargic (GCS 12) by T+08:30 without pelvic 
+    stabilization.
+  * Airway & Breathing: Patent airway; RR 26 shallow; SpO2 94% on room air, 
+    rising to 99% on 15 LPM NRB.
+  * Circulation: HR 132 weak/rapid; BP 92/56 initially, dropping to 76/44 
+    by T+08:30 without pelvic binder.
+  * Skin: Pale, wet, cold, diaphoretic.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Trench Safety + Pelvic Binder + Crush Syndrome Cardiac Monitoring (CRITICAL):
+  * **Scene Safety:** Never step into an unshored trench; shut down nearby 
+    heavy equipment to stop vibration.
+  * **Pelvic Stabilization:** Apply a **commercial pelvic binder (SAM Pelvic 
+    Sling)** centered directly over the **greater trochanters (hips)** and 
+    bind knees/ankles softly with cravats! (**NEVER spring/rock the pelvis** 
+    and **NEVER apply traction splints**!)
+  * **Crush Syndrome Protocol:** Apply **AED / cardiac monitor pads proactively** 
+    (7-minute bilateral lower-body crush release risks hyperkalemic cardiac 
+    arrhythmias!), lift via **scoop stretcher** into heated medical truck 
+    (70°F / 21°C), strip wet muddy outer clothes, wrap in **warm blankets**, 
+    administer **15 LPM NRB O2**, and alert **emergency services / Greeley ALS** 
+    for 12-lead ECG and aggressive IV normal saline resuscitation!
+- Bystanders: Pipeline foreman ("Hank") and two laborers ("Jake" and "Sam") 
+  are calm and ready to carry scoop stretcher and guide Greeley ALS.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: October 2020 — Pipeline excavation project, DJ Basin, CO.
+- Official Reference: U.S. OSHA National Emphasis Program on Trenching and 
+  Excavation Investigation Summary.
+- What Actually Happened: A trench wall collapsed onto a worker installing 
+  pipe in an unshored excavation, pinning his lower body before coworkers 
+  shoveled him free.
+- Actual Real-World Outcome: The worker survived with a pelvic fracture and 
+  crush injury following rapid pelvic binding, warming, and trauma surgery 
+  in Greeley. OSHA enforced trench shields/sloping and vibration exclusion.
