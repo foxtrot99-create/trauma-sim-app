@@ -1,0 +1,64 @@
+SCENARIO 83: PARK TRAIL JOGGER ANKLE ROLL / MUSCULOSKELETAL SPLINTING (TRAIL)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Packed-dirt neighborhood park walking/jogging path beside bench.
+- Weather & Conditions: +18°C (64°F), sunny afternoon; your daypack first-aid 
+  kit (elastic wrap bandage, triangular bandages, cold pack, gauze) on bench.
+- EMS Response Times: Urgent care / clinic transport by friend or EMS (8 mins).
+- Initial Alert: A jogger sitting on a park bench waves you over: "Hey, do 
+  you know first aid? I stepped into a tree-root rut while running and rolled 
+  my left ankle hard—I heard a pop and I can't put any weight on it!"
+- Site Hazards: Scene is safe on park bench beside trail; keep dogs/cyclists 
+  clear.
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Chloe", 29-year-old female jogger wearing athletic shorts, t-shirt, 
+  crew sock, and running shoe on left foot.
+- Mechanism: Severe inversion ankle twist during running, causing a **Grade 
+  III lateral ankle ligament sprain vs. nondisplaced distal fibular avulsion 
+  fracture** (cannot bear weight for 4 steps, rapid lateral ankle swelling/
+  bruising, **intact strong left pedal pulse and warm pink toes**!).
+- Hidden Clinical State:
+  1. Severe Musculoskeletal Ankle Injury (Sprain vs. Closed Fracture): Marked 
+     lateral malleolus swelling, tender over bone edge, inability to bear 
+     weight, **intact strong left dorsalis pedis pulse**, normal capillary 
+     refill <2 seconds, intact toe movement and sensation.
+  2. No head, neck, or other injuries (caught herself on bench).
+- Baseline Observations (at T+01:30):
+  * Responsiveness: Alert, grimacing in moderate-to-severe 7/10 left ankle 
+    pain (GCS 15).
+  * Airway & Breathing: Patent airway; normal breathing (~18/min).
+  * Circulation: Strong radial pulse (~96 bpm); **strong left foot pulse 
+    and warm pink toes**.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Distal CMS Check + RICE / Immobilization Protocol (CRITICAL):
+  * Untie and gently slide off her left running shoe and sock **immediately** 
+    before swelling traps the foot!
+  * Check baseline distal **circulation, sensation, and movement (CMS)** in 
+    her left toes/foot (warmth, color, pulse/capillary refill, toe wiggle, 
+    touch sensation).
+  * **RICE / Immobilization Sequence:**
+    1. **Rest & Immobilize:** Keep her seated/lying with zero weight-bearing 
+       on the injured ankle, and apply a **supportive padded splint or figure-
+       eight elastic compression wrap** snug enough to support without cutting 
+       off circulation!
+    2. **Ice / Cold Pack:** Apply a **wrapped cold pack** (never bare ice 
+       directly on skin!) over the swollen ankle for up to 20 minutes to 
+       reduce pain and swelling.
+    3. **Elevate:** Prop the injured ankle gently above heart level on a 
+       folded jacket/backpack on the bench.
+  * **Re-check distal CMS** in her toes immediately after wrapping/splinting 
+    (loosen wrap immediately if toes become cold, pale, blue, or tingly!), 
+    and arrange a ride with her friend/family to urgent care/ER for X-ray 
+    evaluation (Ottawa Ankle Rules: inability to bear weight + bony tenderness 
+    requires X-ray to rule out fracture!).
+- Bystanders: Jogging partner ("Maya") is calm and ready to bring her car 
+  to the park trailhead to drive Chloe to urgent care.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Clinical Guideline: Canadian Red Cross & AHA/American Red Cross First Aid 
+  Guidelines (Sprains, Strains & Closed Musculoskeletal Injuries — RICE).
+- Key Teaching Point: Remove footwear early before swelling peaks, check 
+  distal CMS before and after wrapping/splinting, apply Rest, Immobilize, 
+  Cold (wrapped), and Elevation, and refer for X-ray when unable to bear weight.
