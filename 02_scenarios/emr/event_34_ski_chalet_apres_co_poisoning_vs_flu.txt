@@ -1,0 +1,61 @@
+SCENARIO 34: SKI RESORT LODGE APRES-SKI CARBON MONOXIDE POISONING (CHALET)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Mountain ski resort base-lodge rental cabin / hospitality suite 
+  during winter weekend festival.
+- Weather & Conditions: -8°C (18°F) outside, heavy snow bank piled against 
+  exterior mechanical room exhaust vent; +22°C (72°F) warm inside suite.
+- EMS Response Times: Resort ALS ambulance is 5 minutes away upon radio call.
+- Initial Alert: Resort guest services calls event medical dispatch: "Event 
+  Medic to Cabin 12! Four skiers came in from the slopes complaining of 
+  throbbing headaches, nausea, and dizziness—they think they caught stomach 
+  flu or altitude sickness, and one guy just fainted in the hallway!"
+- Site Hazards (CRITICAL): Snow-blocked furnace/water-heater exhaust vent 
+  backing up **carbon monoxide (CO) gas** into the cabin! Multi-patient 
+  headache + nausea + syncope indoors = **classic CO poisoning**! Medic MUST 
+  immediately evacuate **all four occupants** out of the cabin into fresh 
+  outdoor air (and shut off furnace/open doors from outside) before treating!
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Marcus" (primary patient who fainted), 33-year-old male wearing 
+  ski pants and thermal base layer, plus 3 symptomatic friends ("Jen", 
+  "Kyle", "Sam" — all complaining of headache and nausea).
+- Mechanism: Heavy snowfall blocked the exterior gas-furnace vent pipe, 
+  filling the cabin with lethal colorless, odorless carbon monoxide gas.
+- Hidden Clinical State:
+  1. Acute moderate-to-severe carbon monoxide (CO) poisoning in Marcus 
+     (confused/drowsy GCS 12, pounding headache, nausea/vomiting, chest 
+     tightness) and mild-to-moderate CO toxicity in his 3 companions.
+  2. **Pulse Oximetry Trap:** SpO2 reads **99%** on standard pulse oximeter 
+     despite severe cellular hypoxia (pulse oximeters cannot tell COHb from 
+     oxyhemoglobin!).
+- Baseline Vitals (at T+01:30, once evacuated outdoors into fresh air / 
+  heated medical van):
+  * Mental Status: GCS 12 (E3 V4 M5) — drowsy, confused, slurred speech, 
+    complaining of severe headache and nausea.
+  * Airway & Breathing: Patent airway (high vomiting risk—keep suction ready); 
+    RR 24; SpO2 reads **99%** (false normal!).
+  * Circulation: HR 132 regular; BP 146/88; Blood Glucose 5.5 mmol/L (99 mg/dL).
+  * Skin: Pale/flushed, diaphoretic, shivering in -8°C outdoor air.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Immediate Evacuation + High-Flow 100% O2 Regardless of SpO2 (CRITICAL):
+  * Evacuate ALL FOUR guests out of the cabin immediately into fresh air / 
+    the warm event medical transport van (+21°C / 70°F) and call **resort 
+    ALS + Fire Department (HazMat/CO meter)**!
+  * **Pulse Ox Trap:** Administer **15 LPM NRB 100% O2 immediately** to Marcus 
+    (and high-flow O2 to his 3 symptomatic friends as supplies allow) **despite 
+    the 99% SpO2 reading**!
+  * Place Marcus in the **recovery position (on his side)** because at T+05:30 
+    he vomits once—recovery position keeps his airway completely clear! Wrap 
+    all patients in warm blankets against the -8°C cold.
+- Bystanders: Friends ("Jen", "Kyle", "Sam") are mildly symptomatic with 
+  headaches—keep them seated in fresh warm air/medical van on O2 so they don't 
+  re-enter the cabin.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Event Medicine & Environmental Standard: Multi-Patient Carbon Monoxide 
+  Poisoning & Pulse Oximetry Limitation.
+- Key Teaching Point: Multiple people indoors with sudden headache, nausea, 
+  and dizziness signals carbon monoxide poisoning until proven otherwise; 
+  evacuate everyone immediately and give 100% NRB O2 despite normal SpO2.
