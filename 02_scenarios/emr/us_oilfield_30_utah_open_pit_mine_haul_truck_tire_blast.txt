@@ -1,0 +1,67 @@
+SCENARIO 30: OPEN-PIT COPPER / GOLD MINE HAUL TRUCK TIRE BLAST (BINGHAM / TOOELE, UT)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Surface heavy-equipment tire shop bay at open-pit mine near 
+  Tooele, Utah.
+- Weather & Conditions: 36°F (2°C) outside; 64°F (18°C) inside heated heavy 
+  tire bay, concrete floor beside giant 57-inch haul-truck tire assembly 
+  inside safety cage.
+- EMS Response Times: Mine site ALS ambulance is 4 minutes away upon emergency 
+  radio call; Salt Lake air-medical helicopter 22 minutes out.
+- Initial Alert: Mine shop supervisor yells over radio: "Mine Medic to Tire 
+  Bay 1! Bead seat blew out while inflating a haul truck tire—tire tech got 
+  blasted backward 15 feet against the tool crib!"
+- Site Hazards: Shop high-pressure air supply line must be shut off/bled 
+  to zero and damaged tire assembly isolated before medic enters bay floor. 
+  (Shop supervisor confirms air lines isolated and bay floor safe.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Bryce", 34-year-old male heavy-equipment tire tech wearing FR 
+  coveralls, hard hat (cracked/knocked off), safety glasses, and steel-toe 
+  boots.
+- Mechanism: Catastrophic multi-piece rim / bead failure at 95 PSI generated 
+  an intense blast wave and threw the worker 4.5 meters (15 feet) backward 
+  into a steel workbench.
+- Hidden Injuries:
+  1. Primary blast lung injury / bilateral pulmonary contusions (coughing 
+     pink-tinged sputum, coarse bilateral crackles, rapid hypoxemia **SpO2 83%**).
+  2. Bilateral tympanic membrane rupture (bleeding from both ear canals, 
+     temporary blast deafness/tinnitus, dizziness).
+  3. Moderate Traumatic Brain Injury (TBI): **GCS 12 (E3 V4 M5)** — confused, 
+     disoriented, 5 cm occipital scalp laceration from steel workbench strike.
+- Baseline Vitals (at T+01:30):
+  * Mental Status: GCS 12 (E3 V4 M5) — confused, disoriented, clutching ears, 
+    coughing blood-tinged sputum.
+  * Airway & Breathing: Patent airway, coughing pink sputum (suction powered 
+    on and ready!); **RR 28 labored**; diffuse bilateral crackles; **SpO2 83%** 
+    on room air, rising to **94%** on 15 LPM NRB.
+  * Circulation: HR 130 regular; BP 116/74.
+  * Skin: Pale, cool, diaphoretic.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Blast Lung + TBI + Ear Trauma Priorities (CRITICAL):
+  * Immediately administer **15 LPM NRB O2**, apply **manual C-spine stabilization 
+    and rigid cervical collar** (15-foot blast throw onto steel bench!), 
+    and keep **suction powered on** for pink frothy sputum.
+  * **Ear Bleeding Contraindication:** Place loose sterile gauze pads over 
+    the bleeding ear canals—**NEVER pack, plug, or irrigate bleeding ear 
+    canals** (blocks drainage and introduces intracranial infection!).
+  * **Ventilation Precaution:** Avoid aggressive positive-pressure BVM 
+    ventilation unless Bryce becomes apneic or RR drops <10 (high airway 
+    pressures in blast lung can trigger fatal arterial air embolism or tension 
+    pneumothorax!).
+  * Cover scalp laceration gently with sterile dressing, keep warm with 
+    blankets, and hand off immediately to **Mine ALS / Air Medical**!
+- Bystanders: Shop supervisor ("Clint") and mechanic ("Sam") are calm and 
+  ready to hold C-spine, bring suction/trauma kit, and guide Mine ALS.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: November 2020 — Surface mining heavy-equipment tire shop, UT.
+- Official Reference: U.S. MSHA Serious Multi-Piece Rim / Tire Explosion 
+  Investigation Summary.
+- What Actually Happened: During inflation of a large off-road haul truck 
+  tire, a bead/rim assembly failed, subjecting a tire technician to severe 
+  blast overpressure and impact trauma.
+- Actual Real-World Outcome: The worker survived with blast lung contusions, 
+  eardrum ruptures, and TBI following immediate high-flow oxygen, spinal 
+  immobilization, and air-medical evacuation to Salt Lake City.
