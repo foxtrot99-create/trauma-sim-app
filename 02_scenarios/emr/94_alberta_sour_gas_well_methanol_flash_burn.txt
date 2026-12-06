@@ -1,0 +1,70 @@
+SCENARIO 94: WELLHEAD METHANOL INJECTION LINE FLASH FIRE (FOX CREEK, AB)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Remote sour gas wellsite lease near Fox Creek, Alberta.
+- Weather & Conditions: -15°C, brisk wind, snow-covered pad beside methanol 
+  injection pump skid and catalytic heater cabinet.
+- EMS Response Times: Ground ALS out of Fox Creek is 26 minutes away; STARS 
+  Air Ambulance out of Grande Prairie is 42 minutes away.
+- Initial Alert: Lease operator yells on site radio: "Medic to Well 11-04! 
+  Methanol tubing split near the catalytic heater—invisible flame flashed 
+  on the operator's jacket and hands! He rolled in the snow!" Medic starts 
+  50m away in heated MTC.
+- Site Hazards: Methanol injection pump and catalytic heater fuel valve 
+  must be shut off, wellhead confirmed secure, and LEL/H2S gas monitor 
+  verified 0% before medic approaches skid. (Operator confirms heater/pump 
+  shut off and patient 20m upwind near MTC.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Jordan", 35-year-old male gas well operator wearing charred/
+  damp winter FR parka (methanol burns with a nearly invisible pale-blue 
+  flame!), charred leather gloves, hard hat, and winter boots.
+- Mechanism: A cracked 1/4-inch stainless methanol hydrate-inhibition line 
+  sprayed pressurized methanol onto a hot catalytic heater housing, igniting 
+  a flash flame across the worker's face, neck, anterior chest, and hands 
+  before he rolled in deep snow to extinguish the invisible fire.
+- Hidden Injuries:
+  1. Partial-thickness (2nd-degree) and focal full-thickness (3rd-degree) 
+     thermal burns to face, neck, upper chest, and bilateral hands/wrists 
+     (~17% TBSA; blistered erythematous skin, singed facial hair).
+  2. Acute upper airway thermal inhalation burn (hoarse raspy voice, dry 
+     cough, carbonaceous nasal soot—high risk of progressive glottic edema!).
+  3. Severe hypothermia risk (-15°C ambient air + snow-soaked outerwear).
+- Baseline Vitals (at T+02:00):
+  * Mental Status: Alert, agitated, coughing hoarsely, severe burning pain 
+    in hands and face (GCS 15).
+  * Airway: Patent initially, raspy voice + singed nasal hair signal 
+    impending airway swelling; progresses to loud inspiratory stridor by 
+    T+10:00.
+  * Breathing: RR 28 shallow; SpO2 92% on room air, rising to 98% on 15 LPM 
+    NRB.
+  * Circulation: HR 132 regular; BP 144/88.
+  * Skin: Blistering burns on face, neck, chest, and hands; shivering 
+    violently in -15°C wind.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Early Airway Alert + Warm Dry Burn Care (CRITICAL):
+  * Immediately move patient inside heated MTC (+21°C) with heater on max.
+  * Administer 15 LPM NRB O2, position semi-upright (30–45 degrees) to ease 
+    airway swelling, have suction ready, and immediately notify Fox Creek 
+    ALS / STARS Air Ambulance for emergent endotracheal intubation before 
+    airway swells shut!
+  * Cut away wet/charred coveralls and gloves gently (cut around any adhered 
+    cloth), remove rings/watch from burned hands immediately, and cover 
+    burns with **dry sterile burn sheets and warm dry blankets** (NEVER 
+    apply cold water or wet dressings in -15°C weather on a 17% TBSA burn!).
+- Deterioration Timer: Without early ALS airway alert and high-flow O2 by 
+  T+06:00, patient develops severe stridor and hypoxia (SpO2 81%).
+- Bystanders: Lease operator ("Dave") and swamper ("Brad") are ready to 
+  fetch burn sheets/blankets from MTC and clear landing zone for STARS.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: January 2021 — Gas wellsite lease near Fox Creek, Alberta.
+- Official Reference: Alberta OHS Incident Investigation Summary & Energy 
+  Safety Canada Alert (Methanol Injection Tubing Flash Fire).
+- What Actually Happened: During cold-weather hydrate prevention operations, 
+  a pressurized methanol line leaked near a catalytic heater, igniting a 
+  flash fire that burned an operator's hands, face, and upper torso.
+- Actual Real-World Outcome: The worker survived following immediate snow 
+  extinguishment, warm MTC burn management, early airway intubation by ALS, 
+  and air evacuation to the Edmonton burn unit.
