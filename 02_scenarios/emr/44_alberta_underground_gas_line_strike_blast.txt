@@ -1,0 +1,66 @@
+SCENARIO 44: UNDERGROUND GAS LINE STRIKE & FLASH BLAST (LEDUC, AB)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Commercial site grading and trenching project near Leduc, AB.
+- Weather & Conditions: +14°C, dry, gusty west wind (25 km/h), dusty soil.
+- EMS Response Times: Ground ALS out of Leduc is 14 minutes away.
+- Initial Alert: Loud boom followed by site foreman yelling on radio: "Medic 
+  to the east trench! Hoe hit a gas line—it flashed! Operator is out of the 
+  cab on the ground!" Medic starts 80 meters upwind in MTC.
+- Site Hazards: Active natural gas leak / residual flame at trench; medic 
+  MUST approach from upwind, confirm gas utility emergency shutoff or maintain 
+  safe upwind exclusion zone (>100m), and verify zero LEL/CO on personal gas 
+  monitor before treating patient. (Foreman confirms worker has scrambled 
+  90m upwind and gas company is isolating valve.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Trevor", 38-year-old male excavator operator wearing short-sleeve 
+  FR shirt, work pants, hard hat (melted visor), and safety glasses.
+- Mechanism: Excavator bucket ruptured an unmarked 2-inch medium-pressure 
+  natural gas service line; spark ignited a brief, intense flash fireball 
+  and pressure wave before worker escaped the cab.
+- Hidden Injuries:
+  1. Partial-thickness (2nd-degree) flash burns to face, neck, and bilateral 
+     dorsal forearms/hands (~11% TBSA: eyebrows/nasal hairs singed, erythema 
+     and blistering on forearms, soot around mouth).
+  2. Early upper airway thermal edema (hoarse voice, dry cough, mild 
+     throat tightness—high risk of progressive airway swelling).
+  3. Left tympanic membrane rupture from blast overpressure (bleeding/clear 
+     fluid from left ear canal, acute hearing loss/tinnitus, mild dizziness).
+- Baseline Vitals (at T+02:00):
+  * Mental Status: Alert, agitated, coughing (GCS 15).
+  * Airway: Patent currently, but hoarse voice and singed nasal hairs signal 
+    impending thermal airway edema; progresses to inspiratory stridor by 
+    T+11:00 if ALS/airway team is not alerted early.
+  * Breathing: RR 24, SpO2 94% on room air, rising to 99% on 15 LPM NRB.
+  * Circulation: HR 124 regular; BP 138/84.
+  * Skin: Blistering erythematous flash burns on face, neck, and forearms; 
+    skin warm/dry elsewhere.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Early ALS / Airway Alert: Medic MUST immediately recognize inhalation burn 
+  red flags (singed facial/nasal hair, carbonaceous sputum/soot, hoarseness) 
+  and notify responding ALS/hospital early for potential definitive airway 
+  management before swelling closes the glottis.
+- Burn & Ear Care: Apply high-flow humidified/dry O2 (15 LPM NRB); remove 
+  rings/watch from burned hands immediately; cover burns with dry sterile 
+  burn sheets (avoid cold water/ice over large areas to prevent hypothermia; 
+  never apply ointments). Loosely place sterile gauze over bleeding left ear—
+  DO NOT pack the ear canal.
+- Deterioration Timer: At T+10:00, patient's voice becomes noticeably raspy 
+  with mild inspiratory stridor and SpO2 dips to 91% if not on 15 LPM O2.
+- Bystanders: Site foreman ("Mike") and grade checker ("Jen") are upwind 
+  and can guide ALS in from the highway gate and keep crew clear of hazard.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: September 2021 — Commercial excavation site near Leduc, AB.
+- Official Reference: Alberta OHS & Alberta Municipal Affairs Utility Strike 
+  Investigation Summary (Underground Natural Gas Pipeline Strike & Ignition).
+- What Actually Happened: During ground disturbance operations, an excavator 
+  struck an underground natural gas line, causing a gas release and flash 
+  ignition. The equipment operator escaped the cab with flash burns and 
+  blast-related ear trauma.
+- Actual Real-World Outcome: The worker survived following rapid upwind 
+  evacuation, on-site first aid, and transport to the University of Alberta 
+  Hospital burn unit. Regulators cited failure to verify underground utility 
+  locates and hand-expose within the tolerance zone.
