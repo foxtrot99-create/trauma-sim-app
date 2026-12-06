@@ -1,0 +1,61 @@
+SCENARIO 61: BACKYARD KIDDIE POOL TODDLER SUBMERSION / BREATHING & VOMITING
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Residential backyard wooden deck beside a shallow inflatable 
+  kiddie pool.
+- Weather & Conditions: +26°C (79°F), sunny afternoon, wet wooden deck 
+  with dry beach towels on patio chairs 3 meters away.
+- EMS Response Times: Local EMS / paramedics are 8 minutes away upon call.
+- Initial Alert: A neighbor screams over the backyard fence: "Help! My 
+  2-year-old slipped under the water for 30 seconds—I just pulled him out, 
+  he's coughing, crying weakly, and spitting up water!"
+- Site Hazards: Wet slippery deck surface; keep other small children back 
+  from the kiddie pool water while treating.
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Oliver", 2-year-old toddler boy (~13 kg / 29 lbs) wearing swim 
+  diaper and wet rash-guard shirt.
+- Mechanism: Brief (~30-second) fresh-water submersion with aspiration of 
+  small amount of pool water, causing acute coughing, airway irritation, 
+  delayed secondary drowning / pulmonary edema risk, and impending vomiting 
+  of swallowed pool water!
+- Hidden Clinical State:
+  1. Symptomatic Near-Drowning / Submersion: Awake, crying/coughing weakly, 
+     breathing rapidly (~34/min) with wet crackles/gurgles, pale/chilled skin, 
+     and high aspiration risk when he vomits swallowed pool water at T+04:30!
+  2. **CRITICAL HOSPITAL RULE:** Even though Oliver is awake and breathing 
+     now, **EVERY symptomatic submersion victim MUST be evaluated at a 
+     hospital ER** because life-threatening delayed pulmonary edema can 
+     develop hours later!
+- Baseline Observations (at T+01:00):
+  * Responsiveness: Awake, frightened, crying weakly between wet coughs.
+  * Airway & Breathing: Patent airway currently, gurgling/coughing water; 
+    rapid breathing (~34/min).
+  * Circulation: Rapid pulse (~146 bpm); pale, wet, cool skin.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Recovery Position + Vomiting Clearance + Warming + Mandatory EMS (CRITICAL):
+  * Immediately instruct the parent to **call emergency services** on 
+    speakerphone (never brush off a near-drowning just because the child 
+    starts breathing/crying!).
+  * Place Oliver **on his side in the recovery position** on a dry towel/
+    blanket on the deck—at T+04:30 he gags and vomits a large volume of 
+    swallowed pool water; because he is on his side, his airway drains cleanly 
+    without choking! (Wipe mouth gently with clean cloth/finger sweep ONLY 
+    if visible material is in mouth.)
+  * **STRICT CONTRAINDICATION:** **NEVER perform abdominal thrusts (Heimlich)** 
+    to "push water out of the lungs"!
+  * Remove wet rash-guard shirt, pat dry, wrap Oliver warmly in **dry beach 
+    towels/blankets** to prevent evaporative hypothermia, and monitor breathing 
+    continuously until paramedics arrive!
+- Bystanders: Mother ("Hannah") is panicked—reassure her calmly, have her 
+  call emergency services, bring dry towels, and hold Oliver's hand in the 
+  recovery position.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Clinical Guideline: Canadian Red Cross & AHA/American Red Cross First Aid 
+  Guidelines (Near-Drowning / Submersion Care).
+- Key Teaching Point: Place breathing submersion victims in the recovery 
+  position for vomiting/aspiration protection, never perform abdominal 
+  thrusts, prevent hypothermia, and ensure EMS/hospital evaluation for all 
+  submersion victims.
