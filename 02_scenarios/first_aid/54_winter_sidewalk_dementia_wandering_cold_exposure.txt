@@ -1,0 +1,59 @@
+SCENARIO 54: WINTER NEIGHBORHOOD DEMENTIA WANDERING / EARLY HYPOTHERMIA (STREET)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Residential snowy neighborhood sidewalk at dusk.
+- Weather & Conditions: -7°C (19°F), light snow, icy sidewalk; your warm 
+  home front porch and heated living room (+21°C / 70°F) 10 meters away.
+- EMS Response Times: Local EMS / paramedics are 9 minutes away upon call.
+- Initial Alert: You notice an elderly woman walking slowly down the snowy 
+  sidewalk wearing only a thin indoor bathrobe and slippers, looking lost, 
+  frightened, and shivering—wearing a **MedicAlert / Silver Alert ID bracelet**!
+- Site Hazards: Icy sidewalk slip hazard; guide patient carefully into your 
+  warm house/car out of -7°C (19°F) cold immediately.
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Eleanor", 80-year-old female wearing thin cotton bathrobe, 
+  nightgown, and wet slippers (no coat, hat, or gloves).
+- Mechanism: Older adult with Alzheimer's dementia wandered out of a nearby 
+  care home/house ~30 minutes ago in -7°C (19°F) weather, developing **mild 
+  hypothermia** and **acute fear/disorientation** (must also rule out fall 
+  injury, stroke, or hypoglycemia!).
+- Hidden Clinical State:
+  1. Mild Geriatric Hypothermia & Cold Exposure: Shivering, pale cold hands 
+     and feet (no hard frozen frostbite yet, though fingers/toes are numb and 
+     red/pale), slowed/confused speech ("I need to pick up my children from 
+     school... where is my house?").
+  2. No fall trauma (denies pain, walking steadily when supported, equal 
+     smile/grip strength—rules out acute stroke!).
+- Baseline Observations (at T+01:30):
+  * Responsiveness: Awake, disoriented to time/place, anxious, shivering, 
+    cooperative when approached gently from the front at eye level.
+  * Airway & Breathing: Patent airway; normal-to-slightly-rapid breathing 
+    (~20/min).
+  * Circulation: Palpable radial pulse (~96 bpm); cold, pale hands and wet 
+    slippered feet.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Empathetic Dementia De-escalation + Warm Shelter + EMS / ID Alert (CRITICAL):
+  * **Communication Approach:** Approach slowly from the front at eye level, 
+    introduce yourself warmly ("Hi Eleanor, my name is [Name]—I'm a neighbor 
+    and I want to help you get warm and safe"), **do NOT argue with her 
+    memory or tell her harshly her children are grown** (causes panic/bolting 
+    into traffic—instead validate calmly: "Let's step inside where it's nice 
+    and warm first, and we'll get everything sorted out together").
+  * **Warming & Medical Care:** Guide her carefully off the icy sidewalk 
+    into your **warm house/vehicle (+21°C / 70°F)**, remove her wet slippers 
+    and damp robe, wrap her head and body in **warm dry blankets**, gently 
+    warm cold hands/feet with dry blankets (never rub or use hot water/heater 
+    vents!), offer warm sweet decaf tea/water if alert and able to swallow, 
+    and **call emergency services** (and check her **MedicAlert ID bracelet** 
+    for family/care-home contact info!).
+- Bystanders: Neighbor ("Linda") steps outside and is ready to bring warm 
+  blankets, call emergency services, and help look up the ID bracelet info.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Clinical Guideline: Canadian Red Cross & AHA/American Red Cross First Aid 
+  Guidelines (Cold Emergencies & Vulnerable Older Adults).
+- Key Teaching Point: Approach wandering dementia patients calmly without 
+  arguing, move immediately into warm shelter, remove wet items, rewarm 
+  gently with dry blankets, and activate emergency services and ID contacts.
