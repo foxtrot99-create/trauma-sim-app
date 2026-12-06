@@ -1,0 +1,67 @@
+SCENARIO 78: HIGH SCHOOL SOCCER GOALPOST COLLISION / JAW FRACTURE (FIELD)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Community park grassy soccer field beside metal goalpost.
+- Weather & Conditions: +17°C (63°F), sunny afternoon, dry grass; team 
+  first-aid kit (nitrile gloves, sterile gauze, cold pack) on sideline bench 
+  15 meters away.
+- EMS Response Times: Local EMS / paramedics are 8 minutes away upon call.
+- Initial Alert: A soccer coach waves you onto the field near the goal: 
+  "Help! Our goalkeeper dove for a ball and slammed his chin straight into 
+  the metal goalpost—he's awake, bleeding from his mouth, and says his 
+  teeth don't line up!"
+- Site Hazards: Pause game play on the field and keep other players back.
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Liam", 17-year-old male soccer player wearing jersey, shorts, 
+  and cleats, sitting on grass leaning slightly forward, holding bloody 
+  towel under chin.
+- Mechanism: High-force blunt chin impact against metal goalpost caused a 
+  **fractured mandible (lower jaw)** with intraoral gum bleeding and 
+  malocclusion ("my bottom teeth feel crooked and won't close right"), plus 
+  potential cervical spine strain from chin impact (alert, oriented, no 
+  loss of consciousness, denies severe neck pain, though spinal caution 
+  warranted!).
+- Hidden Clinical State:
+  1. Fractured Lower Jaw (Mandible): Malocclusion of teeth, painful jaw 
+     movement, drooling blood-tinged saliva, 3 cm chin laceration oozing 
+     moderately (~150 mL).
+  2. **CRITICAL AIRWAY TRAP:** **NEVER tie a tight bandage under the chin 
+     and over the top of the head** to hold a broken jaw shut—if the patient 
+     vomits swallowed blood, a tied jaw traps vomit inside the airway and 
+     causes fatal choking!
+- Baseline Observations (at T+01:30):
+  * Responsiveness: Alert, anxious, spitting bloody saliva, unable to close 
+    teeth together normally (GCS 15).
+  * Airway & Breathing: Patent airway when leaning forward; normal-to-rapid 
+    breathing (~22/min).
+  * Circulation: Rapid radial pulse (~112 bpm); warm skin; steady oozing 
+    from chin cut and lower gums.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Airway-Safe Positioning + Strict Jaw-Wrap Ban + Emergency Care (CRITICAL):
+  * Have the coach **call emergency services** (or arrange urgent ER transport 
+    with parent/EMS—suspected jaw fracture + high-force goalpost head/chin 
+    strike requires hospital imaging and spinal clearance!).
+  * Put on nitrile gloves and allow Liam to **sit upright leaning slightly 
+    FORWARD** (or lie on his side if dizzy) so blood and saliva drain **out 
+    of his mouth** rather than down his throat!
+  * Apply gentle direct pressure with sterile gauze to the **external chin 
+    laceration** (and have him spit blood out rather than swallowing it), 
+    and give him a **folded sterile dressing/towel to hold lightly with his 
+    own hand** under his chin for gentle support if comfortable.
+  * **STRICT CONTRAINDICATIONS (HARM RULES):**
+    - **NEVER wrap a bandage tightly around the head and chin** to immobilize 
+      a jaw fracture (lethal vomiting/choking hazard!)!
+    - **DO NOT try to push displaced teeth or jaw bones back into alignment**!
+    - **DO NOT give water, sports drinks, or pain pills**!
+- Bystanders: Coach ("Mike") and team parent ("Paul") are calm and ready to 
+  call emergency services, fetch the team first-aid kit, and contact Liam's 
+  parents.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Clinical Guideline: Canadian Red Cross & AHA/American Red Cross First Aid 
+  Guidelines (Head, Face, and Jaw Injuries).
+- Key Teaching Point: Keep jaw-fracture victims leaning forward or on their 
+  side so blood and saliva drain freely, never tie a bandage that holds the 
+  jaw closed, and arrange urgent medical evaluation.
