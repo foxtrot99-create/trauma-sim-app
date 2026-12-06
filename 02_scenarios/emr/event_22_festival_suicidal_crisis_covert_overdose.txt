@@ -1,0 +1,65 @@
+SCENARIO 22: FESTIVAL QUIET-ZONE SUICIDAL CRISIS & COVERT OVERDOSE (TENT)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Outdoor summer music festival welfare / quiet-zone tent behind 
+  main vendors.
+- Weather & Conditions: +22°C (72°F), dusk, low ambient noise inside welfare 
+  tent; main medical tent and on-site ALS ambulance 60 meters away.
+- EMS Response Times: On-site ALS ambulance is 3 minutes away upon radio call.
+- Initial Alert: Peer-support volunteer calls calmly on medical channel: 
+  "Event Medic to Welfare Tent 2—we have a 27-year-old guest who told us 
+  she wants to end her life and just admitted she swallowed a handful of 
+  pills 15 minutes ago! She's starting to get really drowsy."
+- Site Hazards: Behavioral safety & sharps/pill check! Confirm no weapons, 
+  blades, or remaining loose pills are within reach, keep a clear exit path 
+  behind you, and maintain calm, non-judgmental rapport. (Volunteer confirms 
+  empty prescription bottle is on table and no weapons present.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Hannah", 27-year-old female wearing hoodie and jeans, slumped 
+  sideways in a folding camp chair, eyes heavy and slurring words.
+- Mechanism: Intentional ingestion of ~20 tablets of prescription sedative/
+  tricyclic-antidepressant/opioid combination ~15 minutes ago during acute 
+  depressive/suicidal crisis.
+- Hidden Clinical State:
+  1. Rapidly progressing CNS & respiratory depression from mixed-pill 
+     ingestion (GCS 12 at T+01:30, dropping to GCS 8 by T+06:00 with shallow 
+     breathing RR 9 and snoring airway obstruction!).
+  2. High risk of sudden vomiting/aspiration and cardiac rhythm disturbance 
+     (bring empty medication bottle to hand off to ALS/ER!).
+- Baseline Vitals (at T+01:30):
+  * Mental Status: GCS 12 (E3 V4 M5) — drowsy, tearful, slurred speech 
+    ("I just wanted everything to stop... I took all of them..."), drifts 
+    toward unresponsiveness by T+06:00.
+  * Airway: Patent initially, develops snoring tongue obstruction as GCS 
+    drops below 9 (requires jaw thrust, suction readiness, and NPA/OPA!).
+  * Breathing: RR 12 slow/shallow initially, dropping to RR 8 by T+06:00; 
+    SpO2 92% on room air, rising to 98% on 15 LPM NRB / BVM.
+  * Circulation: HR 116 regular initially; BP 98/62; Blood Glucose 5.4 mmol/L 
+    (97 mg/dL).
+
+3. PROGRESSION & DETERIORATION RULES:
+- Empathetic De-escalation + Airway/Toxicology Priorities (CRITICAL):
+  * Use calm, compassionate, non-judgmental communication ("Hannah, I'm 
+    glad you told us—you're safe here and we're going to take care of you"), 
+    never scold or lecture her, and ensure she is never left alone!
+  * **Never induce vomiting** or give activated charcoal/drinks (drowsy 
+    patient will aspirate!).
+  * Move her onto a cot in the **recovery position** (or semi-Fowler with 
+    suction ready), administer **15 LPM NRB O2**, apply cardiac monitor/AED 
+    pads proactively, collect the **empty pill bottle** to send with ALS, 
+    and call **on-site ALS immediately for urgent emergency department 
+    transport**!
+  * Airway Timer: At T+06:00, Hannah becomes unresponsive (GCS 8) with RR 8 
+    and SpO2 85%—medic MUST insert an **NPA/OPA**, suction if needed, and 
+    assist ventilations with **BVM + 15 LPM O2** (10–12 breaths/min) until 
+    ALS arrives!
+- Bystanders: Welfare volunteer ("Claire") and female security officer 
+  ("Sam") are calm, supportive, and ready to bring stretcher/O2 kit and flag ALS.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Event Medicine & Behavioral Crisis Standard: Suicidal Ideation & Acute 
+  Intentional Overdose Management.
+- Key Teaching Point: Combine calm, non-judgmental support with vigilant 
+  airway management, recovery positioning, medication container retrieval, 
+  and immediate ALS/hospital transport.
