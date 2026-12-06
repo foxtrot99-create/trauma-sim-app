@@ -1,0 +1,61 @@
+SCENARIO 35: SUDDEN TRAFFIC BRAKING / WHEELCHAIR TIP & COLLARBONE FRACTURE (VAN)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Multi-lane suburban avenue during an outpatient physical therapy 
+  transfer (a car cut abruptly in front of the NEMT van, forcing an emergency 
+  hard brake stop).
+- Weather & Conditions: +17°C (63°F), dry afternoon; +21°C (70°F) inside 
+  NEMT van pulled onto a commercial plaza shoulder.
+- EMS Response Times: Nearest Hospital ER / municipal ALS is 8 minutes away 
+  upon emergency services call.
+- Initial Alert: After your partner slams the brakes to avoid a red-light 
+  runner and pulls safely into a plaza lot, you hear a crash in the back—
+  the rear wheelchair floor-retractor strap came unlatched, tipping the 
+  patient sideways in his wheelchair against the interior wall rail! He 
+  groans in pain: "Ow! My left shoulder slammed right into the metal rail!"
+- Site Hazards: Confirm van is in Park with hazard lights flashing inside 
+  the safe plaza lot before unbuckling to assist!
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Harold", 65-year-old male wearing sweater and slacks (history 
+  of prior mild stroke with left-sided weakness; alert, oriented, denies 
+  head strike, loss of consciousness, or neck pain, though spinal caution 
+  warranted).
+- Mechanism: Direct lateral shoulder impact against interior steel rail 
+  during sudden deceleration, causing a **closed displaced left clavicle 
+  (collarbone) fracture** with **intact distal radial pulse and sensation**!
+- Hidden Injuries:
+  1. Closed displaced left mid-shaft clavicle fracture (visible bony tenting/
+     swelling over left collarbone, severe 8/10 pain when moving left arm, 
+     strong left radial pulse, warm pink fingers, intact sensation).
+  2. Minor left forearm skin scrape (minimal oozing).
+- Baseline Vitals (at T+01:30, parked in plaza lot):
+  * Mental Status: GCS 15 — alert, shaken, grimacing in sharp 8/10 left 
+    shoulder/collarbone pain.
+  * Airway & Breathing: Patent airway; RR 22; SpO2 96% on room air.
+  * Circulation: HR 110 regular; BP 152/90 (pain/adrenaline response); 
+    **strong left radial pulse and warm pink fingers**.
+  * Skin: Warm, slightly sweaty.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Distal CMS Check + Sling-and-Swathe Immobilization + ER Evaluation (CRITICAL):
+  * Check baseline distal **circulation, sensation, and movement (CMS)** in 
+    the left hand/fingers immediately!
+  * Carefully assist Harold out of the tipped wheelchair onto the padded 
+    **ambulance cot/stretcher** (do NOT leave him sitting upright in a 
+    compromised wheelchair tie-down station!).
+  * **Immobilize the left clavicle/shoulder gently** using a supportive 
+    **triangular sling and wide chest swathe** (tucking soft padding under 
+    the arm/axilla if needed), apply a wrapped cold pack gently over the 
+    clavicle to reduce swelling, **re-check distal CMS after splinting**, 
+    cover with a warm blanket, and **notify dispatch / transport to the 
+    Hospital ER** for X-ray and incident documentation!
+- Bystanders: Driving partner ("Dan") is uninjured—assign him to call 
+  dispatch/supervisor to log the traffic incident and drive smoothly to the ER.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- NEMT & Orthopedic Trauma Standard: Vehicle Deceleration Injury & Closed 
+  Clavicle Fracture Management.
+- Key Teaching Point: Transfer injured wheelchair passengers onto the cot 
+  after a tie-down failure, document distal CMS before and after sling-and-
+  swathe immobilization, and transport to the ER for imaging.
