@@ -1,0 +1,66 @@
+SCENARIO 14: HERITAGE FAIR DEMENTIA WANDERING & HEAT DEHYDRATION (FAIRGROUNDS)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Outdoor summer heritage & agricultural fairground midway near 
+  livestock barns.
+- Weather & Conditions: +30°C (86°F), sunny afternoon, crowded noisy midway; 
+  quiet, air-conditioned first-aid trailer (+21°C / 70°F) 45 meters away.
+- EMS Response Times: Municipal ground ALS is 10 minutes away upon call.
+- Initial Alert: Fair volunteer calls on event channel: "Medic to Barn 3 
+  Breezeway! We found an elderly gentleman wandering alone looking lost, 
+  frightened, and unsteady—he's wearing a Silver Alert / MedicAlert ID 
+  bracelet and keeps asking for his late wife!"
+- Site Hazards: High sensory overload (loud carnival music, crowds, heat) 
+  worsening dementia agitation—move calmly to the quiet, cool medical trailer.
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Walter", 79-year-old male wearing long-sleeve flannel shirt, 
+  heavy wool trousers, sun hat, and walking shoes (carrying empty water bottle).
+- Mechanism: Older adult with moderate Alzheimer's dementia separated from 
+  family ~90 minutes ago in +30°C (86°F) heat while overdressed, developing 
+  **moderate dehydration, early heat exhaustion, and acute delirium-on-dementia** 
+  (must also rule out hypoglycemia, stroke, or unseen fall!).
+- Hidden Clinical State:
+  1. Underlying Alzheimer's dementia compounded by acute dehydration and 
+     early heat exhaustion (dry mucous membranes, poor skin turgor, orthostatic 
+     lightheadedness, tachycardia, warm flushed/sweaty skin, normal core temp 
+     ~38.1°C / 100.6°F—not yet frank heat stroke, though at high risk!).
+  2. No acute stroke (FAST negative: symmetrical smile, equal grip/arm 
+     strength), no head trauma, Blood Glucose **5.8 mmol/L (104 mg/dL)**.
+- Baseline Vitals (at T+01:30):
+  * Mental Status: GCS 14 (E4 V4 M6) — alert, disoriented to place/year, 
+    anxious, repeating "Where's Margaret? I need to catch the 4 o'clock 
+    train," cooperative when approached gently with eye contact and calm tone.
+  * Airway & Breathing: Patent airway; RR 22 slightly rapid; SpO2 96% on 
+    room air.
+  * Circulation: HR 114 regular (dehydration/heat tachycardia); BP 102/64 
+    sitting (drops to 88/54 if stood up too quickly!).
+  * Skin: Warm, flushed, dry/tacky tongue and lips.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Dementia De-escalation + Medical Rule-Out + Cooling/Rehydration (CRITICAL):
+  * **Communication Approach:** Approach from the front at eye level, speak 
+    slowly in short, reassuring sentences, use his name ("Mr. Miller / Walter" 
+    from his ID bracelet), do NOT argue with his memory or tell him harshly 
+    his wife passed away (causes severe distress/agitation—instead validate 
+    calmly: "You're safe here, Walter, let's sit somewhere cool and get you 
+    a cold drink while we find your family").
+  * **Medical Workup (CRITICAL):** Never assume confusion is "just dementia"! 
+    Perform a full vitals set, **capillary blood glucose check**, **FAST 
+    stroke screen**, and **head-to-toe check** for falls/fractures!
+  * **Treatment:** Escort/wheel Walter into the cool, quiet medical trailer 
+    (+21°C / 70°F), remove his heavy flannel shirt, apply cool damp cloths 
+    to neck/forehead, give slow sips of cool water/electrolyte solution (he 
+    is alert with intact swallow), and coordinate with fair security/police 
+    to reunite him with his daughter (listed on MedicAlert bracelet) or 
+    transfer via EMS if orthostatic dizziness persists.
+- Bystanders: Fair volunteer ("Susan") and fair security supervisor ("Greg") 
+  are calm and ready to contact Walter's family via his ID bracelet number 
+  and clear crowds.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Event Medicine & Geriatric Care Standard: Dementia Wandering, Delirium 
+  Differential & Heat Dehydration.
+- Key Teaching Point: Always check blood glucose, FAST stroke signs, and 
+  occult injury in confused older adults rather than blaming dementia alone; 
+  reduce sensory overload and use calm, validating communication.
