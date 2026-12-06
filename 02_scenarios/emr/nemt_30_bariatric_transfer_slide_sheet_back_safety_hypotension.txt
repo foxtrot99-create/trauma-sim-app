@@ -1,0 +1,65 @@
+SCENARIO 30: BARIATRIC CLINIC TRANSFER / ORTHOSTATIC HYPOTENSION & SAFE LIFT (HOME)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Residential ground-floor apartment living room picking up a 
+  390-lb (177-kg) 58-year-old male for a scheduled outpatient wound-care 
+  clinic appointment.
+- Weather & Conditions: +19°C (66°F) indoors; bariatric power-load stretcher 
+  and slide sheet staged outside front door; lift-assist backup unit 8 mins.
+- EMS Response Times: Lift-assist backup crew is 8 minutes away upon dispatch 
+  call; municipal ALS is 9 minutes away.
+- Initial Alert: As you and your partner prepare to transfer the patient 
+  from his recliner chair onto your bariatric stretcher, he insists on 
+  standing up quickly by himself to prove he doesn't need help—immediately 
+  turning pale, dizzy, and slumping heavily back into the recliner sweating!
+- Site Hazards (CRITICAL): Provider back-injury trap! Never attempt a two-person 
+  dead-lift of a 390-lb (177-kg) dizzy/presyncopal patient! Keep him safe 
+  in the reclined chair, treat hypotension, and **call dispatch for a 
+  lift-assist crew** (4+ personnel + bariatric slide sheet/megamover) before 
+  moving!
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Harold", 58-year-old male (~177 kg / 390 lbs) wearing t-shirt 
+  and sweatpants (takes blood pressure medications + diuretics, stood up 
+  too fast causing **severe orthostatic hypotension: BP 84/50** and mild 
+  hypoxemia when slumped **SpO2 89%**!).
+- Mechanism: Acute **orthostatic hypotension** + obesity hypoventilation 
+  when slumped forward in recliner—resolved by reclining chair back/elevating 
+  legs, applying oxygen, and calling lift-assist rather than risking a 
+  catastrophic patient/provider fall!
+- Hidden Clinical State:
+  1. Severe Orthostatic Hypotension & Obesity Hypoventilation: Dizzy, pale, 
+     diaphoretic, **BP 84/50**, **HR 114**, **SpO2 89%** when slumped forward 
+     (improves to **BP 108/66** and **SpO2 95%** once recliner is laid back/
+     legs elevated and 4 LPM nasal cannula O2 applied!).
+  2. Blood Glucose **5.8 mmol/L (104 mg/dL)**.
+- Baseline Vitals (at T+01:30, slumped in recliner):
+  * Mental Status: GCS 14 (E4 V4 M6) — alert, dizzy, embarrassed, sweating 
+    ("Ugh... the room is spinning... I stood up too fast").
+  * Airway & Breathing: Patent airway; RR 24 shallow when slumped; **SpO2 89%** 
+    on room air, rising to **95%** when semi-reclined + 4 LPM nasal cannula O2.
+  * Circulation: HR 114 regular; **BP 84/50 (checked with appropriate large/
+    bariatric cuff!)**; BGL **5.8 mmol/L (104 mg/dL)**.
+  * Skin: Pale, cool, clammy/diaphoretic.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Recline Positioning + Bariatric Cuff Accuracy + Lift-Assist Safety (CRITICAL):
+  * **Immediate Medical Care:** Immediately **recline the chair backrest and 
+    elevate his footrest/legs** (restores venous return without lifting him!), 
+    administer **Oxygen (4 LPM nasal cannula or NRB)**, use an **appropriately 
+    sized bariatric blood pressure cuff** (standard cuffs give falsely high 
+    readings on large arms!), and check **capillary blood glucose (5.8 mmol/L)**.
+  * **Safe Moving & Lifting Rule:** Do NOT try to stand him up again or 
+    muscle-lift 390 lbs with just two people! Call **dispatch / lift-assist** 
+    for additional crew + bariatric transfer sheet/power-load stretcher, 
+    and consult **dispatch / clinic / ALS** regarding ER evaluation vs. 
+    safe transfer once BP stabilizes at 108/66.
+- Bystanders: Driving partner ("Dan") is calm and ready to bring the 
+  bariatric BP cuff, O2 cylinder, and call dispatch for lift-assist.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- NEMT & Bariatric EMS Standard: Orthostatic Hypotension, Proper Cuff Sizing 
+  & Safe Bariatric Patient Handling.
+- Key Teaching Point: Recline and elevate legs immediately for orthostatic 
+  presyncope, use a properly sized bariatric BP cuff, give O2, and never 
+  attempt an unsafe two-person lift without lift-assist backup.
