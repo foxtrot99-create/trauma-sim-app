@@ -1,0 +1,73 @@
+SCENARIO 33: ALASKA NORTH SLOPE GAS DEHYDRATOR GLYCOL FLASH FIRE (PRUDHOE BAY, AK)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Arctic oilfield gas dehydration module near Prudhoe Bay, Alaska.
+- Weather & Conditions: -22°F (-30°C) outside, brisk Arctic wind; +65°F 
+  (18°C) inside heated production module walkway; heated medical response 
+  truck staged 40 yards away at module airlock door.
+- EMS Response Times: North Slope central clinic / ALS ambulance is 14 
+  minutes away upon emergency dispatch call; medevac fixed-wing staged at 
+  Deadhorse airstrip.
+- Initial Alert: Module operator yells over plant emergency channel: "Site 
+  Medic to Dehydrator Module B! Triethylene glycol (TEG) reboiler sight-glass 
+  ruptured—hot glycol vapor flashed on a technician's face, chest, and arms! 
+  ESD tripped and fire system knocked flames down!"
+- Site Hazards: Process ESD verified tripped, fuel gas isolated, LEL 0%, 
+  and patient moved into the heated module vestibule away from -22°F (-30°C) 
+  Arctic air! (Operator confirms ESD tripped and patient safe in vestibule.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Garrett", 39-year-old male instrumentation tech wearing charred/
+  glycol-soaked winter FR parka over synthetic fleece base layer, charred 
+  gloves, hard hat (melted brim), and Arctic boots.
+- Mechanism: Hot (380°F / 193°C) triethylene glycol spray ignited on hot 
+  reboiler piping, causing a flash fireball across the worker's face, neck, 
+  anterior chest, and bilateral forearms/hands!
+- Hidden Injuries:
+  1. Partial-thickness (2nd-degree) and focal full-thickness (3rd-degree) 
+     thermal burns to face, ears, neck, anterior upper chest, and bilateral 
+     forearms/hands (~19% TBSA; melted synthetic fleece stuck to chest/arms).
+  2. Acute upper airway thermal inhalation burn (singed eyebrows/nasal hairs, 
+     carbonaceous soot in sputum, hoarse raspy voice, progressive glottic 
+     edema—high risk of complete airway obstruction within 10–12 minutes!).
+  3. Extreme Arctic hypothermia risk (-22°F / -30°C outdoors) during transfer!
+- Baseline Vitals (at T+01:30, in heated vestibule):
+  * Mental Status: GCS 15 — alert, agitated, coughing hoarsely, severe burning 
+    pain in hands and face.
+  * Airway & Breathing: **Threatened airway** — hoarse raspy voice + nasal 
+    soot + singed nasal hairs; **RR 28 shallow**; SpO2 90% on room air, 
+    rising to 97% on 15 LPM NRB.
+  * Circulation: HR 134 regular; BP 148/90.
+  * Skin: Blistering erythematous and leathery burns on face, neck, chest, 
+    and forearms.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Early Airway Intubation Alert + Warm Dry Burn Care (CRITICAL):
+  * Transfer Garrett smoothly into your **pre-heated medical truck (72°F / 
+    22°C)** with zero exposure to -22°F wind!
+  * **Airway Priority:** Position Garrett **semi-upright (30–45 degrees)** to 
+    ease airway edema, immediately administer **15 LPM NRB O2**, keep suction 
+    powered on, and **notify North Slope ALS / Clinic Physician immediately for 
+    emergent endotracheal intubation** before laryngeal edema closes the airway!
+  * **Burn & Hypothermia Rules:** Cut away charred outer clothes around 
+    melted synthetic fleece (**NEVER peel or pull melted fabric off burned 
+    skin!**), remove rings/watch from burned hands immediately before edema 
+    swells fingers, and cover burns with **dry sterile burn sheets and warm 
+    dry blankets** (**NEVER apply cold water or wet dressings in -22°F Arctic 
+    conditions on a 19% TBSA burn!**).
+- Deterioration Timer: Without early ALS airway alert and high-flow O2 by 
+  T+06:00, Garrett develops loud inspiratory stridor and hypoxia (SpO2 79%).
+- Bystanders: Module operator ("Hank") and safety tech ("Clint") are calm and 
+  ready to bring burn sheets/warm blankets and clear snow lane for ALS.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: February 2020 — North Slope oilfield gas dehydration 
+  facility, Prudhoe Bay, AK.
+- Official Reference: U.S. OSHA & Alaska OSH Investigation Summary (Glycol 
+  Dehydrator Sight-Glass Rupture & Flash Fire).
+- What Actually Happened: A high-temperature glycol sight-glass failed on a 
+  gas dehydrator, igniting glycol vapors and burning a technician's upper 
+  body and airway.
+- Actual Real-World Outcome: Immediate warm shelter transfer, high-flow oxygen, 
+  emergent paramedic intubation, and medevac flight to Anchorage/Seattle 
+  burn care resulted in full survival.
