@@ -1,0 +1,58 @@
+SCENARIO 45: ROCK CONCERT MOSH PIT ANTERIOR SHOULDER DISLOCATION (PIT)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Outdoor rock concert backstage medical pit behind front barricade.
+- Weather & Conditions: +20°C (68°F), evening, loud crowd; backstage medical 
+  tent 25m away; on-site ALS ambulance 3 minutes away.
+- Initial Alert: Pit security yells over medical channel: "Event Medic to 
+  Stage Right Pit! Crowd surfer dropped hard onto his outstretched right 
+  arm—security lifted him over the rail, his right shoulder is squared-off 
+  and locked!"
+- Site Hazards: Move patient 15m back from the loud front barrier into the 
+  quiet backstage medical tent for exam and splinting.
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Liam", 23-year-old male concertgoer wearing t-shirt, jeans, and 
+  sneakers (alert, zero alcohol/drug intoxication, denies head or neck pain).
+- Mechanism: Fall onto abducted, externally rotated right arm caused an 
+  acute **anterior glenohumeral (shoulder) dislocation** (classic squared-off 
+  acromion contour, arm held slightly away from side, unable to touch 
+  opposite shoulder, intact radial pulse and axillary nerve sensation!).
+- Hidden Injuries:
+  1. Isolated acute right anterior shoulder dislocation (intact strong radial 
+     pulse, warm pink fingers, intact sensation over lateral deltoid / 
+     "regimental badge" area and fingertips).
+  2. Severe acute musculoskeletal pain (9/10) without neurovascular compromise.
+- Baseline Vitals (at T+01:30):
+  * Mental Status: GCS 15 — alert, grimacing in severe 9/10 right shoulder 
+    pain, supporting right wrist with left hand.
+  * Airway & Breathing: Patent airway; RR 22; SpO2 98% on room air.
+  * Circulation: HR 116 regular; BP 138/84; **strong right radial pulse and 
+    normal capillary refill <2 seconds**.
+  * Skin: Warm, slightly sweaty.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Neurovascular Check + Splint-in-Position-Found Rules (CRITICAL):
+  * Check baseline distal **circulation, sensation, and movement (CMS)** in 
+    the right hand/fingers AND check sensation over the lateral upper arm 
+    (axillary nerve) before splinting!
+  * **STRICT CONTRAINDICATION (EMR SCOPE):** Because distal circulation is 
+    strong and intact, **DO NOT attempt to relocate/reduce the dislocated 
+    shoulder** in the tent (EMR scope prohibits shoulder reduction—risks 
+    axillary artery tear or brachial plexus nerve damage!).
+  * **Correct Immobilization:** **Immobilize the shoulder/arm gently in the 
+    exact position of comfort found** by tucking a **rolled pillow or folded 
+    blanket wedge** into the space between his chest wall and upper arm, 
+    securing with a **loose sling and wide chest swathe**, apply a wrapped 
+    cold pack gently over the shoulder, **re-check distal CMS after splinting**, 
+    and arrange transport to hospital/urgent care for X-ray and reduction.
+- Bystanders: Liam's friend ("Chris") and pit guard ("Sam") are calm and 
+  ready to fetch pillows/blankets/triangular bandages from the medical tent.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Event Medicine & Orthopedic Trauma Standard: Anterior Shoulder Dislocation 
+  Immobilization.
+- Key Teaching Point: Document distal CMS before and after splinting, never 
+  attempt field relocation of a shoulder dislocation with intact distal 
+  perfusion, and pad the void between arm and torso before applying a sling 
+  and swathe.
