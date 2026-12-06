@@ -1,0 +1,60 @@
+SCENARIO 43: RODEO TIMED-EVENT ARENA FALL / FOREARM COLLES FRACTURE (CHUTE)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Outdoor rodeo arena timed-event return alley beside wooden chute.
+- Weather & Conditions: +23°C (73°F), sunny afternoon, packed dirt alley; 
+  on-site medical trailer 30m away; municipal ALS 10 minutes away.
+- Initial Alert: Arena pickup rider calls over radio: "Event Medic to Timed 
+  Alley! Calf roper stepped off his horse at full trot, caught his boot spur 
+  in the stirrup, and landed hard on his outstretched right hand—his wrist 
+  is bent like a dinner fork!"
+- Site Hazards: Confirm roper's horse is caught and led out of the return 
+  alley before medic kneels beside patient. (Pickup rider confirms horse 
+  secured and alley clear.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Cody", 27-year-old male rodeo roper wearing cowboy hat, long-
+  sleeve western shirt, jeans, and spurred riding boots, sitting on wooden 
+  rail cradling his deformed right wrist.
+- Mechanism: High-velocity Fall Onto Outstretched Hand (FOOSH), causing a 
+  classic displaced distal radius fracture ("Colles' dinner-fork deformity") 
+  with **intact radial pulse and median nerve sensation** (alert, denies head, 
+  neck, or torso impact).
+- Hidden Injuries:
+  1. Closed displaced right distal radius/ulna fracture ("dinner-fork" 
+     angulated wrist deformity, rapid dorsal swelling, severe pain, intact 
+     strong radial pulse, warm pink fingers, intact sensation/capillary refill).
+  2. Minor left knee dirt abrasion (minimal oozing).
+- Baseline Vitals (at T+01:30):
+  * Mental Status: GCS 15 — alert, pale, grimacing in sharp 8/10 right wrist 
+    pain.
+  * Airway & Breathing: Patent airway; RR 20; SpO2 98% on room air.
+  * Circulation: HR 108 regular; BP 136/84; **strong right radial pulse and 
+    warm pink fingers**.
+  * Skin: Warm, slightly sweaty.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Distal CMS Check + Splint-in-Position-Found Rules (CRITICAL):
+  * Check baseline distal **circulation, sensation, and movement (CMS)** in 
+    the right hand/fingers immediately!
+  * Remove any rings or watch from Cody's right hand/wrist **immediately** 
+    before swelling traps them!
+  * **STRICT CONTRAINDICATION:** Because distal perfusion is strong and 
+    intact, **DO NOT attempt to pull traction or straighten the angulated 
+    wrist** in the field (EMR scope prohibits fracture reduction when 
+    circulation is intact!).
+  * **Correct Immobilization:** **Splint the forearm and wrist gently in the 
+    exact position found** using a padded rigid/moldable SAM splint (bridging 
+    both wrist and elbow joints) + supportive sling-and-swathe, place a 
+    wrapped cold pack gently over the splint to limit swelling, **re-check 
+    distal CMS immediately after splinting**, and arrange transport for X-ray 
+    and orthopedic reduction.
+- Bystanders: Arena pickup rider ("Hank") and Cody's traveling partner ("Jake") 
+  are calm and ready to hold his arm steady while you pad and splint it.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Event Medicine & Orthopedic Trauma Standard: Closed Distal Radius (Colles') 
+  Fracture Management.
+- Key Teaching Point: Remove rings/watches before swelling develops, document 
+  distal CMS before and after splinting, never reduce angulated fractures 
+  with intact pulses, and immobilize the joints above and below.
