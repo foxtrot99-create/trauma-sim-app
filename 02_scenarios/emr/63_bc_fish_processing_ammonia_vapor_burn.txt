@@ -1,0 +1,69 @@
+SCENARIO 63: REFRIGERATION ANHYDROUS AMMONIA VALVE LEAK (PRINCE RUPERT, BC)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Coastal seafood cold-storage & processing plant, Prince Rupert, BC.
+- Weather & Conditions: +7°C, rainy outside; strong pungent ammonia odor 
+  drifting from blast-freezer mechanical hallway (plant alarm sounding).
+- EMS Response Times: BC EHS ground ALS out of Prince Rupert is 9 minutes away.
+- Initial Alert: Plant safety lead yells on radio: "Medic to North Loading 
+  Bay! Ammonia relief valve popped in Compressor Room 2—tech stumbled out 
+  choking and blinded!" Medic starts 70m upwind at main guardhouse.
+- Site Hazards (CRITICAL): Anhydrous ammonia (NH3) is corrosive, toxic, and 
+  flammable at high concentrations. Medic MUST stay upwind in cold zone 
+  (>100m away), don chemical splash PPE (nitrile gloves, goggles/face shield, 
+  gown), and strip patient's ammonia-soaked outer clothing before bringing 
+  him into enclosed ambulance/first-aid room to prevent secondary provider 
+  airway/eye burns. (Plant HazMat/ER team in SCBAs isolates compressor room 
+  and confirms cold zone air clear.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Raymond", 48-year-old male refrigeration technician wearing 
+  insulated freezer jacket, work pants, safety glasses (pushed up on forehead), 
+  and boots.
+- Mechanism: While servicing an isolation valve on a liquid ammonia receiver, 
+  a packing gland failed, spraying cold liquid/vapor anhydrous ammonia across 
+  the worker's face, eyes, neck, and upper chest before he escaped outside.
+- Hidden Injuries:
+  1. Severe acute chemical alkali burns to both eyes (corneal epithelial 
+     sloughing, intense blepharospasm, tearing, acute vision loss—ammonia 
+     penetrates ocular tissues within seconds!).
+  2. Acute upper/lower airway chemical inhalation injury (laryngeal edema, 
+     hoarse stridor, bronchospasm, copious secretions, developing non-
+     cardiogenic pulmonary edema).
+  3. Partial-thickness alkali/cold thermal burns to face, neck, and anterior 
+     chest (~10% TBSA).
+- Baseline Vitals (at T+02:00, in upwind cold zone):
+  * Mental Status: Alert, panicked, clutching eyes, coughing violently and 
+    unable to speak full sentences (GCS 15).
+  * Airway: Threatened — hoarse voice, inspiratory stridor, drooling/thick 
+    secretions (high risk of rapid glottic closure).
+  * Breathing: RR 30 labored; diffuse wheezes and crackles; SpO2 86% on room 
+    air, rising to 94% on 15 LPM NRB.
+  * Circulation: HR 136 regular; BP 154/92.
+  * Skin: Erythematous, blistering wet burns on face, neck, and upper chest.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Simultaneous Airway + Continuous Eye Flushing (CRITICAL):
+  * Place patient upright (high-Fowler) to ease breathing, apply 15 LPM NRB 
+    O2, have suction ready for secretions, and alert Prince Rupert ALS / ER 
+    immediately for emergent endotracheal intubation before airway swells shut.
+  * Immediately begin continuous, copious sterile saline / clean tepid water 
+    irrigation of BOTH eyes (holding lids open gently, flushing for full 20+ 
+    minutes until EMS/ER handover) and cut off all contaminated outer clothes.
+- Deterioration Timer: If continuous eye flushing is delayed >4 minutes, 
+  permanent corneal blindness occurs; if kept supine or without high-flow O2 
+  by T+06:00, SpO2 crashes to 78% with severe stridor.
+- Bystanders: Plant safety officer ("Helen") and security guard ("Dave") 
+  bring eyewash/saline bottles, SDS for anhydrous ammonia, and meet BC EHS.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: August 2020 — Coastal cold-storage processing facility, BC.
+- Official Reference: WorkSafeBC Incident Investigation Report Summary 
+  (Anhydrous Ammonia Refrigeration Release & Worker Exposure).
+- What Actually Happened: A refrigeration operator servicing an ammonia 
+  line was exposed to a sudden spray of liquid/vapor anhydrous ammonia, 
+  sustaining severe eye, facial, and inhalation injuries before evacuating.
+- Actual Real-World Outcome: Coworkers and first aid attendants initiated 
+  immediate continuous eye irrigation and oxygen therapy prior to hospital 
+  transfer. The worker survived with partial vision recovery after prolonged 
+  ophthalmic and respiratory care.
