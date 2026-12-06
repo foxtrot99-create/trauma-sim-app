@@ -1,0 +1,73 @@
+SCENARIO 42: PSYCHIATRIC CLINIC TRANSFER / ACUTE DYSTONIC REACTION (VAN)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: City roadway transfer moving a 23-year-old male from an outpatient 
+  mental health clinic back to his supported-living apartment (14 minutes 
+  away).
+- Weather & Conditions: +16°C (61°F), sunny; +21°C (70°F) inside NEMT van.
+- EMS Response Times: Acute Hospital ER is 7 minutes away; municipal ALS is 
+  6 minutes away upon emergency services call.
+- Initial Alert: Ten minutes into the drive, the patient suddenly cries out 
+  in panic as his neck twists involuntarily backward and to the right, his 
+  jaw locks tight, and his eyes roll upward—he tries to grab your arm in 
+  terror: "M-my neck is locked! I can't move my eyes down—am I having a 
+  stroke?!"
+- Site Hazards: Have driving partner pull safely out of traffic onto a 
+  curb / parking lot immediately before unbuckling to assess airway and 
+  comfort patient!
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Noah", 23-year-old male wearing hoodie and jeans (received an 
+  injectable antipsychotic medication—haloperidol—at the clinic 45 minutes 
+  ago; experiencing a classic, terrifying, **painful acute extrapyramidal 
+  dystonic reaction / torticollis & oculogyric crisis**!).
+- Mechanism: Dopamine-receptor blockade from recent antipsychotic injection 
+  triggered **acute dystonia**—involuntary sustained muscle spasms of the 
+  neck (torticollis), jaw (trismus), and eye muscles (oculogyric crisis), 
+  with **intact alertness (GCS 15)**, normal temperature (**37.0°C / 98.6°F**), 
+  and high risk of laryngeal muscle spasm / airway stridor if untreated!
+- Hidden Clinical State:
+  1. Acute Drug-Induced Dystonic Reaction: Fully awake and terrified (GCS 15), 
+     neck twisted rigidly to right, eyes deviated upward, slurred speech 
+     from jaw/tongue muscle spasm, **SpO2 96%** currently, **HR 124** (pain/
+     panic), **BP 148/88**, **Temp 37.0°C (98.6°F)** (rules out Neuroleptic 
+     Malignant Syndrome fever!).
+  2. **CRITICAL CONTRAINDICATIONS:** **NEVER try to forcefully pull or wrench 
+     his twisted neck/jaw straight** (causes severe muscle tearing and 
+     worsens spasm!), and do NOT give oral pills/water while jaw/throat 
+     muscles are spasming (choking/aspiration risk!).
+- Baseline Vitals (at T+01:30, once pulled onto curb):
+  * Mental Status: GCS 15 — alert, oriented, terrified, groaning through 
+    clenched jaw ("Help... neck locked... can't look down...").
+  * Airway & Breathing: Patent currently, strained speech from jaw/tongue 
+    spasm (keep suction ready!); RR 24; SpO2 96% on room air, rising to 99% 
+    on nasal cannula / NRB O2.
+  * Circulation: HR 124 regular; BP 148/88; Temp **37.0°C (98.6°F)**; BGL 
+    5.5 mmol/L (99 mg/dL).
+  * Skin: Warm, mildly sweaty from panic.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Calm Reassurance + Airway Vigilance + Acute ER Diversion (CRITICAL):
+  * **Reassurance & Education:** Reassure Noah immediately in a calm, steady 
+    voice ("Noah, you are NOT having a stroke and you are completely safe—
+    this is a well-known, temporary muscle spasm side effect from the clinic 
+    injection you just received. Keep breathing slowly with me; we are 
+    taking you straight to the ER where one quick medication relaxes those 
+    muscles in minutes").
+  * **Airway & Comfort Care:** Position Noah **upright / semi-Fowler** with 
+    pillows supporting his twisted head/neck comfortably in the exact position 
+    of spasm (never force neck straight!), keep **suction powered on** right 
+    beside him (laryngeal dystonia can compromise airway!), administer **Oxygen 
+    (4–15 LPM)**, keep him strictly **NPO**, and **call emergency services / divert 
+    emergently to the Acute-Care Hospital ER / ALS intercept** (requires IV/IM 
+    diphenhydramine or benztropine antidote!).
+- Bystanders: Driving partner ("Dan") is calm and ready to call emergency services/dispatch 
+  and divert smoothly to the Hospital ER.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- NEMT & Behavioral Medicine Standard: Antipsychotic-Induced Acute Dystonic 
+  Reaction & Laryngeal Spasm Precaution.
+- Key Teaching Point: Acute dystonia causes terrifying neck/jaw/eye spasms 
+  that mimic stroke or seizure; reassure the patient calmly, support the 
+  neck without forcing it straight, monitor airway/suction closely, and 
+  divert to the ER.
