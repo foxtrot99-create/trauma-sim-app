@@ -1,0 +1,65 @@
+SCENARIO 64: HOME WORKSHOP IMPALED WOOD CHISEL IN FOREARM (GARAGE)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Residential attached garage woodworking bench.
+- Weather & Conditions: +19°C (66°F) indoors, bright shop lighting, concrete 
+  floor beside workbench; home first-aid kit (nitrile gloves, bulky gauze 
+  pads, roller bandages, triangular bandages) on shelf 4 meters away.
+- EMS Response Times: Local EMS / paramedics are 8 minutes away upon call.
+- Initial Alert: A neighbor runs out of his open garage pale and cradling his 
+  left forearm: "Help! My wood chisel slipped off the vise and went straight 
+  into my arm—it's stuck right in there!"
+- Site Hazards: Confirm table saw / power tools on bench are turned off and 
+  have patient sit/lie down immediately so he does not faint onto concrete!
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Gregory", 46-year-old male wearing short-sleeve work shirt and 
+  jeans, sitting on a shop stool cradling his left forearm.
+- Mechanism: Sharp 1.5 cm steel wood chisel penetrated 4 cm into the anterior-
+  medial mid-left forearm, lodging against the ulna/interosseous membrane 
+  right beside the ulnar artery!
+- Hidden Clinical State:
+  1. Impaled Foreign Object in Left Forearm: Steel chisel protruding 12 cm 
+     from forearm; moderate venous oozing around entry site (~150 mL) because 
+     the chisel shaft itself is **tamponading (plugging) a lacerated arterial 
+     branch**!
+  2. **LETHAL TRAP:** Pulling the chisel out in the field unleashes massive, 
+     uncontrolled arterial hemorrhage and tears nerves/tendons!
+  3. Distal circulation intact: Left hand is warm and pink with palpable 
+     radial pulse and intact finger movement/sensation.
+- Baseline Observations (at T+01:30):
+  * Responsiveness: Alert, pale, anxious, grimacing in severe 8/10 forearm 
+    pain, feeling slightly lightheaded.
+  * Airway & Breathing: Patent airway; rapid breathing (~24/min).
+  * Circulation: Rapid radial pulse on right wrist (~114 bpm); warm pink 
+    left hand with intact sensation; moderate oozing around chisel base.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Leave Impaled Object In Place + Bulky Stabilization Dressing (CRITICAL):
+  * **STRICT CONTRAINDICATION (HARM RULE):** **NEVER pull out, twist, or 
+    shorten an impaled object** (unless it blocks the airway or prevents chest 
+    compressions)!
+  * **Correct Impaled Object Care:**
+    1. Have Gregory **lie flat supine** on a blanket/cardboard mat on the 
+       garage floor (prevents fainting!) and have his spouse **call emergency 
+       services** immediately.
+    2. Put on nitrile gloves and check baseline distal circulation, sensation, 
+       and movement (CMS) in his left hand/fingers.
+    3. Control oozing around the entry site with **gentle direct pressure 
+       around (not pushing on) the chisel**, then **build up bulky sterile 
+       gauze pads / rolled bandages in a "doughnut" or stacked bridge on all 
+       sides of the protruding chisel** so the object cannot wobble or push 
+       deeper, and tape/wrap bandages securely over the bulky padding!
+    4. Support the forearm gently in a **triangular sling**, re-check left 
+       hand warmth/pulse/sensation, cover Gregory with a warm blanket, and 
+       reassure until paramedics arrive!
+- Bystanders: Wife ("Karen") is shaken—give her the clear task of calling 
+  emergency services, bringing the first-aid kit and a blanket, and holding 
+  the bulky gauze pads steady while you wrap them.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Clinical Guideline: Canadian Red Cross & AHA/American Red Cross First Aid 
+  Guidelines (Impaled Objects & Bleeding Control).
+- Key Teaching Point: Never remove an impaled object; stabilize it securely 
+  in place with bulky dressings built up around the shaft, check distal 
+  circulation, lay the victim down, and call emergency services.
