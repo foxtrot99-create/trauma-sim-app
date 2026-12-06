@@ -1,0 +1,63 @@
+SCENARIO 37: NEUROLOGY CLINIC TRANSFER / BREAKTHROUGH TONIC-CLONIC SEIZURE (VAN)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Suburban arterial road transfer moving a 29-year-old female 
+  from her group home to an outpatient neurology clinic for medication 
+  adjustment (missed her morning anti-seizure dose!).
+- Weather & Conditions: +16°C (61°F), sunny; +21°C (70°F) inside NEMT van.
+- EMS Response Times: Nearest acute Hospital ER / municipal ALS is 8 minutes 
+  away upon emergency services call.
+- Initial Alert: Eight minutes into the drive, the patient lets out a sudden 
+  cry, stiffens rigidly against her cot straps, and begins having a violent 
+  **generalized tonic-clonic seizure** with frothy saliva at her lips!
+- Site Hazards: Have driving partner pull safely out of traffic onto a 
+  wide curb / parking lot immediately before unbuckling to protect airway 
+  and head!
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Maya", 29-year-old female wearing sweatshirt and sweatpants 
+  (known epilepsy, missed morning levetiracetam dose; seizure lasts ~2 
+  minutes from T+01:00 to T+03:00, followed by deep postictal unresponsiveness 
+  and snoring airway obstruction!).
+- Mechanism: Breakthrough **generalized tonic-clonic seizure** followed by 
+  postictal coma (GCS 8 -> 12) and transient hypoxemia (**SpO2 85%** during 
+  ictal/early postictal phase, rising to 98% with recovery position, suction, 
+  and 15 LPM NRB O2!).
+- Hidden Clinical State:
+  1. Generalized Tonic-Clonic Seizure & Postictal Airway Compromise: Active 
+     convulsions for 2 minutes, frothy oral secretions, postictal snoring 
+     airway, SpO2 **85%** initially, Blood Glucose **5.2 mmol/L (94 mg/dL)** 
+     (checked postictally—rules out hypoglycemic seizure!).
+- Baseline Vitals (at T+01:30, once pulled onto curb):
+  * Mental Status: Unresponsive during active convulsions (GCS 4), transitioning 
+    at T+03:00 to deep postictal drowsiness (GCS 8 -> 12 by T+07:00).
+  * Airway & Breathing: Clenched teeth with frothy saliva during seizure; 
+    snoring respirations once convulsions stop; **SpO2 85%** immediately 
+    post-seizure, rising to 98% with recovery position + 15 LPM NRB O2.
+  * Circulation: HR 138 regular (post-seizure tachycardia); BP 154/92; 
+    BGL **5.2 mmol/L (94 mg/dL)**.
+  * Skin: Flushed, sweaty.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Seizure Protection + Postictal Recovery Position + Suction + ER Diversion (CRITICAL):
+  * **During Convulsions (T+01:00–T+03:00):** Pad the cot side rails with 
+    pillows/blankets so Maya cannot strike her head/limbs, **time the seizure 
+    duration**, **NEVER restrain her limbs**, and **NEVER force fingers, 
+    tongue blades, or an OPA into her clenched mouth**!
+  * **Postictal Phase (T+03:00+):** The instant convulsions stop, roll Maya 
+    onto her side into the **recovery position** so saliva drains safely out 
+    of her mouth, **suction anterior mouth/cheek secretions**, administer 
+    **15 LPM NRB O2**, check **capillary blood glucose (5.2 mmol/L)** to rule 
+    out hypoglycemia, and **call emergency services / divert to the Hospital ER** (an 
+    acute seizure during transfer requires ER evaluation rather than a 
+    routine outpatient clinic!).
+- Bystanders: Driving partner ("Dan") is calm and ready to pull over safely, 
+  call emergency services/dispatch, and divert smoothly to the Hospital ER.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- NEMT & Neurology Standard: In-Transit Generalized Seizure & Postictal 
+  Airway Management.
+- Key Teaching Point: Protect the head without restraining or forcing anything 
+  into the mouth during convulsions; immediately place in the recovery 
+  position, suction secretions, give high-flow O2, check glucose, and divert 
+  to the ER.
