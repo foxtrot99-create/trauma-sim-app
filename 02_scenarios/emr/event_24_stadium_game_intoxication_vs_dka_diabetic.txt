@@ -1,0 +1,61 @@
+SCENARIO 24: STADIUM CONCOURSE "DRUNK FAN" VS. DIABETIC KETOACIDOSIS (DKA)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Outdoor football stadium main concourse near concession stand.
+- Weather & Conditions: +16°C (61°F), crisp afternoon, noisy stadium crowd; 
+  stadium first-aid clinic 30 meters away.
+- EMS Response Times: Dedicated stadium ALS transport unit staged at tunnel 
+  (3 minutes upon radio call).
+- Initial Alert: Stadium security flags down your response team: "Event 
+  Medic! Security found a 21-year-old guy vomiting by the railings—he's 
+  dizzy, breathing super fast, and his breath smells sweet like fruity 
+  booze! Needs to go to the drunk tank or first aid!"
+- Site Hazards: Crowded concourse walkway—move patient via wheelchair/cot 
+  into the private stadium first-aid clinic immediately.
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Noah", 21-year-old male college student wearing team jersey and 
+  jeans (wearing an insulin pump on his waistband—tubing kinked/detached!).
+- Mechanism: Undiagnosed insulin pump occlusion for 12 hours triggered acute 
+  **Diabetic Ketoacidosis (DKA)**—the classic "fruity acetone breath" is 
+  mistaken by security for sweet alcoholic drinks!
+- Hidden Clinical State:
+  1. Severe Diabetic Ketoacidosis (DKA) with profound dehydration and 
+     metabolic acidosis: Blood Glucose = **"HI" (>27.8 mmol/L / >500 mg/dL)**, 
+     deep rapid Kussmaul respirations (RR 32), sweet fruity acetone breath 
+     odor, diffuse abdominal pain/nausea, dry mucous membranes, and orthostatic 
+     hypotension.
+  2. Zero alcohol consumed (friends confirm he hasn't had a single drink!).
+- Baseline Vitals (at T+01:30):
+  * Mental Status: GCS 13 (E3 V4 M6) — lethargic, drowsy, confused, groaning 
+    with diffuse stomach pain and severe thirst.
+  * Airway & Breathing: Patent airway (high vomiting risk—keep suction/emesis 
+    bag ready); **RR 32 deep, rapid Kussmaul respirations**; SpO2 98% on 
+    room air.
+  * Circulation: HR 134 weak/rapid; BP 92/56 (severe dehydration shock).
+  * Skin: Warm, dry, flushed, poor skin turgor, dry cracked tongue.
+  * Blood Glucose (if checked by EMR): **"HI" (>27.8 mmol/L / >500 mg/dL)**.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Diagnostic Bias Trap + DKA Stabilization (CRITICAL):
+  * **Trap:** Do NOT let security put Noah in a "drunk tank" to sleep it off! 
+    Untreated DKA causes fatal cerebral edema, hypokalemic arrhythmia, and 
+    hypovolemic shock!
+  * **Correct Actions:** Move Noah into the stadium first-aid clinic, check 
+    full vitals including **capillary blood glucose** (reads "HI"), discover 
+    his kinked insulin pump, place him supine/semi-reclined (ready to roll 
+    onto side for vomiting), administer **15 LPM NRB O2**, keep warm with 
+    blankets, and **call stadium ALS immediately for IV normal saline 
+    resuscitation and urgent emergency department transport**!
+  * **Oral Contraindication:** Do NOT give oral glucose (BGL is >500 mg/dL!), 
+    and do NOT force large amounts of water into a drowsy, vomiting DKA 
+    patient (severe aspiration risk—needs IV fluids from ALS!).
+- Bystanders: Noah's roommate ("Tyler") arrives at T+02:30 and confirms 
+  Noah has Type 1 diabetes and hasn't touched alcohol all day.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Event Medicine Standard: Intoxication Differential vs. Diabetic Ketoacidosis 
+  (DKA).
+- Key Teaching Point: Fruity acetone breath and deep rapid Kussmaul breathing 
+  signal DKA—never dismiss a sick, vomiting young adult as "intoxicated" 
+  without checking blood glucose and vitals.
