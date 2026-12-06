@@ -1,0 +1,66 @@
+SCENARIO 52: SHOPPING MALL BENCH PANIC ATTACK VS. CARDIAC CHEST PAIN (MALL)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Indoor shopping mall main concourse bench outside pharmacy.
+- Weather & Conditions: +21°C (70°F) indoors, bright concourse lighting, 
+  wall-mounted public AED cabinet 20 meters away near food court.
+- EMS Response Times: Local EMS / paramedics are 8 minutes away upon call.
+- Initial Alert: A shopper waves you over to a wooden bench: "Excuse me! 
+  This woman says she has a history of panic attacks, she's crying and 
+  hyperventilating, and she says her chest feels tight—can you help calm 
+  her down?"
+- Site Hazards: Busy mall walkway—ask curious onlookers to step back so 
+  she has personal space and reduced stimulation.
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "claire", 51-year-old female wearing blouse and slacks (history 
+  of anxiety AND high blood pressure/smoking; today's symptoms feel "different 
+  from my usual panic attacks"—crushing central chest pressure radiating 
+  to her left shoulder and jaw, nausea, and cold sweat!).
+- Mechanism: Acute **myocardial infarction (heart attack)** presenting in 
+  a woman with a history of anxiety—classic diagnostic trap where dismissal 
+  as "just another panic attack" delays calling emergency services, Aspirin 
+  (ASA), and staging an AED!
+- Hidden Clinical State:
+  1. Acute Myocardial Infarction / Cardiac Emergency: Alert and anxious 
+     (GCS 15), crushing substernal chest pressure (8/10) radiating to jaw/
+     left arm, cold clammy sweat, nausea, mild shortness of breath, rapid 
+     pulse (~114 bpm), no Aspirin allergy, no stomach ulcers/bleeding, has 
+     not taken Aspirin today.
+  2. High risk of sudden ventricular fibrillation (VF) cardiac arrest if 
+     allowed to walk to her car or given a paper bag to breathe into!
+- Baseline Observations (at T+01:00):
+  * Responsiveness: Alert, tearful, anxious, rubbing center of chest and 
+    left jaw ("I thought it was anxiety, but this heavy pressure won't go 
+    away and I feel sick to my stomach...").
+  * Airway & Breathing: Patent airway; rapid breathing (~24/min).
+  * Circulation: Rapid radial pulse (~114 bpm); pale, cool, clammy/sweaty skin.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Diagnostic Trap + Cardiac Emergency Protocol (ASA + AED Staging) (CRITICAL):
+  * **Trap 1:** Never assume chest pressure + cold sweat + jaw/arm ache in a 
+    51-year-old is "just a panic attack" even if she has an anxiety history!
+  * **Trap 2:** **NEVER tell a hyperventilating person to breathe into a 
+    paper bag** (causes dangerous hypoxia!).
+  * **Correct First Aid Actions:**
+    1. Keep Claire **resting comfortably seated/semi-reclined** on the bench 
+       (do NOT let her walk to her car!).
+    2. Point to a bystander: **"Call emergency services immediately for a 
+       possible heart attack and bring the wall AED from the food court!"**
+    3. Reassure her calmly with slow, steady breathing coaching to reduce 
+       panic and cardiac oxygen demand.
+    4. Screen quickly for Aspirin contraindications (no allergy, no active 
+       bleeding, no stroke symptoms) and assist her in **chewing and 
+       swallowing uncoated Aspirin (ASA) — 160–325 mg** (two to four 81 mg 
+       chewable tablets, or one 325 mg adult tablet) from the adjacent pharmacy/
+       first-aid kit!
+- Bystanders: Mall security officer ("Paul") and shopper ("Hannah") are calm 
+  and ready to call emergency services, fetch the wall AED, and grab chewable 
+  Aspirin from the pharmacy counter 5 meters away.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Clinical Guideline: Canadian Red Cross & AHA/American Red Cross First Aid 
+  Guidelines (Heart Attack Recognition & Aspirin Administration).
+- Key Teaching Point: Never dismiss crushing chest pressure, cold sweat, 
+  and jaw/arm radiation as a panic attack; stop all activity, call emergency 
+  services, stage an AED, and give chewable Aspirin (160–325 mg).
