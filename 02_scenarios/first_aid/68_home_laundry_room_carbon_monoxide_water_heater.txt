@@ -1,0 +1,63 @@
+SCENARIO 68: BASEMENT WATER HEATER VENT DISCONNECT / CO POISONING (HOME)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Residential home main-floor hallway at top of basement stairs.
+- Weather & Conditions: +14°C (57°F) outside, sunny; +21°C (70°F) indoors; 
+  metal exhaust flue pipe disconnected above basement gas water heater.
+- EMS Response Times: Local EMS / paramedics are 8 minutes away upon call.
+- Initial Alert: A teenager runs out his front door waving at you on the 
+  sidewalk: "Help! My mom and little sister were folding laundry in the 
+  basement and both suddenly got terrible headaches, nausea, and dizziness—
+  my mom just stumbled up the stairs and slumped onto the hallway floor!"
+- Site Hazards (LETHAL TRAP): Colorless, odorless **carbon monoxide (CO)** 
+  pouring from the disconnected gas water-heater flue! Responder MUST **NOT 
+  go down into the basement**—immediately help BOTH the mother and sister 
+  **out the front door into fresh outdoor air**, close the basement door, 
+  and keep everyone out of the house until firefighters clear it with CO 
+  meters!
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Melissa" (43-year-old female, drowsy/confused on hallway floor) 
+  and her daughter "Chloe" (11-year-old female, alert with throbbing headache 
+  and nausea).
+- Mechanism: Disconnected natural-gas water-heater exhaust pipe filled the 
+  basement and main floor with carbon monoxide gas, causing acute multi-
+  person CO poisoning.
+- Hidden Clinical State:
+  1. Acute Carbon Monoxide Poisoning (Melissa): Drowsy, confused ("My head 
+     is splitting... I feel so sick..."), dizzy, nauseous (high vomiting risk!), 
+     rapid breathing (~24/min), rapid pulse (~124 bpm).
+  2. Mild-to-Moderate CO Exposure (Chloe): Awake, crying with headache and 
+     stomach ache—improves noticeably once moved outdoors into fresh air!
+- Baseline Observations (at T+01:30, outdoors on front lawn/porch):
+  * Responsiveness: Melissa is drowsy and confused but wakes to voice; Chloe 
+    is alert and anxious.
+  * Airway & Breathing: Patent airways (Melissa is nauseous/gagging—high 
+    aspiration risk if laid flat on back!); breathing ~24/min.
+  * Circulation: Rapid radial pulses (Melissa ~124 bpm, Chloe ~116 bpm); 
+    pale/flushed skin.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Immediate Outdoor Evacuation + Recovery Position + Emergency Services (CRITICAL):
+  * **Scene & Evacuation Priority:** Move BOTH Melissa and Chloe **outdoors 
+    into fresh air** immediately (and have the teenager check that no pets or 
+    other family members remain inside the house!).
+  * **Activate Emergency Services & Fire Department:** Call **emergency services** 
+    immediately and specifically report **multi-person suspected carbon monoxide 
+    poisoning from a disconnected gas water-heater vent** so both paramedics 
+    and firefighters respond!
+  * **Airway & Comfort Care:** Place drowsy, nauseous Melissa **on her side 
+    in the recovery position** on a blanket/jacket on the porch/lawn (at 
+    T+05:00 she vomits once—recovery position keeps her airway clear!), seat 
+    Chloe comfortably beside her, cover both with blankets against chill, 
+    and monitor breathing continuously until paramedics arrive!
+- Bystanders: Teenager ("Liam") is calm and ready to call emergency services, 
+  bring blankets from outside/car, and keep neighbors from entering the house.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Clinical Guideline: Canadian Red Cross & AHA/American Red Cross First Aid 
+  Guidelines (Carbon Monoxide Poisoning & Inhaled Poisons).
+- Key Teaching Point: Multiple household members with sudden headache, nausea, 
+  and dizziness signals carbon monoxide poisoning; evacuate everyone outdoors 
+  immediately, place drowsy victims in the recovery position, and call 
+  emergency services.
