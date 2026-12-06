@@ -1,0 +1,74 @@
+SCENARIO 80: CRUDE OIL TANK TRUCK STATIC FLASH FIRE (SLAVE LAKE, AB)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Multi-well crude oil battery truck-loading riser near Slave Lake, 
+  Alberta.
+- Weather & Conditions: -13°C, dry crisp air (high static electricity risk!), 
+  snow-covered lease pad beside crude hauling semi-tanker (fire extinguished 
+  by automatic dry-chem riser system).
+- EMS Response Times: Ground ALS out of Slave Lake is 23 minutes away.
+- Initial Alert: Battery operator yells on site radio: "Medic to the Truck 
+  Loadout! Static flash on the tanker dome—driver's jacket caught fire and 
+  he rolled in the snow! Fire system knocked the flames down!" Medic starts 
+  55m away in heated MTC.
+- Site Hazards: Loading pump ESD must be tripped, crude valves closed, 
+  tanker engine shut off, and LEL gas monitor verified 0% before medic 
+  approaches loadout apron. (Operator confirms ESD tripped, valves closed, 
+  and patient 20m upwind near MTC.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Brent", 44-year-old male crude oil truck driver wearing charred/
+  smoldering winter FR parka over synthetic fleece hoodie, jeans, hard hat 
+  (melted brim), and winter boots.
+- Mechanism: Splash-loading crude oil without proper bonding/grounding in 
+  cold dry air generated a static spark at the open tanker hatch, igniting 
+  hydrocarbon vapors into a flash fireball that burned the driver's face, 
+  neck, anterior chest, and arms before he rolled in snow to extinguish flames.
+- Hidden Injuries:
+  1. Partial-thickness (2nd-degree) and focal full-thickness (3rd-degree) 
+     thermal flash burns to face, neck, anterior upper chest, and bilateral 
+     forearms/hands (~19% TBSA; melted synthetic fleece stuck to chest/arms).
+  2. Acute upper airway thermal inhalation burn (singed eyebrows/nasal hairs, 
+     carbonaceous soot in sputum, hoarse raspy voice, progressive glottic 
+     edema—high risk of complete airway obstruction within 10–12 minutes!).
+  3. Rapid hypothermia risk (-13°C ambient air + wet melted snow on clothes).
+- Baseline Vitals (at T+02:00):
+  * Mental Status: Alert, agitated, coughing black-flecked sputum, hoarse 
+    voice, severe burning pain (GCS 15).
+  * Airway: Patent initially, raspy voice + soot + singed nasal hair signal 
+    imminent airway swelling; progresses to loud inspiratory stridor by 
+    T+10:00.
+  * Breathing: RR 28 shallow; SpO2 91% on room air, rising to 97% on 15 LPM 
+    NRB.
+  * Circulation: HR 132 regular; BP 144/88.
+  * Skin: Blistering erythematous and leathery burns on face, neck, chest, 
+    and forearms; shivering violently in -13°C air.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Early Airway Alert + Burn/Hypothermia Protocol (CRITICAL):
+  * Immediately move patient inside heated MTC (+21°C) with heater on max.
+  * Administer 15 LPM NRB O2, position semi-upright (30–45 degrees) to ease 
+    airway edema, have suction ready, and immediately notify Slave Lake ALS / 
+    STARS Air Ambulance for emergent endotracheal intubation before airway 
+    swells shut!
+  * Cut away burned clothing around melted synthetic fleece (NEVER rip 
+    adhered plastic/fleece off burned tissue!), remove rings/watch from 
+    burned hands immediately, cover burns with **dry sterile burn sheets** 
+    (NO cold water/wet dressings in -13°C weather on a 19% TBSA burn!), and 
+    layer warm blankets over top.
+- Deterioration Timer: Without early ALS airway alert and high-flow O2 by 
+  T+06:00, patient develops severe stridor, cyanosis (SpO2 80%), and panic.
+- Bystanders: Battery operator ("Dave") and relief driver ("Mike") are ready 
+  to fetch burn sheets/blankets from MTC and clear landing zone for STARS.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: January 2019 — Crude oil truck loading facility near 
+  Slave Lake, Alberta.
+- Official Reference: Alberta OHS Incident Investigation Summary & Energy 
+  Safety Canada Alert (Crude Oil Tanker Splash-Loading Static Ignition).
+- What Actually Happened: During cold-weather crude oil loading, static 
+  discharge ignited hydrocarbon vapors at the tanker hatch, causing flash 
+  burns to the driver's upper body and airway.
+- Actual Real-World Outcome: The driver survived following rapid snow 
+  extinguishment, warm MTC burn care, emergent endotracheal intubation by 
+  responding paramedics, and air transport to the Edmonton burn unit.
