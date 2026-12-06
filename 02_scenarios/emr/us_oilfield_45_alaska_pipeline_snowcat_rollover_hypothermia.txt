@@ -1,0 +1,71 @@
+SCENARIO 45: ARCTIC PIPELINE ACCESS TRACKED-VEHICLE ROLLOVER / HYPOTHERMIA (AK)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Remote snow-covered pipeline right-of-way trail near Pump Station 
+  4, Alaska.
+- Weather & Conditions: -18°F (-28°C), brisk Arctic wind (20 mph), deep 
+  snow beside an overturned tracked utility snow-cat (cab upright on side 
+  against snowbank, engine shut off, fuel leak absent).
+- EMS Response Times: Pump station clinic / ALS ambulance is 16 minutes 
+  away via snow-cat / plowed access road; medevac helicopter 30 minutes out.
+- Initial Alert: Spotter snow-cat operator calls on emergency radio: "Site 
+  Medic to Milepost 184! Lead snow-cat slid off the ice shelf and rolled 
+  onto its side—driver was belted in, we got him out onto our heated cab 
+  floor, his right leg is bent and he's freezing!" Medic starts 50 yards 
+  away in tracked medical rescue unit.
+- Site Hazards: Overturned snow-cat battery/ignition confirmed shut off and 
+  patient already moved inside the heated rescue vehicle (70°F / 21°C) out 
+  of -18°F (-28°C) wind!
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Garrett", 41-year-old male pipeline technician wearing Arctic 
+  parka, insulated bibs, hard hat, and Arctic boots.
+- Mechanism: Lateral rollover deceleration impact against steel cab frame 
+  caused a **closed displaced fracture of the right mid-shaft femur** and 
+  **mild-to-moderate Arctic hypothermia (core temp 93.8°F / 34.3°C)**!
+- Hidden Injuries:
+  1. Closed displaced fracture of right mid-shaft femur (~850 mL internal 
+     thigh hematoma; swollen, shortened, externally rotated right thigh; 
+     **intact distal right dorsalis pedis pulse**; pelvic ring intact!).
+  2. Mild-to-Moderate Hypothermia (**Core/Tympanic Temp 93.8°F / 34.3°C**): 
+     Shivering vigorously, slurred speech, clumsy hands, early Class II 
+     hemorrhagic shock.
+  3. Suspected cervical/lumbar spinal trauma from vehicle rollover.
+- Baseline Vitals (at T+01:30, inside warm rescue cabin):
+  * Mental Status: GCS 14 (E4 V4 M6) — alert, slurring words from cold, 
+    shivering violently, groaning in severe right thigh pain.
+  * Airway & Breathing: Patent airway; RR 24 rapid; SpO2 94% on room air 
+    (check forehead/earlobe sensor due to cold fingers!), rising to 99% on 
+    15 LPM NRB.
+  * Circulation: HR 122 weak/rapid; BP 98/62; **Core Temp 93.8°F (34.3°C)**; 
+    BGL 94 mg/dL (5.2 mmol/L); **strong right pedal pulse**.
+  * Skin: Pale, ice-cold, diaphoretic.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Femur Traction Splint + Gentle Core Rewarming + Spinal Care (CRITICAL):
+  * Maintain **manual C-spine stabilization / rigid collar** (rollover 
+    mechanism!), verify pelvis is intact/stable, check baseline distal 
+    **right pedal pulse and CMS**, and apply a **commercial traction splint 
+    (Sager or Hare)** to realign the closed mid-shaft femur fracture and 
+    tamponade internal thigh bleeding!
+  * **Re-check distal right pedal pulse and CMS immediately after applying 
+    traction!**
+  * **Hypothermia & Coagulopathy Prevention:** Handle gently and horizontally 
+    (prevent ventricular arrhythmia / afterdrop!), remove damp outer parka/
+    gloves, wrap head and body in **warm dry blankets + vapor barrier**, 
+    place **wrapped heat packs** on **core trunk (chest/axillae—never directly 
+    on bare skin or cold extremities)**, administer **15 LPM NRB O2**, and 
+    transport smoothly to Pump Station 4 Clinic / **ALS / Medevac**!
+- Bystanders: Spotter operator ("Hank") and tech ("Cole") are calm and ready 
+  to hold manual ankle traction while you apply the splint and load stretcher.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: February 2020 — Arctic pipeline right-of-way, AK.
+- Official Reference: U.S. OSHA & Alaska OSH Tracked-Vehicle Rollover & 
+  Cold-Weather Trauma Investigation Summary.
+- What Actually Happened: A tracked utility vehicle rolled onto its side on 
+  an icy pipeline access trail, fracturing the belted operator's femur in 
+  subzero temperatures.
+- Actual Real-World Outcome: Coworkers moved the operator into a heated 
+  support vehicle, applied a traction splint and core warming, and transferred 
+  him to medevac aviation, resulting in full survival.
