@@ -1,0 +1,76 @@
+SCENARIO 48: MARCELLUS SHALE WATER-TANK CRANE POWERLINE CONTACT (WAYNESBURG, PA)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Rural natural gas wellpad access road near Waynesburg, Pennsylvania.
+- Weather & Conditions: 48°F (9°C), damp gravel access road, 12.47kV overhead 
+  utility distribution line running beside pad entrance; boom truck crane 
+  touching overhead wire, rear dual tire smoking.
+- EMS Response Times: Greene County ground ALS out of Waynesburg is 15 
+  minutes away upon calling emergency services; West Penn Power utility dispatch 12 minutes.
+- Initial Alert: Water-hauling coordinator yells on site radio: "Site Medic 
+  to Pad Access Gate! Picker truck boom swung into the 12.47kV overhead 
+  line—spotter holding the tag line got shocked and thrown 35 feet onto 
+  the gravel! Operator is still inside the truck cab!" Medic starts 70 yards 
+  away in heated medical truck.
+- Site Hazards (LETHAL TRAP): Energized 12.47kV overhead powerline grounding 
+  through boom truck into damp gravel (lethal ground-gradient step potential!). 
+  Medic MUST maintain at least a **35-foot (10-meter) exclusion zone** from 
+  the boom truck and wire, yell to the cab operator to **stay inside the cab** 
+  (unless fire forces jumping clear with feet together and bunny-hopping >35 
+  feet), and confirm utility lockout before approaching within 35 feet! 
+  (Spotter was thrown 36 feet clear onto gravel outside the 35-foot zone; 
+  utility confirms breaker locked out at T+05:00.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Nathan", 29-year-old male rigger/spotter wearing leather gloves 
+  (charred right palm), cotton FR shirt/jeans, hard hat, and steel-toe boots 
+  (left boot heel blown open).
+- Mechanism: High-voltage (12.47kV) electrical current entered worker's right 
+  hand and exited through left plantar foot/heel, throwing him 10 feet onto 
+  gravel.
+- Hidden Injuries:
+  1. High-voltage electrical entry burn on right palm/wrist (3 cm charred 
+     crater) and exit burn on left heel (4 cm deep crater) with deep muscle/
+     compartment injury (internal tissue destruction far worse than surface 
+     wounds!).
+  2. Witnessed **ventricular fibrillation (VF) cardiac arrest** at T+05:30!
+  3. Suspected cervical/thoracic spinal trauma from tetanic contraction and 
+     10-foot throw.
+- Baseline Vitals (at T+01:30, outside 35-foot zone):
+  * Mental Status: GCS 13 (E3 V4 M6) — confused, dazed, complaining of chest 
+    palpitations and numbness in right arm and left leg; suffers witnessed 
+    **VF cardiac arrest** at T+05:30!
+  * Airway & Breathing: Patent initially (RR 24); becomes apneic at T+05:30.
+  * Circulation: HR 142 irregular initially (BP 146/90); becomes pulseless 
+    (VF on AED) at T+05:30—achieves ROSC after **1 AED shock + 2 minutes 
+    of high-quality CPR**!
+  * Skin: Pale, cool, diaphoretic; charred electrical wounds on right hand 
+    and left foot.
+
+3. PROGRESSION & DETERIORATION RULES:
+- 35-Foot Exclusion Zone + Proactive AED Pads + CPR/Defibrillation (CRITICAL):
+  * Stay strictly >35 feet clear of boom truck until utility confirms line 
+    de-energized.
+  * Immediately apply **AED / defibrillator pads** onto Nathan's chest! At 
+    T+05:30, Nathan collapses unresponsive, apneic, and pulseless—medic MUST 
+    immediately start **high-quality CPR (30:2)** and deliver **1 AED shock**! 
+    (Nathan regains strong carotid pulse HR 116 and shallow breathing after 
+    1 shock + 2 minutes CPR.)
+  * Maintain **manual C-spine stabilization / rigid collar**, dress electrical 
+    entry/exit burns with dry sterile dressings, keep warm in heated medical 
+    truck (70°F / 21°C), and alert **emergency services / Waynesburg ALS** for 12-lead ECG 
+    and aggressive IV fluid resuscitation (rhabdomyolysis prevention)!
+- Bystanders: Coordinator ("Paul") is safe outside 35-foot zone and ready 
+  to rotate CPR compressions, fetch scoop stretcher, and guide Waynesburg ALS.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: October 2020 — Natural gas wellpad access road, Marcellus 
+  Shale, PA.
+- Official Reference: U.S. OSHA Fatality and Catastrophe Investigation 
+  Summary (Boom Truck Overhead Powerline Contact).
+- What Actually Happened: While unloading water tanks near a wellpad gate, 
+  a boom truck contacted an energized overhead distribution line, shocking 
+  a spotter holding a tag line.
+- Actual Real-World Outcome: Coworkers maintained a safe exclusion perimeter, 
+  performed immediate CPR/AED defibrillation when the worker arrested, and 
+  transferred him to Pittsburgh burn/trauma care. The worker survived.
