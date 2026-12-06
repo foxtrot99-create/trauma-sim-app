@@ -1,0 +1,67 @@
+SCENARIO 51: HEAVY EQUIPMENT MULTI-PIECE RIM / TIRE BLAST (FORT MCMURRAY, AB)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Heavy-duty fleet maintenance shop bay near Fort McMurray, AB.
+- Weather & Conditions: +18°C inside heated shop bay, concrete floor, 
+  compressed air hose coiled nearby, steel safety cage bent outward.
+- EMS Response Times: Ground ALS out of Fort McMurray is 14 minutes away.
+- Initial Alert: Shop intercom blares: "Medic to Bay 4 immediately! Loader 
+  tire blew out of the cage—tech is down on the concrete!" Medic starts 
+  at the site first-aid room 45 meters down the corridor.
+- Site Hazards: Shop compressed air supply line must be shut off/bled at 
+  the wall manifold and adjacent pressurized tires isolated before medic 
+  approaches. (Shop lead hand shuts air valve and clears bay immediately 
+  when requested.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Derrick", 35-year-old male heavy-duty tire technician wearing 
+  shop coveralls, steel-toe boots, safety glasses (shattered), and ear 
+  plugs (one blown out).
+- Mechanism: While inflating a large off-road loader tire on a multi-piece 
+  rim inside an unanchored/damaged safety cage, the lock ring failed 
+  explosively at 85 PSI, hurling the steel lock ring and blast wave into 
+  the worker's face, right chest, and right forearm, throwing him 4 meters.
+- Hidden Injuries:
+  1. Maxillofacial / ocular trauma: 6 cm laceration across right cheek/brow, 
+     active nasal/oral bleeding, periorbital swelling, and suspected right 
+     globe contusion/hyphema (blurred vision, severe eye pain).
+  2. Right-sided pulmonary contusion and closed fractures of right ribs 3–5 
+     from blast overpressure/lock-ring impact (painful splinted breathing, 
+     coarse crackles on right).
+  3. Open fracture of right distal radius/ulna with moderate venous bleeding 
+     (~250 mL) and intact radial pulse.
+- Baseline Vitals (at T+02:00):
+  * Mental Status: GCS 14 (E3 V5 M6) — dazed, agitated, ringing in ears, 
+    spitting blood from mouth, complaining of right eye and chest pain.
+  * Airway: Threatened by blood/secretions in mouth/oropharynx (requires 
+    suctioning and seated/lateral positioning if C-spine cleared or tilt 
+    on board).
+  * Breathing: RR 26 shallow; SpO2 90% on room air, rising to 97% on 15 LPM 
+    NRB.
+  * Circulation: HR 122 regular; BP 134/82 initially.
+  * Skin: Pale, warm, diaphoretic.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Airway & Eye Protection Rules: Medic MUST suction blood from mouth/airway 
+  and place a rigid protective eye shield (e.g., Fox shield or paper cup—
+  NEVER apply direct pressure to the injured globe!) over the right eye, 
+  while covering both eyes loosely to reduce consensual eye movement.
+- Blast / C-Spine Protocol: High-energy blast ejection (4m throw) requires 
+  C-spine stabilization; if supine on scoop stretcher, keep suction running 
+  and ready to tilt board laterally if patient vomits swallowed blood.
+- Deterioration Timer: If blood in the airway is not suctioned and high-flow 
+  O2 applied by T+06:00, SpO2 drops to 84% with coughing/aspiration risk.
+- Bystanders: Shop lead hand ("Gary") and apprentice ("Sam") are available 
+  to hold C-spine, bring suction/trauma kit, and guide ALS into Bay 4.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: May 2019 — Heavy equipment tire shop in northern Alberta.
+- Official Reference: Alberta OHS Incident Investigation Summary & Safety 
+  Bulletin (Multi-Piece Rim Explosion During Tire Inflation).
+- What Actually Happened: During inflation of a heavy equipment tire on a 
+  multi-piece wheel assembly, the locking ring separated violently under 
+  pressure, propelling components into a technician standing nearby.
+- Actual Real-World Outcome: The worker survived with serious facial, eye, 
+  and orthopedic injuries following rapid shop first aid and surgical care. 
+  Alberta OHS mandated clip-on chucks with long whip hoses, remote pressure 
+  gauges, and strict exclusion zones during inflation.
