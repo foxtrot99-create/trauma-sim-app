@@ -1,0 +1,62 @@
+SCENARIO 44: WINTER ICE-SCULPTURE FESTIVAL INTOXICATION VS. HYPOGLYCEMIA (ALLEY)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Downtown winter ice-sculpture & snow festival heated warming tent 
+  entrance / snowbank alcove.
+- Weather & Conditions: -12°C (10°F) outside, brisk evening wind; heated 
+  festival medical trailer (+22°C / 72°F) 25m away; municipal ALS 7 mins.
+- Initial Alert: Festival security calls on radio: "Event Medic to Ice Plaza 
+  East! Security found a 35-year-old guy slumped on a snowbank behind the 
+  beer garden—he reeks of beer, is slurring badly, and won't stand up. 
+  Needs warming and sobering up!"
+- Site Hazards: -12°C (10°F) freezing air—move patient immediately out of 
+  snowbank into the heated medical trailer before exposing skin!
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Tyler", 35-year-old male wearing unbuttoned winter jacket, damp 
+  jeans, and boots (consumed 4 beers over 3 hours AND skipped dinner after 
+  taking his evening insulin—alcohol blocks liver glucose release!).
+- Mechanism: **Dual-Hit Life Threat:** Alcohol-induced **severe hypoglycemia** 
+  (Blood Glucose = **1.8 mmol/L / 32 mg/dL**) + **mild environmental hypothermia** 
+  (core temp **34.8°C / 94.6°F**)—classic trap where blaming "beer" alone 
+  misses lethal neuroglycopenia!
+- Hidden Clinical State:
+  1. Severe Hypoglycemia (BGL **1.8 mmol/L / 32 mg/dL**): Drowsy, confused 
+     (GCS 11: E3 V3 M5), slurred speech, diaphoretic, unable to swallow 
+     safely (gag reflex sluggish—**oral glucose gel is unsafe while GCS 11 
+     and semi-conscious!**).
+  2. Mild Hypothermia (Core Temp **34.8°C / 94.6°F**): Cold skin, slowed 
+     shivering (alcohol impairs shivering!).
+- Baseline Vitals (at T+01:30, inside heated medical trailer):
+  * Mental Status: GCS 11 (E3 V3 M5) — drowsy, mumbling incoherently, opens 
+    eyes briefly to loud voice, sluggish swallow/gag reflex.
+  * Airway & Breathing: Patent in recovery position (suction ready); RR 16; 
+    SpO2 94% on room air, rising to 99% on 15 LPM NRB.
+  * Circulation: HR 116 regular; BP 108/66; Core Temp **34.8°C (94.6°F)**; 
+    **Blood Glucose 1.8 mmol/L (32 mg/dL)**.
+  * Skin: Pale, cold, clammy.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Blood Glucose Check + Airway Aspiration Ban + ALS Dextrose/Glucagon (CRITICAL):
+  * **Diagnostic Trap:** Never label a cold, slurring festivalgoer "just 
+    drunk" without checking **capillary blood glucose** and **temperature**!
+  * **Oral Glucose Aspiration Trap (CRITICAL):** Because Tyler is drowsy 
+    (GCS 11) with a sluggish swallow/gag reflex, **DO NOT squeeze oral 
+    glucose gel or pour juice into his mouth** (causes immediate airway 
+    aspiration and choking!).
+  * **Correct EMR Care:** Move Tyler into the heated medical trailer (+22°C), 
+    place him in the **recovery position (on his side)** with suction ready, 
+    administer **15 LPM NRB O2**, remove damp outer clothes and wrap in 
+    **warm blankets** (core warming), and **call municipal ALS immediately 
+    for emergent IV Dextrose (D10W/D50W) or IM Glucagon**!
+  * Seizure Timer: If ALS is not called or airway is left supine, Tyler 
+    vomits/aspirates or suffers a hypoglycemic seizure at T+07:00.
+- Bystanders: Security guard ("Mark") is cooperative and ready to flag 
+  municipal ALS at the festival gate.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Event Medicine & Toxicology Standard: Alcohol-Induced Hypoglycemia & 
+  Cold Exposure Differential.
+- Key Teaching Point: Alcohol masks hypoglycemia and impairs shivering; 
+  always check blood glucose and temperature, never force oral glucose into 
+  a drowsy patient with impaired swallowing, and summon ALS for IV dextrose.
