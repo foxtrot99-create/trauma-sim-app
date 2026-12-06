@@ -1,0 +1,60 @@
+SCENARIO 56: BACKYARD POOL SHALLOW DIVE / SUSPECTED NECK INJURY (WATER)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Residential backyard inground swimming pool shallow end (1.1 m / 
+  3.5 ft deep).
+- Weather & Conditions: +27°C (81°F), sunny afternoon, calm pool water; 
+  first-aid kit and dry towels on patio table 5 meters away.
+- EMS Response Times: Local EMS / paramedics are 8 minutes away upon call.
+- Initial Alert: A teenager at the pool edge screams: "Help! My cousin just 
+  dove into the shallow end and hit the top of his head on the concrete 
+  bottom—he's floating face-down and moving his arms weakly!"
+- Site Hazards: Calm shallow pool water (1.1 m / 3.5 ft deep, easy to stand 
+  safely without diving); never jump or dive into the water near a spinal 
+  patient (creates waves that twist the neck!).
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Marcus", 19-year-old male wearing swim trunks, floating face-down 
+  in chest-deep shallow water, conscious and sputtering water weakly.
+- Mechanism: Head-first dive into shallow water caused axial-loading cervical 
+  spine compression injury (alert, breathing once face is turned up, tingling 
+  in both hands/arms, intact breathing!).
+- Hidden Clinical State:
+  1. Unstable Cervical Spine Injury (without respiratory/cardiac arrest): 
+     Awake and frightened once face is rotated above water, severe neck pain, 
+     numbness/tingling in hands and fingers, able to breathe on his own!
+  2. High risk of permanent spinal cord paralysis if pulled abruptly out of 
+     the water or if neck is bent/twisted during turning!
+- Baseline Observations (at T+01:30, once face rotated above water):
+  * Responsiveness: Awake, frightened, sputtering water ("Don't let go... 
+    my neck hurts and my hands feel like pins and needles!").
+  * Airway & Breathing: Patent airway once rotated face-up in water; rapid 
+    breathing (~24/min) from fear.
+  * Circulation: Palpable radial pulse (~116 bpm); wet, cool skin.
+
+3. PROGRESSION & DETERIORATION RULES:
+- In-Water Spinal Motion Restriction (Head-Splint Turn) + Wait for EMS (CRITICAL):
+  * Enter the shallow pool steps **slowly and gently** without creating waves, 
+    and immediately have the cousin **call emergency services** on speakerphone 
+    and unlock the backyard gate!
+  * **In-Water Head-Splint Technique:** Approach from the side, press Marcus's 
+    extended arms firmly against the sides of his head/ears to clamp his head 
+    and neck in inline alignment, and smoothly roll him **face-up** while 
+    keeping his spine completely straight and his nose/mouth above water!
+  * **STRICT CONTRAINDICATION (HARM RULE):** Because Marcus is **awake and 
+    breathing normally**, **DO NOT try to drag or lift him out of the pool** 
+    onto the concrete deck by yourself without a backboard/trained rescue team! 
+    Support him calmly in the warm water keeping his head/neck inline and 
+    airway above water until paramedics/firefighters arrive with an aquatic 
+    spine board!
+  * Cover his chest with a dry towel floating on top if chilled, and speak 
+    calmly to keep him from thrashing.
+- Bystanders: Cousin ("Chloe") is anxious—reassure her, have her call emergency 
+  services, unlock the yard gate, and bring towels to the pool edge.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Clinical Guideline: Canadian Red Cross & AHA/American Red Cross First Aid / 
+  Lifesaving Guidelines (Suspected Spinal Injury in Water).
+- Key Teaching Point: Turn a face-down suspected spinal victim face-up using 
+  inline head-splint stabilization, and keep a breathing victim supported 
+  still in the water until trained EMS arrives with a spine board.
