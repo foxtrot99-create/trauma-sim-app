@@ -1,0 +1,69 @@
+SCENARIO 77: COMMUNITY CENTER QUIET ROOM / DISSOCIATIVE CRISIS & PILLS
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Neighborhood recreation center quiet lobby alcove beside chairs.
+- Weather & Conditions: +21°C (70°F) indoors, carpeted alcove; facility 
+  first-aid kit, wall AED, and intranasal Naloxone box at front desk 15m away.
+- EMS Response Times: Local EMS / paramedics are 8 minutes away upon call.
+- Initial Alert: A recreation staffer taps your shoulder quietly: "Excuse me—
+  that 32-year-old woman sitting alone in the alcove has been staring blankly 
+  at the wall for ten minutes, barely blinking, and there's an empty bottle 
+  of prescription sleeping pills on the chair beside her!"
+- Site Hazards: Behavioral safety & medication check! Confirm no sharp 
+  objects are in her hands, keep the empty pill bottle nearby to give to 
+  paramedics/Poison Control, and maintain calm, compassionate privacy.
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Claire", 32-year-old female wearing sweater and jeans, slumped 
+  against armchair cushion, eyes glassy and slow to respond.
+- Mechanism: Intentional ingestion of ~15 prescription sedative/sleep tablets 
+  20 minutes ago during severe acute grief/emotional crisis—now entering 
+  **progressive CNS & respiratory depression**!
+- Hidden Clinical State:
+  1. Acute Intentional Sedative Overdose: Drowsy, slurring words slowly 
+     ("I just... wanted to sleep..."), becoming progressively less responsive 
+     over 5–6 minutes (high risk of tongue airway blockage, slow shallow 
+     breathing, and sudden vomiting/aspiration!).
+  2. **LETHAL CONTRAINDICATIONS:** **NEVER induce vomiting** (sticking fingers 
+     in throat or giving salt water causes choking/aspiration!), and **NEVER 
+     pour coffee or water** into a drowsy person's mouth!
+- Baseline Observations (at T+01:30):
+  * Responsiveness: Very drowsy, stares blankly, opens eyes briefly when 
+    spoken to gently by name, slurs 2–3 words slowly, drifts back toward 
+    sleep.
+  * Airway & Breathing: Patent currently when upright/on side, develops 
+    snoring airway obstruction if slumped; slowing breathing (~11/min, 
+    dropping to ~7/min by T+06:30!).
+  * Circulation: Palpable radial pulse (~68 bpm); cool, pale skin.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Call Emergency Services + Recovery Position + Airway/Breathing Vigilance (CRITICAL):
+  * Immediately instruct the recreation staffer to **call emergency services** 
+    (and Poison Control if advised by dispatch) with the exact pill bottle 
+    name/dose and **bring the wall AED / Naloxone / pocket mask**!
+  * **Compassionate Support & Supervision:** Speak calmly and gently without 
+    scolding or lecturing ("Claire, my name is [Name]—you're safe here, and 
+    we're getting you help right away"), and **never leave her alone**!
+  * **Airway Protection (CRITICAL):** Because Claire is becoming drowsy and 
+    unresponsive, carefully lower her onto a carpeted mat/blanket on the floor 
+    and place her **on her side in the recovery position** (tilting head 
+    gently back so tongue stays clear and any vomit drains safely out of her 
+    mouth!).
+  * **Breathing Deterioration Timer:** At T+06:30, Claire stops responding to 
+    voice and her breathing slows to 6 shallow breaths/min with bluish lips—
+    responder MUST immediately start **rescue breathing with a pocket mask 
+    (1 breath every 5–6 seconds)** (and administer intranasal naloxone if 
+    co-ingestion of opioids is suspected—naloxone is safe even if not an 
+    opioid!) until paramedics arrive!
+- Bystanders: Recreation staffer ("Linda") is calm and ready to call 
+  emergency services, read the pill bottle label, bring the AED/first-aid 
+  kit, and keep patrons clear.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Clinical Guideline: Canadian Red Cross & AHA/American Red Cross First Aid / 
+  Psychological First Aid Guidelines (Swallowed Poisons / Medication Overdose 
+  & Suicide Crisis).
+- Key Teaching Point: Never induce vomiting or give liquids to a drowsy 
+  overdose victim; place in the recovery position immediately, save the 
+  medication container, call emergency services, and give rescue breaths if 
+  breathing becomes inadequate.
