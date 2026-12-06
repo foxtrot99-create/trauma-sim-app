@@ -1,0 +1,65 @@
+SCENARIO 27: MARATHON FINISH CHUTE EXERCISE-ASSOCIATED HYPONATREMIA (TENT)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: City marathon finish-line medical tent (Mile 26.2 / 42.2 km).
+- Weather & Conditions: +23°C (73°F), humid morning, shaded medical tent 
+  with cots, rectal/tympanic thermometer, glucometer, and on-site ALS team 
+  30 meters away.
+- EMS Response Times: On-site ALS ambulance is 2 minutes away upon radio call.
+- Initial Alert: Finish-line spotter calls on radio: "Event Medic to Finish 
+  Chute! Recreational runner finished in 5 hours 15 minutes—she says she 
+  drank two cups of plain water at every single aid station, feels puffy 
+  and nauseous, and just collapsed with a headache and confusion!"
+- Site Hazards: Clear finish chute runners around her and transfer via 
+  wheelchair/cot into the finish medical tent.
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "claire", 34-year-old female recreational runner wearing soaked 
+  running singlet, shorts, and running shoes (tight rings/watch on swollen 
+  fingers/wrists!).
+- Mechanism: Excessive plain-water intake over >5 hours of slow marathon 
+  running diluted serum sodium levels, causing **Exercise-Associated 
+  Hyponatremia (EAH) with acute cerebral edema**!
+- Hidden Clinical State:
+  1. Symptomatic Exercise-Associated Hyponatremia (EAH): Confusion/lethargy 
+     (GCS 13), throbbing headache, nausea/vomiting, puffy swollen hands/wrists, 
+     normal core body temperature (**37.4°C / 99.3°F**—rules out heat stroke!), 
+     and normal blood glucose (**5.2 mmol/L / 94 mg/dL**—rules out hypoglycemia!).
+  2. **CRITICAL TRAP:** Giving plain water or hypotonic/isotonic fluids orally 
+     triggers catastrophic brain swelling and generalized **hyponatremic 
+     seizures** at T+07:00!
+- Baseline Vitals (at T+01:30):
+  * Mental Status: GCS 13 (E3 V4 M6) — confused, drowsy, complaining of 
+    severe headache and nausea.
+  * Airway & Breathing: Patent airway; RR 20; SpO2 97% on room air.
+  * Circulation: HR 92 regular (NOT markedly tachycardic like heat stroke/
+    dehydration!); BP 136/84; Core Temp **37.4°C (99.3°F)**; Blood Glucose 
+    **5.2 mmol/L (94 mg/dL)**.
+  * Skin: Warm, slightly clammy, visibly puffy fingers (tight wedding ring).
+
+3. PROGRESSION & DETERIORATION RULES:
+- Recognizing Hyponatremia + Strict Oral Water Ban (CRITICAL):
+  * Check full vitals including **temperature** (37.4°C—NOT heat stroke!) and 
+    **capillary blood glucose** (5.2 mmol/L—NOT hypoglycemia!), and note her 
+    history of drinking large amounts of plain water + swollen hands + headache.
+  * **STRICT CONTRAINDICATION (HARM RULE):** **DO NOT give plain water or 
+    sports drinks** to a confused marathon runner with normal temperature and 
+    normal blood glucose! Diluting sodium further triggers fatal cerebral 
+    edema and seizures!
+  * **Correct EMR Care:** Keep Claire **NPO (nothing by mouth)**, place her 
+    in a **semi-Fowler / side-lying position** (high vomiting/seizure risk), 
+    remove tight rings/watch from swollen fingers immediately, administer 
+    **15 LPM NRB O2**, and call **on-site ALS immediately for hypertonic 
+    saline (3% NaCl) protocol and urgent emergency department transport**!
+  * Seizure Timer: At T+07:00, Claire suffers a brief generalized hyponatremic 
+    seizure (protect head/airway, roll onto side, suction if needed, 15 LPM 
+    O2, do not restrain).
+- Bystanders: Finish tent volunteer ("Sarah") and Claire's husband ("Mark") 
+  are present—Mark confirms she drank plain water at every station for 5+ hours.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Event Medicine & Endurance Sports Standard: Exercise-Associated Hyponatremia 
+  (EAH).
+- Key Teaching Point: Suspect hyponatremia in slow-pace endurance athletes 
+  with confusion, headache, vomiting, swollen hands, normal temperature, and 
+  normal glucose; strictly withhold plain water and activate ALS immediately.
