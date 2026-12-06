@@ -1,0 +1,72 @@
+SCENARIO 22: BAKKEN OIL BATTERY THIEF-HATCH H2S EXPOSURE (WATFORD CITY, ND)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Multi-tank crude oil production battery near Watford City, North 
+  Dakota.
+- Weather & Conditions: 8°F (-13°C), calm 2 mph breeze (severe gas-pooling 
+  hazard!), snow-packed pad beside 400-barrel steel tank battery stairs.
+- EMS Response Times: McKenzie County ground ALS out of Watford City is 19 
+  minutes away upon calling emergency services.
+- Initial Alert: Pumper / lease operator yells on site radio: "Site Medic to 
+  Tank Battery 4! Gauger's personal H2S monitor went off on the catwalk—he 
+  stumbled down the stairs and collapsed at the bottom! I'm putting on my 
+  SCBA pack right now!" Medic starts 65 yards upwind in heated medical truck.
+- Site Hazards (LETHAL TRAP): High-concentration Hydrogen Sulfide (H2S >150 
+  ppm) gas plume settling in calm 8°F (-13°C) air around the tank battery! 
+  Medic MUST **stage upwind in the cold zone** and **NEVER enter the hot 
+  zone without SCBA** (entering without SCBA incapacitates the medic!). 
+  Lease operator ("Wade") dons SCBA, closes thief hatch from upwind, and 
+  drags patient 50 yards upwind into clean air within 90 seconds when directed.
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Colton", 31-year-old male lease gauger wearing winter FR coveralls, 
+  personal H2S monitor (alarming/flashing), hard hat, and insulated boots.
+- Mechanism: Opening an unvented crude tank thief hatch without SCBA released 
+  a concentrated pocket of sour H2S gas into the worker's face, causing acute 
+  cellular asphyxiation ("knockdown") and a tumble down the bottom 4 steel 
+  stairs.
+- Hidden Injuries:
+  1. Acute H2S neurotoxicity / cellular hypoxia (unresponsive GCS 6 on 
+     extrication, agonal/bradypneic respirations RR 6, SpO2 78%—wakes rapidly 
+     within 3–4 minutes once ventilated effectively with 100% O2!).
+  2. H2S chemical conjunctivitis ("gas eye") and bronchial irritation + mild 
+     8°F (-13°C) cold exposure.
+- Baseline Vitals (at T+01:30, 50 yards upwind in clean air):
+  * Mental Status: GCS 6 (E1 V1 M4) — unresponsive initially; groans and 
+    wakes up confused (GCS 12) after 3–4 minutes of assisted BVM 100% O2 
+    ventilation!
+  * Airway: Snoring tongue obstruction while unresponsive (requires manual 
+    C-spine stabilization, jaw thrust, suction, and OPA/NPA!).
+  * Breathing: RR 6 shallow/agonal initially; SpO2 78% on room air, rising 
+     to 97% with assisted BVM ventilations at 12 breaths/min on 15 LPM O2.
+  * Circulation: HR 134 irregular initially, settling to 112 sinus tach with 
+     oxygenation; BP 106/68; Blood Glucose 98 mg/dL (5.4 mmol/L).
+  * Skin: Cyanotic lips/nailbeds initially, flushing pink with BVM O2; cold.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Upwind SCBA Rescue + Airway/BVM Ventilation Priority (CRITICAL):
+  * Confirm upwind staging and SCBA snatch rescue by trained operator first; 
+    once in clean zone, strip/bag H2S-saturated outer coveralls to prevent 
+    off-gassing inside your heated medical truck (70°F / 21°C)!
+  * Open airway with **jaw thrust + OPA**, and **actively assist ventilations 
+    via BVM at 12 breaths/min with 15 LPM O2** (do NOT rely on passive NRB 
+    mask while RR is 6 and unresponsive!).
+  * Untreated Hypoxia Timer: Without BVM 100% O2 ventilation within 4 minutes, 
+    patient progresses to hypoxic cardiac arrest at T+06:30.
+  * Once patient wakes up coughing around T+05:30, remove OPA safely, switch 
+    to **15 LPM NRB O2**, irrigate irritated eyes with sterile saline, keep 
+    warm in heated truck, and hand off to Watford City ALS (delayed pulmonary 
+    edema monitoring required!).
+- Bystanders: Lease operator ("Wade") has SCBA on his truck and is ready to 
+  execute upwind snatch rescue and guide Watford City ALS.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: January 2020 — Crude oil tank battery, Bakken region, ND.
+- Official Reference: U.S. OSHA & Chemical Safety Board (CSB) Oilfield Tank 
+  Gauging H2S Exposure Hazard Alert.
+- What Actually Happened: A lease operator gauging a production tank through 
+  an open thief hatch was overcome by a sudden release of H2S gas and collapsed 
+  at the base of the stairway.
+- Actual Real-World Outcome: A coworker wearing an SCBA rescued the worker 
+  upwind and initiated rescue breathing/oxygen prior to the arrival of emergency services, resulting 
+  in full survival. OSHA mandated remote tank gauging and mandatory SCBA use.
