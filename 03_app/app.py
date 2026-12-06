@@ -94,7 +94,9 @@ st.sidebar.link_button("💬 Send Feedback / Request Scenarios", FEEDBACK_URL, u
 cur_reg, cur_scope, cur_stg = st.session_state.get("active_reg", reg), st.session_state.get("active_scope", scope), st.session_state.get("active_setting", sb_stg)
 st.title("🚨 TrauMax - Interactive\n\nEmergency & First Aid Simulator")
 
-st.caption(REGIONS[cur_reg][cur_scope][2])
+st.caption("🇨🇦 **TrauMax Canada:** Canadian Red Cross & Alberta OHS First Aid Level C • Alberta EMR Simulation")
+st.caption("🇺🇸 **TrauMax USA:** AHA & American Red Cross First Aid / CPR / AED • NREMT EMT-Basic Simulation")
+
 
 if not st.session_state.get("active"):
     st.markdown("### Ready for Dispatch")
