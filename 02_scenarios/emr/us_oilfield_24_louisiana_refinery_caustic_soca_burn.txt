@@ -1,0 +1,65 @@
+SCENARIO 24: GULF COAST REFINERY CAUSTIC SODA (NaOH) FLANGE SPRAY (LAKE CHARLES, LA)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Petrochemical refinery alkylation / caustic treating unit near 
+  Lake Charles, Louisiana.
+- Weather & Conditions: 88°F (31°C), humid Gulf Coast afternoon, concrete 
+  unit pad beside emergency safety shower / eyewash station.
+- EMS Response Times: Refinery in-plant ALS ambulance is 4 minutes away upon 
+  emergency radio call.
+- Initial Alert: Unit board operator yells over plant emergency channel: 
+  "Plant Medic to Caustic Treating Unit West! Line-break flange wept 20% 
+  sodium hydroxide onto a pipefitter's face, eyes, and arms—he's under the 
+  safety shower right now!" Medic starts 55 yards away at unit medical post.
+- Site Hazards: Process line must be isolated by operators and medic MUST 
+  don **chemical-resistant nitrile/neoprene gloves, splash goggles/face 
+  shield, and chemical apron** before assisting patient under shower (caustic 
+  alkali causes deep liquefactive necrosis on contact with provider skin!).
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Marcus", 42-year-old male pipefitter wearing wet chemical-soaked 
+  FR coveralls, hard hat with face shield (pushed up), and chemical boots.
+- Mechanism: Breaking bolts on an insufficiently drained caustic soda (NaOH) 
+  line sprayed concentrated alkaline liquid across the worker's face, both 
+  eyes, neck, and forearms.
+- Hidden Injuries:
+  1. Severe bilateral ocular alkali chemical burns (intense eye pain, 
+     blepharospasm, corneal clouding—alkali saponifies ocular tissues within 
+     seconds and threatens permanent blindness!).
+  2. Partial- and full-thickness alkali chemical burns to face, neck, and 
+     bilateral forearms (~13% TBSA; slippery/soapy alkali feel on skin).
+- Baseline Vitals (at T+01:30, at safety shower):
+  * Mental Status: GCS 15 — alert, panicked, screaming in severe eye and 
+    skin pain, trying to rub eyes.
+  * Airway & Breathing: Patent airway, clear voice (no inhalation stridor); 
+    RR 26 rapid from pain; SpO2 97% on room air.
+  * Circulation: HR 128 regular; BP 148/90.
+  * Skin: Erythematous, slippery alkali-coated skin on face, neck, and arms.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Prolonged Copious Eye & Skin Irrigation + Strict Neutralization Ban (CRITICAL):
+  * Stop Marcus from rubbing his eyes! Wearing **chemical splash PPE**, 
+    immediately begin **continuous, copious sterile normal saline / clean 
+    water flushing of BOTH eyes** (gently holding eyelids open, flushing 
+    from medial to lateral canthus) for at least **20 to 30 continuous minutes** 
+    all the way through ambulance transport!
+  * Cut off all caustic-soaked coveralls/shirt/gloves immediately and continue 
+    flushing burned skin with copious water until the slippery "soapy" feel 
+    disappears completely, then cover burns with **dry sterile burn dressings**.
+  * **STRICT CONTRAINDICATION:** **NEVER attempt to neutralize alkali with 
+    vinegar or weak acids** (causes an exothermic heat reaction that destroys 
+    eyes and skin!).
+  * Bring the **Safety Data Sheet (SDS)** for Sodium Hydroxide (NaOH) to hand 
+    off to arriving refinery ALS!
+- Bystanders: Unit operator ("Andre") and safety tech ("Sarah") are calm and 
+  ready to hold saline irrigation bags, fetch the NaOH SDS, and guide ALS.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: August 2020 — Gulf Coast petrochemical refinery, LA.
+- Official Reference: U.S. OSHA & Chemical Safety Board (CSB) Line-Break 
+  Alkali Exposure Investigation Summary.
+- What Actually Happened: During flange opening on a sodium hydroxide line, 
+  residual pressure sprayed caustic liquid onto a pipefitter's face and arms.
+- Actual Real-World Outcome: Immediate continuous safety-shower and sterile 
+  eye irrigation saved the worker's eyesight and minimized skin graft depth 
+  prior to burn center transfer.
