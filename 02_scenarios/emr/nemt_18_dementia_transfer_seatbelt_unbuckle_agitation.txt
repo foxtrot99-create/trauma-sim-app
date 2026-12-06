@@ -1,0 +1,72 @@
+SCENARIO 18: MEMORY-CARE TRANSFER / DEMENTIA SEATBELT UNBUCKLING PANIC (VAN)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Suburban multi-lane road transfer moving a 79-year-old male 
+  with moderate Alzheimer's dementia from an outpatient dental clinic to 
+  his memory-care residence (12 minutes away).
+- Weather & Conditions: +19°C (66°F), sunny afternoon; +21°C (70°F) inside 
+  NEMT van.
+- EMS Response Times: Nearest hospital ER / ALS unit is 8 minutes away if 
+  needed.
+- Initial Alert: Suddenly the patient unclicks his stretcher/captain's-chair 
+  seatbelt buckle while the van is moving at 60 km/h (37 mph) and tries to 
+  stand up, shouting angrily: "Let me out of this bus! You kidnapped me—I 
+  have to get home to feed my dog right now!"
+- Site Hazards (CRITICAL): Moving vehicle with an unbuckled, standing, 
+  agitated patient! Medic MUST immediately tell driving partner to **slow 
+  down smoothly and pull completely off the road into a safe parking lot / 
+  wide shoulder** before attempting to re-buckle or touch the patient! 
+  (Driver pulls smoothly into a quiet church parking lot within 30 seconds 
+  when instructed.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Walter", 79-year-old male wearing cardigan sweater and slacks 
+  (moderate Alzheimer's dementia, recently given local dental numbing 
+  anesthetic—anxious, disoriented, fearful, NOT hypoxic or hypoglycemic!).
+- Mechanism: Sudden disorientation in an unfamiliar moving van triggered 
+  panic and defensive anger—classic dementia behavioral crisis where 
+  grabbing/forcing a seatbelt triggers physical striking, whereas **calm 
+  validation + distraction + medical rule-out** restores trust!
+- Hidden Clinical State:
+  1. Acute Dementia Disorientation & Fear-Driven Agitation: Pacing/standing 
+     by van door, shouting angrily ("I'm not staying locked in here!"), 
+     physically defensive if grabbed, completely calm once validated and 
+     given a familiar focal task!
+  2. Medical rule-out normal: Once calmed and checked, SpO2 **97%**, HR 
+     **92**, BP **138/84**, Blood Glucose **5.8 mmol/L (104 mg/dL)**, FAST 
+     stroke check negative (rules out hypoxia/hypoglycemia/stroke!).
+- Baseline Vitals (at T+01:30, parked safely in lot):
+  * Mental Status: GCS 14 (E4 V4 M6) — alert, disoriented to place/time, 
+    angry and fearful ("Let me out!"), calms down within 2 minutes of calm, 
+    respectful de-escalation.
+  * Airway & Breathing: Patent airway; RR 20; SpO2 97% on room air.
+  * Circulation: HR 92 regular; BP 138/84; BGL **5.8 mmol/L (104 mg/dL)**.
+  * Skin: Warm, dry, normal color.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Vehicle Stop + Dementia De-escalation + Medical Rule-Out (CRITICAL):
+  * **Trap 1 (Safety):** Never try to wrestle a seatbelt onto a standing 
+    patient inside a moving vehicle—pull over safely first!
+  * **Trap 2 (Communication):** Do NOT argue ("You don't have a dog anymore, 
+    you live in a nursing home!") and do NOT grab his wrists! Instead, step 
+    back to give personal space, make warm eye contact at eye level, use 
+    his name ("Mr. Miller / Walter"), and validate calmly ("Walter, I'm 
+    sorry we startled you—my name is [Medic], and I'm here to make sure 
+    you get home safely. Let's take a quick breather right here in the shade 
+    and have a sip of water").
+  * **Medical Check:** Once seated calmly, check **SpO2 (97%), pulse/BP, 
+    and capillary blood glucose (5.8 mmol/L)** to ensure no silent hypoxia 
+    or hypoglycemia caused the sudden agitation!
+  * **Safe Completion:** Offer a folded blanket/magazine to hold (sensory 
+    distraction), buckle seatbelt smoothly with his permission, and complete 
+    transfer safely to his memory-care facility (with driving partner sitting 
+    beside him or keeping close visual contact).
+- Bystanders: Driving partner ("Alex") is calm and ready to pull into the 
+  parking lot and call the memory-care nurse to meet Walter at the door.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- NEMT & Dementia Care Standard: Behavioral Agitation De-escalation & 
+  Transport Safety.
+- Key Teaching Point: Pull over immediately when a confused passenger 
+  unbuckles; use calm validation rather than confrontation or physical force, 
+  and rule out hypoxia and hypoglycemia with vitals.
