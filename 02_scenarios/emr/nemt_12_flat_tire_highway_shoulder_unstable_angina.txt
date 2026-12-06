@@ -1,0 +1,72 @@
+SCENARIO 12: HIGHWAY TRANSFER BLOWOUT / FLAT TIRE & ACUTE CHEST PAIN (ROADSIDE)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Rural two-lane highway shoulder 30 km (18 miles) outside town 
+  during an inter-facility cardiology clinic transfer.
+- Weather & Conditions: -9°C (16°F), gusty wind (30 km/h / 18 mph), snow 
+  drifts along ditch; NEMT ambulance pulled onto narrow gravel shoulder 
+  with a **blown rear tire** (engine idling for cabin heat, hazard lights 
+  flashing).
+- EMS Response Times: Nearest emergency ALS ambulance out of town is 18 
+  minutes away upon emergency services call.
+- Initial Alert: A loud *BANG* and thumping vibration forces your partner to 
+  pull over onto the highway shoulder: "Blowout on the right rear dual! 
+  I have to stay out of traffic on the left side—also check on Mr. Kowalski, 
+  the jolt scared him and he's clutching his chest!"
+- Site Hazards (CRITICAL): High-speed highway traffic passing 1.5 meters 
+  from the driver's side! Medic MUST **keep both yourself and the patient 
+  inside the warm, seatbelted rear cabin** (NEVER step out into the traffic 
+  lane or try to change a tire yourself while attending an unstable patient!), 
+  set out reflective triangles ONLY on the safe passenger/ditch side if 
+  needed, and keep engine/heater running while watching exhaust tailpipe 
+  is clear of snow!
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Walter", 66-year-old male wearing winter sweater and slacks 
+  (history of coronary artery disease, stent 2 years ago, hypertension; 
+  takes daily Aspirin 81 mg—has NOT taken today's dose yet—and carries 
+  prescribed **sublingual nitroglycerin spray** in his jacket pocket; no 
+  ED medications).
+- Mechanism: Sudden tire blowout stress + cold anxiety triggered **acute 
+  myocardial ischemia / evolving STEMI** while stranded on the highway 
+  shoulder!
+- Hidden Clinical State:
+  1. Acute Coronary Syndrome (ACS): Crushing substernal chest pressure (8/10) 
+     radiating to left arm and jaw, diaphoresis, nausea, mild shortness of 
+     breath, sinus tachycardia (**HR 114**), and hypertensive surge (**BP 
+     162/94**).
+  2. High risk of ventricular fibrillation (VF) arrest while awaiting ALS 
+     rescue on the highway shoulder!
+- Baseline Vitals (at T+01:30):
+  * Mental Status: GCS 15 — alert, frightened, clutching center of chest 
+    ("Feels like an elephant sitting on my chest... my left arm is aching").
+  * Airway & Breathing: Patent airway; RR 24; SpO2 92% on room air, rising 
+    to 98% on nasal cannula / NRB O2.
+  * Circulation: HR 114 regular; **BP 162/94**; Blood Glucose 6.1 mmol/L 
+    (110 mg/dL).
+  * Skin: Pale, cool, clammy/diaphoretic.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Highway Safety + ACS Protocol (ASA + Nitroglycerin + AED Staging) (CRITICAL):
+  * **Scene Safety:** Keep Walter inside the warm (+21°C / 70°F) seatbelted 
+    cabin—do NOT exit into highway traffic!
+  * **Immediate emergency services / ALS Upgrade:** Call emergency services / dispatch immediately with exact 
+    highway kilometer/mile marker for an **emergent ALS ambulance intercept** 
+    (cannot drive safely on a blown rim!).
+  * **ACS Interventions:** Position Walter semi-reclined (30–45 degrees), 
+    administer **Oxygen** (titrate to SpO2 >=94%), verify no contraindications 
+    and administer **chewable uncoated Aspirin (ASA) 160–325 mg** (two to 
+    four 81 mg tablets chewed), assist with **1 spray (0.4 mg) of his own 
+    prescribed sublingual nitroglycerin** under tongue (since systolic BP is 
+    162 > 100 mmHg and no ED drugs taken—re-check BP 5 minutes later; pain 
+    drops from 8/10 to 5/10 and BP settles to 138/84!), and **stage AED / 
+    monitor pads right beside him**!
+- Bystanders: Driving partner ("Dan") stays safely on the passenger/ditch 
+  side to place reflective warning triangles and flag approaching ALS.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- NEMT & Cardiology Standard: Roadside Vehicle Breakdown / Flat Tire & 
+  Acute Coronary Syndrome Protocol.
+- Key Teaching Point: Prioritize highway traffic safety (stay inside cabin, 
+  use ditch side), summon emergent ALS with exact highway location, administer 
+  chewable ASA and prescribed nitroglycerin (if SBP >=100), and stage AED pads.
