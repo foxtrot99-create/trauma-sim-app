@@ -1,0 +1,61 @@
+SCENARIO 26: NEMT WHEELCHAIR LIFT HYDRAULIC DROP / ANKLE FRACTURE (DRIVEWAY)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Residential suburban concrete driveway while unloading a 67-year-old 
+  male from an NEMT wheelchair van after an outpatient clinic visit.
+- Weather & Conditions: +14°C (57°F), dry afternoon, sloped concrete driveway; 
+  nearest hospital ER / municipal ALS is 9 minutes away upon emergency services call.
+- Initial Alert: As your partner lowers the rear hydraulic wheelchair lift 
+  platform with the patient buckled in his manual wheelchair, a hydraulic 
+  relief valve slips—the lift platform drops 45 cm (18 inches) with a heavy 
+  *THUD* onto the concrete bump-stop, jolting the wheelchair sideways against 
+  the safety roll-stop! The patient yells in pain: "Ow! My right foot got 
+  caught under the footrest when it slammed down!"
+- Site Hazards: Confirm van transmission is in Park with parking brake set, 
+  shut off wheelchair lift power switch so platform cannot move unexpectedly, 
+  and block wheelchair rear wheel locks before examining!
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Walter", 67-year-old male wearing sweater and slacks (history 
+  of mild neuropathy and hypertension; alert, denies head or neck pain).
+- Mechanism: Sudden axial/twisting impact of right foot/ankle against metal 
+  wheelchair footrest during lift drop, causing a closed displaced fracture-
+  dislocation of the right ankle with **intact distal pedal pulse**!
+- Hidden Injuries:
+  1. Closed displaced right ankle fracture-dislocation (markedly swollen, 
+     angulated right ankle, severe 9/10 pain, intact strong dorsalis pedis 
+     pulse and warm pink toes).
+  2. Minor right forearm abrasion from gripping wheelchair armrest (minimal 
+     oozing).
+- Baseline Vitals (at T+01:30):
+  * Mental Status: GCS 15 — alert, shaken, grimacing in severe 9/10 right 
+    ankle pain.
+  * Airway & Breathing: Patent airway; RR 22; SpO2 96% on room air.
+  * Circulation: HR 114 regular; BP 156/92 (pain/stress response); **strong 
+    right pedal pulse and warm toes**.
+  * Skin: Warm, slightly sweaty.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Lift Lockout + Distal CMS Check + Splint-in-Position-Found (CRITICAL):
+  * **Scene Safety:** Turn off lift power switch, engage wheelchair wheel 
+    locks, and verify van parking brake is set.
+  * **Neurovascular & Splinting Rules:** Cut/remove right shoe and sock gently 
+    without twisting the ankle, check baseline distal **circulation, sensation, 
+    and movement (CMS)** in the right toes, and **splint the ankle gently in 
+    the exact position found** using a padded pillow splint or vacuum splint 
+    (do NOT pull traction or straighten the angulated ankle!).
+  * **Disposition:** Re-check distal CMS after splinting, transfer Walter 
+    safely onto the cot/stretcher inside the van (or await municipal ALS if 
+    pain/transfer requires assistance), apply a wrapped cold pack gently over 
+    the splint, and **transport to the Hospital ER / summon ALS** for X-ray 
+    and orthopedic care (do NOT leave an acutely injured patient at home!).
+- Bystanders: Driving partner ("Dan") and Walter's wife ("Helen", who came 
+  out the front door) are calm and ready to hold the pillow splint and call 
+  dispatch/emergency services.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- NEMT & Orthopedic Trauma Standard: Wheelchair Lift Incident & Closed Ankle 
+  Fracture Management.
+- Key Teaching Point: Secure lift power and wheel locks first, expose the 
+  injured ankle, document distal CMS before and after splinting in the 
+  position found, and transport to the ER.
