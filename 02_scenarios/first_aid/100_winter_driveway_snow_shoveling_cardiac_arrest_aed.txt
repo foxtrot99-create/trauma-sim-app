@@ -1,0 +1,71 @@
+SCENARIO 100: WINTER DRIVEWAY SNOW SHOVELING CARDIAC ARREST & AED (DRIVEWAY)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Residential suburban snow-shoveled concrete driveway.
+- Weather & Conditions: -6°C (21°F), crisp winter morning, cleared dry 
+  concrete patch beside snowbank; community center across the street (25m 
+  away) has a wall-mounted public access AED!
+- EMS Response Times: Local EMS / paramedics are 8 minutes away upon call.
+- Initial Alert: A neighbor screams from across the street: "Help! My 61-year-
+  old husband was shoveling heavy wet snow—he suddenly grabbed his chest 
+  and collapsed face-up onto the driveway! He's not moving!"
+- Site Hazards: Check that snow shovel is moved clear of the patient's body 
+  and confirm dry concrete patch around chest before using the AED.
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Arthur", 61-year-old male wearing unzipped winter jacket over 
+  sweatshirt, winter pants, and boots, lying flat supine on cleared concrete 
+  driveway.
+- Mechanism: Heavy isometric cold-weather snow shoveling triggered acute 
+  plaque rupture and **witnessed ventricular fibrillation (VF) sudden cardiac 
+  arrest**!
+- Hidden Clinical State:
+  1. Witnessed Out-of-Hospital Sudden Cardiac Arrest: Completely unresponsive 
+     to shout and firm shoulder tap, **absent normal breathing** (one brief, 
+     irregular agonal gasp over 10 seconds—classic cardiac arrest trap!), 
+     and **absent carotid pulse**.
+  2. Shockable rhythm (VF) on AED analysis—high survival probability if 
+     immediate high-quality chest compressions and early AED defibrillation 
+     are performed!
+- Baseline Observations (at T+01:00):
+  * Responsiveness: Unresponsive to loud voice and firm shoulder tap.
+  * Breathing: Not breathing normally (single slow agonal gasp—must treat as 
+    cardiac arrest!).
+  * Circulation: Absent carotid pulse; pale, cold skin.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Immediate CPR + Public AED Defibrillation Sequence (CRITICAL):
+  * Recognize agonal gasps as cardiac arrest immediately!
+  * Point directly to the neighbor / passerby: **"You—call emergency services 
+    right now! And you—run across to the community center and grab the wall 
+    AED!"**
+  * **Immediate High-Quality CPR:** Unzip/open Arthur's winter jacket and 
+    shirt immediately to expose the bare chest, place heel of hand on the 
+    center of the chest (lower half of breastbone), and begin **hard, fast 
+    chest compressions** (**5–6 cm / 2–2.4 inches deep** at **100–120 
+    compressions/min**), allowing full chest recoil and minimizing pauses 
+    (<10 seconds). Deliver **30 compressions : 2 rescue breaths** with a 
+    pocket mask/barrier shield (or continuous hands-only chest compressions 
+    if no barrier device!).
+  * **AED Defibrillation Rules:** As soon as the AED arrives at T+03:30, 
+    turn it on immediately, wipe any moisture/snow off Arthur's bare chest, 
+    apply pads per diagram (upper right chest, lower left ribcage), shout 
+    **"Everybody clear!"** and visually verify nobody is touching him during 
+    rhythm analysis and shock delivery, then **resume chest compressions 
+    immediately** after the shock!
+- Outcome Branch: After 2 minutes of CPR + 1 AED shock + 2 more minutes of 
+  CPR, Arthur gasps, coughs, regains a strong pulse, and starts breathing 
+  normally just as paramedics pull up—place him in the **recovery position**, 
+  cover with warm blankets against the -6°C cold, and leave AED pads attached 
+  for EMS handoff!
+- Bystanders: Wife ("Helen") and neighbor ("Dan") are present—Dan sprints 
+  across to grab the community center AED and rotates chest compressions 
+  while Helen calls emergency services.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Clinical Guideline: Canadian Red Cross & AHA/American Red Cross CPR / AED / 
+  First Aid Guidelines (Adult Out-of-Hospital Sudden Cardiac Arrest).
+- Key Teaching Point: Treat agonal gasps as cardiac arrest, start immediate 
+  high-quality chest compressions (5–6 cm at 100–120/min), deploy the nearest 
+  AED as fast as possible, clear everyone before shocking, and resume CPR 
+  immediately.
