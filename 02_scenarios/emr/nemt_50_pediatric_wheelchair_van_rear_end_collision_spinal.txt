@@ -1,0 +1,72 @@
+SCENARIO 50: INTERSECTION REAR-END COLLISION / PEDIATRIC SPINAL & SEATBELT (VAN)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Suburban intersection stopped at a red light during a morning 
+  transfer taking a 10-year-old boy and his father from home to a pediatric 
+  rehab clinic (a distracted pickup truck rear-ended the stopped NEMT van 
+  at ~45 km/h / 28 mph!).
+- Weather & Conditions: +15°C (59°F), dry pavement; NEMT van pulled onto 
+  intersection corner shoulder with hazard lights flashing (rear doors 
+  jammed slightly, side sliding door opens cleanly).
+- EMS Response Times: Municipal emergency ALS ambulance + fire rescue is 7 
+  minutes away upon emergency services call.
+- Initial Alert: After the loud rear impact jolts the van forward and your 
+  partner pulls safely onto the shoulder, the 10-year-old boy in the rear 
+  seat cries out holding the back of his neck and upper belly: "Dad, my 
+  neck hurts really bad and my tummy hurts where the belt grabbed me!"
+- Site Hazards (CRITICAL): Active intersection traffic + rear-end vehicle 
+  collision! Verify van is in Park with engine off and hazards on, check 
+  both yourself and your driving partner for injuries, exit strictly via 
+  the **curbside sliding door** (never step into traffic!), and have partner 
+  call **emergency services** immediately for a multi-vehicle collision with pediatric trauma!
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Liam", 10-year-old male (~34 kg / 75 lbs) wearing hoodie, jeans, 
+  and sneakers (secured in rear forward-facing seat with lap/shoulder belt).
+- Mechanism: High-energy rear-end whiplash + lap-belt deceleration impact, 
+  causing suspected **cervical spine injury** (midline posterior cervical 
+  tenderness, tingling in fingertips) and **blunt abdominal lap-belt contusion** 
+  (epigastric tenderness, mild nausea, early compensated pediatric tachycardia 
+  **HR 128**)!
+- Hidden Injuries:
+  1. Suspected Cervical Spine Injury (midline neck pain + bilateral finger 
+     paresthesia—requires immediate manual C-spine stabilization and pediatric 
+     cervical collar!).
+  2. Blunt Abdominal Trauma / Seatbelt Sign (horizontal lap-belt bruising/
+     tenderness across lower abdomen, early compensated pediatric shock 
+     **HR 128**, **BP 102/64**).
+  3. Father ("Mark", 42, sitting beside Liam) is uninjured and anxious.
+- Baseline Vitals (at T+01:30):
+  * Mental Status: GCS 15 — alert, crying, frightened, complaining of neck 
+    pain, tingling fingers, and stomach ache.
+  * Airway & Breathing: Patent airway; RR 26 rapid from pain/fear; SpO2 97% 
+    on room air, rising to 99% on pediatric NRB O2.
+  * Circulation: **HR 128 regular (early pediatric shock/pain)**; BP 102/64.
+  * Skin: Pale, cool, slightly sweaty.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Collision Scene Safety + Pediatric C-Spine + Shock Care (CRITICAL):
+  * **Scene & Multi-Person Check:** Ensure van is in Park with hazards on, 
+    confirm driving partner and father are safe, keep everyone out of traffic 
+    lanes, and have partner call **emergency services** immediately!
+  * **Spinal Motion Restriction:** Immediately instruct Liam to **keep his 
+    head and neck completely still** ("Look straight ahead at me, Liam, don't 
+    nod or turn your head"), apply **manual inline C-spine stabilization** 
+    from behind/beside his seat, size and apply a **pediatric rigid cervical 
+    collar**, and keep him still inside the seat until municipal ALS/Fire 
+    arrives for extrication (unless fire/smoke forces immediate rapid extrication!).
+  * **Shock & Abdominal Care:** Administer **pediatric NRB O2 (10–15 LPM)**, 
+    cover with a warm blanket to prevent shock/chill, keep strictly **NPO 
+    (no water/snacks)** due to abdominal belt trauma, and hand off to arriving 
+    municipal ALS!
+- Bystanders: Father ("Mark") is uninjured—keep him holding Liam's hand 
+  calmly to prevent head movement while driving partner ("Dan") calls emergency services, 
+  places warning triangles on curb side, and flags arriving ALS/Fire.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- NEMT & Pediatric Trauma Standard: In-Transit Motor Vehicle Collision, 
+  Pediatric C-Spine & Seatbelt Abdominal Trauma.
+- Key Teaching Point: Prioritize curbside traffic safety and emergency services activation 
+  after an in-transit collision; maintain immediate manual C-spine stabilization 
+  and collar placement, treat early pediatric shock with O2 and warmth, and 
+  keep NPO for abdominal seatbelt trauma.
