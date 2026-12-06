@@ -1,0 +1,71 @@
+SCENARIO 29: PALLIATIVE CARE HOME TRANSFER / ACUTE AIR HUNGER & FAMILY PANIC (VAN)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: City roadway transfer moving a 73-year-old female with end-stage 
+  lung cancer (with a valid signed **DNR / Goals of Care comfort-only order** 
+  in her transfer packet!) from a hospital palliative unit to her home 
+  hospice bed (10 minutes away), with her adult daughter riding beside her.
+- Weather & Conditions: +16°C (61°F), cloudy; +21°C (70°F) inside NEMT 
+  ambulance cabin.
+- EMS Response Times: Home hospice nurse is waiting at destination (10 mins); 
+  hospital palliative unit is 8 minutes behind you.
+- Initial Alert: Ten minutes into the drive, the patient suddenly gasps 
+  for air, grips the cot rail in terror, and cries out while her daughter 
+  panics: "Oh God, she's suffocating! Do something—is she dying?! Do we 
+  have to go back to the hospital?!"
+- Site Hazards: Have driving partner pull safely onto a quiet side street 
+  curb for 2 minutes to comfort/stabilize breathing before deciding on 
+  smooth continuation to home hospice vs. hospital!
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Eleanor", 73-year-old female wearing soft sweater and blanket 
+  (terminal metastatic lung cancer, valid signed **DNR / Comfort Care Only** 
+  order—explicitly declines intubation, CPR, or ICU admission, wishes to 
+  reach home hospice peacefully; experiencing acute **dyspnea / air hunger 
+  panic spiral**!).
+- Mechanism: Mucus plugging / pleural effusion + anxiety hyperventilation 
+  triggered acute **air hunger panic** (SpO2 **87%** on room air, RR 30 
+  shallow/anxious, HR 122, BP 136/82—responsive to upright positioning, 
+  supplemental oxygen, gentle oral suctioning, and calm reassurance!).
+- Hidden Clinical State:
+  1. Acute Palliative Dyspnea Crisis: Alert and frightened (GCS 15), gasping, 
+     coarse upper-airway secretions, SpO2 **87%** on room air (rises to **94%** 
+     with upright high-Fowler positioning + oxygen + calm coaching!).
+  2. Valid DNR / Comfort-Focused Goals of Care: Do NOT perform aggressive 
+     invasive resuscitation if she declines, and honor her explicit wish to 
+     reach her home hospice nurse if dyspnea stabilizes safely!
+- Baseline Vitals (at T+01:30, once pulled onto quiet curb):
+  * Mental Status: GCS 15 — alert, terrified, gripping daughter's hand 
+    ("Can't... catch... breath... want to go home...").
+  * Airway & Breathing: Patent airway with mild audible throat secretions; 
+    RR 30 shallow/panicked; **SpO2 87%** on room air, rising to **94%** on 
+    nasal cannula / simple mask O2.
+  * Circulation: HR 122 regular; BP 136/82.
+  * Skin: Pale, cool, slightly sweaty from anxiety.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Comfort-Focused Positioning + Oxygen + Empathetic Family Support (CRITICAL):
+  * **Positioning & Oxygen:** Immediately raise the cot backrest to a 
+    **high-Fowler upright sitting position (75–90 degrees)**, administer 
+    **supplemental oxygen (4–6 LPM nasal cannula or simple face mask / NRB 
+    titrated for comfort)**, offer gentle anterior oral suction/tissue if 
+    secretions bother her, and aim cool air/fan gently toward her face 
+    (facial airflow trigeminal stimulation dramatically relieves palliative 
+    air hunger!).
+  * **Empathetic Reassurance & Goals of Care:** Review her **DNR / Goals of 
+    Care form** in the chart, calm both Eleanor and her daughter ("Eleanor, 
+    you are safe, I'm right here with you—take slow, gentle breaths with me. 
+    Your oxygen is coming right up and we are honoring your wishes to get 
+    you home comfortably"), and contact the **home hospice nurse / dispatch** 
+    so comfort medications (morphine/lorazepam) are ready at her bedside upon 
+    arrival!
+- Bystanders: Daughter ("Claire") is terrified—reassure her calmly and have 
+  her hold Eleanor's hand while driving partner ("Sam") drives smoothly 
+  the remaining 8 minutes to her home.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- NEMT & Palliative Care Standard: Dyspnea Crisis Management & DNR / Goals 
+  of Care Alignment.
+- Key Teaching Point: In palliative dyspnea crises, prioritize high-Fowler 
+  upright positioning, comfort-titrated oxygen, cool facial airflow, calm 
+  reassurance, and honoring documented DNR / home-hospice goals of care.
