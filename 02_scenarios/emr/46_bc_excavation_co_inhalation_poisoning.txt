@@ -1,0 +1,66 @@
+SCENARIO 46: EXCAVATION CARBON MONOXIDE POISONING (BURNABY, BC)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Municipal watermain replacement trench in Burnaby, BC.
+- Weather & Conditions: +6°C, overcast, calm wind, 2.4m deep shored trench 
+  covered partially by insulated frost tarps.
+- EMS Response Times: BC EHS ground ALS out of Burnaby is 9 minutes away.
+- Initial Alert: Site foreman calls on radio: "Medic to Pit 2! Guy running 
+  the gas tamper in the trench just collapsed—his partner is trying to 
+  drag him to the ladder!" Medic is staged 50 meters away at site office.
+- Site Hazards: Active carbon monoxide (CO) accumulation inside partially 
+  tarped trench from gasoline-powered vibratory plate compactor. Medic MUST 
+  NOT enter trench without SCBA/supplied air; direct crew to shut off tamper, 
+  pull tarps back, and hoist/assist worker out to fresh air using top-side 
+  retrieval/ladder while medic stays topside. (Foreman and spotter pull 
+  patient onto level ground outside trench within 90 seconds when directed.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Carlos", 31-year-old male pipelayer wearing high-vis coveralls, 
+  hard hat, steel-toe boots, and leather gloves.
+- Mechanism: Worker operated a 4-stroke gasoline compactor inside a deep, 
+  covered trench with zero mechanical ventilation for 25 minutes, inhaling 
+  high concentrations of carbon monoxide.
+- Hidden Injuries:
+  1. Severe acute carbon monoxide (CO) toxicity with cellular hypoxia and 
+     myocardial ischemia (carboxyhemoglobin >35%, headache, confusion, 
+     vomiting, chest tightness).
+  2. Secondary mild head strike (2 cm forehead abrasion) from slumping 
+     against trench shoring wall as he lost consciousness.
+- Baseline Vitals (at T+02:00, once extricated to fresh air):
+  * Mental Status: GCS 12 (E3 V4 M5) — drowsy, confused, slurred speech, 
+    complaining of pounding headache, dizziness, and nausea.
+  * Airway: Patent, but high aspiration risk from nausea/vomiting (needs 
+    suction ready and recovery/semi-Fowler positioning).
+  * Breathing: RR 26 deep/rapid; SpO2 reads 99% on standard pulse oximeter 
+    (classic false-normal reading because pulse ox cannot distinguish COHb 
+    from oxyhemoglobin!).
+  * Circulation: HR 132 sinus tachycardia with occasional PVCs; BP 148/92.
+  * Skin: Warm, flushed/pale, diaphoretic (cherry-red skin is rare/late).
+
+3. PROGRESSION & DETERIORATION RULES:
+- Pulse Oximetry Trap: Medic MUST NOT withhold oxygen based on the false 99% 
+  SpO2 reading! High-flow 100% O2 via tight-fitting 15 LPM NRB is mandatory 
+  to reduce CO half-life from ~5 hours down to ~60–90 minutes.
+- Airway & Seizure Risk: At T+07:00, patient vomits once; if placed flat 
+  supine without suction/positioning, he aspirates (SpO2 drops to 85%). If 
+  high-flow O2 is not applied by T+06:00, patient suffers a brief generalized 
+  hypoxic seizure at T+10:00 (GCS drops to 7, requiring jaw thrust, NPA, 
+  suction, and BVM ventilation at 100% O2).
+- Secondary Patient Check: Screen the coworker ("Marco") who helped pull him 
+  out for headache/dizziness and keep him on 15 LPM NRB as well.
+- Bystanders: Foreman ("Tony") and spotter ("Marco") are topside; foreman 
+  can meet BC EHS at the street gate while Marco rests on O2.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: November 2021 — Excavation worksite in Burnaby, BC.
+- Official Reference: WorkSafeBC Incident Investigation Report Summary 
+  (Notice of Incident No. 2021177910034, Carbon Monoxide Exposure in Trench).
+- What Actually Happened: A worker operated a gasoline-powered compactor in 
+  an enclosed/covered excavation without adequate ventilation or atmospheric 
+  monitoring, collapsing from acute carbon monoxide poisoning.
+- Actual Real-World Outcome: Coworkers shut off the equipment and removed 
+  the worker to fresh air before paramedics arrived. The worker survived 
+  following high-flow oxygen therapy and hyperbaric/hospital evaluation. 
+  WorkSafeBC prohibited internal combustion engines in enclosed trenches 
+  without forced ventilation and continuous gas monitoring.
