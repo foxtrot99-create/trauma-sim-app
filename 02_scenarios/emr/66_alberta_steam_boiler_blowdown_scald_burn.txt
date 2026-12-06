@@ -1,0 +1,74 @@
+SCENARIO 66: HIGH-PRESSURE STEAM BOILER BLOWDOWN SCALD (HARDISTY, AB)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Heavy oil pipeline terminal steam boiler plant near Hardisty, AB.
+- Weather & Conditions: -14°C outside; +24°C humid, steam-filled boiler 
+  building mechanical room with wet concrete floor.
+- EMS Response Times: Ground ALS out of Hardisty/Provost is 25 minutes away.
+- Initial Alert: Plant control room operator yells on site radio: "Medic to 
+  Boiler House 2! Blowdown line ruptured—operator got hit with live steam 
+  and scalding water! He made it out the north exit door!" Medic starts 50m 
+  away in heated MTC.
+- Site Hazards: Steam isolation valves must be shut down by plant operators 
+  and medic MUST NOT enter the steam-filled boiler room; treat patient in 
+  the safe, heated vestibule / inside MTC (+21°C) away from -14°C cold. 
+  (Control room confirms boiler blowdown isolated and patient clear at north 
+  vestibule.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Garrett", 42-year-old male power engineer wearing cotton FR 
+  coveralls (soaked with scalding condensate on back and legs), hard hat, 
+  safety glasses, and steel-toe boots.
+- Mechanism: Unrestrained blowdown discharge piping separated during boiler 
+  blowdown at 150 PSI, blasting superheated steam and 180°C water across 
+  the worker's posterior torso, neck, and bilateral posterior legs as he 
+  turned to escape.
+- Hidden Injuries:
+  1. Extensive partial-thickness (2nd-degree) and focal full-thickness 
+     (3rd-degree) thermal scald burns across entire posterior trunk (~18% 
+     TBSA) and bilateral posterior lower extremities (~14% TBSA) = ~32% 
+     total TBSA burn.
+  2. Mild upper airway steam inhalation irritation (hoarse voice, dry cough, 
+     erythematous oropharynx—risk of delayed laryngeal edema).
+  3. Rapid neurogenic/pain shock and severe hypothermia risk once wet 
+     coveralls are stripped if exposed to -14°C outside air.
+- Baseline Vitals (at T+02:00):
+  * Mental Status: Alert, agitated, screaming in severe pain (GCS 15).
+  * Airway: Patent currently, raspy voice from hot steam inhalation.
+  * Breathing: RR 28 rapid; SpO2 93% on room air, rising to 98% on 15 LPM 
+    NRB.
+  * Circulation: HR 136 regular; BP 138/84 initially, trending down to 
+    96/60 by T+11:00 as massive burn capillary leak begins.
+  * Skin: Blistering, sloughing epidermis across back and posterior legs; 
+    unburned anterior skin pale and diaphoretic.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Major Burn (>20% TBSA) Protocol (CRITICAL):
+  * Move immediately into heated MTC (+21°C) with heater on maximum.
+  * Cut away all scalding wet coveralls and boots immediately (cut around 
+    any melted fabric—never peel adhered tissue); remove belt/watch/rings.
+  * DO NOT apply cold water, wet dressings, or ice to a 32% TBSA burn—large-
+    area cooling triggers lethal hypothermia and cardiac arrest! Cover 
+    burned surfaces with **dry sterile burn sheets** and layer warm dry 
+    blankets over top.
+  * Administer 15 LPM NRB O2, document Rule of Nines (~32% TBSA), and call 
+    ALS / STARS Air Ambulance immediately for early airway protection and 
+    aggressive IV fluid resuscitation (Parkland formula).
+- Deterioration Timer: If wet clothes stay on or cold water is poured over 
+  the 32% burn, patient develops severe shivering/hypothermia and drops BP 
+  to 82/48 by T+09:00.
+- Bystanders: Plant control operator ("Bruce") and maintenance tech ("Stan") 
+  are available to hold warm blankets, bring burn sheets from MTC cabinet, 
+  and clear landing zone for STARS.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: January 2020 — Industrial steam boiler facility, central AB.
+- Official Reference: Alberta OHS & ABSA (Alberta Boilers Safety Association) 
+  Incident Investigation Summary (Steam Boiler Blowdown Line Failure).
+- What Actually Happened: During routine boiler blowdown, an unanchored 
+  discharge line separated under pressure, releasing live steam and hot 
+  condensate onto a power engineer in the boiler room.
+- Actual Real-World Outcome: The worker survived with extensive posterior 
+  scald burns following rapid garment removal, dry sterile burn care, and 
+  air transport to the Edmonton burn unit. ABSA enforced engineered blowdown 
+  tank anchoring and remote valve operation.
