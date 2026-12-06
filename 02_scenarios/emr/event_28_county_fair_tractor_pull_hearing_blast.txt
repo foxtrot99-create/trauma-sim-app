@@ -1,0 +1,58 @@
+SCENARIO 28: TRACTOR PULL TURBO EXPLOSION / SHRAPNEL LEG BLEED (ARENA)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Outdoor county fairgrounds dirt track pit wall during modified 
+  tractor pull competition.
+- Weather & Conditions: +22°C (72°F), sunny evening, dusty track apron 
+  beside concrete safety barrier; on-site ALS ambulance staged 60 meters away.
+- Initial Alert: Track safety marshal yells over event radio: "Event Medic 
+  to Pit Wall 2! Modified tractor turbocharger exploded on the pull—shrapnel 
+  cleared the barrier and hit a pit crewman in the leg! Track is red-flagged!"
+- Site Hazards: Confirm track competition is halted (red flag) and tractor 
+  engine/fuel shut off with fire crew standing by before approaching pit wall. 
+  (Safety marshal confirms track halted and fire crew on scene.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Garrett", 37-year-old male pit crew member wearing t-shirt, 
+  jeans (right thigh torn and soaked with bright-red blood), and work boots.
+- Mechanism: High-RPM metal turbocharger housing fragment struck worker's 
+  lateral/anterior right thigh, causing a deep penetrating laceration and 
+  severing a branch of the femoral artery (metal fragment exited—no large 
+  protruding impaled object, though deep wound cavity is bleeding briskly).
+- Hidden Injuries:
+  1. Deep 8 cm jagged shrapnel laceration on right mid-thigh with life-
+     threatening arterial hemorrhage (>800 mL blood loss onto dirt apron).
+  2. Bilateral acoustic blast trauma (ringing ears / temporary hearing loss, 
+     intact eardrums, alert and oriented).
+  3. Rapidly decompensating Class II–III hemorrhagic shock.
+- Baseline Vitals (at T+01:30):
+  * Mental Status: GCS 15 — alert, pale, yelling loudly because ears are 
+    ringing ("I can't hear! My leg is gushing!"), dizzy.
+  * Airway & Breathing: Patent airway; RR 26 rapid; SpO2 95% on room air, 
+    rising to 99% on 15 LPM NRB.
+  * Circulation: HR 132 weak/rapid; BP 92/56 initially, dropping to 74/44 
+    by T+07:30 without hemorrhage control.
+  * Skin: Pale, cool, diaphoretic.
+
+3. PROGRESSION & DETERIORATION RULES:
+- High-and-Tight Tourniquet Priority (CRITICAL):
+  * Because Garrett has temporary blast hearing loss, kneel in front of him 
+    with clear visual gestures and eye contact while speaking clearly.
+  * Expose the right thigh immediately and apply a **CAT tourniquet high and 
+    tight on the right upper thigh** (proximal to the shrapnel wound) and 
+    tighten windlass until all bright-red arterial bleeding ceases; note time!
+  * Pack/dress the open thigh wound with sterile hemostatic/trauma dressings 
+    and pressure bandage, lay Garrett flat supine on a scoop stretcher/cot, 
+    administer **15 LPM NRB O2**, cover with warm blankets to prevent shock 
+    coagulopathy, and hand off to on-site ALS.
+- Untreated Hemorrhage Timer: Without tourniquet within 6 minutes, Garrett 
+  becomes unresponsive from Class IV shock by T+09:00.
+- Bystanders: Track marshal ("Bill") and pit partner ("Jake") are calm and 
+  ready to fetch trauma kit/scoop stretcher and guide on-site ALS.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Event Medicine & Motorsports Trauma Standard: High-Velocity Shrapnel 
+  Arterial Hemorrhage & Acoustic Blast Trauma.
+- Key Teaching Point: Control life-threatening thigh arterial bleeding 
+  immediately with a high-and-tight tourniquet, use visual communication for 
+  blast-deafened patients, and prevent shock hypothermia.
