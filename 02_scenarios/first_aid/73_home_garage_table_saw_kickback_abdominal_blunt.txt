@@ -1,0 +1,58 @@
+SCENARIO 73: GARAGE WOODSHOP TABLE SAW KICKBACK / BLUNT ABDOMEN SHOCK (HOME)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Residential attached garage workshop beside unplugged table saw.
+- Weather & Conditions: +19°C (66°F) indoors, concrete floor with sawdust, 
+  home first-aid kit and blankets inside mudroom 5 meters away.
+- EMS Response Times: Local EMS / paramedics are 8 minutes away upon call.
+- Initial Alert: A neighbor runs out of his garage pale, doubled over, and 
+  clutching his upper belly: "Help! A heavy oak board kicked back off my 
+  table saw at full speed and slammed right into my stomach—I didn't get 
+  cut, just knocked the wind out of me, but I'm feeling super dizzy!"
+- Site Hazards: Confirm table saw power switch is turned off / unplugged 
+  and clear sawdust/wood scraps from floor so patient can lie down safely.
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Gregory", 52-year-old male wearing work apron, t-shirt, jeans, 
+  and safety glasses.
+- Mechanism: High-velocity oak board kickback struck worker's left/central 
+  upper abdomen directly, causing **blunt internal organ injury (splenic/
+  hepatic contusion) with occult internal bleeding**—zero external cuts or 
+  blood!
+- Hidden Clinical State:
+  1. Occult Internal Abdominal Hemorrhage & Early Shock: Alert initially, 
+     pale, cold clammy sweat, rapid weak pulse (~124 bpm), rapid shallow 
+     breathing (~24/min), rigid/tender upper abdomen with large developing 
+     bruise, and dizziness/lightheadedness when standing!
+  2. **CRITICAL CONTRADICTION:** Patient asks for a glass of cold water and 
+     an Aspirin/ibuprofen for belly pain—**STRICTLY WITHHOLD all food, water, 
+     and pain medications** (emergency surgery likely, and Aspirin worsens 
+     internal bleeding!).
+- Baseline Observations (at T+01:30):
+  * Responsiveness: Alert, pale, anxious, grimacing in deep upper abdominal 
+    pain, feeling dizzy standing up.
+  * Airway & Breathing: Patent airway; rapid shallow breathing (~24/min).
+  * Circulation: Weak, rapid radial pulse (~124 bpm); zero external blood; 
+    pale, cool, clammy skin.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Recognize Internal Bleeding + Supine Shock Care + Oral Ban (CRITICAL):
+  * Recognize classic signs of **internal bleeding and shock** after high-
+    force blunt abdominal trauma (pallor, cold sweat, rapid weak pulse, 
+    dizziness, abdominal tenderness/guarding despite zero external blood!).
+  * Immediately help Gregory **lie flat supine** on a blanket/cardboard mat 
+    on the garage floor (prevents fainting and supports brain blood flow!) 
+    and have his spouse **call emergency services** immediately!
+  * Cover Gregory with a **warm blanket** to maintain body temperature and 
+    prevent shock deterioration, loosen tight belt/work apron around his 
+    waist, **give nothing by mouth (no water, food, or Aspirin)**, and 
+    monitor breathing/responsiveness continuously until paramedics arrive!
+- Bystanders: Wife ("Karen") is anxious—give her the clear task of calling 
+  emergency services, bringing a blanket from the mudroom, and guiding EMS.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Clinical Guideline: Canadian Red Cross & AHA/American Red Cross First Aid 
+  Guidelines (Internal Bleeding & Shock).
+- Key Teaching Point: High-velocity blunt impacts to the abdomen can cause 
+  life-threatening internal bleeding with zero external blood; lay the victim 
+  flat, keep warm, give nothing by mouth, and call emergency services.
