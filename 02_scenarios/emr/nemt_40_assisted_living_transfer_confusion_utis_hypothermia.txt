@@ -1,0 +1,64 @@
+SCENARIO 40: ASSISTED-LIVING PICKUP / QUIET CONFUSION & INDOOR HYPOTHERMIA (HOME)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Ground-floor senior apartment living room picking up an 85-year-old 
+  female for a scheduled outpatient ophthalmology appointment (her apartment 
+  thermostat was accidentally turned down to **+13°C / 55°F** overnight!).
+- Weather & Conditions: -5°C (23°F) outside; +13°C (55°F) chilly apartment 
+  indoors; +22°C (72°F) warm NEMT ambulance cabin parked right outside.
+- EMS Response Times: Acute Hospital ER is 9 minutes away; municipal ALS is 
+  8 minutes away upon emergency services call.
+- Initial Alert: When you enter the chilly apartment, the patient is sitting 
+  in her armchair wearing only a thin cotton nightgown, staring blankly, 
+  shivering faintly, and mumbling slowly—completely different from her usual 
+  bright, chatty baseline noted on your transfer sheet!
+- Site Hazards: Chilly indoor apartment (+13°C / 55°F)—move patient gently 
+  into the warm NEMT cabin (+22°C / 72°F) without rough handling!
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Margaret", 85-year-old female wearing thin cotton nightgown 
+  (lives alone, takes blood pressure pill; overnight cold apartment + early 
+  urinary tract infection triggered **mild geriatric hypothermia [34.6°C / 
+  94.3°F] and acute hypoactive delirium**!).
+- Mechanism: Older adults have blunted shivering and impaired cold perception—
+  overnight exposure to a +13°C (55°F) room caused **insidious indoor 
+  hypothermia (34.6°C / 94.3°F)**, sluggish bradycardia (**HR 54**), mild 
+  hypotension (**BP 96/58**), and slow, confused speech (GCS 13)!
+- Hidden Clinical State:
+  1. Geriatric Indoor Hypothermia & Hypoactive Delirium: Drowsy/slowed 
+     speech (GCS 13: E3 V4 M6), cold trunk/abdomen skin under nightgown, 
+     **Core/Tympanic Temp 34.6°C (94.3°F)**, **HR 54 regular**, **BP 96/58**, 
+     and **Blood Glucose 5.4 mmol/L (97 mg/dL)** (rules out hypoglycemia!).
+  2. **CRITICAL GERIATRIC TRAP:** Never load a confused, hypothermic senior 
+     into a van and drop her off at an outpatient eye clinic!
+- Baseline Vitals (at T+01:30):
+  * Mental Status: GCS 13 (E3 V4 M6) — drowsy, slowed speech, disoriented 
+    to date, cooperative when spoken to gently.
+  * Airway & Breathing: Patent airway; RR 14 slow/shallow; SpO2 93% on room 
+    air (cold fingers—check warm ear/forehead!), rising to 99% on 15 LPM NRB.
+  * Circulation: **HR 54 regular (hypothermic bradycardia!)**; **BP 96/58**; 
+    **Temp 34.6°C (94.3°F)**; BGL **5.4 mmol/L (97 mg/dL)**.
+  * Skin: Pale, cold torso and limbs, minimal shivering.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Gentle Horizontal Transfer + Active Core Rewarming + Hospital ER Diversion (CRITICAL):
+  * **Gentle Handling & Warm Shelter:** Transfer Margaret gently in a 
+    **horizontal supine/semi-reclined position** onto the cot inside the 
+    **heated NEMT cabin (+22°C / 72°F)** (avoid rough jostling or standing 
+    her upright, which risks hypothermic cardiac arrhythmia!).
+  * **Rewarming & Support:** Cover her head and body with **warm dry blankets** 
+    and place **wrapped heat packs** over her **chest/axillae (core trunk—
+    never directly on bare skin)**, administer **15 LPM NRB O2**, apply 
+    cardiac monitor/AED pads proactively, check blood glucose (5.4 mmol/L), 
+    and **contact dispatch / divert emergently to the Hospital ER / ALS** 
+    (an acute-onset confused, hypothermic senior requires ER evaluation for 
+    rewarming and underlying sepsis/infection—cancel the eye clinic appointment!).
+- Bystanders: Driving partner ("Sam") is calm and ready to bring warm blankets, 
+  contact dispatch to cancel the clinic, and drive smoothly to the Hospital ER.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- NEMT & Geriatric Standard: Insidious Indoor Hypothermia & Hypoactive 
+  Delirium.
+- Key Teaching Point: Older adults can develop life-threatening hypothermia 
+  indoors even without shivering; check core temperature and blood glucose 
+  in any unusually drowsy senior, rewarm gently, and divert to the ER.
