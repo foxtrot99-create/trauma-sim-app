@@ -1,0 +1,65 @@
+SCENARIO 24: HIP REPLACEMENT REHAB TRANSFER / ACUTE PROSTHESIS DISLOCATION (VAN)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: City transfer moving a 72-year-old female from an orthopedic 
+  hospital ward to a subacute rehabilitation facility 20 minutes away.
+- Weather & Conditions: +14°C (57°F), cloudy; +21°C (70°F) inside NEMT 
+  ambulance cabin.
+- EMS Response Times: Originating orthopedic hospital ER is 8 minutes behind 
+  you; municipal ALS is 7 minutes away.
+- Initial Alert: While shifting her blankets, the patient bends forward and 
+  crosses her legs over the midline—suddenly you hear an audible *CLUNK* 
+  from her left hip, and she screams in agonizing 10/10 pain: "Oh God! My 
+  new hip just popped out of the socket—don't touch my leg!"
+- Site Hazards: Have driving partner pull safely out of traffic onto a 
+  wide curb / parking lot immediately before assessing and immobilizing!
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Eleanor", 72-year-old female wearing hospital gown and sweatpants 
+  (3 days post-left total hip arthroplasty/replacement; violated hip 
+  precautions by flexing >90 degrees and crossing legs!).
+- Mechanism: Acute **posterior dislocation of prosthetic left hip**—classic 
+  shortened, **internally rotated, and adducted** left leg with agonizing 
+  10/10 pain, intact strong left pedal pulse, and warm pink toes!
+- Hidden Clinical State:
+  1. Acute Left Hip Prosthesis Dislocation: Left leg visibly shortened and 
+     turned inward (adducted/internally rotated), severe muscle spasm and 
+     10/10 pain, intact strong left dorsalis pedis pulse, intact foot sensation 
+     and toe movement (no sciatic nerve or femoral vessel compromise).
+  2. Severe pain-induced tachycardia (**HR 124**) and hypertension (**BP 
+     168/94**), pale/sweaty skin.
+- Baseline Vitals (at T+01:30, once pulled onto curb):
+  * Mental Status: GCS 15 — alert, crying/screaming in agonizing 10/10 left 
+    hip pain, terrified of any movement.
+  * Airway & Breathing: Patent airway; RR 26 rapid from pain; SpO2 96% on 
+    room air, rising to 99% on nasal cannula / NRB O2.
+  * Circulation: HR 124 regular; BP 168/94; **strong left pedal pulse and 
+    warm pink toes**.
+  * Skin: Pale, warm, diaphoretic.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Distal CMS Check + Splint-in-Position-Found + Return to Hospital ER (CRITICAL):
+  * **Clinical Trap:** Never continue to a rehab center with a dislocated 
+    hip prosthesis, and **NEVER attempt to straighten or pull traction on a 
+    dislocated hip** in the field (EMR scope strictly prohibits joint reduction—
+    causes acetabular fracture or sciatic nerve damage!).
+  * **Immediate Interventions:**
+    1. Check baseline distal **circulation, sensation, and movement (CMS)** 
+       in the left foot/toes immediately!
+    2. **Immobilize the left hip and leg gently in the exact position found** 
+       using rolled blankets and pillows wedged carefully under the knee and 
+       around both legs, securing softly with cravats so road bumps do not 
+       jar the joint.
+    3. Re-check distal CMS after splinting, administer **Oxygen** to ease 
+       pain-driven hyperventilation, cover with warm blankets, and **contact 
+       dispatch / emergency services to return immediately to the Originating Orthopedic Hospital ER** 
+       (or summon ALS if pain/shock requires IV analgesia prior to movement)!
+- Bystanders: Driving partner ("Sam") is calm and ready to pull over safely, 
+  call dispatch/ER, and drive gently with minimal bumps back to the hospital.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- NEMT & Orthopedic Standard: Post-Operative Total Hip Arthroplasty 
+  Dislocation Management.
+- Key Teaching Point: Document distal CMS before and after splinting, never 
+  attempt field reduction or traction on a dislocated hip, pad and splint in 
+  the position found, and return immediately to an acute hospital ER.
