@@ -1,0 +1,65 @@
+SCENARIO 38: SNOWBLOWER CHUTE CLOG / TRAUMATIC FINGER AMPUTATION (DRIVEWAY)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Residential suburban driveway after a heavy wet snowfall.
+- Weather & Conditions: -5°C (23°F), overcast, snow-covered driveway beside 
+  two-stage gas snowblower (engine shut off).
+- EMS Response Times: Local EMS / paramedics are 9 minutes away upon call.
+- Initial Alert: Your neighbor across the street yells holding a bloody rag 
+  over his right hand: "Help! My snowblower chute jammed with slush and I 
+  reached in with my glove—it chopped off the tip of my finger!" You have a 
+  home first-aid kit (gloves, sterile gauze, bandages, ziplock bags) inside.
+- Site Hazards: Confirm snowblower engine is completely turned off, spark 
+  plug wire disconnected / ignition key removed, and impeller blades stopped 
+  before anyone reaches near the chute to retrieve tissue.
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Walter", 58-year-old male homeowner wearing winter parka, jeans, 
+  boots, and a torn leather winter glove on his right hand.
+- Mechanism: Impeller blade struck gloved right hand inside discharge chute, 
+  causing a complete traumatic amputation of the right index fingertip (distal 
+  phalanx) and deep laceration to the middle finger.
+- Hidden Clinical State:
+  1. Complete traumatic amputation of right distal index finger + deep 
+     laceration of middle finger with brisk arterial/venous bleeding (~250 mL).
+  2. Detached fingertip is sitting inside the stopped snowblower discharge 
+     chute (salvageable for surgical reattachment if preserved properly!).
+  3. Mild cold exposure (-5°C / 23°F).
+- Baseline Observations (at T+01:30):
+  * Responsiveness: Alert, pale, grimacing in severe 9/10 hand pain, standing 
+    in driveway (GCS 15).
+  * Airway & Breathing: Patent airway; rapid breathing (~22/min) from pain.
+  * Circulation: Rapid radial pulse (~112 bpm); brisk bright-red bleeding 
+    from right index stump.
+  * Skin: Pale, cool, sweaty.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Bleeding Control + Amputated Part Preservation (CRITICAL):
+  * Have spouse/bystander call emergency services immediately, move Walter 
+    inside the warm house (+21°C / 70°F) so he doesn't faint in the snow, 
+    and have him sit/lie down.
+  * Put on nitrile gloves and apply **firm, continuous direct pressure** over 
+    the bleeding finger stump with sterile gauze pads and wrap snugly with a 
+    roller bandage (if arterial bleeding persists despite direct pressure, 
+    apply a windlass tourniquet on the forearm).
+  * **Amputated Part Preservation Rules (CRITICAL):**
+    1. Once snowblower engine/blades are verified completely off/stopped, 
+       retrieve the detached fingertip using a clean tool/gloved hand.
+    2. Gently rinse gross snow/grit off with clean water/saline (do NOT scrub!), 
+       wrap the fingertip in **moist sterile gauze** (dampened with sterile 
+       saline/clean water), seal it inside a **dry watertight plastic bag**, 
+       and place that sealed bag **on top of ice/cold water** in a second bag 
+       or cup!
+    3. **STRICT CONTRAINDICATIONS:** NEVER place the amputated tissue directly 
+       on ice or snow (freezes and destroys cells!), and NEVER submerge it 
+       directly in water!
+- Bystanders: Walter's wife ("Helen") is on scene—assign her to call 
+  emergency services, fetch your first-aid kit, and prepare a plastic bag 
+  with ice/water while you control bleeding.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Clinical Guideline: Canadian Red Cross & AHA/American Red Cross First Aid 
+  Guidelines (Amputations & Bleeding Control).
+- Key Teaching Point: Control stump bleeding with firm direct pressure, wrap 
+  amputated parts in moist sterile gauze inside a sealed watertight bag 
+  placed on ice, and never allow tissue to freeze directly on ice.
