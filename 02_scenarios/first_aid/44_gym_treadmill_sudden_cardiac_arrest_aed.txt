@@ -1,0 +1,62 @@
+SCENARIO 44: FITNESS GYM SUDDEN CARDIAC ARREST & AED USE (GYM FLOOR)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Neighborhood fitness center cardio floor beside treadmills.
+- Weather & Conditions: +20°C (68°F) indoors, rubber gym flooring, wall-mounted 
+  AED and first-aid kit at the front desk 20 meters away.
+- EMS Response Times: Local EMS / paramedics are 8 minutes away upon call.
+- Initial Alert: A gym member shouts from the cardio row: "Help! That guy 
+  on Treadmill 4 just grabbed his chest and collapsed straight onto the 
+  floor!" Treadmill belt has stopped; patient is lying face-up on the floor.
+- Site Hazards: Confirm treadmill belt is stopped and move nearby gym bags/
+  water bottles clear so there is ample room on both sides of the patient.
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Raymond", 56-year-old male wearing sweaty athletic t-shirt, 
+  gym shorts, and running shoes.
+- Mechanism: Sudden ventricular fibrillation (VF) cardiac arrest secondary 
+  to acute myocardial infarction during treadmill exercise.
+- Hidden Clinical State:
+  1. Witnessed sudden cardiac arrest: Completely unresponsive, absent normal 
+     breathing (occasional brief gasping/agonal snorts at T+01:00—classic 
+     cardiac arrest trap!), and absent carotid pulse.
+  2. Shockable rhythm (VF) on AED analysis—high survival probability if 
+     high-quality chest compressions and early AED defibrillation are started 
+     immediately!
+- Baseline Observations (at T+01:00):
+  * Responsiveness: Unresponsive to loud shout and firm shoulder tap.
+  * Breathing: Not breathing normally (only one slow, irregular agonal gasp 
+     over 10 seconds—must be treated as cardiac arrest!).
+  * Circulation: Absent carotid pulse; pale, sweaty chest/skin.
+
+3. PROGRESSION & DETERIORATION RULES:
+- High-Quality CPR + Rapid AED Defibrillation (CRITICAL):
+  * Recognize agonal gasps as cardiac arrest immediately!
+  * Point directly to a bystander: **"You in the blue shirt—call emergency 
+    services right now and bring the wall AED from the front desk!"**
+  * Immediately begin **high-quality chest compressions** on the center of 
+    the chest (lower half of sternum): push hard (**5–6 cm / 2–2.4 inches 
+    deep**) and fast (**100–120 compressions/min**), allowing full chest 
+    recoil and minimizing pauses (<10 seconds). Deliver **30 compressions : 
+    2 rescue breaths** with pocket mask (or continuous hands-only chest 
+    compressions if no barrier device/untrained in breaths).
+  * **AED Application Rules:** As soon as the AED arrives, turn it on, bare 
+    and **wipe sweat off Raymond's chest**, apply pads per diagram (upper 
+    right chest, lower left ribcage—avoiding any medication patch/implanted 
+    pacemaker lump), shout **"Everybody clear!"** and visually verify nobody 
+    is touching him during analysis and shock delivery, then resume chest 
+    compressions immediately after shock!
+- Outcome Branch: After 2 minutes of CPR + 1 AED shock + 1 more minute of 
+  CPR, Raymond groans, coughs, regains a strong carotid pulse, and begins 
+  breathing normally; place in recovery position and keep AED pads attached 
+  until paramedics arrive.
+- Bystanders: Front desk staffer ("Ashley") and gym member ("Mike") are 
+  ready to call emergency services, fetch the AED, and rotate chest compressions.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Clinical Guideline: Canadian Red Cross & AHA/American Red Cross BLS / CPR / 
+  AED Guidelines (Adult Out-of-Hospital Sudden Cardiac Arrest).
+- Key Teaching Point: Treat agonal gasps as cardiac arrest, start immediate 
+  high-quality chest compressions (5–6 cm at 100–120/min), dry a sweaty 
+  chest before applying AED pads, clear everyone before shocking, and 
+  resume CPR immediately.
