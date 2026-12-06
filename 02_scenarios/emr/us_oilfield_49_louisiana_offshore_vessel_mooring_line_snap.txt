@@ -1,0 +1,67 @@
+SCENARIO 49: OFFSHORE SUPPLY VESSEL DOCK MOORING LINE SNAPBACK (PORT FOURCHON, LA)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Offshore oilfield supply base concrete bulkhead dock at Port 
+  Fourchon, Louisiana.
+- Weather & Conditions: 84°F (29°C), humid coastal breeze, concrete wharf 
+  apron beside moored offshore supply vessel (OSV).
+- EMS Response Times: Lafourche Parish ground ALS is 14 minutes away upon 
+  calling emergency services; regional air medical helicopter 20 minutes out.
+- Initial Alert: Dock supervisor yells over port radio: "Site Medic to Slip 4! 
+  3-inch synthetic mooring hawser parted under tension—snapped back across 
+  a line-handler's right lower leg! Bleeding heavy on the dock!" Medic starts 
+  50 yards away at dockside medical trailer.
+- Site Hazards: Vessel winches must be shut off/locked out, remaining mooring 
+  lines verified slack/secure, and dock crew cleared out of the snapback 
+  zone before medic kneels beside bulkhead edge! (Dock supervisor confirms 
+  winches locked out and lines safe.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Andre", 31-year-old male dock line-handler wearing high-vis shirt, 
+  jeans (right lower leg torn and soaked with bright-red blood), hard hat, 
+  PFD vest, and steel-toe boots.
+- Mechanism: High-tension synthetic mooring line parted and whipped across 
+  worker's right mid-calf/shin, causing a traumatic near-amputation / open 
+  comminuted tibia-fibula fracture with massive arterial hemorrhage!
+- Hidden Injuries:
+  1. Severe open comminuted fracture / near-amputation of right mid-shaft 
+     tibia and fibula with life-threatening spurting arterial hemorrhage 
+     from severed posterior tibial and peroneal arteries (~850 mL blood loss).
+  2. Rapidly decompensating Class III hemorrhagic shock.
+- Baseline Vitals (at T+01:30):
+  * Mental Status: GCS 15 — alert, pale, sweating, screaming in severe 10/10 
+    right leg pain; becomes dizzy/confused (GCS 11) by T+07:00 without 
+    tourniquet.
+  * Airway & Breathing: Patent airway; RR 28 rapid; SpO2 94% on room air, 
+    rising to 99% on 15 LPM NRB.
+  * Circulation: HR 136 weak/rapid; BP 88/54 initially, dropping to 70/40 
+    by T+07:00 without tourniquet.
+  * Skin: Pale, cool, clammy/diaphoretic.
+
+3. PROGRESSION & DETERIORATION RULES:
+- High-and-Tight Tourniquet Priority + Shock Care (CRITICAL):
+  * Direct pressure fails to stop brisk pulsatile arterial bleeding from 
+    the mangled open lower leg. Medic MUST immediately apply a **CAT windlass 
+    tourniquet high and tight on the right upper thigh** (proximal to the 
+    knee and fracture) and tighten until all bright-red arterial bleeding 
+    stops completely; log exact time!
+  * Untreated Hemorrhage Timer: Without tourniquet within 6 minutes, Andre 
+    progresses to Class IV shock and arrests at T+09:30.
+  * Cover the open mangled leg with **moist sterile saline trauma dressings** 
+    and bulky bandage, splint gently in a padded vacuum/box splint (NEVER 
+    apply a traction splint to a tibia/fibula fracture!), move via scoop 
+    stretcher into air-conditioned medical trailer (70°F / 21°C), administer 
+    **15 LPM NRB O2**, cover with a blanket to prevent shock coagulopathy, 
+    and expedite **emergency services / Lafourche ALS / Air Medical**!
+- Bystanders: Dock supervisor ("Victor") and deckhand ("Carlos") are calm 
+  and ready to hold dressings, carry scoop stretcher, and clear LZ.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: September 2020 — Offshore supply port dock, Port Fourchon, LA.
+- Official Reference: U.S. Coast Guard & OSHA Marine Terminal Mooring Line 
+  Snapback Investigation Summary.
+- What Actually Happened: During vessel mooring operations, a tensioned 
+  synthetic hawser parted and struck a dock worker's lower leg.
+- Actual Real-World Outcome: Coworkers applied an emergency tourniquet and 
+  transferred the worker via air medical to New Orleans trauma surgery. 
+  The worker survived with limb salvage.
