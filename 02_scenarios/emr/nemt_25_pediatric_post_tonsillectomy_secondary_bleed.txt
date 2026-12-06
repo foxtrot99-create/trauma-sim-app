@@ -1,0 +1,67 @@
+SCENARIO 25: PEDIATRIC POST-TONSILLECTOMY RETURN TRANSFER / AIRWAY BLEED (VAN)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Suburban highway transfer returning an 8-year-old boy and his 
+  mother from an outpatient surgical center back to their rural home 30 
+  minutes away (currently 12 minutes outside city limits).
+- Weather & Conditions: +16°C (61°F), sunny; +21°C (70°F) inside NEMT van.
+- EMS Response Times: Originating surgical hospital ER is 10 minutes behind 
+  you; municipal ALS is 8 minutes away.
+- Initial Alert: Ten minutes into the drive, the boy suddenly starts coughing 
+  and swallowing repeatedly, then spits out a mouthful of **bright-red blood** 
+  into a tissue while his mother panics: "Oh no! He just had his tonsils out 
+  4 hours ago and he's spitting bright-red blood!"
+- Site Hazards: Have driving partner pull over safely onto a wide shoulder 
+  immediately before unbuckling to manage airway positioning and suction!
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Leo", 8-year-old male (~28 kg / 62 lbs) wearing t-shirt and 
+  sweatpants (4 hours post-tonsillectomy/adenoidectomy; early surgical clot 
+  dislodgement causing brisk **oropharyngeal arterial/venous hemorrhage**!).
+- Mechanism: Post-tonsillectomy hemorrhage—classic pediatric airway & shock 
+  emergency because children **swallow large amounts of blood silently** 
+  before suddenly vomiting bright-red clots and crashing into hemorrhagic 
+  shock!
+- Hidden Clinical State:
+  1. Active Post-Tonsillectomy Oropharyngeal Hemorrhage: Spitting bright-red 
+     blood, frequent swallowing, pale skin, tachycardia (**HR 136**), borderline 
+     BP (**92/56**), and high risk of sudden bloody vomiting and airway 
+     aspiration!
+  2. **CRITICAL CONTRAINDICATIONS:** NEVER put fingers, gauze packs, or 
+     suction tips deep into the back of a post-tonsillectomy throat (disrupts 
+     surgical bed and triggers catastrophic carotid/tonsillar artery bleeding!), 
+     and NEVER lay him flat on his back (causes blood to pool in airway!).
+- Baseline Vitals (at T+01:30, once pulled onto shoulder):
+  * Mental Status: GCS 15 — alert, frightened, crying softly, spitting 
+    bright-red blood into emesis basin.
+  * Airway & Breathing: Patent currently when leaning forward; **RR 28 
+    rapid**; SpO2 94% on room air, rising to 99% on blow-by / pediatric NRB O2.
+  * Circulation: **HR 136 weak/rapid (early pediatric compensated shock!)**; 
+    BP 92/56.
+  * Skin: Pale, cool, clammy/sweaty.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Upright Forward-Leaning Airway Positioning + Suction + Emergent ER Return (CRITICAL):
+  * **Airway Positioning (CRITICAL):** Immediately position Leo **sitting 
+    upright and leaning slightly FORWARD** (or in the **recovery position** 
+    if drowsy) so blood drains **out of his mouth** into an emesis basin 
+    rather than down his trachea or stomach!
+  * **Strict Throat Contraindications:** **DO NOT pack gauze into his mouth/
+    throat**, **DO NOT poke a rigid Yankauer suction tip into the back of his 
+    throat** (suction gently ONLY inside the front of the cheeks/lips if 
+    needed!), and **DO NOT give him drinks, ice chips, or Aspirin/ibuprofen**!
+  * **Transport & Oxygen:** Administer **blow-by / pediatric NRB O2 (10–15 
+    LPM)**, keep warm with blankets, have driving partner **turn around 
+    immediately and return emergent to the Hospital ER / summon ALS intercept** 
+    (post-tonsillectomy bleeding requires urgent ENT surgical hemostasis!), 
+    and stay ready for sudden vomiting of swallowed blood at T+06:00!
+- Bystanders: Mother ("Sarah") is terrified—reassure her calmly, have her 
+  hold the emesis basin while keeping Leo leaning forward, and have driving 
+  partner ("Dan") call emergency services/ER and return emergent.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- NEMT & Pediatric Airway Standard: Post-Tonsillectomy Hemorrhage Management.
+- Key Teaching Point: Position post-tonsillectomy bleeding patients upright 
+  and leaning forward, never pack or blindly suction the posterior throat, 
+  watch for tachycardia as early pediatric shock, and return emergently to 
+  the ER.
