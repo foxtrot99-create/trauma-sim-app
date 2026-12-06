@@ -1,0 +1,63 @@
+SCENARIO 28: HOSPITAL DISCHARGE HYPOGLYCEMIA / ANGER & REFUSAL OF GLUCOSE (VAN)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Suburban highway transfer taking a 54-year-old male home after 
+  an outpatient minor surgical procedure (patient fasted since midnight, 
+  received morning insulin before discharge, and has not eaten yet).
+- Weather & Conditions: +17°C (63°F), sunny; +21°C (70°F) inside NEMT van.
+- EMS Response Times: Originating hospital ER is 10 minutes behind you; 
+  municipal ALS is 8 minutes away.
+- Initial Alert: Fifteen minutes into the drive, the patient starts sweating 
+  profusely, trembling, and shouting angrily at you: "Why are you staring at 
+  me?! Stop asking me questions—I don't need any sugar or juice, I'm not a 
+  child, just shut up and drive!"
+- Site Hazards: Have driving partner pull safely onto a wide shoulder / 
+  parking lot before unbuckling to de-escalate and check vitals!
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Raymond", 54-year-old male wearing sweatshirt and sweatpants 
+  (Type 1 diabetic who fasted for outpatient procedure, took insulin, and 
+  now has **severe neuroglycopenic hypoglycemia: BGL 2.0 mmol/L / 36 mg/dL**!).
+- Mechanism: Rapidly falling blood glucose (**2.0 mmol/L / 36 mg/dL**) 
+  triggers an adrenaline surge (tremors, cold sweat, tachycardia) plus 
+  frontal-lobe neuroglycopenia—causing **unprovoked anger, stubbornness, 
+  and refusal of care** right before hypoglycemic seizure/coma!
+- Hidden Clinical State:
+  1. Severe Hypoglycemia (BGL **2.0 mmol/L / 36 mg/dL**): Angry, defensive, 
+     slurring words slightly, trembling hands, cold clammy sweat, tachycardia 
+     (**HR 126**), awake with intact swallow reflex currently, progressing 
+     to **drowsiness/seizure (GCS 8)** by T+07:30 if glucose is not given!
+- Baseline Vitals (at T+01:30, once pulled onto shoulder):
+  * Mental Status: GCS 14 (E4 V4 M6) — irritable, argumentative, slurring 
+    slightly, trembling, cooperative once approached calmly without arguing.
+  * Airway & Breathing: Patent airway, intact swallow reflex; RR 22; SpO2 
+    97% on room air.
+  * Circulation: HR 126 bounding/regular; BP 148/88; **Blood Glucose 2.0 mmol/L 
+    (36 mg/dL)**.
+  * Skin: Pale, cool, drenched in cold diaphoresis.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Calm De-escalation + Blood Glucose Check + Oral Glucose Administration (CRITICAL):
+  * **Behavioral Trap:** Do NOT take the anger personally, argue back, or 
+    give up and say "Fine, if you refuse, I won't check you!" Severe 
+    hypoglycemia impairs judgment and causes defensive hostility!
+  * **De-escalation & Persuasion:** Speak calmly and respectfully at eye 
+    level ("Raymond, I'm not trying to boss you around—you've been fasting 
+    all morning and you're sweating heavily. Let me take 10 seconds to check 
+    your blood sugar so we know you're safe to go home").
+  * **Treatment:** Check **capillary blood glucose (2.0 mmol/L / 36 mg/dL)**; 
+    while Raymond is still awake and able to swallow safely, administer **15–20 g 
+    oral glucose gel** (or juice/glucose tablets); within 4–5 minutes his 
+    anger melts away, he apologizes ("Man, I'm so sorry I snapped at you, my 
+    head felt totally foggy"), and repeat BGL rises to **5.3 mmol/L (95 mg/dL)**! 
+    Follow with a complex snack/meal and verify stability before completing 
+    transfer (or contact medical control/ER if rebound occurs).
+- Bystanders: Driving partner ("Alex") is calm and ready to pull over safely 
+  and hand you the glucometer and oral glucose tube.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- NEMT & Endocrine Standard: Neuroglycopenic Agitation & Refusal of Care 
+  De-escalation.
+- Key Teaching Point: Unprovoked anger, trembling, and cold sweat in a 
+  fasting diabetic signal severe hypoglycemia; use calm, non-defensive 
+  de-escalation to check blood glucose and give oral glucose while awake.
