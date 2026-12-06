@@ -1,0 +1,61 @@
+SCENARIO 47: YOUTH BASEBALL TOURNAMENT HEAT EXHAUSTION & CRAMPS (DUGOUT)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Outdoor community baseball diamond shaded dugout bench during 
+  afternoon doubleheader tournament.
+- Weather & Conditions: +33°C (91°F), bright sun, high humidity; air-
+  conditioned tournament first-aid trailer 35 meters away; municipal ALS 
+  9 minutes away.
+- Initial Alert: Team coach waves you over to the third-base dugout: "Event 
+  Medic! Our 16-year-old catcher just finished catching two games in the 
+  gear—he got severe calf and stomach cramps, feels dizzy and nauseous, 
+  and is drenched in sweat!"
+- Site Hazards: Hot sun outside dugout—keep patient inside shaded dugout 
+  or move into air-conditioned first-aid trailer.
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Tyler", 16-year-old male baseball catcher wearing sweaty jersey 
+  and baseball pants (chest protector, shin guards, and helmet removed).
+- Mechanism: Prolonged exertion in heavy catcher's gear in +33°C (91°F) 
+  heat caused **fluid and electrolyte depletion (heat exhaustion with severe 
+  heat cramps)**—alert and oriented (GCS 15) with intact swallow reflex 
+  (distinguished from exertional heat stroke, where CNS confusion/delirium 
+  or core temp >40°C / 104°F occurs!).
+- Hidden Clinical State:
+  1. Heat Exhaustion & Painful Skeletal Muscle Heat Cramps: Alert and fully 
+     oriented (GCS 15), dizzy when sitting up, nauseous (has not vomited), 
+     painful involuntary spasms in both calves and abdomen, profuse sweating, 
+     tachycardia (**HR 118**), orthostatic borderline BP (**102/64**), and 
+     tympanic temp **38.2°C (100.8°F)**.
+  2. Blood Glucose **5.1 mmol/L (92 mg/dL)**.
+- Baseline Vitals (at T+01:30):
+  * Mental Status: GCS 15 — alert, oriented, uncomfortable from calf cramps, 
+    weak and dizzy.
+  * Airway & Breathing: Patent airway; RR 22; SpO2 97% on room air.
+  * Circulation: HR 118 regular; BP 102/64 sitting; Temp **38.2°C (100.8°F)**; 
+    BGL **5.1 mmol/L (92 mg/dL)**.
+  * Skin: Pale, cool, clammy, profusely sweaty.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Active Cooling + Oral Electrolyte Rehydration + Monitoring (CRITICAL):
+  * Move Tyler into the **air-conditioned medical trailer (+20°C / 68°F)** 
+    and have him **lie flat supine** with legs slightly elevated (relieves 
+    orthostatic dizziness!).
+  * Remove heavy socks/cleats/jersey, apply **cool wet towels and wrapped ice 
+    packs** to neck, armpits, and groin while fanning gently, and gently 
+    stretch/massage cramped calf muscles if tolerated.
+  * Because Tyler is **fully alert (GCS 15), oriented, and not vomiting**, 
+    give **slow, small sips of cool electrolyte sports drink / oral rehydration 
+    solution** (avoid rapid chugging, which triggers vomiting!).
+  * Monitor vitals and mental status every 5 minutes—if nausea worsens into 
+    persistent vomiting, dizziness fails to resolve, or any confusion develops, 
+    activate **municipal ALS for IV fluid resuscitation**!
+- Bystanders: Coach ("Mike") and Tyler's dad ("Paul") are calm and ready to 
+  help transfer him to the cool trailer and bring cold electrolyte bottles.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Event Medicine & Sports Medicine Standard: Exertional Heat Exhaustion & 
+  Heat Cramps Management.
+- Key Teaching Point: Differentiate heat exhaustion (alert/oriented, profuse 
+  sweating, temp <40°C) from heat stroke; move to air-conditioning, lay supine, 
+  cool actively, and hydrate slowly with oral electrolytes if alert.
