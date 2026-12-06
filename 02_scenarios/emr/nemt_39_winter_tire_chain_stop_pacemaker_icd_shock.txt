@@ -1,0 +1,67 @@
+SCENARIO 39: WINTER PASS TRANSFER / IMPLANTABLE DEFIBRILLATOR (ICD) SHOCK (VAN)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Rural mountain highway chain-up pullout during a snowy winter 
+  transfer returning a 63-year-old male home from a cardiology clinic (25 
+  minutes from regional hospital).
+- Weather & Conditions: -8°C (18°F), steady snow, plowed highway pullout; 
+  +21°C (70°F) inside heated NEMT ambulance cabin.
+- EMS Response Times: Emergent ALS ambulance out of town is 16 minutes away 
+  upon emergency services call.
+- Initial Alert: While stopped safely in the plowed chain-up pullout, the 
+  patient suddenly jerks violently upward off the cot with a loud gasp, 
+  clutches his chest, and yells in terror: "WHAT WAS THAT?! Something just 
+  kicked me like a mule inside my chest—am I dying?!"
+- Site Hazards: Vehicle safely off highway in plowed pullout with hazard 
+  lights flashing; keep cabin warm (+21°C / 70°F) and verify exhaust tailpipe 
+  is clear of snow.
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Gregory", 63-year-old male wearing sweater and slacks (history 
+  of ischemic cardiomyopathy with an **Implantable Cardioverter-Defibrillator 
+  [ICD]** under left clavicle—delivered an internal therapeutic shock for a 
+  brief ventricular tachycardia run!).
+- Mechanism: Appropriate single **internal ICD defibrillation shock** that 
+  successfully converted ventricular tachycardia back to sinus rhythm—leaving 
+  the patient terrified, hyperventilating, tachycardic (**HR 112**), and 
+  hypertensive (**BP 158/92**), with intact perfusion (**SpO2 95%**) and 
+  high risk of recurrent arrhythmia!
+- Hidden Clinical State:
+  1. Post-ICD Shock State: Alert and panicked (GCS 15), aching left chest 
+     wall muscle soreness from the internal shock, sinus rhythm (**HR 112**), 
+     **BP 158/92**, **SpO2 95%**, NO provider shock risk (internal ICD shocks 
+     cannot electrocute a medic touching the patient!).
+  2. **CRITICAL AED PAD RULE:** When applying external AED/monitor pads 
+     proactively, place pads **at least 2.5–8 cm (1–3 inches) away from the 
+     implanted ICD generator** under the left clavicle!
+- Baseline Vitals (at T+01:30):
+  * Mental Status: GCS 15 — alert, terrified, hyperventilating ("My defibrillator 
+    just shocked me! Is it going to shock me again?!").
+  * Airway & Breathing: Patent airway; RR 26 rapid/anxious; SpO2 95% on 
+    room air, rising to 99% on nasal cannula O2.
+  * Circulation: HR 112 regular; BP 158/92; Blood Glucose 5.9 mmol/L (106 
+    mg/dL).
+  * Skin: Warm, slightly sweaty from adrenaline surge.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Calm Reassurance + ICD Pad Rule + Emergent ALS / ER Diversion (CRITICAL):
+  * **Reassurance & Education:** Reassure Gregory immediately in a calm, 
+    confident voice ("Gregory, take a slow breath with me—that was your 
+    implanted defibrillator doing its exact job to protect your heart. Your 
+    pulse is strong and steady right now, and you are safe").
+  * **Clinical Care & Pad Placement:** Keep Gregory **resting semi-reclined** 
+    on the cot, administer **Oxygen (2–4 LPM nasal cannula or NRB)**, apply 
+    **external AED / cardiac monitor pads proactively** (placing the upper 
+    pad at least 3–8 cm clear of his left-clavicle ICD lump!), and **call 
+    emergency services / divert emergently back to the Regional Hospital ER / ALS intercept** 
+    (any internal ICD firing requires immediate ER telemetry and device 
+    interrogation—NEVER drop him off at home!).
+- Bystanders: Driving partner ("Dan") is calm and ready to call emergency services/dispatch 
+  and return emergent to the Hospital ER.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- NEMT & Cardiology Standard: Implantable Cardioverter-Defibrillator (ICD) 
+  Discharge & Pad Placement.
+- Key Teaching Point: An internal ICD shock poses zero electrical hazard to 
+  responders; reassure the patient calmly, place external monitor/AED pads 
+  clear of the ICD generator, give O2, and divert to the ER.
