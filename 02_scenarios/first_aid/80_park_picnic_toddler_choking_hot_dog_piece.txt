@@ -1,0 +1,62 @@
+SCENARIO 80: FAMILY PICNIC TODDLER SEVERE CHOKING / HOT DOG PIECE (PARK)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Neighborhood park grassy picnic area beside wooden picnic table.
+- Weather & Conditions: +22°C (72°F), sunny afternoon; your vehicle first-aid 
+  kit 20 meters away.
+- EMS Response Times: Local EMS / paramedics are 8 minutes away upon call.
+- Initial Alert: A mother jumps up from a picnic blanket screaming in terror 
+  with her 3-year-old son: "Help! He was running with a piece of hot dog and 
+  started choking—he's completely silent and turning blue!"
+- Site Hazards: Scene is safe on level grass beside picnic table; keep 
+  onlookers back for space.
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Oliver", 3-year-old boy (~15 kg / 33 lbs) wearing t-shirt, 
+  shorts, and sneakers.
+- Mechanism: Cylindrical piece of hot dog lodged tightly in upper airway, 
+  causing **complete (severe) foreign-body airway obstruction** in a 
+  toddler/child (>1 year old!).
+- Hidden Clinical State:
+  1. Complete Airway Obstruction in a Child (>1 Year Old): Conscious initially, 
+     wide-eyed panic, clutching throat, completely silent (unable to cough, 
+     cry, or speak), silent chest retractions, rapidly turning dusky blue 
+     around lips!
+  2. Progression if untreated: Becomes limp and unresponsive at T+02:30 due 
+     to severe hypoxia, progressing to cardiac arrest if not relieved!
+- Baseline Observations (at T+01:00):
+  * Responsiveness: Awake, panicked, silent gagging with zero air movement.
+  * Airway: Completely obstructed by hot dog piece.
+  * Breathing: Silent strained chest retractions; lips turning bluish.
+  * Circulation: Rapid pulse (~154 bpm) initially, slowing rapidly as hypoxia 
+    deepens.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Conscious Child (>1 Year) Choking Sequence (CRITICAL):
+  * Immediately instruct the mother / bystander to **call emergency services** 
+    on speakerphone!
+  * **Child Choking Technique (>1 Year Old):** Kneel down behind Oliver to 
+    match his height (so you do not crush his ribs/abdomen with adult weight!) 
+    and deliver **firm inward-and-upward abdominal thrusts (Heimlich maneuver)** 
+    just above the navel and well below the breastbone—or alternate **5 firm 
+    back blows + 5 abdominal thrusts** per Canadian Red Cross / American Red 
+    Cross guidelines!
+  * **STRICT CONTRAINDICATION:** **NEVER perform a blind finger sweep** 
+    inside the mouth (pushes the hot dog deeper into the windpipe!).
+- Resolution vs. Unresponsive Branch:
+  * After **1–2 cycles** (5 back blows + 5 abdominal thrusts), the piece of 
+    hot dog pops cleanly out of Oliver's mouth! He immediately cries loudly, 
+    coughs, and pinks up within 30 seconds; comfort him and have arriving 
+    paramedics check him over.
+  * If rescuer delays >2 minutes, Oliver goes limp/unresponsive: lower him 
+    flat onto the grass/picnic table and begin **child 30:2 CPR** (looking 
+    inside mouth for the object before giving rescue breaths).
+- Bystanders: Mother ("Hannah") is panicked—reassure her firmly and give 
+  her the immediate task of calling emergency services on speakerphone.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Clinical Guideline: Canadian Red Cross & AHA/American Red Cross First Aid / 
+  CPR Guidelines (Child Severe Airway Obstruction Management).
+- Key Teaching Point: For a conscious choking child (>1 year old), kneel to 
+  the child's height and deliver back blows and/or abdominal thrusts immediately, 
+  activate emergency services, and never perform blind finger sweeps.
