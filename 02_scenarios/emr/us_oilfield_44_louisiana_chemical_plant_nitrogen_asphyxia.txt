@@ -1,0 +1,70 @@
+SCENARIO 44: GULF COAST CHEMICAL VESSEL NITROGEN PURGE ASPHYXIA (BATON ROUGE, LA)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Petrochemical reactor vessel manway platform (ground level) 
+  near Baton Rouge, Louisiana.
+- Weather & Conditions: 85°F (29°C), humid afternoon, concrete process pad 
+  beside open 24-inch reactor vessel manway under nitrogen purge.
+- EMS Response Times: Plant in-plant ALS ambulance is 4 minutes away upon 
+  emergency radio call.
+- Initial Alert: Confined-space hole watch yells over plant radio: "Plant 
+  Medic to Reactor V-104! Pipefitter stuck his head and shoulders inside the 
+  nitrogen-purged manway to drop a gasket and collapsed—operator pulled his 
+  legs clear onto the concrete pad 10 yards upwind!" Medic starts 50 yards 
+  away at unit medical station.
+- Site Hazards: Odorless, colorless nitrogen gas (<5% O2 inside vessel) 
+  displaces oxygen instantaneously without warning! Medic MUST **NEVER reach 
+  inside the open manway**, verify patient is at least **10 yards upwind on 
+  the clean concrete pad** (20.9% O2 on personal multi-gas monitor), and 
+  confirm hole watch keeps everyone clear of the manway!
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Andre", 35-year-old male pipefitter wearing FR shirt/pants, 
+  hard hat, safety glasses, and steel-toe boots.
+- Mechanism: Single breath of 100% nitrogen inside purged vessel caused 
+  instantaneous **anoxic syncope and respiratory arrest** before hole watch 
+  pulled him clear into fresh air!
+- Hidden Clinical State:
+  1. Acute Anoxic Respiratory Arrest (Pulse Present Initially!): Unresponsive 
+     **GCS 5 (E1 V1 M3)**, **apneic (zero spontaneous breathing!)**, dusky 
+     blue lips/nailbeds, **carotid pulse still present (HR 58 and slowing!)**—
+     rapidly progresses to hypoxic cardiac arrest within 2 minutes unless 
+     immediate **BVM positive-pressure rescue breaths with 15 LPM O2** are 
+     started!
+  2. Minor 2 cm forehead abrasion from collapsing onto manway flange.
+- Baseline Vitals (at T+01:30, 10 yards upwind on concrete pad):
+  * Mental Status: GCS 5 (E1 V1 M3) — unresponsive; wakes up coughing and 
+    confused (GCS 13) after 2–3 minutes of effective BVM 100% O2 ventilation!
+  * Airway & Breathing: Snoring/obstructed tongue initially; **apneic (RR 0)**; 
+    **SpO2 72%** on room air, rising to **98%** within 90 seconds of BVM 
+    100% O2 ventilations!
+  * Circulation: **HR 58 regular (hypoxic bradycardia—carotid pulse intact!)**; 
+    BP 98/60; Blood Glucose 96 mg/dL (5.3 mmol/L).
+  * Skin: Markedly cyanotic lips/face initially, flushing pink with BVM O2.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Immediate Airway & BVM Rescue Breathing Priority (CRITICAL):
+  * **Ventilation Rule:** Because Andre has an intact carotid pulse (HR 58) 
+    but is **apneic (RR 0)**, immediately open airway with **jaw thrust + 
+    OPA** (maintain C-spine precautions from fall), and deliver **immediate 
+    BVM rescue ventilations at 10–12 breaths/min (1 breath every 5–6 seconds) 
+    with 15 LPM O2**, watching for visible chest rise!
+  * Untreated Hypoxia Timer: Without BVM rescue breaths within 2 minutes, 
+    heart rate drops below 30 and Andre suffers cardiac arrest at T+03:30!
+  * **Rapid Recovery:** After 2 minutes of effective BVM 100% O2 ventilation, 
+    Andre gasps, coughs out the OPA, regains spontaneous breathing (RR 22), 
+    and wakes up confused (GCS 13)—remove OPA safely, switch to **15 LPM NRB 
+    O2**, place in recovery/semi-Fowler position, and hand off to **Plant ALS**!
+- Bystanders: Hole watch ("Carlos") and unit operator ("Victor") are upwind 
+  and ready to guard the open manway and guide Plant ALS.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: September 2020 — Petrochemical plant, Baton Rouge, LA.
+- Official Reference: U.S. Chemical Safety Board (CSB) "Hazards of Nitrogen 
+  Asphyxiation" Safety Bulletin & OSHA Investigation Summary.
+- What Actually Happened: A worker leaned into an open vessel under nitrogen 
+  purge without breathing air and collapsed instantaneously from oxygen 
+  deprivation.
+- Actual Real-World Outcome: The hole watch pulled the worker clear without 
+  entering the vessel, and immediate rescue breathing/oxygen restored 
+  consciousness prior to hospital observation.
