@@ -1,0 +1,68 @@
+SCENARIO 35: MIDWEST GRAIN ELEVATOR / ETHANOL PLANT DUST FLASH BLAST (DECATUR, IL)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Agricultural grain-processing & ethanol facility loadout gallery 
+  near Decatur, Illinois.
+- Weather & Conditions: 66°F (19°C), dry breezy afternoon, concrete apron 
+  outside grain leg / bucket elevator tower (sprinkler system activated, 
+  no active fire).
+- EMS Response Times: Decatur ground ALS + Fire Rescue is 9 minutes away 
+  upon calling emergency services.
+- Initial Alert: Plant safety coordinator yells over site radio: "Site Medic 
+  to Loadout Tower 1! Bearing overheated on the bucket elevator and sparked 
+  a grain-dust flash explosion! Millwright was blown out the ground-level 
+  man-door onto the concrete!" Medic starts 55 yards away at plant clinic.
+- Site Hazards (CRITICAL): Risk of **secondary combustible dust explosion** 
+  and structural instability inside tower! Medic MUST **NOT enter the grain 
+  tower**, confirm process shutdown and 0% LEL on multi-gas monitor, and 
+  treat the patient safely on the concrete apron 30 yards clear of the tower!
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Nathan", 41-year-old male millwright wearing charred/dust-coated 
+  cotton work shirt, jeans, hard hat (blown off), and steel-toe boots.
+- Mechanism: Combustible grain-dust deflagration wave burned the worker's 
+  exposed face, neck, and arms and threw him 3 meters (10 feet) backward 
+  through an open doorway onto concrete.
+- Hidden Injuries:
+  1. Partial-thickness (2nd-degree) thermal flash burns to face, neck, and 
+     bilateral forearms/hands (~15% TBSA; singed eyebrows/nasal hairs, soot 
+     in mouth/nostrils).
+  2. Acute upper airway thermal inhalation burn (hoarse raspy voice, dry 
+     cough, progressive glottic edema—high risk of rapid airway closure!).
+  3. Suspected cervical/thoracic spinal injury + closed right wrist fracture 
+     from 10-foot blast ejection onto concrete.
+- Baseline Vitals (at T+01:30, 30 yards clear of tower):
+  * Mental Status: GCS 15 — alert, anxious, coughing hoarsely, complaining 
+    of throat burning, hand/face burns, and right wrist pain.
+  * Airway & Breathing: **Threatened airway** — hoarse voice + singed nasal 
+    hairs + facial burns; **RR 28 shallow**; SpO2 91% on room air, rising to 
+    97% on 15 LPM NRB.
+  * Circulation: HR 130 regular; BP 146/88.
+  * Skin: Blistering red burns on face, neck, and forearms; pale elsewhere.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Early Airway Intubation Alert + Spinal Care + Burn Management (CRITICAL):
+  * Maintain **manual C-spine stabilization and rigid cervical collar** 
+    (10-foot blast throw onto concrete!), administer **15 LPM NRB O2**, keep 
+    suction powered on, and **notify emergency services / Decatur ALS immediately for 
+    emergent endotracheal intubation** before laryngeal swelling shuts the airway!
+  * Remove watch and rings from burned hands/wrists immediately before swelling 
+    begins, cover thermal burns loosely with **dry sterile burn sheets**, 
+    splint the closed right wrist gently in position found, keep warm with 
+    blankets, and hand off to Decatur ALS!
+- Deterioration Timer: Without early ALS airway alert and high-flow O2 by 
+  T+06:00, Nathan develops loud inspiratory stridor and hypoxia (SpO2 80%).
+- Bystanders: Plant safety coordinator ("Rick") and operator ("Dan") are calm 
+  and ready to hold C-spine, bring burn sheets/splint, and flag Decatur ALS.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: October 2020 — Grain processing & ethanol facility, 
+  central IL.
+- Official Reference: U.S. OSHA Combustible Dust National Emphasis Program 
+  Investigation Summary (Bucket Elevator Dust Deflagration).
+- What Actually Happened: An overheated bearing ignited suspended grain dust 
+  inside a bucket elevator leg, causing a localized flash explosion that 
+  burned and threw a millwright clear of the doorway.
+- Actual Real-World Outcome: Immediate high-flow oxygen, spinal immobilization, 
+  early paramedic intubation, and burn center care in Springfield resulted 
+  in full survival.
