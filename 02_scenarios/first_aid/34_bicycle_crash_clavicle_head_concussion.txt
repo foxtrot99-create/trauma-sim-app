@@ -1,0 +1,63 @@
+SCENARIO 34: CYCLIST HANDLEBAR FLIP / CONCUSSION & COLLARBONE FRACTURE (BIKE PATH)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Paved multi-use neighborhood greenway bike path.
+- Weather & Conditions: +17°C (63°F), sunny, dry asphalt path bordered by 
+  grass verge.
+- EMS Response Times: Local EMS / paramedics are 9 minutes away upon call.
+- Initial Alert: A jogger flags you down on the path: "Hey! That cyclist 
+  just hit a pothole and flipped right over his handlebars—his helmet cracked 
+  and he was knocked out for a few seconds!" You have a small daypack first-
+  aid kit and phone.
+- Site Hazards: Keep oncoming cyclists/joggers diverted around the path bend 
+  so nobody collides with the patient on the asphalt.
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Liam", 25-year-old male cyclist wearing cycling jersey, shorts, 
+  cracked foam bike helmet (still buckled), and sneakers.
+- Mechanism: High-speed over-the-bars ejection onto right shoulder and head, 
+  causing brief loss of consciousness (~15 seconds), concussion, and right 
+  clavicle (collarbone) fracture.
+- Hidden Injuries:
+  1. Acute concussion / mild traumatic brain injury (confused, repetitive 
+     questions—"What day is it? Where's my bike?"—headache, mild nausea, 
+     brief LOC).
+  2. Suspected cervical spine injury (high-energy head/helmet impact + 
+     distracting collarbone pain).
+  3. Closed displaced fracture of right mid-shaft clavicle (tenting skin 
+     over right collarbone, guarding right arm, intact distal radial pulse).
+- Baseline Observations (at T+01:30):
+  * Responsiveness: Awake now (GCS 14), dazed, disoriented to time, asking 
+    repetitive questions, complaining of headache and sharp right shoulder pain.
+  * Airway & Breathing: Patent airway; normal breathing (~18/min).
+  * Circulation: Strong radial pulse (~102 bpm); minor road rash on right 
+    forearm/knee (minimal oozing); intact right hand pulse/sensation.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Spinal Motion Restriction + Concussion Care (CRITICAL):
+  * Because Liam suffered a high-speed head strike with brief loss of 
+    consciousness, responder MUST suspect a **head/neck (spinal) injury**!
+  * Instruct Liam to **lie completely still** on the path (do NOT let him 
+    sit up, stand, or walk!), leave his helmet buckled in place unless it 
+    blocks airway/breathing, and gently hold **manual head/neck stabilization** 
+    in the position found.
+  * Have the jogger call emergency services immediately and report a cyclist 
+    with brief loss of consciousness, concussion symptoms, and collarbone 
+    fracture.
+  * Support his right arm gently against his chest in a position of comfort 
+    (using a triangular sling/jacket tucked around arm without moving his 
+    neck), cover road rash loosely with sterile gauze, keep him warm with 
+    a jacket, and stay ready to roll him carefully as a unit onto his side 
+    if nausea leads to vomiting.
+- Deterioration Trap: If responder lets Liam stand up or pulls off his 
+  helmet unnecessarily, he becomes dizzy, vomits, and risks worsening spinal 
+  injury.
+- Bystanders: Jogger ("Ben") is calm and ready to call emergency services, 
+  fetch your pack, and warn approaching cyclists.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Clinical Guideline: Canadian Red Cross & AHA/American Red Cross First Aid 
+  Guidelines (Head, Neck, and Spinal Injuries & Concussion).
+- Key Teaching Point: Any head impact with loss of consciousness or confusion 
+  requires immediate spinal motion restriction, leaving helmets on unless 
+  airway is compromised, and EMS evaluation.
