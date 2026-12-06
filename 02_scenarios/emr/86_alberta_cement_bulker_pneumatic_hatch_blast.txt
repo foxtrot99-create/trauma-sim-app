@@ -1,0 +1,69 @@
+SCENARIO 86: DRY BULK CEMENT TANKER HATCH BLOWOFF (MEDICINE HAT, AB)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Oilfield cementing service yard / bulk storage plant near 
+  Medicine Hat, Alberta.
+- Weather & Conditions: -4°C, light wind, gravel yard beside dry bulk 
+  cement semi-trailer (cloud of white cement dust settling).
+- EMS Response Times: Ground ALS out of Medicine Hat is 14 minutes away.
+- Initial Alert: Bulk plant supervisor yells on site radio: "Medic to Bay 2! 
+  Top hatch blew off the cement bulker while offloading—driver got blasted 
+  off the catwalk onto the gravel!" Medic starts 50m away at first-aid room.
+- Site Hazards: Pneumatic blower truck must be shut down and all residual 
+  tank pressure confirmed bled to 0 PSI via manual blowdown valve before 
+  medic approaches trailer. (Supervisor confirms blower shut off and tank 
+  pressure at zero when requested.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Travis", 40-year-old male bulk cement truck driver wearing 
+  winter FR coveralls coated in fine grey Portland cement powder, safety 
+  glasses (knocked off), hard hat (cracked), and steel-toe boots.
+- Mechanism: Worker opened a cam-lock hatch dog on top of a pressurized 
+  (18 PSI) pneumatic bulk cement trailer before bleeding air pressure; the 
+  heavy steel hatch blew open violently, blasting alkaline cement powder 
+  into his face/eyes and throwing him 3.5 meters off the trailer catwalk 
+  onto frozen gravel.
+- Hidden Injuries:
+  1. Severe bilateral ocular chemical alkali exposure from dry/moist alkaline 
+     Portland cement powder packed under eyelids (rapid corneal burn risk).
+  2. Closed right-sided rib fractures (ribs 4–6) with simple pneumothorax 
+     (diminished right breath sounds, pleuritic pain, subcutaneous emphysema).
+  3. Suspected cervical/thoracic spinal trauma + closed right wrist fracture 
+     from 3.5m fall onto frozen gravel.
+- Baseline Vitals (at T+02:00):
+  * Mental Status: Alert, panicked, squeezing eyes shut in severe eye pain, 
+    complaining of chest and back pain (GCS 15).
+  * Airway: Patent; spitting dry cement dust.
+  * Breathing: RR 26 shallow; diminished right breath sounds; SpO2 89% on 
+    room air, rising to 96% on 15 LPM NRB.
+  * Circulation: HR 126 regular; BP 116/74.
+  * Skin: Pale, cool, coated in dry grey cement dust; shivering in -4°C air.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Spinal Precautions + Continuous Eye Irrigation (CRITICAL):
+  * Maintain strict C-spine stabilization (3.5m fall + head impact) while 
+    simultaneously initiating **continuous, copious sterile normal saline 
+    irrigation of BOTH eyes** (gently everting lids to sweep cement particles 
+    out—calcium oxide in cement reacts with tears to form corrosive calcium 
+    hydroxide!).
+  * Brush off excess dry cement powder from skin/clothes BEFORE wetting skin 
+    (adding small amounts of water to dry cement activates exothermic alkali 
+    heat!), move patient via scoop stretcher into heated MTC/first-aid room 
+    (+21°C), administer 15 LPM NRB O2, splint right wrist, and keep warm.
+- Deterioration Timer: If eye flushing is delayed >4 minutes, permanent 
+  corneal damage occurs; without 15 LPM O2, SpO2 falls to 83% by T+08:00.
+- Bystanders: Bulk plant supervisor ("Dan") and loader operator ("Rick") 
+  are ready to hold C-spine/saline irrigation bags and flag ALS at gate.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: November 2019 — Bulk cement handling facility, southern 
+  Alberta.
+- Official Reference: Alberta OHS Incident Investigation Summary & Energy 
+  Safety Canada Alert (Pneumatic Bulk Tanker Manway Blowoff).
+- What Actually Happened: While offloading dry cement from a pressurized 
+  pneumatic trailer, a worker loosened a hatch clamp before verifying zero 
+  internal pressure, causing the hatch to blow open and throw him off the 
+  trailer.
+- Actual Real-World Outcome: The worker survived with eye injuries, rib 
+  fractures, and a wrist fracture following immediate eye irrigation, spinal 
+  immobilization, and trauma hospital care.
