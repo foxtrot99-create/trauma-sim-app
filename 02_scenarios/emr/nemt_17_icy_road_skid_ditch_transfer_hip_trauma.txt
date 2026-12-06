@@ -1,0 +1,69 @@
+SCENARIO 17: WINTER BLACK-ICE SKID INTO DITCH DURING TRANSFER (ROADSIDE)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Rural snow-covered two-lane highway shallow snow-filled ditch 
+  18 km (11 miles) outside town during a dialysis return transfer.
+- Weather & Conditions: -14°C (7°F), light snow, black ice on roadway; 
+  NEMT van slid sideways at 40 km/h (25 mph) into a soft snowbank ditch 
+  (tilted 15 degrees right, engine still running, exhaust tailpipe clear 
+  of snow, hazard lights on).
+- EMS Response Times: Municipal emergency ALS ambulance + fire rescue out 
+  of town is 14 minutes away upon emergency services call.
+- Initial Alert: Your partner calls back from the driver's seat after the 
+  van comes to a stop in the snowbank: "Are you okay back there?! I'm fine, 
+  airbags didn't blow, we're tilted in the ditch—check on Mrs. Alvarez, 
+  she slid hard against her wheelchair/cot side rail!"
+- Site Hazards (CRITICAL): Black ice on roadway + tilted vehicle in snow 
+  ditch! Verify exhaust tailpipe is clear of snow (carbon monoxide hazard 
+  when idling in snowbank!), keep yourself and patient **inside the warm, 
+  sheltered cabin** (do NOT try to carry an injured senior out into -14°C 
+  snow/traffic!), and have partner set out warning triangles on safe ditch 
+  shoulder.
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Carmen", 77-year-old female wearing winter coat over sweater 
+  and slacks (end-stage renal disease on blood thinners; buckled onto cot, 
+  side impact against cot rail).
+- Mechanism: Lateral deceleration impact against cot frame during ditch slide, 
+  causing a closed right proximal femur / hip fracture and minor temporal 
+  scalp bump (alert, oriented, denies loss of consciousness or neck pain, 
+  though spinal caution warranted).
+- Hidden Injuries:
+  1. Closed right hip / proximal femur fracture (shortened, externally rotated 
+     right leg, severe 9/10 pain in right hip/groin, intact strong right 
+     pedal pulse and warm toes).
+  2. Minor 2 cm right forehead/temple contusion (alert GCS 15, normal pupils).
+  3. High hypothermia risk (-14°C outside) if cabin door left open.
+- Baseline Vitals (at T+01:30):
+  * Mental Status: GCS 15 — alert, frightened, crying in sharp right hip 
+    pain ("My right hip hurts so badly! Are we going to tip over?").
+  * Airway & Breathing: Patent airway; RR 24 rapid from pain/fright; SpO2 
+    95% on room air, rising to 99% on 15 LPM NRB.
+  * Circulation: HR 116 regular; BP 154/90 (pain/stress response); strong 
+    right pedal pulse.
+  * Skin: Warm centrally inside heated cabin, cool hands.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Scene Safety + Hip Splinting + Thermal Protection (CRITICAL):
+  * Reassure Carmen calmly ("The van is settled solid in the snowbank, we 
+    are completely safe and warm, and an ambulance is on the way"), have 
+    partner verify **exhaust tailpipe is clear of snow** and call **emergency services** 
+    with exact highway kilometer/mile marker!
+  * Keep cabin doors closed to trap heat (+21°C / 70°F), maintain **C-spine 
+    precautions**, check baseline distal right pedal pulse/CMS, and **immobilize 
+    the injured right hip/leg in the exact position found** using rolled 
+    blankets/pillows wedged gently between and around both legs (do NOT pull 
+    traction on a hip fracture!).
+  * Layer **warm blankets** over Carmen, administer **15 LPM NRB O2**, 
+    re-check pedal pulse after splinting, and prepare for safe scoop-stretcher 
+    transfer when municipal ALS/fire arrives.
+- Bystanders: Driving partner ("Dan") is uninjured—assign him to call emergency services, 
+  check the exhaust pipe in the snow, place ditch-side warning triangles, 
+  and flag arriving ALS.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- NEMT & Winter Rescue Standard: Vehicle Collision / Ditch Slide During 
+  Medical Transfer.
+- Key Teaching Point: Keep patients sheltered inside a stable warm vehicle 
+  in extreme cold, verify the exhaust pipe is clear of snow, splint hip 
+  fractures in position found with pillows/blankets, and summon ALS.
