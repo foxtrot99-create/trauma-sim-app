@@ -1,0 +1,68 @@
+SCENARIO 90: COMMUNITY HOCKEY TOURNAMENT CONCUSSION / RETURN-TO-PLAY TRAP
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Indoor community ice arena player bench / lobby bench during 
+  a weekend youth hockey tournament.
+- Weather & Conditions: +14°C (57°F) indoors, arena lobby bench; rink 
+  first-aid kit and wall AED 15 meters away.
+- EMS Response Times: Urgent care / ER transport by parent (or EMS 8 mins 
+  away if red-flag symptoms appear).
+- Initial Alert: A hockey coach flags you down by the bench: "Hey, you know 
+  first aid! Our 15-year-old center took an open-ice hit into the boards 
+  two minutes ago—he didn't get knocked out, just got his 'bell rung' and 
+  feels dizzy with a headache. He says he's fine to go back out for the 
+  third period—what do you think?"
+- Site Hazards: Scene is safe on bench; ensure helmet stays off while seated 
+  and keep player completely off the ice.
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Liam", 15-year-old male hockey player wearing shoulder pads, 
+  jersey, and hockey pants (helmet removed on bench).
+- Mechanism: Blunt rotational head/shoulder impact against arena boards 
+  caused an **acute sports-related concussion** (headache, dizziness, sensitivity 
+  to bright arena lights, slowed response time, brief confusion about the 
+  current score—NO loss of consciousness, NO neck pain, NO red-flag vomiting/
+  seizure/unequal pupils currently).
+- Hidden Clinical State:
+  1. Acute Concussion (Without LOC): Alert and oriented to name/place (GCS 15), 
+     throbbing headache (6/10), balance dizziness, photophobia, slowed 
+     processing ("Everything feels foggy and bright").
+  2. **LETHAL SECOND-IMPACT SYNDROME TRAP:** Letting a concussed youth athlete 
+     return to play the same day risks catastrophic, often fatal **Second-
+     Impact Syndrome** (rapid malignant brain swelling) from even a minor 
+     second bump!
+- Baseline Observations (at T+01:30):
+  * Responsiveness: Awake, squinting against bright lights, rubbing forehead, 
+    answering questions slightly slowly ("My head hurts and I feel dizzy, 
+    but I don't want to let my team down...").
+  * Airway & Breathing: Patent airway; normal breathing (~18/min).
+  * Circulation: Strong radial pulse (~96 bpm); warm normal skin.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Immediate Removal From Play ("When in Doubt, Sit Them Out") + Red-Flag Screen (CRITICAL):
+  * **Absolute Rule:** Immediately tell both Liam and the coach firmly and 
+    calmly that **he MUST NOT return to the ice today** ("When in doubt, 
+    sit them out—going back into a game with a concussion can cause life-
+    threatening brain swelling even from a small bump!").
+  * **Red-Flag Neurological Check:** Screen carefully for **emergency red 
+    flags** that require immediate **emergency services** activation (worsening 
+    severe headache, repeated vomiting, slurred speech, confusion/drowsiness, 
+    weakness/numbness, unequal pupils, neck pain, or seizure)—currently all 
+    red flags are absent!
+  * **Disposition & Parent Hand-Off:** Keep Liam resting quietly seated/lying 
+    in a dimly lit, quiet room with a trusted adult watching him continuously 
+    (never leave him alone!), notify his parents immediately to take him for 
+    **medical/physician evaluation** before any gradual return-to-learn or 
+    return-to-play protocol, and instruct them to **call emergency services** 
+    immediately if any red-flag symptoms develop over the next 24–48 hours!
+- Bystanders: Coach ("Mike") and Liam's father ("Paul", coming down from 
+  the bleachers) listen respectfully and support pulling Liam from the game 
+  immediately once you explain the medical risk.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Clinical Guideline: Canadian Red Cross & AHA/American Red Cross First Aid 
+  Guidelines / Parachute Canada & CDC Concussion Recognition Protocol.
+- Key Teaching Point: Loss of consciousness is NOT required for a concussion; 
+  remove any suspected concussed athlete from play immediately ("When in 
+  doubt, sit them out"), monitor for red-flag symptoms, and require medical 
+  clearance before return to sport.
