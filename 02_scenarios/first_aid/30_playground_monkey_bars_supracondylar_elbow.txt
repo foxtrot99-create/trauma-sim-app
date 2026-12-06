@@ -1,0 +1,61 @@
+SCENARIO 30: PLAYGROUND FALL / PEDIATRIC ELBOW FRACTURE (COMMUNITY PARK)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Elementary school / neighborhood park playground wood-chip pit.
+- Weather & Conditions: +18°C (64°F), partly cloudy, dry wood-chip surfacing 
+  beneath 2-meter (6.5-foot) overhead monkey bars.
+- EMS Response Times: Local EMS / paramedics are 8 minutes away upon call.
+- Initial Alert: A parent at the playground calls out urgently: "Please help! 
+  My son slipped off the monkey bars and landed on his outstretched arm—his 
+  elbow looks completely crooked and his hand is turning white!" You have a 
+  first-aid kit in your car 20 meters away.
+- Site Hazards: Clear other children away from the monkey bars above so nobody 
+  jumps or drops onto the injured child.
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Leo", 8-year-old boy wearing a t-shirt, shorts, and sneakers.
+- Mechanism: Fall of ~1.8 meters (6 feet) onto an outstretched left hand 
+  (FOOSH mechanism), causing a displaced supracondylar humerus / elbow 
+  fracture.
+- Hidden Injuries:
+  1. Severely deformed, swollen left elbow fracture with **brachial artery 
+     kinking / distal vascular compromise** (left hand is pale, cool, and 
+     numb with absent radial pulse and slow capillary refill >4 seconds—time-
+     critical limb-threatening orthopedic emergency!).
+  2. No head or neck impact (landed cleanly on outstretched left hand; alert 
+     and crying in pain, denies neck/back pain).
+- Baseline Observations (at T+01:30):
+  * Responsiveness: Awake, crying, alert and oriented (GCS 15), cradling his 
+    deformed left elbow tightly against his chest.
+  * Airway & Breathing: Patent airway; rapid crying respirations (~26/min).
+  * Circulation: Strong radial pulse on uninjured right wrist (~114 bpm); 
+    **absent radial pulse, pale color, and cool skin on injured left hand** 
+    with tingling fingers.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Vascular Compromise + Splint-in-Position-Found Rules (CRITICAL):
+  * Immediately recognize the **pale, cool, pulseless hand** distal to an 
+    angulated elbow fracture as an acute vascular emergency!
+  * Have the parent call emergency services immediately and specifically 
+    report a **deformed elbow fracture with a cold, pale, pulseless hand** 
+    so paramedics prioritize rapid hospital transport.
+  * **STRICT CONTRAINDICATIONS:** DO NOT attempt to straighten, pull traction 
+    on, or realign a deformed joint/elbow in the field (worsens arterial/nerve 
+    tearing!); DO NOT apply ice directly over a pulseless extremity (causes 
+    further vasospasm!).
+  * **Correct First Aid:** Check distal circulation/sensation/movement (CMS) 
+    before and after splinting; **splint the elbow gently in the exact 
+    position found** using padded rigid/cardboard splints and a supportive 
+    sling/swathe; keep Leo warm with a jacket/blanket to prevent shock and 
+    vasospasm until paramedics arrive.
+- Bystanders: Leo's mother ("Sarah") is anxious—reassure her, have her hold 
+  Leo's arm still while you pad and sling it, and have another park parent 
+  flag paramedics at the parking lot.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Clinical Guideline: Canadian Red Cross & AHA/American Red Cross First Aid 
+  Guidelines (Musculoskeletal Injuries & Neurovascular Compromise).
+- Key Teaching Point: Always check distal circulation/warmth/sensation beyond 
+  a fracture; splint deformed joint injuries in the position found without 
+  straightening, and activate emergency services immediately if the limb is 
+  cold, pale, or pulseless.
