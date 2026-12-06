@@ -1,0 +1,59 @@
+SCENARIO 99: FRONT PORCH ELDERLY SLIP / HIDDEN FEVER & SEPSIS SHOCK (HOME)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Residential front porch wooden steps beside front door.
+- Weather & Conditions: +14°C (57°F), overcast afternoon; home first-aid 
+  kit and blankets inside front hall closet 4 meters away.
+- EMS Response Times: Local EMS / paramedics are 8 minutes away upon call.
+- Initial Alert: A neighbor waves you over from across the street: "Help! 
+  My 82-year-old neighbor just slipped sitting down on her front porch step 
+  carrying the mail—she didn't hit her head or break anything, so I tried 
+  to help her stand up, and she went super dizzy, confused, and burning hot!"
+- Site Hazards: Scene is safe on level front porch; keep patient lying down 
+  comfortably on blankets out of breeze.
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Margaret", 82-year-old female wearing light cardigan sweater 
+  and slacks, lying on front porch mat.
+- Mechanism: Mild seated slip on porch step (no head strike, no hip/limb 
+  deformity or pain) precipitated by **underlying severe urinary/respiratory 
+  infection progressing to septic shock**!
+- Hidden Clinical State:
+  1. Unrecognized Severe Infection / Septic Shock: Confused/drowsy ("Where 
+     am I... I feel so weak and cold..."), skin radiating feverish heat on 
+     torso with cold mottled hands/knees, very rapid weak pulse (~128 bpm), 
+     rapid shallow breathing (~26/min), severe dizziness/fainting if stood 
+     upright!
+  2. **CRITICAL BIAS TRAP:** Assuming she is "just shaken up from a minor 
+     slip" and helping her walk inside to bed without calling emergency services 
+     risks fatal septic shock overnight!
+- Baseline Observations (at T+01:30):
+  * Responsiveness: Drowsy, confused, disoriented to date/place, opens eyes 
+    to voice, weak grip (equal both sides—no focal stroke paralysis).
+  * Airway & Breathing: Patent airway; rapid breathing (~26/min).
+  * Circulation: Weak, rapid radial pulse (~128 bpm); hot flushed chest/
+    forehead with cold pale hands.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Recognize Shock & Acute Confusion + Supine Positioning + Emergency Services (CRITICAL):
+  * Recognize classic red flags of **medical shock and acute infection** 
+    (sudden confusion in an older adult + feverish hot skin + rapid weak 
+    pulse + rapid breathing + dizziness)!
+  * Immediately instruct the neighbor to **call emergency services** on 
+    speakerphone and report an **elderly woman with sudden confusion, fever, 
+    and signs of shock**!
+  * Keep Margaret **lying flat supine** on a folded blanket/mat on the porch 
+    (NEVER force her to stand or walk inside!), cover her with **warm dry 
+    blankets** to prevent shock chill, **give nothing by mouth** (drowsy/
+    confused shock victim can choke/aspirate!), and monitor breathing and 
+    responsiveness continuously until paramedics arrive!
+- Bystanders: Neighbor ("Linda") is calm and ready to call emergency services, 
+  bring warm blankets from inside the house, and contact Margaret's daughter.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Clinical Guideline: Canadian Red Cross & AHA/American Red Cross First Aid 
+  Guidelines (Shock Recognition & Sudden Illness in Older Adults).
+- Key Teaching Point: Sudden confusion, feverish skin, rapid weak pulse, 
+  and rapid breathing in an older adult signal life-threatening shock/sepsis; 
+  keep lying flat, maintain body warmth, give nothing by mouth, and call 
+  emergency services immediately.
