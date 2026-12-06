@@ -1,0 +1,62 @@
+SCENARIO 91: BACKYARD ROTARY LAWNMOWER FOOT LACERATION / ARTERIAL BLEED
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Residential front lawn beside concrete sidewalk and shut-off 
+  push lawnmower.
+- Weather & Conditions: +20°C (68°F), sunny afternoon, dry grass; your 
+  vehicle first-aid kit (nitrile gloves, trauma gauze, roller bandages, 
+  CAT windlass tourniquet) 15 meters away in trunk.
+- EMS Response Times: Local EMS / paramedics are 8 minutes away upon call.
+- Initial Alert: A neighbor yells from his front yard clutching his right 
+  foot: "Help! I slipped on wet grass pulling my push mower backward and 
+  the blade sliced straight through the top of my sneaker—it's squirting 
+  bright-red blood!"
+- Site Hazards: Confirm lawnmower engine is completely turned off and spark 
+  plug wire / battery pack removed before kneeling beside patient. (Neighbor 
+  confirms mower shut off and rolled clear.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Trevor", 39-year-old male wearing t-shirt, shorts, and sliced 
+  canvas sneaker on right foot (blood pooling rapidly on grass).
+- Mechanism: Rotating mower blade cut a deep 7 cm laceration across the 
+  dorsal right midfoot/ankle, severing the dorsalis pedis artery (~600 mL 
+  blood loss onto grass).
+- Hidden Clinical State:
+  1. Life-Threatening Dorsal Foot/Ankle Arterial Hemorrhage: Bright-red 
+     blood pulsing rhythmically through sliced sneaker, pale sweaty skin, 
+     rapid weak pulse (~124 bpm), lightheadedness when sitting upright.
+  2. Early Hemorrhagic Shock & Vasovagal Presyncope.
+- Baseline Observations (at T+01:00):
+  * Responsiveness: Alert, pale, frightened, sitting on grass clutching right 
+    ankle; becomes dizzy and confused by T+06:30 if bleeding is not stopped.
+  * Airway & Breathing: Patent airway; rapid breathing (~24/min).
+  * Circulation: Weak, rapid radial pulse (~124 bpm); right foot bleeding 
+     briskly.
+  * Skin: Pale, cool, clammy/diaphoretic.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Direct Pressure -> Windlass Tourniquet Escalation + Shock Care (CRITICAL):
+  * Immediately help Trevor **lie flat supine** on the clean grass (prevents 
+    fainting!) and have his spouse **call emergency services** on speakerphone 
+    and fetch your car first-aid kit.
+  * Put on nitrile gloves, carefully cut/remove the sliced sneaker and sock 
+    to expose the bleeding wound, and apply **firm, continuous direct pressure** 
+    with sterile trauma gauze pads.
+  * Because high-pressure arterial bleeding pushes through saturated gauze 
+    after 60 seconds, responder MUST escalate immediately to applying a 
+    **commercial windlass tourniquet (CAT)** 5–8 cm (2–3 inches) proximal to 
+    the ankle on the right lower leg (above the ankle, avoiding the knee 
+    joint—or high and tight on the right thigh) and tighten until all bright-
+    red bleeding stops completely; note exact time!
+  * Cover Trevor with a **warm blanket** to prevent shock/chill and monitor 
+    breathing until paramedics arrive.
+- Bystanders: Wife ("Karen") is anxious—give her the clear task of calling 
+  emergency services, fetching your car kit/blanket, and flagging paramedics 
+  at the street.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Clinical Guideline: Canadian Red Cross & AHA/American Red Cross Stop the 
+  Bleed / First Aid Guidelines (Severe Extremity Hemorrhage).
+- Key Teaching Point: Lay bleeding victims flat immediately, expose the 
+  wound, apply firm direct pressure, and apply a windlass tourniquet proximal 
+  to the wound promptly when arterial bleeding persists.
