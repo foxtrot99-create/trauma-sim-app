@@ -1,0 +1,62 @@
+SCENARIO 31: RURAL TRANSFER TRANSMISSION FAILURE / DUSTY ROADSIDE ASTHMA FLARE
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Rural highway gravel construction detour pullout 22 km (14 miles) 
+  from town during an outpatient clinic transfer.
+- Weather & Conditions: +24°C (75°F), dry gusty wind (35 km/h / 22 mph) 
+  kicking up road dust; NEMT van transmission lost drive gear and stalled 
+  safely in a wide gravel detour pullout (hazard lights flashing, A/C off).
+- EMS Response Times: Backup NEMT / emergent ALS ambulance out of town is 
+  16 minutes away upon emergency services / dispatch call.
+- Initial Alert: Your driving partner calls back from the cab: "Transmission 
+  just slipped out of gear—we're safely off the road in the detour pullout, 
+  but the road dust is blowing in and Ms. Brooks is starting to wheeze hard!"
+- Site Hazards: Keep van doors and windows closed tightly against blowing 
+  gravel dust! Confirm vehicle is in Park with parking brake set and warning 
+  triangles placed safely on the ditch side.
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Melissa", 49-year-old female wearing light sweater and slacks 
+  (moderate persistent asthma; carries her prescribed **salbutamol/albuterol 
+  rescue inhaler + aerochamber spacer** in her purse; triggered by road dust 
+  and anxiety over the breakdown).
+- Mechanism: Fine dust inhalation + acute anxiety triggered **moderate-to-
+  severe asthma bronchospasm** (audible expiratory wheezing, SpO2 **88%** 
+  on room air, RR 28, speaking 3-word phrases, HR 122).
+- Hidden Clinical State:
+  1. Acute Dust-Triggered Asthma Exacerbation: Upright posture, expiratory 
+     wheezing, **SpO2 88%** on room air (rises to **96%** with high-Fowler 
+     positioning + supplemental oxygen + assisted rescue inhaler!).
+  2. Becomes exhausted/hypoxic (SpO2 81%, drowsy) by T+08:00 if windows are 
+     left open to dust or inhaler/O2 is withheld!
+- Baseline Vitals (at T+01:30):
+  * Mental Status: GCS 15 — alert, anxious, leaning forward, speaking 3-word 
+    phrases ("Can't... catch breath... inhaler in purse...").
+  * Airway & Breathing: Patent airway; **RR 28 labored** with diffuse 
+    expiratory wheezes; **SpO2 88%** on room air.
+  * Circulation: HR 122 regular; BP 146/88; Blood Glucose 5.6 mmol/L (101 
+    mg/dL).
+  * Skin: Warm, mildly diaphoretic.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Dust Isolation + Upright Positioning + O2 & Rescue Inhaler + ALS Upgrade (CRITICAL):
+  * **Environment:** Close all van doors/windows tightly so blowing gravel 
+    dust stays outside!
+  * **Respiratory Care:** Position Melissa **upright (high-Fowler 75–90 
+    degrees)**, administer **Oxygen (15 LPM NRB or high-flow O2 to restore 
+    SpO2 >=94%)**, retrieve her prescribed **salbutamol/albuterol inhaler + 
+    spacer** from her purse, shake well, and assist her with **2–4 puffs via 
+    spacer** (repeating every 5–10 minutes per EMR protocol if wheezing persists).
+  * **Dispatch & ALS Upgrade:** Because Melissa had SpO2 88% and the NEMT van 
+    is disabled on a rural highway, contact **dispatch / emergency services** immediately 
+    to send an **emergent ALS ambulance** (not just a basic wheelchair van) 
+    with exact highway detour kilometer/mile marker!
+- Bystanders: Driving partner ("Dan") is calm and ready to call emergency services/dispatch, 
+  place ditch-side warning triangles, and flag arriving ALS.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- NEMT & Respiratory Standard: Roadside Mechanical Breakdown & Acute Asthma 
+  Exacerbation.
+- Key Teaching Point: Isolate respiratory patients from environmental dust/
+  fumes, position upright, give high-flow O2 and assist with prescribed rescue 
+  inhaler + spacer, and upgrade disabled-vehicle transfers to ALS.
