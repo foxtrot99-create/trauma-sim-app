@@ -1,0 +1,60 @@
+SCENARIO 35: OUTDOOR WATERPARK WAVE POOL SHALLOW COLLISION / SPINAL (DECK)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Outdoor summer waterpark wave-pool zero-depth concrete apron.
+- Weather & Conditions: +29°C (84°F), sunny afternoon, wet concrete pool 
+  deck; waterpark lifeguards just executed a spinal backboard extraction 
+  from shallow wave water onto the deck, on-site ALS unit 3 minutes away.
+- Initial Alert: Aquatic safety supervisor yells on event radio: "Event 
+  Medic to Wave Pool North Deck! Swimmer tumbled head-first into a wave 
+  trough and hit the concrete bottom—lifeguards have him immobilized on a 
+  spine board on deck, he's awake and breathing but can't feel or move his 
+  arms or legs!"
+- Site Hazards: Wet pool deck (clear spectators back and dry patient's 
+  chest/shoulders before applying electronic monitors).
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Noah", 21-year-old male wearing swim trunks, secured on a 
+  floating aquatic spine board with head blocks/straps by lifeguards.
+- Mechanism: Axial-loading hyperflexion impact of head against wave-pool 
+  floor, causing an unstable **C5-C6 cervical spine fracture-dislocation 
+  with acute quadriplegia and developing neurogenic shock**!
+- Hidden Injuries:
+  1. Acute C5-C6 spinal cord injury (complete loss of motor and sensation 
+     below shoulders/clavicles; diaphragmatic breathing intact though 
+     intercostal muscles paralyzed).
+  2. Developing **neurogenic shock** (loss of sympathetic tone causing 
+     hypotension BP 84/50 WITHOUT compensatory tachycardia—HR 56 bradycardia 
+     and warm, dry/flushed skin below shoulders!).
+  3. High risk of rapid hypothermia from wet skin + evaporative cooling even 
+     in +29°C breeze (spinal cord injury impairs thermoregulation!).
+- Baseline Vitals (at T+01:30):
+  * Mental Status: GCS 15 — alert, oriented, terrified because he cannot 
+    move or feel his arms or legs.
+  * Airway & Breathing: Patent airway; RR 22 shallow diaphragmatic/belly 
+    breathing; SpO2 93% on room air, rising to 99% on 15 LPM NRB.
+  * Circulation: **HR 56 regular (neurogenic bradycardia!)**; **BP 84/50 
+    (vasodilatory hypotension!)**.
+  * Skin: Wet, paradoxically warm/flushed below clavicles, shivering slightly.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Neurogenic Shock + Spinal Motion Restriction + Thermoregulation (CRITICAL):
+  * Maintain strict **cervical and full-body spinal motion restriction** 
+    (do NOT remove head blocks or straps!).
+  * Recognize **neurogenic shock** (hypotension BP 84/50 + bradycardia HR 56 
+    + warm skin + quadriplegia—distinguish from hemorrhagic shock!), administer 
+    **15 LPM NRB O2**, dry patient gently without moving spine, wrap in 
+    **warm dry blankets** (poikilothermia causes rapid core heat loss!), 
+    keep suction powered on right beside his head (quadriplegic patients 
+    cannot clear secretions or cough effectively if they vomit!), and call 
+    **on-site ALS immediately for vasopressor/IV fluid support and trauma/
+    spine center transport**!
+- Bystanders: Two lifeguards ("Jake" and "Maya") are trained in spinal care 
+  and ready to maintain manual head stabilization, hold suction, and flag ALS.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Event Medicine & Aquatic Trauma Standard: Cervical Spinal Cord Injury & 
+  Neurogenic Shock.
+- Key Teaching Point: Recognize hypotension with bradycardia and warm skin 
+  as neurogenic shock; maintain strict spinal motion restriction, keep 
+  suction immediately ready, prevent hypothermia, and expedite ALS transport.
