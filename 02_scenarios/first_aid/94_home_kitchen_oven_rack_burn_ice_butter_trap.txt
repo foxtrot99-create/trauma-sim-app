@@ -1,0 +1,60 @@
+SCENARIO 94: HOME KITCHEN BAKING RACK THERMAL BURN / ICE & BUTTER TRAP
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Residential home kitchen beside oven and sink.
+- Weather & Conditions: +21°C (70°F) indoors, bright kitchen lighting; 
+  home first-aid kit (nitrile gloves, sterile non-stick gauze dressings, 
+  roller bandages) on counter 3 meters away.
+- EMS Response Times: Urgent care / clinic transport if needed (no life 
+  threat—localized minor-to-moderate superficial partial-thickness burn).
+- Initial Alert: A friend cooking dinner yells from the kitchen: "Ow! I 
+  reached into the 425°F (220°C) oven without an oven mitt and pressed my 
+  bare forearm hard against the red-hot metal rack—it already has a big 
+  white blister forming! Grab me a bag of frozen peas and some butter right 
+  now!"
+- Site Hazards: Close hot oven door so nobody else brushes against the hot 
+  racks.
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Chloe", 27-year-old female wearing short-sleeve t-shirt and jeans, 
+  standing beside sink holding her burned left forearm.
+- Mechanism: Direct contact with 220°C (425°F) metal oven rack caused an 
+  8 cm × 3 cm **partial-thickness (2nd-degree) thermal contact burn** on 
+  the dorsal left forearm (~2% TBSA; intense pain, red border, intact fluid-
+  filled blister forming, no joint/hand encirclement, wristwatch on left wrist).
+- Hidden Clinical State:
+  1. Localized Partial-Thickness (2nd-Degree) Thermal Burn (~2% TBSA): 
+     Severe burning pain (8/10), intact blister, tight wristwatch on left wrist.
+  2. **CRITICAL HOME-REMEDY TRAPS:** Patient specifically asks for **frozen 
+     peas (ice)** and **butter**—both cause serious additional tissue damage!
+- Baseline Observations (at T+01:00):
+  * Responsiveness: Alert, grimacing in sharp 8/10 forearm pain (GCS 15).
+  * Airway & Breathing: Patent airway; normal-to-rapid breathing (~20/min).
+  * Circulation: Strong radial pulse (~102 bpm); warm normal skin elsewhere.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Cool Running Water + Remove Watch + Leave Blister Intact + Sterile Dressing (CRITICAL):
+  * **Refuse Harmful Remedies Clearly:** Explain calmly why **frozen peas/ice** 
+    (causes frostbite damage to burned skin) and **butter/grease** (traps 
+    heat inside skin and causes infection) must NEVER be put on a burn!
+  * **Correct Burn First Aid Sequence:**
+    1. Slide off her **wristwatch** immediately before swelling starts!
+    2. Hold her burned left forearm under **clean, cool (NOT ice-cold!) 
+       running tap water** for **15 to 20 full minutes** until the burning 
+       pain subsides!
+    3. **NEVER pop, drain, or peel the intact blister** (intact blister skin 
+       is the body's best sterile bandage against infection!).
+    4. Pat surrounding unburned skin dry gently and cover the burn loosely 
+       with a **clean, dry, non-stick sterile gauze dressing** secured with 
+       a light roller bandage/tape (not wrapped tightly).
+    5. Advise her to seek medical/clinic evaluation if signs of infection 
+       develop (increasing redness, pus, fever) or for tetanus booster check.
+- Bystanders: Roommate ("Megan") is calm and ready to fetch the first-aid 
+  kit and sterile non-stick dressings.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Clinical Guideline: Canadian Red Cross & AHA/American Red Cross First Aid 
+  Guidelines (Minor Thermal Burns).
+- Key Teaching Point: Cool thermal burns with clean cool water for 15–20 
+  minutes, remove jewelry/watches early, never apply ice, butter, or ointments, 
+  leave blisters intact, and cover loosely with a sterile non-stick dressing.
