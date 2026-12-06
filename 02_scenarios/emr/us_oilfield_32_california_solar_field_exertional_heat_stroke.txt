@@ -1,0 +1,70 @@
+SCENARIO 32: MOJAVE DESERT UTILITY SOLAR PROJECT HEAT STROKE (BARSTOW, CA)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Utility-scale solar array construction site in the Mojave Desert 
+  near Barstow, California.
+- Weather & Conditions: 112°F (44°C), extreme dry desert sun, dusty gravel 
+  access road; air-conditioned mobile medical trailer with cold-water 
+  immersion tarp & ice chests 60 yards away.
+- EMS Response Times: San Bernardino County ground ALS out of Barstow is 
+  22 minutes away upon calling emergency services; air medical 18 minutes.
+- Initial Alert: Electrical crew foreman yells over site radio: "Site Medic 
+  to Array Block 9! Panel installer started talking gibberish, stumbled over 
+  a cable tray, and just collapsed in the dirt—he's burning hot and twitching!"
+- Site Hazards: Extreme 112°F (44°C) radiant heat—immediately transport patient 
+  into the **air-conditioned medical trailer (68°F / 20°C)** and begin 
+  **aggressive rapid cooling ("Cool First, Transport Second")**!
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Mateo", 27-year-old male solar installer wearing long-sleeve UV 
+  work shirt, jeans, hard hat, and work boots.
+- Mechanism: Heavy physical labor in 112°F (44°C) desert heat overwhelmed 
+  thermoregulation, causing **life-threatening classic/exertional heat stroke** 
+  (core temp **106.5°F / 41.4°C**, CNS delirium/stupor, tachycardia **HR 158**, 
+  vasodilatory hypotension **BP 86/50**)!
+- Hidden Clinical State:
+  1. Severe Exertional Heat Stroke: Confused/delirious progressing to stupor 
+     (**GCS 9**: E2 V2 M5), hot flushed skin (still slightly damp from 
+     sweat—do NOT wait for "bone-dry skin" to diagnose heat stroke!), **Core 
+     Temp 106.5°F (41.4°C)**, **HR 158**, **BP 86/50**, **Blood Glucose 92 
+     mg/dL (5.1 mmol/L)** (rules out hypoglycemia!).
+  2. High risk of generalized hyperthermic seizure and fatal organ failure 
+     unless cooled below 102°F (39°C) within 15–20 minutes!
+- Baseline Vitals (at T+01:30):
+  * Mental Status: GCS 9 (E2 V2 M5) — moaning, confused, incomprehensible 
+    mumbling, withdraws to painful stimulus.
+  * Airway & Breathing: Patent airway in side-lying recovery position (suction 
+    powered on and ready!); RR 32 rapid/panting; SpO2 91% on room air, 
+    rising to 98% on 15 LPM NRB.
+  * Circulation: **HR 158 regular**; **BP 86/50 (vasodilatory heat shock!)**; 
+    **Core Temp 106.5°F (41.4°C)**; BGL **92 mg/dL (5.1 mmol/L)**.
+  * Skin: Hot like a radiator, flushed bright red.
+
+3. PROGRESSION & DETERIORATION RULES:
+- "Cool First" Aggressive Cooling + Airway Protection + Strict Oral Ban (CRITICAL):
+  * **Immediate Cooling:** Move Mateo immediately into the **air-conditioned 
+    medical trailer (68°F / 20°C)**, strip outer work shirt/boots/pants down 
+    to base layer, and initiate **maximum rapid cooling**: pack large **ice 
+    packs** into groin, axillae (armpits), and sides of neck, douse skin 
+    continuously with **ice-cold water** while fanning vigorously with high-speed 
+    fans (or perform **TACO cold-water tarp immersion** with crew!).
+  * **Airway & Contraindications:** Keep in **recovery position** with suction 
+    ready, administer **15 LPM NRB O2**, check blood glucose (92 mg/dL), 
+    **NEVER force oral water/electrolytes into a GCS 9 patient** (lethal 
+    aspiration!), and **NEVER give Aspirin/acetaminophen**!
+  * **Seizure Timer:** If active cooling is delayed >5 minutes, Mateo suffers 
+    a generalized seizure at T+07:00 (protect airway/head, suction ready, 
+    15 LPM O2, alert Barstow ALS / air medical!).
+- Bystanders: Crew foreman ("Carlos") and two installers ("Jake" and "Sam") 
+  are calm and ready to haul ice coolers, fan/tarp-cool Mateo, and flag ALS.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: July 2021 — Solar power construction project, Mojave 
+  Desert, CA.
+- Official Reference: Cal/OSHA Heat Illness Prevention Enforcement & 
+  Investigation Summary (Exertional Heat Stroke).
+- What Actually Happened: A worker installing solar racking in >110°F desert 
+  temperatures developed sudden confusion and collapsed from heat stroke.
+- Actual Real-World Outcome: Immediate shaded/AC ice-water tarp cooling on 
+  site dropped core temperature rapidly prior to air-medical evacuation, 
+  resulting in full neurological recovery.
