@@ -1,0 +1,62 @@
+SCENARIO 23: SWIMMING POOL SUBMERSION / DROWNING CARDIAC ARREST (POOL DECK)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Hotel / condo indoor swimming pool deck (lifeguard off-duty / 
+  unattended pool).
+- Weather & Conditions: +27°C (81°F) humid indoor pool deck, wet tile floor, 
+  wall-mounted AED cabinet and rescue ring/pole 10 meters away.
+- EMS Response Times: Local EMS / paramedics are 8 minutes away upon call.
+- Initial Alert: A hotel guest screams from the pool edge: "Somebody help! 
+  My brother dove into the shallow end and hit his head—he was floating 
+  face-down!" Two guests just pulled him onto the wet pool deck.
+- Site Hazards: Wet tile deck (slip hazard and puddle check before applying 
+  AED pads—dry chest thoroughly and ensure patient is not lying in a deep 
+  puddle, though damp tile around dry chest is safe for modern AEDs).
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Lucas", 22-year-old male wearing swim trunks (wet skin).
+- Mechanism: Shallow-water dive impact caused brief concussion/stun and 
+  submersion (~2 minutes underwater), resulting in hypoxic respiratory and 
+  cardiac arrest.
+- Hidden Injuries:
+  1. Hypoxic cardiac arrest (unresponsive, apneic, pulseless) secondary to 
+     submersion/drowning.
+  2. Suspected cervical spine injury from diving head-first into shallow end 
+     (4 cm frontal scalp abrasion).
+- Baseline Observations (at T+01:00, on pool deck):
+  * Responsiveness: Completely unresponsive to voice and painful tap/shout.
+  * Airway: Patent once opened, small amount of water/froth at corners of 
+    mouth (drain/wipe mouth quickly—DO NOT perform abdominal thrusts/Heimlich 
+    to "empty water" from lungs!).
+  * Breathing: Absent (no chest rise, zero air movement over 10 seconds).
+  * Circulation: Absent carotid pulse; pale, cool, wet skin; blue lips.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Drowning Resuscitation Priority (CRITICAL):
+  * Drowning is primarily a **hypoxic arrest**! Unlike sudden adult cardiac 
+    arrest where hands-only CPR is acceptable, in drowning/submersion the 
+    responder MUST deliver **rescue breaths + chest compressions (30:2)** 
+    using a pocket mask / face shield (or giving 2 initial rescue breaths 
+    first if trained in drowning protocols, then 30 compressions : 2 breaths)!
+  * **STRICT CONTRAINDICATION:** NEVER perform abdominal thrusts (Heimlich) 
+    on a drowning victim (causes regurgitation and lethal aspiration of stomach 
+    contents!). If patient vomits water/stomach contents, roll entire body 
+    together as a unit (maintaining head/neck alignment) onto side to clear 
+    airway, wipe mouth, and resume 30:2 CPR immediately.
+  * AED Application: Have bystander call emergency services and bring wall AED; 
+    **dry the patient's chest briskly with a towel** before sticking AED pads 
+    on, follow voice prompts, and resume CPR immediately after shock/analysis.
+- Outcome Branch: After 2 cycles of 30:2 CPR + 1 AED shock (or 3 cycles of 
+  effective oxygenation/CPR), Lucas coughs up water, regains a carotid pulse, 
+  and begins shallow spontaneous breathing; place in recovery position (with 
+  spinal care) and monitor closely until EMS arrives.
+- Bystanders: Two hotel guests ("Mark" and "Sarah") are on deck—assign one 
+  to call emergency services and flag paramedics, and the other to fetch the 
+  wall AED and towels.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Clinical Guideline: Canadian Red Cross & AHA/American Red Cross CPR / AED 
+  Guidelines (Submersion / Drowning Resuscitation).
+- Key Teaching Point: Submersion arrest requires conventional 30:2 CPR with 
+  rescue breaths (not hands-only CPR), thorough chest drying before AED pad 
+  placement, and zero abdominal thrusts.
