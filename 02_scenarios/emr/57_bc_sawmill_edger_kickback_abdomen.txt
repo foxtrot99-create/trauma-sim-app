@@ -1,0 +1,69 @@
+SCENARIO 57: SAWMILL BOARD EDGER KICKBACK PENETRATION (QUESNEL, BC)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Lumber manufacturing sawmill production floor in Quesnel, BC.
+- Weather & Conditions: +19°C indoors, loud machinery (now locked out), 
+  sawdust-covered concrete floor beside gang edger infeed table.
+- EMS Response Times: BC EHS ground ALS out of Quesnel is 12 minutes away.
+- Initial Alert: Mill first-aid radio crackles: "Level 3 First Aid / Medic 
+  to Edger Line 2 immediately! Board kicked back and impaled the operator 
+  in the gut!" Medic starts at mill first-aid room 65 meters away.
+- Site Hazards: Edger saw arbor and feed rolls must be completely locked out 
+  and blades coasted to a full stop before medic approaches infeed table. 
+  (Millwright confirms main disconnect locked out and blades stopped.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Darryl", 46-year-old male edger operator wearing heavy leather 
+  kickback apron (penetrated), high-vis shirt, hearing protection, safety 
+  glasses, and steel-toe boots.
+- Mechanism: Anti-kickback fingers failed on a high-speed board edger, 
+  launching a 2-meter cedar slab backward at >100 km/h; jagged wood spear 
+  penetrated worker's right lower abdominal quadrant and fractured through 
+  the iliac wing, remaining impaled (60 cm protruding externally).
+- Hidden Injuries:
+  1. Impaled jagged wood timber in right lower quadrant (RLQ) of abdomen 
+     with internal mesenteric/iliac vessel laceration (~1,100 mL occult 
+     intra-abdominal hemorrhage) and bowel perforation.
+  2. Closed right iliac crest fracture from high-velocity timber impact.
+  3. Decompensating Class III hemorrhagic shock.
+- Baseline Vitals (at T+02:00):
+  * Mental Status: Alert, pale, terrified, groaning in severe abdominal 
+    pain (GCS 15); becomes drowsy and confused (GCS 12) by T+08:00.
+  * Airway: Patent.
+  * Breathing: RR 26 shallow; SpO2 94% on room air, rising to 99% on 15 LPM 
+    NRB.
+  * Circulation: HR 132 thready/rapid; BP 90/56 initially, dropping to 
+    74/44 by T+09:00.
+  * Skin: Pale, cool, clammy, diaphoretic.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Impaled Object Rule (CRITICAL): DO NOT remove, pull, or twist the impaled 
+  wooden timber! Removal unleashes catastrophic, uncontrollable internal 
+  hemorrhage. Pack bulky sterile trauma dressings tightly around the entry 
+  site and build a protective crib/donut dressing to stabilize the protruding 
+  wood against movement during transport. (Only shorten protruding wood if 
+  physically impossible to fit in ambulance, using zero vibration/sawing 
+  only if millwright can support—otherwise leave intact and transport on 
+  scoop/cot.)
+- Shock & Extrication: Administer 15 LPM NRB O2, keep patient supine with 
+  knees slightly flexed (if pelvis stable) to relieve abdominal tension, 
+  prevent hypothermia with warm blankets, and expedite immediate ALS/trauma 
+  transfer.
+- Deterioration Timer: If impaled wood is pulled or jostled without bulky 
+  stabilization, BP crashes to 62/34 within 2 minutes and patient arrests 
+  at T+07:00.
+- Bystanders: Millwright ("Ken") and floor supervisor ("Brian") are calm 
+  and ready to hold the protruding timber completely still while medic 
+  builds bulky dressing stabilization.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: October 2018 — Interior BC sawmill facility.
+- Official Reference: WorkSafeBC Incident Investigation Report Summary 
+  (Notice of Incident No. 2018177910029, Sawmill Edger Kickback Penetration).
+- What Actually Happened: While feeding lumber into a board edger, a piece 
+  of wood kicked back violently, piercing the operator's protective apron 
+  and abdomen.
+- Actual Real-World Outcome: Coworkers locked out the machine and stabilized 
+  the impaled timber without removing it. The worker survived following 
+  emergency trauma laparotomy and vascular repair. WorkSafeBC issued strict 
+  anti-kickback finger maintenance and operator positioning directives.
