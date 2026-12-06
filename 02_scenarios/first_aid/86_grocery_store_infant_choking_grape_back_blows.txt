@@ -1,0 +1,66 @@
+SCENARIO 86: SUPERMARKET CAFE INFANT SEVERE CHOKING / WHOLE GRAPE (STORE)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Neighborhood grocery store cafe seating area beside checkout lanes.
+- Weather & Conditions: +21°C (70°F) indoors, bright store lighting, 
+  wall-mounted public AED cabinet 15 meters away at customer service desk.
+- EMS Response Times: Local EMS / paramedics are 8 minutes away upon call.
+- Initial Alert: A frantic mother jumps up holding a 9-month-old baby boy: 
+  "Help! He grabbed a whole grape off my plate and he's choking—he's not 
+  making a sound and his face is turning blue!"
+- Site Hazards: Scene is safe indoors; sit on a sturdy chair/bench with your 
+  forearm supported on your thigh to hold the infant securely.
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Leo", 9-month-old male infant (~9 kg / 20 lbs) wearing cotton 
+  onesie and socks.
+- Mechanism: Whole grape lodged tightly in upper airway, causing **complete 
+  (severe) foreign-body airway obstruction** in an infant (<1 year old!).
+- Hidden Clinical State:
+  1. Complete Airway Obstruction in an Infant (<1 Year Old): Conscious 
+     initially, wide-eyed panic, silent gagging/straining with zero cry or 
+     cough, silent chest retractions, rapidly turning dusky blue around lips!
+  2. **CRITICAL PEDIATRIC CONTRAINDICATION:** **NEVER perform abdominal 
+     thrusts (Heimlich maneuver)** on an infant under 1 year old (ruptures 
+     the large, unprotected infant liver and spleen!), and **NEVER perform 
+     a blind finger sweep**!
+- Baseline Observations (at T+01:00):
+  * Responsiveness: Awake, panicked, silent with zero air movement.
+  * Airway: Completely obstructed by whole grape.
+  * Breathing: Silent strained chest retractions; lips turning bluish.
+  * Circulation: Rapid brachial pulse (~160 bpm) initially, slowing rapidly 
+    as hypoxia deepens.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Infant (<1 Year) Choking Sequence: 5 Back Blows + 5 Chest Thrusts (CRITICAL):
+  * Immediately instruct the mother / store clerk to **call emergency services** 
+    on speakerphone!
+  * **Infant Choking Technique (<1 Year Old):**
+    1. Support the infant's head and jaw firmly with your hand (avoiding 
+       soft throat tissues), lay him **face-down along your forearm** with 
+       his head lower than his chest, rest your forearm on your thigh, and 
+       deliver **5 firm back blows** between the shoulder blades using the 
+       heel of your hand!
+    2. Sandwich the infant safely between both forearms, flip him **face-up** 
+       with his head lower than his chest, and deliver **5 downward chest 
+       thrusts** (two fingers in the center of the chest just below the nipple 
+       line, ~4 cm / 1.5 inches deep)!
+    3. Repeat cycles of **5 back blows and 5 chest thrusts** until the grape 
+       expels or the infant becomes unresponsive!
+- Resolution vs. Unresponsive Branch:
+  * After **2 cycles** (5 back blows + 5 chest thrusts), the grape pops cleanly 
+    out of Leo's mouth! He immediately cries loudly, coughs, and pinks up 
+    within 20 seconds; comfort him in his mother's arms until paramedics check 
+    him over.
+  * If rescuer delays >2 minutes, Leo goes limp/unresponsive: place on flat 
+    table/floor and begin **infant 30:2 CPR** (looking inside mouth for the 
+    grape before giving gentle rescue breaths).
+- Bystanders: Mother ("Sarah") and store clerk ("Sam") are present—Sam calls 
+  emergency services immediately and brings the AED/first-aid kit.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Clinical Guideline: Canadian Red Cross & AHA/American Red Cross First Aid / 
+  CPR Guidelines (Infant <1 Year Severe Airway Obstruction).
+- Key Teaching Point: Never use abdominal thrusts or blind finger sweeps on 
+  an infant under 1 year old; alternate 5 head-down back blows and 5 chest 
+  thrusts immediately and call emergency services.
