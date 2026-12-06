@@ -1,0 +1,67 @@
+SCENARIO 36: FESTIVAL AFTER-PARTY AGITATED DELIRIUM VS. SEROTONIN SYNDROME (LOFT)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Downtown warehouse electronic music festival after-party upstairs 
+  chill-out mezzanine.
+- Weather & Conditions: +27°C (81°F) warm, humid indoors; dedicated event 
+  medical station on main floor 40m away; municipal ALS 8 minutes away.
+- Initial Alert: Event harm-reduction volunteer calls on medical radio: 
+  "Event Medic to Upstairs Mezzanine! Security is holding back a 24-year-old 
+  guy who's hallucinating bugs on his skin, trembling uncontrollably, and 
+  drenched in sweat—looks like acute drug psychosis or panic!"
+- Site Hazards: Behavioral safety & sensory overload! Ask security to step 
+  back 3 meters, dim harsh flashlights, confirm patient has no weapons in 
+  hands, and avoid crowding or prone restraint. (Security confirms no weapons 
+  and steps back when directed.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Jordan", 24-year-old male wearing sweaty tank top and shorts 
+  (takes daily prescription SSRI antidepressant + ingested MDMA / ecstasy 
+  90 minutes ago at the festival).
+- Mechanism: Dangerous interaction between prescription SSRI and recreational 
+  MDMA triggered **life-threatening acute Serotonin Syndrome**—easily 
+  dismissed as "just a bad trip / psychiatric psychosis" if neuromuscular 
+  signs and hyperthermia are missed!
+- Hidden Clinical State:
+  1. Severe Serotonin Syndrome: Agitated confusion/visual hallucinations 
+     (GCS 13), **marked lower-extremity muscle rigidity and inducible ankle 
+     clonus / hyperreflexia**, teeth chattering/jaw clenching, dilated pupils 
+     (7 mm), profuse diaphoresis, severe tachycardia (HR 154), hypertension 
+     (BP 168/98), and rapidly climbing hyperthermia (**39.9°C / 103.8°F**).
+  2. High risk of generalized seizures, rhabdomyolysis, and hyperthermic 
+     cardiac arrest if not cooled and transported to ALS/ER rapidly.
+- Baseline Vitals (at T+01:30):
+  * Mental Status: GCS 13 (E4 V3 M6) — restless, confused, hallucinating, 
+    trembling visibly, responsive to calm, low-volume reassurance.
+  * Airway & Breathing: Patent airway, jaw clenching intermittently; RR 28 
+    rapid; SpO2 94% on room air, rising to 99% on 15 LPM NRB.
+  * Circulation: HR 154 regular; BP 168/98; Blood Glucose 5.4 mmol/L (97 mg/dL); 
+    Core/Tympanic Temp **39.9°C (103.8°F)**.
+  * Skin & Neuro: Hot, flushed, drenched in sweat; legs stiff/tremoring.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Verbal De-escalation + Recognizing Serotonin Toxicity + Cooling (CRITICAL):
+  * **Diagnostic Trap:** Do NOT write Jordan off as "just tripping/psychosis" 
+    and leave him in a chill tent to "sleep it off"! Check full vitals 
+    including **temperature, blood glucose, pupils, and muscle tone/tremor**.
+  * Use calm, non-confrontational verbal de-escalation ("Hi Jordan, I'm a 
+    medic—you're safe, let's get you somewhere cool and quiet"), move him 
+    downstairs to the air-conditioned medical post (+19°C / 66°F), remove 
+    excess outer clothing, apply **active evaporative & ice-pack cooling** 
+    (cool mist/sponging + fanning + ice packs to axillae/groin/neck), give 
+    **15 LPM NRB O2**, and call **municipal ALS immediately for IV sedation 
+    (benzodiazepines) and hospital transport**!
+  * **Seizure Timer:** If cooling and ALS activation are delayed >6 minutes, 
+    Jordan's temperature hits 40.8°C (105.4°F) and he suffers a generalized 
+    seizure at T+08:00 (protect head/airway, roll on side, suction ready).
+- Bystanders: Harm-reduction volunteer ("Maya") and Jordan's friend ("Sam") 
+  are present—Sam confirms Jordan takes daily sertraline (SSRI) and took 
+  MDMA earlier when asked calmly.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Event Medicine & Toxicology Standard: Serotonin Syndrome vs. Stimulant 
+  Psychosis Differential.
+- Key Teaching Point: Combine calm de-escalation with full vital signs; 
+  autonomic instability, hyperthermia, and neuromuscular rigidity/clonus 
+  signal life-threatening Serotonin Syndrome requiring active cooling and 
+  urgent ALS transport.
