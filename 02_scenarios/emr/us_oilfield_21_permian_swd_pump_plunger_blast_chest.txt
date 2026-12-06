@@ -1,0 +1,65 @@
+SCENARIO 21: PERMIAN BASIN SALTWATER DISPOSAL PUMP PACKING BLOWOUT (MIDLAND, TX)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Saltwater disposal (SWD) injection facility near Midland, Texas.
+- Weather & Conditions: 96°F (36°C), blazing West Texas afternoon sun, 
+  gravel pad beside high-pressure triplex injection pump building.
+- EMS Response Times: Midland County ground ALS is 16 minutes away upon calling 
+  emergency services; regional air medical helicopter is 24 minutes out.
+- Initial Alert: Facility lease operator yells over site radio: "Site Medic 
+  to Pump Skid 2! Stuffing box gland blew out at 2,400 PSI—lease hand took 
+  a steel packing nut and fluid blast right to his upper chest!" Medic starts 
+  45 yards away in air-conditioned mobile medical trailer.
+- Site Hazards: Electric injection pump motors must be locked out / tagged out 
+  at main switchgear, discharge block valves closed, and H2S/LEL personal 
+  4-gas monitor verified 0 ppm before medic approaches pump skid. (Lease 
+  operator confirms pumps locked out and 0 ppm H2S/LEL when requested.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Travis", 29-year-old male lease operator wearing FR shirt/jeans, 
+  hard hat, safety glasses, and steel-toe boots.
+- Mechanism: High-pressure (2,400 PSI) saltwater injection pump packing nut 
+  separated violently, striking the worker's upper left anterior chest wall 
+  and throwing him backward onto gravel.
+- Hidden Injuries:
+  1. Left-sided open ("sucking") chest wound (3.5 cm penetrating laceration 
+     over 3rd intercostal space with audible air bubbling on inspiration) + 
+     closed fractures of left ribs 3–5.
+  2. Developing left pneumothorax progressing toward tension physiology if 
+     not sealed with a vented chest seal!
+  3. Suspected cervical/thoracic spine trauma from backward throw onto gravel.
+- Baseline Vitals (at T+01:30):
+  * Mental Status: GCS 15 — alert, anxious, air-hungry, clutching left chest.
+  * Airway: Patent; short 2–3 word phrases.
+  * Breathing: RR 28 labored; diminished breath sounds on left; bubbling 
+     chest wound; SpO2 86% on room air, rising to 96% on 15 LPM NRB once 
+     wound is sealed.
+  * Circulation: HR 132 regular; BP 102/66.
+  * Skin: Pale, hot/sweaty in 96°F sun, slightly cyanotic nailbeds.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Open Pneumothorax Management + Heat Protection (CRITICAL):
+  * Immediately seal the open left chest wound during exhalation using a 
+    **commercial vented chest seal** (or non-porous occlusive dressing taped 
+    on 3 sides as a one-way flutter valve).
+  * Administer **15 LPM NRB O2**, apply **manual C-spine stabilization / 
+    rigid collar**, move via scoop stretcher into the **air-conditioned 
+    medical trailer (68°F / 20°C)** out of 96°F sun, and contact **emergency services / 
+    Midland ALS** immediately!
+  * **Tension Warning:** Monitor lung sounds, trachea, and BP every 5 minutes; 
+    if an unvented seal traps air and causes absent left breath sounds + JVD + 
+    BP <90 systolic by T+07:00, immediately burp/lift one edge of the seal!
+- Bystanders: Lease operator ("Clay") and gauger ("Hank") are calm and ready 
+  to hold C-spine, carry scoop stretcher, and guide Midland ALS at lease gate.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: July 2020 — Saltwater disposal facility, Permian Basin, TX.
+- Official Reference: U.S. OSHA Fatality and Catastrophe Investigation 
+  Summary (High-Pressure Triplex Pump Stuffing Box Failure).
+- What Actually Happened: While inspecting an operating high-pressure SWD 
+  injection pump, a packing assembly failed under pressure, striking a worker 
+  in the chest.
+- Actual Real-World Outcome: The worker survived following immediate chest 
+  wound occlusion, high-flow oxygen, and air-medical trauma transport to 
+  Midland Memorial Hospital. OSHA enforced pressure-barrier guarding and 
+  exclusion zones.
