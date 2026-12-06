@@ -1,0 +1,75 @@
+SCENARIO 45: CABLE LOGGING GUYLINE / TREETOP STRIKE (CAMPBELL RIVER, BC)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Steep coastal forestry cutblock landing near Campbell River, BC.
+- Weather & Conditions: +8°C, misty rain, steep uneven slope covered in 
+  logging slash and wet bark debris.
+- EMS Response Times: BC EHS ground ambulance out of Campbell River is 45 
+  minutes up active logging mainline; BCEHS air ambulance hoist/landing 
+  requires 35 minutes.
+- Initial Alert: Radio call from yarder operator: "Medic to Landing 4! 
+  Guyline caught a treetop and whipped it down onto the chaser below the 
+  road!" Medic starts in mobile treatment truck parked at landing 40m away.
+- Site Hazards: Yarder drums must be locked out with zero line tension and 
+  uphill slope checked for loose rolling logs/debris before medic descends 
+  below road grade. (Yarder operator confirms brakes locked and spotter 
+  posted uphill when requested.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Liam", 23-year-old male rigging/chaser worker wearing high-vis 
+  caulk boots, rain jacket, hard hat (cracked shell, chinstrap intact), and 
+  gloves.
+- Mechanism: While positioned near a guyline stump below the haul road, a 
+  tensioned grapple-yarder guyline hooked under a 10-foot felled treetop, 
+  causing the heavy timber to slide and whip violently into the worker's 
+  head, left shoulder, and left thigh.
+- Hidden Injuries:
+  1. Moderate Traumatic Brain Injury (TBI): GCS 11 initially (E3 V3 M5 — 
+     opens eyes to voice, confused/moaning words, localizes pain), left 
+     temporal scalp hematoma, pupils 4mm equal and sluggish initially; 
+     progresses toward elevated ICP if hypoxia/hypotension is not prevented.
+  2. Closed mid-shaft left femur fracture with ~800 mL internal thigh 
+     hematoma (swollen, shortened, externally rotated left thigh).
+  3. Left clavicle fracture with overlying shoulder contusion.
+- Baseline Vitals (at T+02:00):
+  * Mental Status: GCS 11 (E3 V3 M5) — groaning, unable to follow commands 
+    consistently, trying to reach toward left thigh.
+  * Airway: Patent initially, intermittent snoring respirations when supine 
+    (improves with jaw thrust + NPA; avoid OPA while gag reflex intact).
+  * Breathing: RR 20 irregular/deep; SpO2 91% on room air, rising to 98% on 
+    15 LPM NRB.
+  * Circulation: HR 118 regular; BP 108/68 initially, drifting to 96/60 by 
+    T+09:00 from internal femur blood loss.
+  * Skin: Cool, pale, damp from mist.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Preventing Secondary Brain Injury: In TBI, hypoxia (SpO2 <90%) and 
+  hypotension (SBP <90–100) dramatically worsen survival. Medic MUST maintain 
+  airway patency (jaw thrust + NPA), high-flow O2 (15 LPM NRB), and prevent 
+  hypothermia while immobilizing the femur to limit internal bleeding.
+- Traction Splint & C-Spine: Apply full C-spine stabilization, assess distal 
+  pedal pulse/CMS on left foot, and apply a traction splint (e.g., Sager/Hare) 
+  to the isolated mid-shaft femur fracture (verify no pelvic/knee instability 
+  first) before steep-slope basket/scoop extrication to the warm MTC.
+- Deterioration Timer: Without airway positioning, O2, and femur splinting 
+  by T+10:00, GCS drops to 8 (E2 V2 M4), requiring OPA/suction readiness and 
+  BVM ventilatory support (10–12 breaths/min, avoiding hyperventilation).
+- Bystanders: Yarder operator ("Dale") and hooktender ("Brad") are experienced 
+  in steep-slope rigging and can assist with stokes basket carry once medic 
+  directs C-spine and splinting.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: November 2024 — Coastal forestry cutblock, Vancouver 
+  Island, BC.
+- Official Reference: WorkSafeBC / BC Forest Safety Council Incident 
+  Investigation Summary (Cable/Hi-Lead Logging Guyline Treetop Strike, 
+  November 2024).
+- What Actually Happened: A young worker was positioned beside a guyline 
+  stump below a logging road as a grapple yarder operator maneuvered the 
+  guyline. The line hooked under a 10-foot treetop in accumulated processor 
+  debris, causing the timber to slide down and strike the worker in the head 
+  and body.
+- Actual Real-World Outcome: The worker sustained serious head and orthopedic 
+  injuries but survived after on-site emergency stabilization and air/ground 
+  evacuation. WorkSafeBC emphasized keeping all personnel out of guyline 
+  bights and clearing unstable debris around anchor stumps.
