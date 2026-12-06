@@ -1,0 +1,71 @@
+SCENARIO 87: MUNICIPAL SANITARY SEWER LIFT STATION H2S EXPOSURE (SURREY, BC)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Municipal sanitary sewer pump/lift station dry-well access in 
+  Surrey, BC.
+- Weather & Conditions: +9°C, overcast, damp concrete apron beside open 
+  3.5m vertical access hatch with rescue tripod rigged overhead.
+- EMS Response Times: BC EHS ground ALS out of Surrey is 8 minutes away.
+- Initial Alert: Utility crew lead yells on radio / phone: "Medic to Pump 
+  Station 14! Check valve stuck open in the wet well—worker climbing the 
+  ladder got hit with sewer gas and slumped in his harness! Top-side crew 
+  is winching him up right now!" Medic starts 55m away in mobile truck.
+- Site Hazards (CRITICAL): Hydrogen sulfide (H2S) and methane gas escaping 
+  from open sewer hatch! Medic MUST stay upwind in cold zone (verify 0 ppm 
+  H2S and 0% LEL on multi-gas monitor) and NEVER climb down hatch; wait for 
+  top-side crew to winch worker clear onto open ground and move him 15m 
+  upwind before treating. (Crew lead winches worker clear and drags him 15m 
+  upwind within 90 seconds when directed.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Devin", 36-year-old male municipal utility operator wearing 
+  rubber hip waders, high-vis jacket, retrieval harness, and hard hat.
+- Mechanism: While servicing a sanitary sewer valve without continuous 
+  forced-air ventilation, a surge of raw sewage released high-concentration 
+  H2S gas (>150 ppm), causing rapid respiratory depression and collapse in 
+  his retrieval harness before top-side attendant winched him out.
+- Hidden Injuries:
+  1. Acute H2S cellular asphyxiation / neurotoxicity (unresponsive GCS 7 on 
+     arrival in clean air, bradypneic respirations, rapid recovery once 
+     ventilated with 100% O2).
+  2. H2S-induced acute chemical conjunctivitis ("gas eye") and bronchial 
+     irritation (coughing, wheezing, risk of delayed pulmonary edema).
+  3. Mild frontal forehead abrasion from slumping against ladder cage.
+- Baseline Vitals (at T+02:00, 15m upwind in clean air):
+  * Mental Status: Unresponsive GCS 7 (E1 V2 M4) initially; begins coughing, 
+    moaning, and waking up (GCS 12–13) within 3–4 minutes of effective BVM 
+    100% O2 ventilation.
+  * Airway: Snoring tongue obstruction while unresponsive (requires C-spine 
+    precautions, jaw thrust, suction, and OPA).
+  * Breathing: RR 7 shallow/agonal initially; SpO2 79% on room air, rising 
+    to 97% with assisted BVM ventilations at 12 breaths/min on 15 LPM O2.
+  * Circulation: HR 132 rapid; BP 108/68.
+  * Skin: Cyanotic lips/nailbeds initially, flushing pink with BVM O2; 
+    cold/damp.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Airway & Assisted Ventilation Priority (CRITICAL):
+  * Do NOT rely on a passive NRB mask while RR is 7 and GCS is 7! Open 
+    airway with jaw thrust + OPA, remove/bag sewage-contaminated outer waders/
+    jacket to prevent off-gassing inside ambulance, and assist ventilations 
+    via BVM at 12 breaths/min with 15 LPM O2.
+  * Once patient regains gag reflex and wakes up coughing around T+06:00, 
+    remove OPA safely, switch to 15 LPM NRB O2, irrigate irritated eyes with 
+    sterile saline, keep warm, and hand off to Surrey ALS.
+- Untreated Hypoxia Timer: Without BVM ventilation within 4 minutes, patient 
+  progresses to hypoxic cardiac arrest at T+07:00.
+- Bystanders: Crew lead ("Sam") and safety attendant ("Ken") are upwind and 
+  ready to fetch trauma bags/blankets and flag Surrey ALS at the street.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: October 2020 — Municipal sanitary sewer lift station, 
+  Lower Mainland, BC.
+- Official Reference: WorkSafeBC Incident Investigation Report Summary 
+  (Notice of Incident No. 2020183140064, Confined Space Sewer H2S Exposure).
+- What Actually Happened: A utility worker descending into a sewer lift 
+  station was overcome by a sudden release of hydrogen sulfide gas, 
+  collapsing while attached to a retrieval lifeline.
+- Actual Real-World Outcome: The top-side attendant immediately winched the 
+  worker to fresh air and initiated oxygen resuscitation, leading to full 
+  survival after hospital observation. WorkSafeBC enforced continuous mechanical 
+  ventilation and gas monitoring prior to entry.
