@@ -1,0 +1,64 @@
+SCENARIO 57: PUBLIC LIBRARY PARANOID OUTBURST VS. HYPOGLYCEMIA (READING ROOM)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Quiet suburban public library main reading room.
+- Weather & Conditions: +21°C (70°F) indoors, carpeted floor near study 
+  tables; library first-aid kit and AED at front circulation desk 15m away.
+- EMS Response Times: Local EMS / paramedics are 8 minutes away upon call.
+- Initial Alert: A librarian waves you over cautiously: "Excuse me—that man 
+  at the back table suddenly started yelling that people are spying on him 
+  through the computers, sweating profusely, and shaking! Should I call 
+  security or police?"
+- Site Hazards: Behavioral safety & personal space! Stay at a safe distance 
+  (>2 meters / 6 feet away), keep a clear exit path behind you, verify no 
+  weapons in hands, and ask bystanders to step back so he is not crowded.
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "David", 38-year-old male wearing sweater and jeans (Type 1 
+  diabetic who skipped lunch while studying—experiencing **severe acute 
+  hypoglycemia** presenting as paranoid agitation, slurred speech, trembling, 
+  and cold sweat!).
+- Mechanism: Rapidly dropping blood sugar triggered adrenaline surge (sweating, 
+  tremors, rapid pulse) and brain neuroglycopenia (irrational paranoia and 
+  confusion)—a classic medical emergency that looks identical to acute 
+  psychiatric psychosis!
+- Hidden Clinical State:
+  1. Severe Hypoglycemia: Alert but confused and paranoid ("Stay back! You're 
+     recording me!"), trembling hands, cold clammy sweat, slurring words 
+     slightly, able to swallow safely once calmed!
+  2. Progression if untreated: Loses consciousness and suffers a hypoglycemic 
+     seizure at T+07:00 if blood sugar is not raised!
+- Baseline Observations (at T+01:30):
+  * Responsiveness: Awake, agitated, suspicious, trembling, sweating heavily, 
+    calms down within 90 seconds of calm, respectful, non-confrontational 
+    communication.
+  * Airway & Breathing: Patent airway, intact swallow; rapid breathing (~24/min).
+  * Circulation: Rapid bounding radial pulse (~124 bpm); pale, cool, drenched 
+    in cold sweat.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Calm De-escalation + Recognizing Medical Mimic + Sugar/Glucose (CRITICAL):
+  * **De-escalation Technique:** Stand slightly angled at a respectful distance 
+    (never tower over or corner him!), speak in a calm, warm, low voice ("Hi 
+    David, my name is [Name]—I'm not with security or police, I just want 
+    to make sure you're okay. You look really sweaty and shaky—are you 
+    diabetic or did you skip lunch today?"), and **do NOT argue with his 
+    delusions**!
+  * **Treatment:** Once David nods that he is diabetic / feels shaky, offer 
+    **15–20 grams of fast-acting sugar** (juice box, regular soda, glucose 
+    tablets, or 3–4 sugar packets dissolved in water) while he is awake and 
+    able to swallow safely!
+  * **Resolution & Follow-Up:** Within 4–5 minutes of drinking juice/sugar, 
+    his paranoia disappears completely ("Oh man... my blood sugar crashed, 
+    I'm so sorry for yelling!"), follow with a snack/sandwich, and have 
+    emergency services evaluate him if he does not improve within 10–15 minutes 
+    or has no responsible person to stay with him.
+- Bystanders: Librarian ("Helen") is cooperative—ask her to bring juice/sugar 
+  from the staff breakroom and keep other patrons away.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Clinical Guideline: Canadian Red Cross & AHA/American Red Cross First Aid 
+  Guidelines (Diabetic Emergencies & Behavioral Crisis De-escalation).
+- Key Teaching Point: Severe hypoglycemia frequently mimics acute psychosis 
+  or intoxication; use calm, non-confrontational de-escalation, look for 
+  sweating/tremors, and give fast-acting sugar while the person is awake.
