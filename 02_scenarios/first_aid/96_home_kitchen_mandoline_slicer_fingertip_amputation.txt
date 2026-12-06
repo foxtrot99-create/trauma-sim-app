@@ -1,0 +1,66 @@
+SCENARIO 96: HOME KITCHEN MANDOLINE SLICER FINGERTIP AMPUTATION (KITCHEN)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Residential home kitchen beside cutting board and sink.
+- Weather & Conditions: +21°C (70°F) indoors, bright kitchen lighting; 
+  home first-aid kit (nitrile gloves, sterile gauze pads, roller bandages, 
+  ziplock bag) under bathroom sink 8 meters away.
+- EMS Response Times: Local EMS / paramedics are 8 minutes away upon call 
+  (or urgent ER transport with preserved fingertip).
+- Initial Alert: A home cook screams from the kitchen holding a blood-soaked 
+  dish towel over her left hand: "Help! My hand slipped on the vegetable 
+  mandoline slicer and it sliced the entire tip of my left index finger right 
+  off onto the cutting board! It won't stop bleeding!"
+- Site Hazards: Move the sharp mandoline slicer blade safely away from the 
+  cutting board edge and have patient sit down immediately so she does not 
+  faint onto the tile floor!
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Megan", 31-year-old female wearing short-sleeve shirt and jeans, 
+  pale and dizzy standing beside counter.
+- Mechanism: Sharp stainless steel mandoline blade cleanly amputated the 
+  distal pad/tip (~1.5 cm) of her left index finger, causing brisk arterial/
+  venous bleeding (~300 mL) and vasovagal presyncope!
+- Hidden Clinical State:
+  1. Complete Traumatic Fingertip Amputation + Brisk Bleeding: Steady bright-
+     red bleeding from distal left index finger stump; severed fingertip 
+     sitting intact on the clean wooden cutting board!
+  2. **CRITICAL TISSUE PRESERVATION TRAPS:** Placing the severed fingertip 
+     **directly on ice** freezes and destroys cells, and **submerging it in 
+     water** waterlogs tissue so surgeons cannot reattach it!
+- Baseline Observations (at T+01:00):
+  * Responsiveness: Alert, pale, sweating, feeling dizzy/lightheaded standing 
+    up (GCS 15).
+  * Airway & Breathing: Patent airway; rapid breathing (~24/min).
+  * Circulation: Rapid radial pulse (~118 bpm); brisk bleeding from left 
+    index fingertip.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Direct Pressure + Proper Amputated Tissue Preservation + ER/EMS (CRITICAL):
+  * Immediately have Megan **sit or lie down flat** (prevents vasovagal 
+    fainting!) and have her roommate **call emergency services** (or prepare 
+    for urgent ER transport) and fetch your first-aid kit and a bag of ice!
+  * Put on nitrile gloves and apply **firm, continuous direct pressure** over 
+    the bleeding left index finger stump using sterile gauze pads, elevating 
+    the hand slightly above heart level once bleeding is controlled with a 
+    snug roller bandage!
+  * **Amputated Fingertip Preservation Sequence (CRITICAL):**
+    1. Gently rinse any food/debris off the detached fingertip with **clean 
+       cool water or sterile saline** (do NOT scrub!).
+    2. Wrap the fingertip in **moistened sterile gauze** (dampened with sterile 
+       saline or clean water—not dripping wet).
+    3. Seal the gauze-wrapped fingertip inside a **dry watertight plastic 
+       ziplock bag**, and place that sealed bag **on top of ice/cold water** 
+       inside a second bag or cup!
+    4. **STRICT CONTRAINDICATIONS:** **NEVER put the fingertip directly on 
+       ice** and **NEVER drop it directly into water**!
+- Bystanders: Roommate ("Chloe") is anxious—give her clear tasks (fetch 
+  first-aid kit, prepare a ziplock bag with ice, and call emergency services / 
+  drive to ER).
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Clinical Guideline: Canadian Red Cross & AHA/American Red Cross First Aid 
+  Guidelines (Amputations & Bleeding Control).
+- Key Teaching Point: Control fingertip bleeding with firm direct pressure, 
+  wrap amputated tissue in moist sterile gauze inside a sealed watertight 
+  bag placed on ice, and never place tissue directly on ice or in water.
