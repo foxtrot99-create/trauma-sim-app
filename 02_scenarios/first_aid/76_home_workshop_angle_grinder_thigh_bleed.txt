@@ -1,0 +1,61 @@
+SCENARIO 76: GARAGE ANGLE GRINDER DISC SHATTER / THIGH ARTERIAL BLEED
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Residential home garage driveway beside unplugged angle grinder.
+- Weather & Conditions: +16°C (61°F), partly cloudy afternoon, concrete 
+  driveway; vehicle first-aid kit (nitrile gloves, trauma gauze, roller 
+  bandages, CAT windlass tourniquet) inside trunk 10 meters away.
+- EMS Response Times: Local EMS / paramedics are 8 minutes away upon call.
+- Initial Alert: A neighbor runs across the driveway shouting: "Help! My 
+  brother's angle grinder cutting wheel shattered at full speed and sliced 
+  right into his upper thigh—blood is squirting through his jeans!"
+- Site Hazards: Confirm angle grinder trigger is released and power cord 
+  unplugged / battery removed before kneeling beside patient. (Brother 
+  confirms grinder unplugged and moved clear.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Brandon", 34-year-old male wearing t-shirt, ripped blood-soaked 
+  jeans on right upper thigh, safety glasses, and work boots.
+- Mechanism: High-RPM abrasive wheel fragment tore a deep 7 cm laceration 
+  across anterior-lateral right mid-thigh, severing a muscular branch of 
+  the femoral artery (~750 mL blood loss onto concrete; wheel fragment 
+  ricocheted out—no large impaled object remaining in wound).
+- Hidden Clinical State:
+  1. Life-Threatening Thigh Arterial Hemorrhage: Bright-red blood pulsing 
+     rhythmically through torn jeans and pooling rapidly on driveway.
+  2. Decompensating Hemorrhagic Shock & Vasovagal Presyncope (pale, cold 
+     sweat, dizziness/lightheadedness when sitting up).
+- Baseline Observations (at T+01:00):
+  * Responsiveness: Alert, pale, frightened, sitting on driveway clutching 
+    right thigh; becomes dizzy and confused by T+06:00 if bleeding is not 
+    stopped.
+  * Airway & Breathing: Patent airway; rapid breathing (~26/min).
+  * Circulation: Weak, rapid radial pulse (~128 bpm); bright-red blood 
+     spurting steadily from right thigh.
+  * Skin: Pale, cool, clammy/diaphoretic.
+
+3. PROGRESSION & DETERIORATION RULES:
+- High-and-Tight Windlass Tourniquet Priority + Shock Care (CRITICAL):
+  * Immediately help Brandon **lie flat supine** on a clean jacket/blanket on 
+    the driveway (prevents fainting!) and have his brother **call emergency 
+    services** on speakerphone and fetch your car first-aid kit.
+  * Put on nitrile gloves, expose the thigh wound, and apply firm direct 
+    pressure with sterile trauma dressings—because high-pressure arterial 
+    bleeding pushes through gauze immediately, responder MUST apply a 
+    **commercial windlass tourniquet (CAT) high and tight on the right upper 
+    thigh** (5–8 cm / 2–3 inches proximal to the wound, avoiding hip/groin 
+    crease) and tighten until all bright-red bleeding stops completely; note 
+    exact time!
+  * Untreated Hemorrhage Timer: Without tourniquet within 6 minutes, Brandon 
+    becomes unresponsive from blood loss by T+07:30.
+  * Dress wound once bleeding stops, cover Brandon with a **warm blanket** 
+    to prevent shock/chill, and monitor breathing until paramedics arrive.
+- Bystanders: Brother ("Kyle") is shaken but cooperative—assign him to call 
+  emergency services, fetch your car kit/blanket, and flag paramedics at street.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Clinical Guideline: Canadian Red Cross & AHA/American Red Cross Stop the 
+  Bleed / First Aid Guidelines (Severe Extremity Hemorrhage).
+- Key Teaching Point: When direct pressure fails to stop arterial thigh 
+  bleeding, apply a commercial windlass tourniquet high and tight proximal 
+  to the wound immediately, lay the victim flat, and keep warm.
