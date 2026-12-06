@@ -1,0 +1,66 @@
+SCENARIO 42: STREET FESTIVAL ACUTE MANIA / PRESSURED SPEECH VS. COCAINE TOXICITY
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Outdoor summer music & arts street festival vendor plaza.
+- Weather & Conditions: +26°C (79°F), sunny afternoon, busy street corner; 
+  quiet mobile medical trailer 35m away; municipal ALS 8 minutes away.
+- Initial Alert: Event security calls on medical radio: "Event Medic to 3rd 
+  Street Plaza! A 29-year-old guy is standing on a bench giving a rapid-fire 
+  speech, handing out cash to strangers, sweating, and refusing to stop—his 
+  sister is right there saying he hasn't slept in 4 days and stopped his 
+  bipolar medication!"
+- Site Hazards: Behavioral safety & crowd management! Ask security to keep 
+  a calm, non-threatening perimeter (>2 meters / 6 feet away), confirm no 
+  weapons in hands, and reduce crowd spectators. (Security confirms no weapons 
+  and clears onlookers back.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Devon", 29-year-old male wearing t-shirt and jeans (history of 
+  Bipolar I Disorder, discontinued mood stabilizer 2 weeks ago; sister 
+  confirms zero illicit drug/alcohol use, 4 days of zero sleep).
+- Mechanism: Acute **manic episode with grandiose delusions** complicated by 
+  mild dehydration and physical exhaustion from 4 days without sleep—must 
+  still rule out **hypoglycemia, stimulant toxicity, or heat stroke** before 
+  concluding psychiatric emergency!
+- Hidden Clinical State:
+  1. Acute Bipolar Mania: Alert and oriented to person/place (GCS 15), 
+     rapid pressured speech, flight of ideas, grandiose delusions ("I just 
+     invented clean wireless energy for the whole city!"), psychomotor 
+     agitation, mild dehydration tachycardia (**HR 114**), normal blood 
+     pressure (**134/82**), normal temperature (**37.3°C / 99.1°F**), and 
+     normal blood glucose (**5.3 mmol/L / 95 mg/dL**).
+  2. Cooperative when validated calmly without arguing against his delusions!
+- Baseline Vitals (at T+01:30):
+  * Mental Status: GCS 15 — alert, hyper-talkative, pacing, grandiose ideas, 
+    non-violent when given space and calm eye contact.
+  * Airway & Breathing: Patent airway; RR 20; SpO2 98% on room air.
+  * Circulation: HR 114 regular; BP 134/82; Temp **37.3°C (99.1°F)**; 
+    BGL **5.3 mmol/L (95 mg/dL)**.
+  * Skin: Warm, slightly sweaty from pacing in +26°C sun.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Verbal De-escalation + Medical Rule-Out + Behavioral Transport (CRITICAL):
+  * **De-escalation Technique:** Approach calmly from the front, introduce 
+    yourself clearly, speak in a calm steady tone, **do NOT argue with or 
+    mock his grandiose delusions** (arguing triggers hostility!), and **do 
+    NOT lie to him**—instead bridge calmly to his physical comfort ("Devon, 
+    you've been working nonstop for days—let's step into our cool trailer 
+    with your sister so you can rest and get some cold water").
+  * **Medical Rule-Out:** Perform full vital signs including **temperature** 
+    (37.3°C—rules out heat stroke/serotonin storm) and **capillary blood 
+    glucose** (5.3 mmol/L—rules out hypoglycemia).
+  * **Transport & Safety:** Because acute mania with severe sleep deprivation 
+    and impaired judgment poses an escalating safety/exhaustion risk, 
+    coordinate with his sister ("Claire") and **municipal ALS / psychiatric 
+    crisis transport** (or police if involuntary transport is required by 
+    local mental health act—never use physical restraint yourself unless 
+    imminent physical violence occurs!).
+- Bystanders: Sister ("Claire") is relieved and cooperative—confirms his 
+  Bipolar I diagnosis and recent medication stop when asked respectfully.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Event Medicine & Behavioral Crisis Standard: Acute Mania De-escalation & 
+  Medical Differential Diagnosis.
+- Key Teaching Point: Never argue with delusions or crowd an agitated 
+  patient; use calm verbal bridging, rule out hypoglycemia and hyperthermia 
+  with vitals, and coordinate safe medical/psychiatric transport.
