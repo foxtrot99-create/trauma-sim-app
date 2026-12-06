@@ -1,0 +1,59 @@
+SCENARIO 59: APARTMENT LOBBY STAIR FALL / CLOSED FEMUR FRACTURE (STAIRWELL)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Apartment building ground-floor tiled lobby at the foot of a 
+  concrete staircase.
+- Weather & Conditions: +20°C (68°F) indoors, bright lighting, building 
+  first-aid kit and blanket at superintendent's office 10 meters away.
+- EMS Response Times: Local EMS / paramedics are 8 minutes away upon call.
+- Initial Alert: A neighbor calls from the lobby stairs: "Help! My dad tripped 
+  carrying groceries down the bottom five stairs and landed hard on his 
+  right thigh—his upper leg looks swollen and crooked and he's turning pale!"
+- Site Hazards: Prop lobby door open for EMS stretcher access and clear 
+  spilled groceries away from the stairs.
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Bernard", 68-year-old male wearing sweater, slacks, and walking 
+  shoes, lying supine at the bottom of the stairs.
+- Mechanism: Direct high-force fall onto right thigh against concrete stair 
+  edge, causing a **closed mid-shaft right femur fracture** with significant 
+  internal thigh blood loss (~800 mL occult hematoma; alert, denies head 
+  strike, loss of consciousness, or neck pain, though spinal caution warranted).
+- Hidden Injuries:
+  1. Closed Displaced Right Femur Fracture: Visibly swollen, tense, shortened, 
+     and externally rotated right thigh; severe 10/10 pain; **intact strong 
+     right pedal pulse and warm pink toes**.
+  2. Early Internal Hemorrhagic Shock (femur fractures hide up to 1 liter 
+     of internal blood loss inside the thigh!).
+- Baseline Observations (at T+01:30):
+  * Responsiveness: Alert, pale, sweating, grimacing in severe 10/10 right 
+    thigh pain (GCS 15).
+  * Airway & Breathing: Patent airway; rapid breathing (~24/min).
+  * Circulation: Weak, rapid radial pulse (~122 bpm); pale, cool, clammy 
+    skin; **strong right foot pulse and warm toes**.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Femur Immobilization + Shock Prevention Rules (CRITICAL):
+  * Have his adult daughter **call emergency services immediately** (a fractured 
+    femur is a major life/limb emergency due to internal bleeding and shock!).
+  * Instruct Bernard to lie completely still on the lobby floor (maintain 
+    gentle spinal caution), check baseline distal **circulation, sensation, 
+    and movement (CMS)** in his right foot/toes, and **immobilize the injured 
+    leg gently in the exact position found** using rolled blankets/pillows 
+    wedged along both sides of his thigh/leg (or binding gently to the 
+    uninjured leg with wide padded cravats—under First Aid scope, **do NOT 
+    attempt to pull traction or straighten a broken femur**!).
+  * Re-check right foot warmth/pulse/sensation after padding, cover Bernard 
+    with **warm blankets** to prevent shock, strictly withhold food/water 
+    (surgical repair required), and reassure until paramedics arrive.
+- Bystanders: Daughter ("Claire") and building superintendent ("Paul") are 
+  calm and ready to call emergency services, bring blankets/pillows, and 
+  hold the lobby door open for paramedics.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Clinical Guideline: Canadian Red Cross & AHA/American Red Cross First Aid 
+  Guidelines (Femur Fractures & Internal Bleeding / Shock).
+- Key Teaching Point: Recognize closed femur fractures as major internal 
+  bleeding/shock emergencies; call emergency services immediately, check 
+  distal circulation, pad/splint in position found without straightening, 
+  and keep warm.
