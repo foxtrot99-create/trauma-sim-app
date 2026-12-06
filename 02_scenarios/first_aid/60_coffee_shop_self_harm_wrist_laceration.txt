@@ -1,0 +1,65 @@
+SCENARIO 60: COFFEE SHOP RESTROOM HALLWAY / SELF-HARM WRIST LACERATION (CAFE)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Neighborhood coffee shop rear hallway outside restrooms.
+- Weather & Conditions: +21°C (70°F) indoors, tile floor, shop first-aid 
+  kit (nitrile gloves, sterile trauma gauze, roller bandages, CAT tourniquet) 
+  behind the counter 10 meters away.
+- EMS Response Times: Local EMS / paramedics are 8 minutes away upon call.
+- Initial Alert: A barista flags you down quietly near the counter: "Excuse 
+  me, do you know first aid? A young woman just came out of the restroom 
+  crying with a deep cut on her left wrist—there's a lot of blood on her 
+  sleeve and she's sitting on the hallway bench!"
+- Site Hazards: Behavioral safety & sharps check! Look carefully at the floor 
+  and bench around the patient to ensure no razor blade or sharp object is 
+  within reach, don thick nitrile gloves before touching blood, and ask 
+  the barista to clear customers from the back hallway for privacy and safety.
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Hannah", 22-year-old female wearing hoodie (left sleeve pushed 
+  up and soaked with dark/bright-red blood) and jeans, sitting slumped on 
+  hallway bench crying softly.
+- Mechanism: Intentional deep transverse laceration across distal volar left 
+  forearm/wrist, severing superficial veins and a radial arterial branch 
+  (~500 mL blood loss; no blade remaining in hand/area).
+- Hidden Clinical State:
+  1. Brisk Left Wrist/Forearm Hemorrhage + Early Presyncope/Shock: Steady 
+     pulsing bright-red and dark-red bleeding soaking paper towels, pale 
+     cool sweaty skin, rapid weak pulse (~124 bpm), lightheadedness.
+  2. Acute Emotional / Suicidal Crisis: Tearful, overwhelmed, quiet, non-
+     aggressive, responsive to compassionate, non-judgmental care ("I just 
+     couldn't handle everything anymore...").
+- Baseline Observations (at T+01:30):
+  * Responsiveness: Awake, tearful, pale, dizzy when sitting upright, calm 
+    and cooperative when spoken to gently without judgment.
+  * Airway & Breathing: Patent airway; rapid breathing (~24/min).
+  * Circulation: Weak, rapid radial pulse on right wrist (~124 bpm); left 
+    wrist bleeding steadily through paper towels.
+  * Skin: Pale, cool, clammy/diaphoretic.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Hemorrhage Control + Empathetic Non-Judgmental Support + Safety (CRITICAL):
+  * **Bleeding & Shock Care:** Put on nitrile gloves, help Hannah **lie flat 
+    supine** on the clean hallway floor/mat (prevents fainting!), remove wet 
+    paper towels, and apply **firm, continuous direct pressure** over the 
+    wrist laceration with sterile trauma gauze and a snug pressure bandage—if 
+    bright-red arterial bleeding continues through saturated dressings beyond 
+    60–90 seconds, apply a **commercial windlass tourniquet (CAT)** 5–8 cm 
+    (2–3 inches) proximal to the wound on the left forearm/upper arm and log 
+    exact time!
+  * **Compassionate Communication & Supervision:** Speak with genuine warmth, 
+    respect, and zero judgment or lecturing ("Hannah, I'm really glad you're 
+    here and letting me help you—you're safe right now, and we're going to 
+    take good care of you"), cover her with a warm coat/blanket to prevent 
+    shock, **never leave her alone**, and have the barista **call emergency 
+    services** for both bleeding control and crisis hospital care!
+- Bystanders: Barista ("Sam") is calm and ready to call emergency services, 
+  bring the shop first-aid kit, keep customers clear, and flag paramedics.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Clinical Guideline: Canadian Red Cross & AHA/American Red Cross First Aid / 
+  Psychological First Aid Guidelines (Hemorrhage Control & Suicide Crisis 
+  Support).
+- Key Teaching Point: Control life-threatening bleeding immediately while 
+  providing calm, compassionate, non-judgmental presence, ensuring sharps 
+  safety, never leaving the person alone, and activating emergency services.
