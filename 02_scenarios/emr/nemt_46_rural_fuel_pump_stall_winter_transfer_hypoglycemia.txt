@@ -1,0 +1,63 @@
+SCENARIO 46: RURAL TRANSFER FUEL-PUMP FAILURE / WINTER COLD & HYPOGLYCEMIA (VAN)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Rural two-lane highway emergency pullout 26 km (16 miles) from 
+  town during a winter outpatient endocrinology clinic return transfer.
+- Weather & Conditions: -14°C (7°F) outside, brisk wind; NEMT van fuel 
+  pump failed suddenly, stalling the engine in a plowed highway pullout 
+  (cabin heat off, interior temperature dropping toward +7°C / 45°F).
+- EMS Response Times: Emergent ALS / backup warm ambulance out of town is 
+  18 minutes away upon emergency services / dispatch call.
+- Initial Alert: Your partner calls back from the cab: "Fuel pump just died—
+  engine won't crank, heater fan is dead, and backup is 18 minutes out! 
+  Also check on Mr. Miller in the back, he's shaking and slurring his words!"
+- Site Hazards: Vehicle safely off highway in plowed pullout with 4-way 
+  flashers on; keep doors/windows closed tightly to conserve cabin heat 
+  while protecting both patient and crew from -14°C (7°F) cold!
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Walter", 64-year-old male wearing winter coat over sweater 
+  and slacks (Type 1 diabetic whose clinic appointment ran 2 hours late—
+  took morning insulin, skipped lunch, now has **severe hypoglycemia: BGL 
+  1.9 mmol/L / 34 mg/dL** plus early cold stress!).
+- Mechanism: Delayed clinic schedule + missed meal caused **severe hypoglycemia 
+  (BGL 1.9 mmol/L / 34 mg/dL)**—shaking/tremors are easily mistaken for 
+  "just shivering from the cold van" if blood glucose is not checked!
+- Hidden Clinical State:
+  1. Severe Hypoglycemia (BGL **1.9 mmol/L / 34 mg/dL**): Confused/drowsy 
+     (GCS 13: E4 V3 M6), slurred speech, trembling hands, cold clammy sweat, 
+     tachycardia (**HR 126**), intact swallow reflex currently when coached 
+     calmly.
+  2. Early Cold Exposure (-14°C outside, unheated van): Tympanic temp 
+     **35.4°C (95.7°F)** (risk of rapid hypothermia if not insulated!).
+- Baseline Vitals (at T+01:30):
+  * Mental Status: GCS 13 (E4 V3 M6) — confused, slurring words, trembling, 
+    able to follow simple commands and swallow safely.
+  * Airway & Breathing: Patent airway; RR 22; SpO2 96% on room air.
+  * Circulation: HR 126 bounding/regular; BP 146/88; Temp **35.4°C (95.7°F)**; 
+    **Blood Glucose 1.9 mmol/L (34 mg/dL)**.
+  * Skin: Pale, cold, clammy/diaphoretic.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Blood Glucose Check + Oral Glucose + Passive/Active Warming (CRITICAL):
+  * **Diagnostic Trap:** Never assume shaking and slurred speech in a cold, 
+    stalled van is "just shivering"—check **capillary blood glucose (1.9 
+    mmol/L / 34 mg/dL)** immediately!
+  * **Treatment:** While Walter is awake and able to swallow safely, administer 
+    **15–20 g oral glucose gel** (or juice/glucose tablets), followed by a 
+    complex snack/crackers once alert! Within 4–5 minutes, his confusion clears 
+    (GCS 15) and repeat BGL rises to **5.4 mmol/L (97 mg/dL)**.
+  * **Thermal Protection & Dispatch:** Layer **warm blankets and an aluminum 
+    space blanket** over Walter (covering head/shoulders), place wrapped heat 
+    packs on his core trunk, keep van doors closed, and **call emergency services / 
+    dispatch** with exact highway location for emergent ALS / warm backup 
+    transport!
+- Bystanders: Driving partner ("Dan") is calm and ready to call emergency services/dispatch, 
+  place ditch-side warning triangles, and help wrap blankets.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- NEMT & Operational EMS Standard: Cold-Weather Vehicle Breakdown & 
+  Hypoglycemia Differential.
+- Key Teaching Point: Shaking and slurred speech in a cold vehicle can hide 
+  severe hypoglycemia; always check capillary blood glucose, treat with oral 
+  glucose while awake, insulate against hypothermia, and summon warm ALS backup.
