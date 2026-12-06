@@ -1,0 +1,71 @@
+SCENARIO 49: UNGUARDED GRAIN AUGER PTO / FLIGHTING ENTANGLEMENT (TABER, AB)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Commercial seed cleaning & grain storage facility near Taber, AB.
+- Weather & Conditions: +11°C, sunny, windy (30 km/h), dusty gravel yard 
+  beside steel grain bin.
+- EMS Response Times: Ground ALS out of Taber is 16 minutes away.
+- Initial Alert: Facility manager calls emergency line / site medic: "Medic 
+  to Bin 6! Worker's sleeve caught in the auger intake—we killed the power, 
+  his arm is mangled!" Medic starts 60 meters away in response vehicle.
+- Site Hazards: Auger drive motor / tractor PTO must be shut off, keys 
+  removed, and auger flighting prevented from spinning backward under grain 
+  weight before medic approaches intake hopper. (Manager confirms power 
+  isolated, keys in his pocket, and flighting blocked when asked.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Nathan", 21-year-old male seasonal agricultural/plant worker 
+  wearing loose hooded sweatshirt (left sleeve shredded), jeans, and boots.
+- Mechanism: Worker reached near an unguarded rotating grain auger intake 
+  to clear jammed seed hulls; loose sweatshirt cuff wrapped around flighting, 
+  pulling left forearm and elbow into the steel trough before coworker hit 
+  emergency shutoff.
+- Hidden Injuries:
+  1. Severe mangling crush-avulsion injury to left mid/proximal forearm with 
+     open comminuted radius/ulna fractures and lacerated radial/ulnar 
+     arteries (heavy pulsatile arterial bleeding).
+  2. Closed left humeral shaft fracture from rotational torque when arm 
+     was pulled into the intake.
+  3. Class II–III hemorrhagic shock (~900 mL blood loss into gravel and 
+     grain dust).
+- Baseline Vitals (at T+02:00):
+  * Mental Status: Alert, terrified, pale, screaming in pain (GCS 15); 
+    becomes lethargic and confused (GCS 12) by T+08:00 without hemorrhage 
+    control.
+  * Airway: Patent.
+  * Breathing: RR 26 rapid; SpO2 95% on room air.
+  * Circulation: HR 132 weak/rapid; BP 94/58 initially, dropping to 78/46 
+    by T+08:00 if arterial bleeding is not stopped.
+  * Skin: Pale, cool, diaphoretic.
+
+3. PROGRESSION & DETERIORATION RULES:
+- High-and-Tight Tourniquet Required: Because both the forearm and humerus 
+  are fractured/mangled, medic MUST apply a CAT tourniquet high and tight 
+  on the left upper arm (proximal to the humeral fracture, avoiding shoulder 
+  joint) and tighten until all bright-red bleeding ceases.
+- Untreated Hemorrhage Timer: Without tourniquet application within 9 
+  minutes, patient decompensates into Class IV shock (BP <70 systolic, 
+  unresponsive) by T+12:00.
+- Splinting & Shock Management: Cover mangled open forearm with moist 
+  sterile trauma dressings, immobilize entire left upper extremity against 
+  torso with padded splint/swathe (re-verifying tourniquet tightness after 
+  moving), place patient supine in warm response unit/blankets, and give 
+  15 LPM NRB O2.
+- Bystanders: Facility manager ("Darrell") and coworker ("Tim") are shaken 
+  but cooperative; assign Darrell to meet ALS at highway entrance and Tim 
+  to hold C-spine/fetch trauma kit.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: September 2021 — Agricultural grain handling facility, 
+  southern Alberta.
+- Official Reference: Alberta OHS & Canadian Agricultural Safety Association 
+  (CASA) Incident Summary (Grain Auger Intake Entanglement Injury).
+- What Actually Happened: While clearing debris near the intake of an 
+  operating grain auger with a missing safety guard, a young worker's loose 
+  clothing became entangled in the rotating flighting, pulling his arm into 
+  the machine before a coworker activated the shutoff.
+- Actual Real-World Outcome: The worker survived with permanent orthopedic 
+  and nerve deficits following rapid coworker shutdown, emergency tourniquet 
+  application, and surgical limb salvage in Lethbridge/Calgary. Regulators 
+  enforced strict machine guarding and lockout-tagout rules before clearing 
+  jams.
