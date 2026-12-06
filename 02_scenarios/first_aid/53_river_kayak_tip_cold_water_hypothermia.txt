@@ -1,0 +1,62 @@
+SCENARIO 53: SPRING RIVER KAYAK CAPSIZE / COLD-WATER HYPOTHERMIA (SHORELINE)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Gravel riverbank boat launch after an early-spring recreational 
+  kayak tip-over.
+- Weather & Conditions: +8°C (46°F) air, brisk breeze, +9°C (48°F) cold 
+  river water; your heated parked SUV (+21°C / 70°F) with dry blankets is 
+  15 meters up the gravel bank.
+- EMS Response Times: Local EMS / paramedics are 12 minutes away upon call.
+- Initial Alert: A fellow paddler flags you down at the boat launch: "Help! 
+  My buddy tipped his kayak 10 minutes ago in the cold river—we just got 
+  him to shore, he's shivering uncontrollably and slurring his words!"
+- Site Hazards: Patient is safely on shore wearing a PFD (no water entry 
+  needed); cold wind exposure requires moving him out of wind into warm 
+  shelter immediately.
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Nathan", 36-year-old male wearing soaked cotton hoodie, wet 
+  jeans, and water shoes over PFD.
+- Mechanism: 10-minute immersion in +9°C (48°F) river water while wearing 
+  wet cotton clothing caused **mild-to-moderate systemic hypothermia** 
+  (intense shivering, slurred speech, fumbling/clumsy hands—"the umbles").
+- Hidden Clinical State:
+  1. Mild-to-Moderate Hypothermia: Alert and oriented to person/place (GCS 15), 
+     shivering violently, slurring speech, clumsy hands unable to unbuckle 
+     PFD, pale ice-cold skin, rapid pulse (~112 bpm).
+  2. High risk of "afterdrop" and heart rhythm instability if made to walk/
+     exercise vigorously, rubbed hard, or placed in a hot shower!
+- Baseline Observations (at T+01:30):
+  * Responsiveness: Awake, shivering intensely, slurring words ("I-I'm s-so 
+    c-cold... can't feel my f-fingers...").
+  * Airway & Breathing: Patent airway; slightly rapid breathing (~22/min).
+  * Circulation: Rapid radial pulse (~112 bpm); pale, ice-cold, wet skin.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Gentle Horizontal Care + Wet-Clothing Removal + Core Warming (CRITICAL):
+  * Have his paddling partner **call emergency services** immediately.
+  * Help Nathan gently (avoid rough jostling or making him walk uphill if 
+    dizzy—assist smoothly into your **warm parked vehicle (+21°C / 70°F)** 
+    and recline seat flat/semi-reclined).
+  * **Step-by-Step Rewarming:**
+    1. Unbuckle PFD and **gently cut/remove all soaked wet clothing** (wet 
+       cotton pulls heat away 25× faster than air!).
+    2. Pat skin dry with a towel and **wrap his entire body AND head in dry 
+       warm blankets/coats** (insulate from underneath as well as on top!).
+    3. Apply **wrapped warm chemical heat packs / warm water bottles** strictly 
+       to his **core trunk (chest, armpits, neck, groin)**—never directly on 
+       bare skin (burn risk)!
+    4. Because he is fully awake and alert without nausea/choking, offer 
+       **warm, sweet, non-alcoholic, non-caffeinated sips** (like warm apple 
+       juice or warm sugar water) if available.
+  * **STRICT CONTRAINDICATIONS:** **NEVER rub or massage cold limbs**, **NEVER 
+    give alcohol or caffeine**, and **NEVER put him in a hot bath/shower**!
+- Bystanders: Paddling partner ("Sam") is calm and ready to call emergency 
+  services, bring blankets from your SUV, and flag paramedics at the road.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Clinical Guideline: Canadian Red Cross & AHA/American Red Cross First Aid 
+  Guidelines (Cold-Related Emergencies & Hypothermia).
+- Key Teaching Point: Handle hypothermic victims gently, move to warm shelter, 
+  remove wet clothing, insulate head and body, warm the core trunk only, 
+  and never rub limbs or give alcohol.
