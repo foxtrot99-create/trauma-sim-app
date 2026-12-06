@@ -1,0 +1,66 @@
+SCENARIO 32: ORTHO REHAB TRANSFER / ACUTE CALF DVT & DENIAL OF SYMPTOMS (VAN)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Suburban highway transfer moving a 61-year-old male from a 
+  community rehab lodge to a routine outpatient surgical follow-up clinic 
+  25 minutes away.
+- Weather & Conditions: +16°C (61°F), sunny; +21°C (70°F) inside NEMT van.
+- EMS Response Times: Nearest acute Hospital ER is 8 minutes away; outpatient 
+  orthopedic cast clinic has no emergency CT/ultrasound or anticoagulation.
+- Initial Alert: Halfway to the clinic, you notice the patient rubbing his 
+  swollen, red left calf and wincing—when you ask about it, he snaps irritably: 
+  "Leave my leg alone! My knee replacement was 10 days ago, of course my calf 
+  is swollen and tight! Just take me to the bone doctor's office, I'm not 
+  wasting my day in the ER!"
+- Site Hazards: Pull safely onto a side street / parking lot shoulder to 
+  examine both legs and check full vitals before deciding destination!
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Walter", 61-year-old male wearing loose shorts and t-shirt (10 
+  days post-left total knee replacement; stopped taking his prescribed blood-
+  thinner tablets 4 days ago because they upset his stomach!).
+- Mechanism: Acute **left lower-extremity Deep Vein Thrombosis (DVT)** with 
+  early **micro-pulmonary embolism warning signs** (unilateral swollen, hot, 
+  erythematous left calf + sudden mild pleuritic chest twinge + resting 
+  tachycardia HR 112 + borderline SpO2 92%)—classic NEMT trap where dropping 
+  him off at a routine outpatient cast clinic risks a massive fatal PE!
+- Hidden Clinical State:
+  1. Acute Left Calf DVT & Early PE Warning Signs: Left calf **4 cm larger 
+     in circumference** than right, warm, tender, red; mild pleuritic chest 
+     discomfort on deep breath; resting **HR 112**; **SpO2 92%** on room air.
+  2. **CRITICAL CONTRAINDICATION:** **NEVER rub or massage a suspected DVT 
+     calf** (dislodges the blood clot straight to the lungs and causes fatal 
+     pulmonary embolism!).
+- Baseline Vitals (at T+01:30, pulled onto shoulder):
+  * Mental Status: GCS 15 — alert, defensive, stubborn ("Stop fussing, it's 
+    just surgical swelling!").
+  * Airway & Breathing: Patent airway; RR 22 slightly shallow; **SpO2 92%** 
+    on room air, rising to 98% on nasal cannula / NRB O2.
+  * Circulation: **HR 112 regular (unexplained resting tachycardia!)**; BP 
+    144/86; strong left pedal pulse.
+  * Skin: Left calf noticeably swollen, warm, and red compared to right.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Do-Not-Massage Rule + Calm Persuasion + Acute ER Diversion (CRITICAL):
+  * **Strict Harm Rule:** Tell Walter gently **not to rub or massage his calf** 
+    (rubbing a clot can break it loose into the lungs!).
+  * **Empathetic Persuasion:** Acknowledge his frustration calmly without 
+    arguing ("Walter, I completely understand you want to see your surgeon and 
+    stay out of the ER. Here is what worries me: because you had to stop your 
+    blood thinners, your left calf is hot and swollen, your heart rate is 
+    112, and your oxygen is 92%. An outpatient cast clinic cannot run an 
+    emergency clot scan—if that clot moves to your lungs, it becomes life-
+    threatening. Let's get you straight to the ER so they can check it safely").
+  * **Immediate Care & Disposition:** Keep Walter **resting calmly semi-
+    reclined on the cot** (minimal leg movement—do NOT let him walk!), 
+    administer **Oxygen (4 LPM nasal cannula or NRB)**, contact **dispatch / 
+    medical control**, and **divert to the Acute-Care Hospital ER**!
+- Bystanders: Driving partner ("Sam") is calm and ready to call dispatch 
+  and divert smoothly to the Hospital ER.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- NEMT & Vascular Standard: Post-Operative Deep Vein Thrombosis (DVT) & 
+  Early Pulmonary Embolism Recognition.
+- Key Teaching Point: Unilateral hot, swollen calf + resting tachycardia + 
+  missed anticoagulants after orthopedic surgery signals DVT/PE; never 
+  massage the leg, keep the patient resting, give O2, and divert to the ER.
