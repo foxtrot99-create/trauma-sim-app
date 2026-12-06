@@ -1,0 +1,60 @@
+SCENARIO 46: ELECTRIC HEDGE TRIMMER LEG LACERATION / TOURNIQUET (FRONT YARD)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Residential front yard hedge beside concrete sidewalk.
+- Weather & Conditions: +19°C (66°F), sunny afternoon, dry grass, first-aid 
+  kit (nitrile gloves, gauze pads, roller bandages, CAT windlass tourniquet) 
+  inside your car trunk 10 meters away.
+- EMS Response Times: Local EMS / paramedics are 8 minutes away upon call.
+- Initial Alert: A neighbor shouts from across the hedge: "Help! My brother 
+  dropped the electric hedge trimmer while stepping down off the stool and 
+  it sliced right across his upper thigh—it's bleeding bad!"
+- Site Hazards: Confirm electric hedge trimmer trigger is released, power 
+  cord unplugged / battery removed, and blades completely stopped before 
+  approaching patient. (Brother confirms trimmer unplugged and moved clear.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "caleb", 35-year-old male wearing cargo shorts, t-shirt, and 
+  sneakers.
+- Mechanism: Deep 10 cm jagged laceration across anterior-medial right thigh 
+  from reciprocating trimmer blades, severing a major muscular branch of 
+  the femoral artery.
+- Hidden Injuries:
+  1. Life-threatening arterial hemorrhage from right anterior-medial thigh 
+     (bright-red blood pulsing steadily, >750 mL blood pooling on grass).
+  2. Rapidly developing hemorrhagic shock & presyncope (pale, cold sweat, 
+     lightheadedness).
+- Baseline Observations (at T+01:30):
+  * Responsiveness: Alert, pale, terrified, sitting on grass clutching thigh; 
+    becomes dizzy and confused by T+06:00 if arterial bleeding continues.
+  * Airway & Breathing: Patent airway; rapid breathing (~26/min).
+  * Circulation: Weak, rapid radial pulse (~128 bpm); bright-red blood 
+    spurting/pulsing through his hands.
+  * Skin: Pale, cool, clammy/diaphoretic.
+
+3. PROGRESSION & DETERIORATION RULES:
+- High-and-Tight Tourniquet Priority (CRITICAL):
+  * Have the brother call emergency services immediately on speakerphone and 
+    fetch your first-aid kit.
+  * Put on nitrile gloves, lay Caleb flat supine on the grass (prevents 
+    fainting), and apply firm direct pressure with sterile gauze pads.
+  * Because direct pressure fails to control high-pressure femoral branch 
+    arterial bleeding, responder MUST apply a **commercial windlass tourniquet 
+    (CAT)** high and tight on the right upper thigh (at least 5–8 cm / 2–3 
+    inches above the wound, avoiding the groin crease/hip joint) and tighten 
+    the windlass until bright-red bleeding stops completely; note exact 
+    application time!
+- Untreated Hemorrhage Timer: Without tourniquet application within 6 
+  minutes, Caleb becomes unresponsive from severe blood loss by T+07:30.
+- Shock Care: Secure sterile dressing over the wound once bleeding stops, 
+  cover Caleb with a blanket/jacket to maintain body warmth, and reassure 
+  until paramedics arrive.
+- Bystanders: Brother ("Ethan") is shaken but cooperative—assign him to 
+  call emergency services, bring your car kit/blanket, and flag EMS at street.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Clinical Guideline: Canadian Red Cross & AHA/American Red Cross Stop the 
+  Bleed / First Aid Guidelines (Life-Threatening Extremity Hemorrhage).
+- Key Teaching Point: When direct pressure fails to stop severe arterial 
+  thigh bleeding, apply a windlass tourniquet high and tight proximal to 
+  the wound immediately, lay the patient flat, and keep warm.
