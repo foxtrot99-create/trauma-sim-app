@@ -1,0 +1,65 @@
+SCENARIO 23: MARCELLUS SHALE FRAC BLENDER HOSE WHIP / FEMUR FRACTURE (WASHINGTON, PA)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Multi-well hydraulic fracturing pad near Washington, Pennsylvania.
+- Weather & Conditions: 38°F (3°C), misty rain, muddy gravel pad beside 
+  frac chemical blender truck and hydration unit.
+- EMS Response Times: Washington County ground ALS is 14 minutes away upon 
+  calling emergency services.
+- Initial Alert: Frac supervisor yells over site radio: "Site Medic to the 
+  Blender! 4-inch slurry transfer hose blew off the camlock fitting—whipped 
+  right across a chemical operator's leg and knocked him onto the mud!" 
+  Medic starts 50 yards away in heated mobile medical unit.
+- Site Hazards: Blender discharge pumps must be shut down, pressure bled to 
+  zero, and electrical power locked out before medic steps beside manifold. 
+  (Frac supervisor confirms pumps shut down and line depressurized.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Tyler", 28-year-old male frac operator wearing wet FR coveralls, 
+  hard hat (chinstrap held), safety glasses, and steel-toe rubber boots.
+- Mechanism: Unrestrained 4-inch pressurized slurry transfer hose whipped 
+  violently when a camlock coupling parted, striking the worker's left mid-
+  thigh and knocking him down onto gravel.
+- Hidden Injuries:
+  1. Closed displaced fracture of left mid-shaft femur with severe internal 
+     thigh hematoma (~900 mL occult blood loss; swollen, tense, shortened, 
+     externally rotated left thigh; intact distal dorsalis pedis pulse!).
+  2. Pelvic ring intact/stable on gentle assessment (no pelvic pain/instability).
+  3. Decompensating Class II–III hemorrhagic shock + 38°F (3°C) wet cold stress.
+- Baseline Vitals (at T+01:30):
+  * Mental Status: GCS 15 — alert, pale, shivering, screaming in agonizing 
+    10/10 left thigh pain.
+  * Airway & Breathing: Patent airway; RR 26 rapid; SpO2 95% on room air, 
+    rising to 99% on 15 LPM NRB.
+  * Circulation: HR 128 weak/rapid; BP 96/60 initially, dropping to 82/48 
+    by T+08:30 if femur is not realigned/immobilized.
+  * Skin: Pale, wet, cold, diaphoretic.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Femur Traction Splint Priority + Hypothermia Prevention (CRITICAL):
+  * Verify pelvis is stable first (pelvic ring intact!), check baseline distal 
+    **left pedal pulse and CMS**, and apply a **commercial traction splint 
+    (Sager or Hare)** to pull mechanical inline traction on the isolated 
+    closed mid-shaft femur fracture! Pulling traction realigns bone ends, 
+    relieves excruciating spasm pain, and decreases thigh compartment volume 
+    to tamponade internal bleeding!
+  * **Re-check distal left pedal pulse and CMS immediately after applying 
+    traction!**
+  * Extricate via scoop stretcher out of the 38°F rain into the **heated 
+    medical trailer (70°F / 21°C)**, remove wet outer gear, wrap in **warm 
+    blankets**, administer **15 LPM NRB O2**, and hand off to Washington ALS.
+- Bystanders: Frac supervisor ("Dan") and equipment operator ("Jake") are calm 
+  and ready to hold manual ankle traction while you apply the splint and 
+  carry the scoop stretcher.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: November 2020 — Hydraulic fracturing wellsite, Marcellus 
+  Shale, southwestern PA.
+- Official Reference: U.S. OSHA Fatality and Catastrophe Investigation 
+  Summary (Pressurized Frac Transfer Hose Whip Injury).
+- What Actually Happened: During well-stimulation pumping operations, a 
+  camlock hose connection failed under pressure, causing the hose to whip 
+  and strike a worker's upper leg.
+- Actual Real-World Outcome: The worker survived with a fractured femur 
+  following rapid traction splinting, warming, and trauma surgery in 
+  Pittsburgh. OSHA mandated whip-check safety cables on all camlock hoses.
