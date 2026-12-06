@@ -1,0 +1,69 @@
+SCENARIO 64: PUMPJACK WALKWAY FALL / SPINAL CORD INJURY (STETTLER, AB)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Single-well oil battery lease near Stettler, Alberta.
+- Weather & Conditions: -10°C, sunny, icy steel service platform 3.2m 
+  above frozen gravel pad beside an operating pumpjack.
+- EMS Response Times: Ground ALS out of Stettler is 19 minutes away.
+- Initial Alert: Lease operator calls on site radio: "Medic to Well 14-22! 
+  Millwright slipped off the Samson post ladder—fell about 10 feet onto 
+  the concrete pad! He says he can't feel his legs!" Medic starts 50m away.
+- Site Hazards: Pumpjack electric motor/engine MUST be locked out with brake 
+  set and horsehead/counterweights secured in a safe neutral position before 
+  medic approaches wellhead pad. (Operator confirms brake set and power 
+  locked out when requested.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Wayne", 49-year-old male millwright wearing winter FR parka, 
+  insulated bibs, hard hat (cracked on back), and winter boots.
+- Mechanism: While descending an icy steel access ladder on a pumpjack 
+  frame without fall arrest, worker lost grip and fell 3.2 meters backward, 
+  striking his upper thoracic spine and back of head on the concrete wellhead 
+  pad.
+- Hidden Injuries:
+  1. Unstable T6–T7 thoracic vertebral fracture-dislocation with acute 
+     spinal cord injury (complete loss of motor function and sensation below 
+     nipple line / T6 dermatome).
+  2. Developing neurogenic shock (loss of sympathetic vascular tone below 
+     T6 causing hypotension WITHOUT compensatory tachycardia—warm, flushed 
+     skin below injury level and bradycardia/normal HR).
+  3. Mild occipital scalp laceration (3 cm, minimal oozing) + hypothermia risk.
+- Baseline Vitals (at T+02:00):
+  * Mental Status: Alert, oriented, calm but frightened because he cannot 
+    move or feel his legs (GCS 15).
+  * Airway: Patent.
+  * Breathing: RR 22 diaphragmatic/abdominal breathing (intercostal paralysis 
+    below T6); SpO2 94% on room air, rising to 99% on 15 LPM NRB.
+  * Circulation: HR 58 regular (neurogenic bradycardia—classic trap vs. 
+    hemorrhagic shock!); BP 86/52 (vasodilatory hypotension).
+  * Skin: Cool/pale above chest, paradoxically warm and dry on lower body; 
+    rapidly losing core heat in -10°C air.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Neurogenic Shock & Spinal Motion Restriction (CRITICAL):
+  * Maintain strict full-body spinal motion restriction (manual C-spine 
+    stabilization, rigid collar, scoop stretcher lift with minimal log-roll 
+    onto padded backboard/cot).
+  * Recognize neurogenic shock (hypotension + low/normal HR + warm dry skin 
+    + sensory/motor level at T6), administer 15 LPM NRB O2, elevate legs 
+    slightly on board if tolerated, and aggressively prevent hypothermia 
+    inside warm MTC (+21°C) because spinal cord injury destroys temperature 
+    regulation (poikilothermia).
+- Deterioration Timer: Leaving patient on frozen concrete pad in -10°C air 
+  beyond T+07:00 drops core temperature and worsens bradycardia (HR 46, BP 
+  74/42). Alert Stettler ALS early for atropine/vasopressor and IV fluid 
+  support.
+- Bystanders: Lease operator ("Dave") and helper ("Rob") are calm and ready 
+  to hold C-spine, bring scoop stretcher/blankets, and flag ALS at gate.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: December 2019 — Oilfield wellsite near Stettler, Alberta.
+- Official Reference: Alberta OHS Incident Investigation Summary & Energy 
+  Safety Canada Alert (Pumpjack Service Ladder Fall).
+- What Actually Happened: A maintenance worker climbing down an icy pumpjack 
+  service ladder slipped and fell ~3 meters onto the concrete base, 
+  sustaining a severe thoracic spine injury.
+- Actual Real-World Outcome: The worker survived with incomplete paraplegia 
+  following strict spinal immobilization, hypothermia prevention, and air 
+  transport to Calgary trauma/spine surgery. Regulators mandated fall-arrest 
+  systems and non-slip ladder rungs on pumpjacks.
