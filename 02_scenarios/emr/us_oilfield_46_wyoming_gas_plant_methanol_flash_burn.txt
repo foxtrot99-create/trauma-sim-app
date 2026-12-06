@@ -1,0 +1,71 @@
+SCENARIO 46: WYOMING GAS PROCESSING PLANT METHANOL FLASH FIRE (ROCK SPRINGS, WY)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Natural gas processing plant hydrate-injection skid near Rock 
+  Springs, Wyoming.
+- Weather & Conditions: 14°F (-10°C), brisk wind, snow-covered pad beside 
+  methanol injection pump skid and catalytic heater enclosure.
+- EMS Response Times: Sweetwater County ground ALS out of Rock Springs is 
+  18 minutes away upon calling emergency services; air medical 25 minutes.
+- Initial Alert: Plant operator yells over site radio: "Site Medic to Skid 4! 
+  Methanol tubing split near the catalytic heater—invisible flame flashed 
+  on an operator's jacket, face, and hands! He rolled in the snow to put it 
+  out!" Medic starts 50 yards away in heated mobile medical trailer.
+- Site Hazards: Methanol pump and catalytic heater fuel valve must be shut 
+  off, unit isolated, and 4-gas LEL/H2S monitor verified 0% before medic 
+  approaches skid. (Operator confirms heater/pump shut off and patient 25 
+  yards upwind near medical trailer.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Wyatt", 33-year-old male gas plant operator wearing charred/damp 
+  winter FR parka (methanol burns with a nearly invisible pale-blue flame!), 
+  charred leather gloves, hard hat, and insulated boots.
+- Mechanism: Ruptured 1/4-inch stainless methanol line sprayed pressurized 
+  methanol onto a hot catalytic heater housing, igniting a flash flame 
+  across the worker's face, neck, anterior chest, and bilateral hands/wrists.
+- Hidden Injuries:
+  1. Partial-thickness (2nd-degree) and focal full-thickness (3rd-degree) 
+     thermal burns to face, ears, neck, upper chest, and bilateral hands/wrists 
+     (~17% TBSA; blistered erythematous skin, singed facial hair).
+  2. Acute upper airway thermal inhalation burn (hoarse raspy voice, dry 
+     cough, carbonaceous nasal soot—high risk of progressive glottic edema!).
+  3. Severe hypothermia risk (14°F / -10°C ambient air + snow-soaked outerwear).
+- Baseline Vitals (at T+01:30):
+  * Mental Status: GCS 15 — alert, agitated, coughing hoarsely, severe burning 
+    pain in hands and face.
+  * Airway & Breathing: **Threatened airway** — hoarse raspy voice + soot + 
+    singed nasal hairs; **RR 28 shallow**; SpO2 91% on room air, rising to 
+    98% on 15 LPM NRB.
+  * Circulation: HR 132 regular; BP 146/88.
+  * Skin: Blistering burns on face, neck, chest, and hands; shivering violently 
+    in 14°F (-10°C) wind.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Early Airway Intubation Alert + Warm Dry Burn Care (CRITICAL):
+  * Move Wyatt immediately inside your **heated medical trailer (72°F / 22°C)** 
+    with heater on max!
+  * **Airway Priority:** Position Wyatt **semi-upright (30–45 degrees)** to 
+    ease airway edema, immediately administer **15 LPM NRB O2**, keep suction 
+    powered on, and **notify emergency services / Rock Springs ALS / Air Medical immediately 
+    for emergent endotracheal intubation** before laryngeal edema closes the airway!
+  * **Burn & Hypothermia Rules:** Gently cut away wet/charred coveralls and 
+    gloves (cut around any adhered cloth—never peel off!), remove watch and 
+    rings from burned hands immediately before swelling starts, and cover 
+    burns with **dry sterile burn sheets and warm dry blankets** (**NEVER 
+    apply cold water or wet dressings in 14°F weather on a 17% TBSA burn!**).
+- Deterioration Timer: Without early ALS airway alert and high-flow O2 by 
+  T+06:00, Wyatt develops loud inspiratory stridor and hypoxia (SpO2 80%).
+- Bystanders: Plant operator ("Hank") and gauger ("Cole") are calm and ready 
+  to fetch burn sheets/blankets and clear helicopter landing zone.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: January 2020 — Natural gas processing facility, Green 
+  River Basin, WY.
+- Official Reference: U.S. OSHA Fatality and Catastrophe Investigation 
+  Summary (Methanol Injection Line Flash Fire).
+- What Actually Happened: During cold-weather hydrate prevention operations, 
+  a pressurized methanol line leaked near a catalytic heater, igniting a 
+  flash fire that burned an operator's upper body and airway.
+- Actual Real-World Outcome: Immediate snow extinguishment, warm shelter 
+  burn care, emergent paramedic intubation, and air evacuation to Salt Lake 
+  City burn unit resulted in full survival.
