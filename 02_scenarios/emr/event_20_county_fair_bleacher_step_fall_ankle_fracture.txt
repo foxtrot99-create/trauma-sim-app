@@ -1,0 +1,60 @@
+SCENARIO 20: COUNTY FAIR BLEACHER STEP FALL / OPEN ANKLE FRACTURE (ARENA)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Outdoor county fair livestock/tractor-pull aluminum bleachers 
+  bottom walkway.
+- Weather & Conditions: +21°C (70°F), sunny afternoon, packed dirt apron 
+  beside aluminum grandstand stairs; medical golf cart 20 meters away.
+- EMS Response Times: Municipal ground ALS is 10 minutes away upon call.
+- Initial Alert: Fairground usher waves you over from the grandstand exit: 
+  "Medic to Grandstand B! Woman missed the bottom bleacher step and twisted 
+  her ankle badly—the bone poked right through her skin!"
+- Site Hazards: Clear departing spectators away from the bottom bleacher 
+  steps so nobody trips over the patient.
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Melissa", 41-year-old female wearing t-shirt, jeans, and low-top 
+  sneakers (right ankle visibly deformed at 45-degree angle with a 3 cm open 
+  laceration over the medial malleolus and exposed bone tip).
+- Mechanism: High-force inversion/eversion ankle injury stepping off a high 
+  metal bleacher step, causing an open fracture-dislocation of the right ankle.
+- Hidden Injuries:
+  1. Open fracture-dislocation of right distal tibia/fibula (ankle) with 
+     moderate venous oozing (~200 mL) and **compromised distal foot perfusion** 
+     (right foot is pale, cool, with sluggish capillary refill >4 seconds and 
+     faint/absent dorsalis pedis pulse!).
+  2. No head or neck impact (caught herself on bleacher rail as she sat down; 
+     alert, oriented, denies head/neck/back pain).
+- Baseline Vitals (at T+01:30):
+  * Mental Status: GCS 15 — alert, pale, anxious, grimacing in severe 9/10 
+    right ankle pain.
+  * Airway & Breathing: Patent airway; RR 22 rapid from pain; SpO2 97% on 
+    room air.
+  * Circulation: HR 116 regular; BP 136/84; **right foot pale and cool with 
+    faint/absent pedal pulse**.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Open Fracture + Vascular Compromise + Splinting Rules (CRITICAL):
+  * Don nitrile gloves, control venous oozing around the open ankle wound 
+    with **moist sterile saline gauze dressings** (do NOT push protruding 
+    bone ends back inside the wound!).
+  * Check baseline distal circulation, sensation, and movement (CMS) in the 
+    right toes/foot, and recognize the **pale, cool foot with diminished pulse** 
+    as an urgent vascular/orthopedic emergency requiring **municipal ALS 
+    transport**!
+  * **Splinting Rule:** Because EMR scope does not permit forceful reduction 
+    of an open fracture-dislocation in the field, **splint the ankle gently 
+    in the exact position found** using a padded pillow splint or vacuum 
+    splint, re-check distal CMS immediately after splinting, keep Melissa 
+    warm with a blanket to prevent vasospasm/shock, and hand off to ALS.
+- Bystanders: Fair usher ("Sam") and Melissa's husband ("Mark") are calm and 
+  ready to hold the pillow splint steady, bring medical cart/blankets, and 
+  flag municipal ALS at the fair gate.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Event Medicine & Orthopedic Trauma Standard: Open Ankle Fracture-Dislocation 
+  & Neurovascular Assessment.
+- Key Teaching Point: Cover open fractures with moist sterile dressings without 
+  pushing bone back in, check distal circulation/sensation before and after 
+  splinting, splint in the position found, and expedite ALS transport when 
+  distal perfusion is compromised.
