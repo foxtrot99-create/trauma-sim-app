@@ -1,0 +1,61 @@
+SCENARIO 50: HOLIDAY FIREWORKS EXIT CROWD SURGE / PEDIATRIC HUMERUS FRACTURE
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Waterfront park pedestrian bridge exit ramp right after holiday 
+  fireworks finale.
+- Weather & Conditions: +16°C (61°F), night, well-lit paved park pathway; 
+  dedicated event medical post 40 meters away; municipal ALS 8 minutes away.
+- Initial Alert: Event crowd-management supervisor calls on medical radio: 
+  "Event Medic to North Bridge Exit! Crowd surged leaving the fireworks—a 
+  7-year-old boy got knocked down and stepped on, his left upper arm is 
+  swollen and crooked, and his hand is cold and pale!"
+- Site Hazards: Have event security/marshals set up a protective cordon to 
+  divert departing crowd flow away from the patient on the paved pathway. 
+  (Security lead confirms crowd diverted cleanly.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Noah", 7-year-old boy (~25 kg / 55 lbs) wearing hoodie and jeans, 
+  sitting on the paved path supported by his father, cradling his deformed 
+  left upper arm/elbow.
+- Mechanism: Blunt crush/fall force during crowd surge caused a displaced 
+  left distal humerus / supracondylar fracture with **brachial artery 
+  compromise** (left hand pale, cool, capillary refill >4 seconds, faint/
+  absent radial pulse!).
+- Hidden Injuries:
+  1. Closed displaced left distal humerus fracture with acute **neurovascular 
+     compromise** (pale, cool left hand, absent radial pulse, tingling fingers).
+  2. Minor right knee scrape (minimal oozing); alert, oriented, denies head 
+     or neck pain (father caught his head as he fell).
+- Baseline Vitals (at T+01:30):
+  * Mental Status: GCS 15 — awake, crying in severe 9/10 left arm pain, 
+    alert and oriented.
+  * Airway & Breathing: Patent airway; RR 26 rapid from pain/crying; SpO2 
+    98% on room air.
+  * Circulation: Strong right radial pulse (~124 bpm); **left hand pale and 
+    cool with absent radial pulse**.
+  * Skin: Warm centrally; left hand cold and pale.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Vascular Compromise + Splint-in-Position-Found Rules (CRITICAL):
+  * Check distal **circulation, sensation, and movement (CMS)** in the left 
+    hand immediately and recognize the **pale, cool, pulseless hand** as a 
+    time-critical limb-threatening vascular emergency!
+  * **STRICT CONTRAINDICATIONS:** DO NOT attempt to straighten or pull 
+    traction on the deformed upper arm/elbow in the field, and DO NOT place 
+    ice directly over a pulseless hand/arm (worsens vasospasm!).
+  * **Correct Immobilization:** **Splint the left upper arm and elbow gently 
+    in the exact position found** using padded moldable/cardboard splints, 
+    pillows/blanket padding, and a supportive sling-and-swathe; **re-check 
+    distal CMS immediately after splinting**; keep Noah warm with a blanket; 
+    and **call municipal ALS immediately for urgent pediatric trauma/orthopedic 
+    hospital transport**!
+- Bystanders: Father ("Mark") is anxious—reassure him calmly, keep him 
+  comforting Noah while you splint, and have event marshal ("Sam") guide ALS 
+  through the park exit barrier.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Event Medicine & Pediatric Orthopedic Trauma Standard: Supracondylar 
+  Humerus Fracture with Vascular Compromise.
+- Key Teaching Point: Always assess distal perfusion beyond pediatric arm/
+  elbow fractures, splint in the position found without straightening, avoid 
+  ice on pulseless limbs, and expedite ALS transport immediately.
