@@ -1,0 +1,64 @@
+SCENARIO 38: PEDIATRIC COMPLEX-CARE TRANSFER / G-TUBE DISLODGEMENT (VAN)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Suburban highway transfer moving a 6-year-old boy with cerebral 
+  palsy and a feeding gastrostomy tube (G-tube) from a specialty clinic back 
+  home (18 minutes away), with his anxious mother riding beside him.
+- Weather & Conditions: +15°C (59°F), sunny; +21°C (70°F) inside NEMT van.
+- EMS Response Times: Originating pediatric hospital ER is 10 minutes behind 
+  you; municipal ALS is 8 minutes away.
+- Initial Alert: While adjusting her son's lap belt, the mother accidentally 
+  snags his feeding tube extension—the **balloon G-tube button pops completely 
+  out** onto his shirt, and the mother gasps in panic: "Oh my God, his feeding 
+  tube came all the way out! Is he going to bleed to death?! Should I shove 
+  it back in?!"
+- Site Hazards: Have driving partner pull safely onto a wide shoulder / 
+  parking lot so you can inspect the abdominal stoma calmly and cleanly!
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Ethan", 6-year-old male (~20 kg / 44 lbs) wearing soft t-shirt 
+  and sweatpants (non-verbal baseline cerebral palsy, smiles/coos when calm; 
+  mature healed abdominal gastrostomy stoma with zero active bleeding—only 
+  minimal clear gastric fluid ooze!).
+- Mechanism: Accidental traction pulled out a mature balloon gastrostomy 
+  tube—**NOT a life-threatening hemorrhage**, but a **time-sensitive stoma 
+  patency issue** because a mature G-tube tract can begin narrowing/closing 
+  within **1 to 4 hours** if not replaced promptly at the hospital!
+- Hidden Clinical State:
+  1. Dislodged Mature Gastrostomy Tube: Clean, round abdominal stoma on left 
+     upper quadrant with minimal clear fluid oozing (zero arterial/venous 
+     bleeding), stable vitals (**HR 102**, **RR 20**, **SpO2 98%**, **Temp 
+     36.9°C / 98.4°F**), comfortable when reassured.
+  2. **CRITICAL CONTRAINDICATIONS:** Under EMR scope, **DO NOT forcefully jam 
+     a blown/unlubricated tube back into the abdominal wall** (risks creating 
+     a false tract into the peritoneal cavity!), and do NOT pour liquids/feeds 
+     into the open stoma!
+- Baseline Vitals (at T+01:30, pulled onto shoulder):
+  * Mental Status: Alert at baseline, calm once mother is reassured.
+  * Airway & Breathing: Patent airway; RR 20; SpO2 98% on room air.
+  * Circulation: HR 102 regular; BP 102/64; Temp 36.9°C (98.4°F).
+  * Skin: Warm, dry, normal color; minimal clear moisture at abdominal stoma.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Calm Parent Reassurance + Sterile Stoma Dressing + Hospital ER Return (CRITICAL):
+  * **Reassurance:** Calm the mother immediately ("Take a deep breath—Ethan 
+    is completely safe, he is not bleeding, and his breathing and vital signs 
+    are totally normal. G-tube tracts can start tightening up within a couple 
+    of hours, so we just need to cover it cleanly and bring him right back 
+    to the hospital ER so they can slip a fresh tube in smoothly").
+  * **Stoma Care:** Put on nitrile gloves, gently blot any gastric moisture 
+    around the stoma skin, cover the stoma opening cleanly with a **sterile 
+    gauze dressing secured lightly with paper tape** (protects skin and 
+    clothes from gastric fluid), bag the dislodged G-tube button cleanly to 
+    show the ER team (so they know the exact French size and shaft length!), 
+    and **contact dispatch / return smoothly to the Pediatric Hospital ER**!
+- Bystanders: Mother ("Sarah") is relieved and cooperative once explained 
+  clearly; driving partner ("Dan") contacts dispatch and returns to the ER.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- NEMT & Pediatric Complex-Care Standard: Dislodged Gastrostomy Tube (G-Tube) 
+  Management.
+- Key Teaching Point: Reassure caregivers calmly, do not forcefully reinsert 
+  a dislodged G-tube into a potentially tight tract, dress the stoma with 
+  sterile gauze, bring the dislodged device for sizing, and return promptly 
+  to the ER before the tract narrows.
