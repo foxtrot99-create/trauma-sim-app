@@ -1,0 +1,59 @@
+SCENARIO 37: COMMUNITY PARADE SPECTATOR COMPLETE HEART BLOCK SYNCOPE (CURB)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Shaded concrete sidewalk along downtown community summer parade 
+  route.
+- Weather & Conditions: +22°C (72°F), sunny morning, crowd behind metal 
+  barricades; dedicated event ALS ambulance staged 1 block away (3 mins).
+- Initial Alert: Parade marshal flags down your bike/foot medic team: 
+  "Event Medic to 4th Avenue! An older gentleman watching the parade just 
+  went pale and fainted onto his folding lawn chair—he's awake now, but 
+  he looks grey and says he feels like he's going to pass out again!"
+- Site Hazards: Clear parade spectators back 3 meters for air and access; 
+  keep parade lane open for ambulance entry.
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Arthur", 78-year-old male wearing short-sleeve collared shirt, 
+  slacks, and walking shoes (takes blood pressure medication; no chest pain, 
+  sudden unheralded syncope without prodrome).
+- Mechanism: Sudden **third-degree (complete) AV heart block** causing 
+  severe symptomatic bradycardia (**HR 34 bpm**), profound hypotension 
+  (**BP 78/44**), and recurrent cerebral hypoperfusion syncope!
+- Hidden Clinical State:
+  1. Symptomatic Third-Degree (Complete) Heart Block: Slow, regular, weak 
+     radial/carotid pulse (**HR 34 bpm**), hypotension (**BP 78/44**), pale 
+     cool diaphoretic skin, dizziness/lightheadedness when upright, and 
+     high risk of recurrent Stokes-Adams syncope or asystolic arrest!
+  2. Blood Glucose normal (**5.7 mmol/L / 103 mg/dL**), FAST stroke screen 
+     negative (symmetrical face/grip).
+- Baseline Vitals (at T+01:30):
+  * Mental Status: GCS 14 (E4 V4 M6) — alert when laid flat, immediately 
+    becomes dizzy and fades toward syncope if sat upright!
+  * Airway & Breathing: Patent airway; RR 20; SpO2 93% on room air, rising 
+    to 98% on 15 LPM NRB.
+  * Circulation: **HR 34 regular (profound bradycardia!)**; **BP 78/44 
+    (cardiogenic hypotension!)**.
+  * Skin: Pale, cool, clammy/diaphoretic.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Supine Positioning + Pad Readiness + Immediate ALS Intercept (CRITICAL):
+  * **Positioning Trap:** Do NOT sit Arthur upright in his lawn chair or 
+    try to walk him to the medical tent! Keeping a HR 34 / BP 78/44 patient 
+    upright causes immediate cerebral hypoperfusion syncope at T+04:00!
+  * Immediately transfer Arthur **flat supine** onto a cot/blanket on the 
+    shaded sidewalk (elevate legs slightly if tolerated), administer **15 LPM 
+    NRB O2**, apply **AED / cardiac monitor pads proactively** (ready for 
+    transcutaneous pacing by ALS or immediate CPR/defibrillation if arrest 
+    occurs), check blood glucose (5.7 mmol/L), and call **on-site ALS 
+    immediately for emergent 12-lead ECG, atropine, and transcutaneous pacing**!
+- Bystanders: Parade marshal ("Greg") and Arthur's wife ("Eleanor") are 
+  present—Eleanor confirms he has a history of heart rhythm trouble and 
+  never complained of dizziness before today.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Event Medicine & Cardiology Standard: Symptomatic Bradycardia & Complete 
+  Heart Block Syncope.
+- Key Teaching Point: Unheralded syncope in an older adult with HR <40 bpm 
+  and hypotension is a life-threatening cardiac conduction emergency; keep 
+  flat supine, give high-flow O2, apply monitor/AED pads, and summon ALS 
+  immediately.
