@@ -1,0 +1,73 @@
+SCENARIO 58: VACUUM TRUCK SOUR WATER H2S KNOCKDOWN (DRAYTON VALLEY, AB)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Produced water disposal / tank farm battery near Drayton Valley, AB.
+- Weather & Conditions: -3°C, calm wind (0–5 km/h — gas pooling hazard!), 
+  snow-covered gravel pad beside vacuum truck and production tank.
+- EMS Response Times: Ground ALS out of Drayton Valley is 21 minutes away.
+- Initial Alert: Battery operator yells over site channel: "Man down! H2S 
+  alarm going off by the vac truck—driver collapsed near the rear manifold!" 
+  Medic starts inside MTC parked 80 meters upwind.
+- Site Hazards (LETHAL TRAP): High concentration H2S gas plume (>100 ppm) 
+  pooling in calm -3°C air around vacuum truck rear valves. Medic MUST NOT 
+  approach without SCBA / supplied-air breathing apparatus! If medic enters 
+  without SCBA, medic is immediately incapacitated (scenario failure). 
+  Battery operator ("Dave") and partner wear SCBAs, shut truck/tank valves, 
+  and drag driver 60m upwind to clean air within 2 minutes when directed.
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Shane", 39-year-old male vacuum truck driver wearing winter FR 
+  coveralls, personal H2S monitor (clipping/screaming alarm), hard hat, 
+  and rubber boots.
+- Mechanism: While disconnecting a suction hose from a sour produced-water 
+  tank without proper venting/SCBA, a pocket of high-concentration hydrogen 
+  sulfide (H2S) gas vented directly into the driver's breathing zone, 
+  causing acute "knockdown" (cellular asphyxiation).
+- Hidden Injuries:
+  1. Acute H2S neurotoxicity / cellular hypoxia (unresponsive GCS 6 on 
+     extrication, apneic/agonal gasps initially, rapidly improving once 
+     removed to fresh air and ventilated with 100% O2).
+  2. H2S-induced acute chemical conjunctivitis ("gas eye" — severe tearing, 
+     photophobia, corneal irritation) and bronchial irritation (coughing, 
+     raspy breathing).
+  3. Mild frontal scalp contusion from collapsing onto gravel pad.
+- Baseline Vitals (at T+02:00, once dragged 60m upwind to clean zone):
+  * Mental Status: Unresponsive GCS 6 (E1 V1 M4) initially; begins groaning 
+    and stirring (GCS 10) within 3–4 minutes of high-flow 100% O2 ventilation 
+    if airway is managed promptly.
+  * Airway: Snoring tongue obstruction while unresponsive (requires C-spine 
+    precautions, jaw thrust, suction, and OPA/NPA).
+  * Breathing: RR 6 shallow/agonal initially; SpO2 78% on room air, rising 
+    to 96% once ventilated with BVM + 15 LPM O2.
+  * Circulation: HR 134 irregular initially, settling to 112 sinus tach with 
+    oxygenation; BP 104/66.
+  * Skin: Cyanotic lips/nailbeds initially, flushing pink with BVM O2; 
+    cold from snow contact.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Scene Safety & Airway Priority: First priority is upwind staging and 
+  SCBA rescue by trained site crew (never enter hot zone without SCBA). 
+  Once in clean zone, strip/bag H2S-saturated outer coveralls to prevent 
+  off-gassing inside the enclosed MTC, open airway with jaw thrust + OPA, 
+  and assist ventilations via BVM at 100% O2 (10–12 breaths/min).
+- Untreated Hypoxia Timer: Without BVM 100% O2 ventilation within 4 minutes 
+  of extrication, patient progresses to hypoxic cardiac arrest at T+07:00.
+- Eye & Pulmonary Care: Once airway/breathing stabilize and patient wakes 
+  up coughing with burning eyes, irrigate eyes with sterile saline and 
+  keep on 15 LPM NRB O2 in warm MTC (+21°C) for ALS transfer (delayed 
+  pulmonary edema risk).
+- Bystanders: Battery operators ("Dave" and "Mark") have SCBAs on their 
+  truck and are ready to execute hot-zone snatch rescue and bring bags.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: November 2019 — Sour oilfield battery near Drayton 
+  Valley, Alberta.
+- Official Reference: Alberta OHS Incident Investigation Summary & Energy 
+  Safety Canada Alert (Vacuum Truck Sour Water H2S Exposure).
+- What Actually Happened: A vacuum truck driver loading sour produced water 
+  was exposed to a sudden release of H2S gas at the rear manifold and 
+  collapsed near the truck.
+- Actual Real-World Outcome: Coworkers wearing SCBAs rescued the driver 
+  upwind and initiated oxygen/resuscitation, resulting in full survival 
+  after hospital observation. Regulators reinforced mandatory SCBA use 
+  during sour hose connections and upwind staging.
