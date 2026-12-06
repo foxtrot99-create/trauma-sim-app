@@ -1,0 +1,75 @@
+SCENARIO 70: HEAVY FORKLIFT REVERSING RUN-OVER / CRUSH (NISKU, AB)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Oilfield pipe & equipment laydown yard in Nisku, Alberta.
+- Weather & Conditions: +3°C, overcast, wet packed gravel yard beside 
+  flatbed semi-trailer and 16,000-lb pneumatic-tire yard forklift.
+- EMS Response Times: Ground ALS out of Leduc / Edmonton South is 12 minutes 
+  away.
+- Initial Alert: Yard dispatcher yells on radio: "Medic to North Rack 3! 
+  Forklift backed over a swamper's leg and hip! Driver stopped right away—
+  worker is pinned under the rear steer tire!" Medic starts 45m away at 
+  site office.
+- Site Hazards: Forklift transmission MUST be in neutral/park with parking 
+  brake set, forks lowered to ground, engine shut off, and front wheels 
+  chocked BEFORE using a heavy-duty hydraulic jack + timber cribbing to 
+  lift the rear steer axle off the patient's leg. (Yard supervisor and 
+  heavy mechanic jack and crib rear axle clear within 2.5 minutes when 
+  directed.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Logan", 25-year-old male yard swamper wearing high-vis parka, 
+  jeans, hard hat, and steel-toe boots (pinned under rear forklift tire for 
+  ~4 minutes until jacked/cribbed free).
+- Mechanism: While spotting a flatbed load in a noisy laydown yard, worker 
+  stepped into the blind spot of a reversing 16,000-lb forklift; rear steer 
+  tire knocked him down and rolled onto his right lower leg, knee, and 
+  right hip/pelvis before stopping.
+- Hidden Injuries:
+  1. Severe degloving / open crush injury to right lower leg with open 
+     tibial fracture and brisk arterial/venous hemorrhage (~700 mL blood 
+     loss into gravel).
+  2. Unstable right lateral-compression pelvic fracture with retroperitoneal 
+     internal bleeding.
+  3. Decompensating Class III hemorrhagic shock.
+- Baseline Vitals (at T+02:00, as rear tire is lifted clear):
+  * Mental Status: Alert, pale, screaming in severe leg and hip pain 
+    (GCS 15); becomes dizzy and confused (GCS 12) by T+08:00 without 
+    tourniquet and pelvic binder.
+  * Airway: Patent.
+  * Breathing: RR 28 rapid/shallow; SpO2 94% on room air, rising to 99% on 
+    15 LPM NRB.
+  * Circulation: HR 134 thready/rapid; BP 88/54 initially, dropping to 72/44 
+    by T+08:00 without hemorrhage control.
+  * Skin: Pale, cool, diaphoretic.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Dual Hemorrhage Control Priority (CRITICAL):
+  1. Immediately apply a CAT tourniquet high and tight on the right thigh 
+     (proximal to the crushed lower leg/knee) to stop external arterial 
+     bleeding from the open tibia/degloving wound.
+  2. Simultaneously apply a commercial pelvic binder centered over the 
+     greater trochanters (hips) and bind knees/ankles together to tamponade 
+     internal pelvic bleeding.
+- Traction Splint Contraindication: DO NOT apply a traction splint (both 
+  unstable pelvic fracture and severe lower-leg crush are strict 
+  contraindications to traction splinting).
+- Shock & Extrication: Scoop stretcher lift (minimal log-roll), 15 LPM NRB 
+  O2, active warming blankets in heated MTC/office, and immediate ALS/trauma 
+  transfer.
+- Bystanders: Yard supervisor ("Bill"), heavy mechanic ("Frank"), and 
+  forklift driver ("Kevin") are available to crib/jack the forklift safely, 
+  assist with scoop stretcher, and guide ALS in from Spine Road.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: November 2020 — Industrial pipe/equipment yard in Nisku, AB.
+- Official Reference: Alberta OHS Incident Investigation Summary & Safety 
+  Bulletin (Reversing Forklift Pedestrian Run-Over / Crush Injury).
+- What Actually Happened: A yard swamper working near a loading bay was 
+  struck and pinned under the rear steer wheel of a reversing heavy-duty 
+  forklift.
+- Actual Real-World Outcome: Coworkers safely jacked and cribbed the forklift 
+  to free the worker, applied an emergency tourniquet and pressure dressings, 
+  and transferred him to Edmonton trauma surgery. The worker survived with 
+  limb salvage. Alberta OHS enforced dedicated pedestrian exclusion zones 
+  and reversing proximity alarms.
