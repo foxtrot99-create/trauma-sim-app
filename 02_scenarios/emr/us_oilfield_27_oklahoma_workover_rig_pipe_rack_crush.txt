@@ -1,0 +1,66 @@
+SCENARIO 27: OKLAHOMA WORKOVER RIG PIPE RACK ROLL-OFF CRUSH (EL RENO, OK)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Well-servicing / workover rig lease near El Reno, Oklahoma.
+- Weather & Conditions: 89°F (32°C), humid afternoon, gravel pad beside 
+  steel pipe racks and catwalk.
+- EMS Response Times: Canadian County ground ALS out of El Reno is 13 minutes 
+  away upon contact with emergency services.
+- Initial Alert: Rig supervisor yells over site radio: "Site Medic to the 
+  Pipe Rack! 2-7/8-inch tubing joints rolled over the end pins—pinned a 
+  floorhand's lower legs against the catwalk! Crew pried the pipe off him 
+  a minute ago!" Medic starts 45 yards away in air-conditioned medical truck.
+- Site Hazards: Remaining tubing joints on pipe rack MUST be chocked with 
+  heavy steel pins/wedges and forklift/winch locked out before medic kneels 
+  beside rack! (Rig supervisor confirms pipe rack pinned/chocked safe.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Garrett", 25-year-old male service rig hand wearing FR shirt, 
+  jeans (right lower leg torn and soaked with blood), hard hat, and steel-toe 
+  boots (pinned under ~1,100 lbs of steel tubing for ~6 minutes).
+- Mechanism: Unchocked steel production tubing rolled off pipe racks, crushing 
+  both lower legs against the steel catwalk frame.
+- Hidden Injuries:
+  1. Open comminuted fracture of right mid-shaft tibia/fibula with brisk 
+     arterial/venous bleeding (~650 mL blood loss) + closed displaced fracture 
+     of left tibia/fibula.
+  2. Bilateral lower-extremity crush syndrome / developing compartment 
+     swelling and reperfusion hyperkalemia risk.
+  3. Decompensating Class II–III hemorrhagic shock.
+- Baseline Vitals (at T+01:30):
+  * Mental Status: GCS 15 — alert, pale, sweating, screaming in severe 10/10 
+    bilateral lower-leg pain.
+  * Airway & Breathing: Patent airway; RR 26 rapid; SpO2 95% on room air, 
+    rising to 99% on 15 LPM NRB.
+  * Circulation: HR 132 weak/rapid; BP 92/56 initially, dropping to 76/44 
+    by T+08:00 without hemorrhage control.
+  * Skin: Pale, cool, clammy/diaphoretic.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Hemorrhage Control + Bilateral Splinting + Cardiac Monitoring (CRITICAL):
+  * Control brisk arterial/venous bleeding from the open right tibia/fibula 
+    immediately with sterile trauma dressings and firm direct pressure—if 
+    bright-red bleeding persists through saturated gauze beyond 60–90 seconds, 
+    apply a **CAT windlass tourniquet high and tight on the right thigh** 
+    and log exact time!
+  * Cover exposed right tibial bone/wound with **moist sterile saline dressings** 
+    (do NOT push bone back in!), check bilateral distal pedal pulses/CMS, 
+    and **splint BOTH lower legs gently** using padded box/vacuum splints 
+    (**NEVER apply traction splints to tibia/fibula fractures!**).
+  * Apply **AED / cardiac monitor pads proactively** (6-minute bilateral leg 
+    crush release risks hyperkalemic arrhythmias!), move via scoop stretcher 
+    into air-conditioned medical truck (70°F / 21°C), give **15 LPM NRB O2**, 
+    cover with blankets, and alert **emergency services / El Reno ALS** for 12-lead ECG and 
+    aggressive IV normal saline!
+- Bystanders: Rig supervisor ("Clint") and derrickhand ("Tyler") are calm 
+  and ready to hold splints steady, carry scoop stretcher, and guide ALS.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: August 2020 — Well-servicing pad, STACK/SCOOP play, OK.
+- Official Reference: U.S. OSHA Fatality and Catastrophe Investigation 
+  Summary (Tubular Pipe Rack Roll-Off Crush Injury).
+- What Actually Happened: During well-servicing operations, inadequately 
+  secured tubing joints rolled off a pipe rack, pinning a worker's lower legs.
+- Actual Real-World Outcome: Coworkers chocked the rack, applied hemorrhage 
+  control, and transferred the worker to Oklahoma City trauma surgery. The 
+  worker survived with limb salvage.
