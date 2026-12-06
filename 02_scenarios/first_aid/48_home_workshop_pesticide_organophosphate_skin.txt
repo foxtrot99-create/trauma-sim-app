@@ -1,0 +1,61 @@
+SCENARIO 48: GARDEN SHED CONCENTRATED PESTICIDE SPILL EXPOSURE (YARD)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Backyard wooden garden shed beside outdoor garden hose.
+- Weather & Conditions: +20°C (68°F), sunny, light breeze, overturned bottle 
+  of liquid garden insecticide (malathion/organophosphate concentrate) on 
+  shed floor.
+- EMS Response Times: Local EMS / paramedics are 10 minutes away upon call.
+- Initial Alert: A neighbor calls over the fence: "Help! My dad dropped a 
+  glass bottle of concentrated garden insecticide in the shed—it splashed 
+  all over his shirt and arms and now he's sweating, nauseous, and dizzy!"
+- Site Hazards (CRITICAL): Absorbed chemical poison! Responder MUST put on 
+  **nitrile gloves** (avoid touching bare skin to wet chemical-soaked 
+  clothing!) and immediately move the patient **outdoors into fresh air** 
+  away from the shed fumes before assisting with decontamination.
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Raymond", 66-year-old male wearing short-sleeve shirt soaked 
+  on front and arms with pungent liquid insecticide, jeans, and boots.
+- Mechanism: Dermal and mild inhalation absorption of concentrated liquid 
+  insecticide, causing early cholinergic symptoms (profuse sweating, watering 
+  eyes, salivation, nausea/abdominal cramping, dizziness, and mild wheezing).
+- Hidden Clinical State:
+  1. Acute chemical skin absorption / poisoning: Shirt and forearms wet 
+     with liquid pesticide—chemical continues absorbing into bloodstream 
+     every second until clothing is removed and skin is flushed!
+  2. Risk of worsening vomiting, pinpoint pupils, and respiratory secretions 
+     if decontamination is delayed.
+- Baseline Observations (at T+01:30, outside shed in fresh air):
+  * Responsiveness: Alert, anxious, nauseous, complaining of blurry vision, 
+    stomach cramps, and dizziness (GCS 15).
+  * Airway & Breathing: Patent airway, watery eyes/excess saliva; slightly 
+    rapid breathing (~24/min) with mild wheezing.
+  * Circulation: Slow-to-normal radial pulse (~64 bpm); profusely sweaty, 
+    pale/flushed skin.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Rapid Skin Decontamination + Poison Control / EMS (CRITICAL):
+  * Wearing **nitrile gloves** (preventing secondary rescuer poisoning!), 
+    immediately help Raymond **remove his chemical-soaked shirt, watch, and 
+    contaminated clothing** (cut shirt off rather than pulling over his face/
+    eyes if needed!).
+  * Immediately flush his arms, chest, and face with **copious clean cool/
+    lukewarm water from the garden hose** for at least **15 to 20 continuous 
+    minutes** (ensure runoff water drains away from you and him).
+  * Have his adult son call **emergency services AND Poison Control** 
+    immediately—grab the intact pesticide bottle label from outside the shed 
+    door (without breathing fumes) so exact chemical ingredients can be read 
+    to dispatch/Poison Control!
+  * Once flushed for 15–20 minutes, cover him with a clean dry blanket/towel 
+    to prevent chill, position him upright/side-lying (ready for vomiting), 
+    and monitor breathing until paramedics arrive.
+- Bystanders: Adult son ("Mark") is calm and ready to call emergency services / 
+  Poison Control, read the bottle label, and bring clean towels/blankets.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Clinical Guideline: Canadian Red Cross & AHA/American Red Cross First Aid 
+  Guidelines (Absorbed Poisons & Chemical Skin Exposure).
+- Key Teaching Point: Protect yourself with gloves, move the victim to fresh 
+  air, remove contaminated clothing immediately, flush skin with copious water 
+  for 15–20 minutes, and contact emergency services and Poison Control.
