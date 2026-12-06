@@ -1,0 +1,70 @@
+SCENARIO 95: CONCRETE MIXER DISCHARGE CHUTE PINCH CRUSH (SURREY, BC)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Residential foundation pour site in Surrey, BC.
+- Weather & Conditions: +12°C, light rain, muddy driveway beside rear 
+  discharge chutes of ready-mix concrete truck.
+- EMS Response Times: BC EHS ground ALS out of Surrey is 8 minutes away.
+- Initial Alert: Site supervisor yells on phone / radio: "Medic to Lot 14! 
+  Driver's hand got crushed between the folding extension chute and main 
+  chute—fingers are mangled and bleeding bad!" Medic starts 50m away at 
+  site trailer.
+- Site Hazards: Concrete truck drum rotation must be stopped, hydraulic 
+  chute lock pin engaged, and truck parking brake set before medic examines 
+  patient beside rear hopper. (Driver/supervisor confirms drum stopped and 
+  chute locked.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Sam", 43-year-old male ready-mix concrete truck driver wearing 
+  wet cement-splattered gloves (left glove torn/bloody), high-vis vest, 
+  jeans, hard hat, and rubber boots.
+- Mechanism: While unfolding a heavy steel extension chute without using 
+  the side grab handle, the chute hinged shut abruptly, crushing the worker's 
+  left hand and fingers between steel plates.
+- Hidden Injuries:
+  1. Severe crush/avulsion injury to left hand with traumatic partial 
+     amputation of left index and middle fingers at proximal phalanges, 
+     open comminuted metacarpal fractures, and brisk arterial/venous 
+     hemorrhage (~450 mL).
+  2. Alkaline wet concrete contamination in open hand lacerations (chemical 
+     tissue irritation risk).
+  3. Acute pain-driven presyncope / early Class II shock.
+- Baseline Vitals (at T+02:00):
+  * Mental Status: Alert, pale, sweating, dizzy when standing, agonizing 
+    10/10 left hand pain (GCS 15).
+  * Airway: Patent.
+  * Breathing: RR 26 rapid; SpO2 96% on room air, rising to 99% on 15 LPM 
+    NRB.
+  * Circulation: HR 126 weak/rapid; BP 98/62 initially, trending to 86/54 
+    by T+08:00 if active hand bleeding is not controlled.
+  * Skin: Pale, cool, clammy; wet grey cement on forearms and left hand.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Hemorrhage Control + Amputated Part Care (CRITICAL):
+  * Direct pressure with trauma dressings slows bleeding initially, but if 
+    arterial spurting from digital/palmar vessels continues beyond 2 minutes, 
+    apply a CAT tourniquet 5–8 cm proximal to the wrist on the left forearm 
+    and record exact time!
+  * Rinse gross alkaline cement from intact forearm skin gently with sterile 
+    saline, wrap partially amputated fingers gently in moist sterile saline 
+    gauze, cover entire crushed hand in bulky sterile trauma dressing, and 
+    splint forearm/hand in position of function. (If any completely detached 
+    digit fragment is recovered, wrap in moist sterile gauze, seal inside a 
+    watertight plastic bag, and place on top of ice/cold water—NEVER directly 
+    on ice or submerged in water!)
+  * Place patient supine in warm shelter/ambulance (+21°C), administer 15 LPM 
+    NRB O2, and hand off to Surrey ALS for plastic/hand surgery transfer.
+- Bystanders: Site supervisor ("Tony") and concrete finisher ("Dan") are 
+  ready to fetch trauma kit/ice bag, hold dressings, and flag Surrey ALS.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: June 2021 — Residential concrete pour site in Surrey, BC.
+- Official Reference: WorkSafeBC Incident Investigation Report Summary 
+  (Notice of Incident No. 2021177910031, Concrete Mixer Folding Chute Crush).
+- What Actually Happened: A ready-mix driver unfolding a rear discharge 
+  chute had his hand caught in the pinch point when the extension section 
+  swung unexpectedly.
+- Actual Real-World Outcome: Coworkers applied direct pressure/tourniquet 
+  and preserved the injured digits prior to BC EHS arrival. The worker 
+  survived and underwent reconstructive hand microsurgery in Vancouver. 
+  WorkSafeBC enforced side-handle grips and positive hinge latches.
