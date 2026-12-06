@@ -1,0 +1,73 @@
+SCENARIO 47: GULF COAST REFINERY HYDROFLUORIC (HF) ACID SPLASH (TEXAS CITY, TX)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Petrochemical refinery alkylation unit perimeter safety shower 
+  near Texas City, Texas.
+- Weather & Conditions: 88°F (31°C), humid Gulf Coast afternoon, concrete 
+  unit apron beside emergency deluge shower and unit HF medical kit (containing 
+  **2.5% Calcium Gluconate gel**!).
+- EMS Response Times: Refinery in-plant ALS ambulance is 4 minutes away upon 
+  emergency radio call.
+- Initial Alert: Alkylation unit operator yells over plant emergency channel: 
+  "Plant Medic to Alky Unit South! Sampling valve wept hydrofluoric acid mist 
+  onto an operator's right forearm and hand—he's under the safety shower 
+  now and the unit HazMat team is isolating the line!" Medic starts 55 yards 
+  away at unit clinic.
+- Site Hazards (LETHAL TRAP): Hydrofluoric acid (HF) penetrates skin rapidly 
+  without immediate severe pain, binds systemic calcium/magnesium, and causes 
+  **fatal hypocalcemic ventricular fibrillation cardiac arrest**! Medic MUST 
+  don **double chemical-resistant nitrile/neoprene gloves, splash goggles/face 
+  shield, and chemical apron** BEFORE touching the patient or applying Calcium 
+  Gluconate gel (never touch HF-contaminated skin or gel with bare hands!).
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Carlos", 37-year-old male refinery operator wearing wet FR 
+  coveralls (right sleeve cut off), hard hat with face shield, and chemical 
+  boots.
+- Mechanism: Small (~4% TBSA) splash of hydrofluoric acid onto right dorsal 
+  forearm and hand—initially mild redness/throbbing pain that escalates 
+  rapidly into agonizing deep bone-aching pain and systemic electrolyte 
+  arrhythmia risk!
+- Hidden Clinical State:
+  1. Cutaneous Hydrofluoric Acid (HF) Chemical Burn (~4% TBSA on right forearm/
+     hand): Erythematous/blanched skin with rapidly escalating throbbing pain.
+  2. High risk of **systemic fluoride toxicity / hypocalcemic cardiac arrhythmia 
+     (PVCs / ventricular fibrillation)** even from a small 4% TBSA splash!
+- Baseline Vitals (at T+01:30, at deluge shower):
+  * Mental Status: GCS 15 — alert, anxious, grimacing in worsening throbbing 
+    pain in right forearm and hand.
+  * Airway & Breathing: Patent airway, clear voice, clear lungs (no inhalation 
+    exposure—wore respirator/face shield); RR 24; SpO2 98% on room air.
+  * Circulation: HR 126 irregular (frequent premature ventricular contractions 
+    from early hypocalcemia!); BP 146/88.
+  * Skin: Pale/reddened patch on right dorsal forearm and hand.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Copious Water Flush + Calcium Gluconate Gel + Cardiac Monitoring (CRITICAL):
+  * **PPE & Decon:** Don **double nitrile/neoprene chemical gloves** and face 
+    shield, remove watch/rings from right hand/wrist, and flush the burned 
+    forearm/hand with **copious water for 5–15 minutes** (short 5-minute flush 
+    when 2.5% Calcium Gluconate gel is immediately available per refinery HF 
+    protocol!).
+  * **Specific HF Antidote:** Wearing double chemical gloves, massage **2.5% 
+    Calcium Gluconate gel** liberally and continuously into the burned right 
+    forearm and hand (chelates toxic fluoride ions before they enter the 
+    bloodstream and heart!).
+  * **Cardiac Monitoring:** Apply **AED / cardiac monitor pads proactively** 
+    (HF toxicity causes sudden hypocalcemic VF arrest!), administer **15 LPM 
+    NRB O2**, bring the **HF Acid SDS**, and hand off immediately to **Plant 
+    ALS / Burn & Toxicology Center** for IV calcium gluconate and continuous 
+    ECG!
+- Bystanders: Unit operator ("Victor") and safety tech ("Elena") are calm 
+  and ready to bring the unit HF Calcium Gluconate kit, SDS, and guide ALS.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: July 2020 — Refinery alkylation unit, Texas Gulf Coast.
+- Official Reference: U.S. Chemical Safety Board (CSB) & OSHA Hydrofluoric 
+  Acid Alkylation Safety Investigation Summary.
+- What Actually Happened: During routine sampling on an alkylation unit, 
+  a small leak exposed an operator's forearm and hand to hydrofluoric acid.
+- Actual Real-World Outcome: Immediate water flushing, topical 2.5% calcium 
+  gluconate gel application by plant medical personnel, cardiac monitoring, 
+  and hospital IV calcium therapy prevented arrhythmia and resulted in full 
+  recovery.
