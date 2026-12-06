@@ -1,0 +1,72 @@
+SCENARIO 65: BRUSH WOOD CHIPPER FEED INTAKE TRAUMA (LANGLEY, BC)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Municipal right-of-way tree clearing / utility corridor in 
+  Langley, BC.
+- Weather & Conditions: +11°C, cloudy, wet asphalt shoulder beside towed 
+  disc-style brush chipper and wood-chip truck.
+- EMS Response Times: BC EHS ground ALS out of Langley is 8 minutes away.
+- Initial Alert: Arborist crew lead yells on radio / phone: "Medic to 240th 
+  Street corridor! Groundman's sleeve caught on a branch going into the 
+  chipper—we hit the safety bar! His arm is shredded, bleeding bad!" Medic 
+  starts 60m away in mobile response vehicle.
+- Site Hazards: Wood chipper diesel engine MUST be shut completely off, 
+  ignition key removed, and heavy flywheel/cutter disc confirmed stopped 
+  (can coast for 2–3 minutes after shutoff!) before medic approaches feed 
+  chute. (Crew lead confirms engine off, key out, and disc stopped.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Dylan", 24-year-old male arborist groundman wearing high-vis 
+  shirt, gauntlet gloves (left glove torn off), chainsaw chaps, helmet with 
+  visor, and boots.
+- Mechanism: While feeding tangled cedar limbs into a hydraulic feed-roller 
+  chipper, a branch hooked the worker's gauntlet glove cuff, pulling his 
+  left hand and distal forearm into the feed rollers before a coworker 
+  struck the feed-control safety bar.
+- Hidden Injuries:
+  1. Traumatic amputation of left hand and distal third of forearm (severed 
+     radial and ulnar arteries spurting bright-red blood; mangled bone ends 
+     visible).
+  2. Closed left proximal humerus / shoulder dislocation from violent inward 
+     jerk before safety bar tripped.
+  3. Rapid Class II–III hemorrhagic shock (~850 mL blood loss onto asphalt).
+- Baseline Vitals (at T+02:00):
+  * Mental Status: Alert, pale, hyperventilating, screaming in shock and 
+    pain (GCS 15); becomes dizzy and confused (GCS 12) by T+07:00 if 
+    arterial stump bleeding is not stopped.
+  * Airway: Patent.
+  * Breathing: RR 28 rapid; SpO2 95% on room air.
+  * Circulation: HR 134 weak/rapid; BP 92/56 initially, dropping to 74/44 
+    by T+07:00 without tourniquet.
+  * Skin: Pale, cool, diaphoretic.
+
+3. PROGRESSION & DETERIORATION RULES:
+- High-and-Tight Tourniquet Priority (CRITICAL): Direct pressure on a 
+  mangled traumatic forearm amputation fails to control arterial spurting. 
+  Medic MUST immediately apply a CAT tourniquet high and tight on the left 
+  upper arm (proximal to the humeral/shoulder injury, avoiding shoulder 
+  joint) and tighten until all arterial bleeding stops completely; record 
+  exact application time on patient/tourniquet.
+- Untreated Hemorrhage Timer: Without tourniquet within 6 minutes, patient 
+  progresses to Class IV shock and arrests at T+10:00.
+- Stump & Shock Care: Cover severed forearm stump with moist sterile trauma 
+  dressing and bulky bandage, immobilize left upper arm gently against chest 
+  with swathe, place patient supine in warm vehicle/blankets, administer 
+  15 LPM NRB O2, and check feed chute only after engine/disc are verified 
+  locked out if any recoverable tissue exists (do NOT delay patient care).
+- Bystanders: Crew lead ("Mark") and climber ("Ben") are ready to hold 
+  stump dressing, fetch trauma kit/blankets, and guide Langley ALS/air 
+  ambulance.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: June 2021 — Tree service / utility clearing site in 
+  Fraser Valley, BC.
+- Official Reference: WorkSafeBC Incident Investigation Report Summary 
+  (Notice of Incident No. 2021177910025, Brush Wood Chipper Feed Entanglement).
+- What Actually Happened: A tree service groundman feeding brush into a 
+  chipper had his glove/sleeve caught by a branch, pulling his arm into the 
+  feed mechanism before a coworker hit the emergency stop bar.
+- Actual Real-World Outcome: Coworkers shut down the machine and applied an 
+  emergency tourniquet prior to BC EHS arrival. The worker survived following 
+  trauma surgery at Royal Columbian Hospital. WorkSafeBC prohibited gauntlet 
+  cuffs and mandated push paddles and feed-bar testing.
