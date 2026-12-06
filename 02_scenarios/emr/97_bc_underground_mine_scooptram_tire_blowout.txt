@@ -1,0 +1,66 @@
+SCENARIO 97: UNDERGROUND LOADER TIRE SIDEWALL RUPTURE BLAST (SPARWOOD, BC)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Surface heavy-duty tire service bay at open-pit/underground coal 
+  operation near Sparwood, BC.
+- Weather & Conditions: -6°C outside; +16°C inside heated mine maintenance 
+  bay, concrete floor beside large 29.5R25 LHD loader wheel assembly.
+- EMS Response Times: BC EHS ground ALS out of Sparwood is 12 minutes away.
+- Initial Alert: Mine maintenance foreman yells on radio: "Medic to Heavy 
+  Bay 2! Loader tire sidewall zipper-ruptured while mounting—tire tech took 
+  the air blast to his chest and head!" Medic starts 50m away at mine clinic.
+- Site Hazards: Shop compressed air manifold must be shut off/bled to zero 
+  and adjacent heavy tires isolated before medic approaches bay floor. 
+  (Foreman confirms air lines isolated and bay floor clear.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Kieran", 39-year-old male heavy-duty mine tire technician wearing 
+  high-vis coveralls, hard hat (blown off), safety glasses, and steel-toe 
+  boots.
+- Mechanism: A damaged steel-cord sidewall on a large heavy-equipment tire 
+  ruptured catastrophically ("zipper failure") at 75 PSI during installation, 
+  generating an intense localized blast overpressure wave that threw the 
+  worker 4 meters backward onto concrete.
+- Hidden Injuries:
+  1. Primary blast lung injury / bilateral pulmonary contusions (coughing 
+     pink-tinged sputum, coarse bilateral crackles, rapid hypoxemia).
+  2. Bilateral tympanic membrane rupture (bleeding from both ear canals, 
+     acute deafness/tinnitus, severe vertigo).
+  3. Moderate Traumatic Brain Injury (TBI): GCS 12 (E3 V4 M5 — confused, 
+     disoriented, 5 cm occipital scalp laceration from concrete impact).
+- Baseline Vitals (at T+02:00):
+  * Mental Status: GCS 12 (E3 V4 M5) — dazed, disoriented, clutching ears, 
+    coughing blood-tinged sputum.
+  * Airway: Patent, coughing pink frothy sputum (suction ready).
+  * Breathing: RR 28 labored; diffuse bilateral crackles; SpO2 84% on room 
+    air, rising to 94% on 15 LPM NRB.
+  * Circulation: HR 128 regular; BP 114/72.
+  * Skin: Pale, cool, diaphoretic.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Blast Lung + TBI + Ear Trauma Priorities (CRITICAL):
+  * Immediately administer 15 LPM NRB O2, apply C-spine stabilization (4m 
+    blast throw onto concrete), and have suction ready for blood-tinged 
+    sputum.
+  * Place loose sterile gauze pads over bleeding ear canals—**NEVER pack or 
+    plug the ear canals** (risks CSF/blood buildup and intracranial infection!).
+  * Avoid aggressive positive-pressure BVM ventilation unless patient becomes 
+    apneic/severely bradypneic (high airway pressures in blast lung can 
+    trigger fatal arterial air embolism or tension pneumothorax!).
+  * Alert Sparwood ALS / medevac early for critical care transport.
+- Deterioration Timer: Without 15 LPM O2 and suction readiness by T+06:00, 
+  SpO2 falls to 78% with worsening confusion (GCS 9).
+- Bystanders: Maintenance foreman ("Hank") and mechanic ("Pete") are ready 
+  to hold C-spine, bring suction/trauma kit, and guide Sparwood ALS into bay.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: November 2019 — Mining equipment maintenance shop, 
+  southeastern BC.
+- Official Reference: BC Ministry of Energy, Mines and Low Carbon Innovation 
+  (EMLI) & WorkSafeBC Incident Summary (Heavy Equipment Tire Zipper Rupture).
+- What Actually Happened: A tire technician servicing a heavy mining loader 
+  tire sustained severe blast overpressure and fall trauma when the tire 
+  sidewall ruptured unexpectedly.
+- Actual Real-World Outcome: The worker survived with blast lung contusions, 
+  eardrum ruptures, and concussion following immediate high-flow oxygen, 
+  spinal immobilization, and trauma hospital care.
