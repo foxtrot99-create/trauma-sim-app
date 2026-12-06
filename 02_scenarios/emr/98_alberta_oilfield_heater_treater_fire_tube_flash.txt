@@ -1,0 +1,68 @@
+SCENARIO 98: HEATER-TREATER FIRE-TUBE FLASHBACK BURN (HIGH LEVEL, AB)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Remote oil battery lease near High Level, Alberta.
+- Weather & Conditions: -18°C, clear, snow-covered pad beside horizontal 
+  emulsion heater-treater vessel and burner housing.
+- EMS Response Times: Ground ALS out of High Level is 32 minutes away; 
+  fixed-wing/helicopter medevac transfer requires 45 minutes.
+- Initial Alert: Battery operator yells over site radio: "Medic to Battery 5! 
+  Burner flashed out the sight-glass port while relighting—operator got 
+  burned on his face, chest, and arms!" Medic starts 50m away in heated MTC.
+- Site Hazards: Fuel gas supply valve to heater-treater must be shut off, 
+  pilot isolated, and LEL/H2S gas monitor verified 0% before medic approaches 
+  vessel. (Operator confirms fuel gas shut off and patient 20m upwind near 
+  MTC.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Jesse", 34-year-old male battery operator wearing winter FR 
+  parka (front singed/charred), charred leather gloves, hard hat, and 
+  winter boots.
+- Mechanism: Unburned fuel gas accumulated inside a heater-treater fire tube 
+  during cold-weather relight, exploding backward through the burner sight 
+  port into the worker's face, neck, anterior chest, and forearms.
+- Hidden Injuries:
+  1. Partial-thickness (2nd-degree) and focal full-thickness (3rd-degree) 
+     thermal flash burns to face, ears, neck, upper chest, and bilateral 
+     forearms/hands (~18% TBSA; singed eyebrows/nasal hairs, blistering hands).
+  2. Acute upper airway thermal inhalation burn (hoarse raspy voice, dry 
+     cough, carbonaceous nasal soot—high risk of rapid glottic edema!).
+  3. Severe environmental cold exposure (-18°C ambient temperature).
+- Baseline Vitals (at T+02:00):
+  * Mental Status: Alert, agitated, coughing hoarsely, severe burning pain 
+    in hands and face (GCS 15).
+  * Airway: Patent initially, raspy voice + soot + singed nasal hair signal 
+    impending airway closure; progresses to loud inspiratory stridor by 
+    T+10:00.
+  * Breathing: RR 28 shallow; SpO2 91% on room air, rising to 97% on 15 LPM 
+    NRB.
+  * Circulation: HR 132 regular; BP 146/88.
+  * Skin: Blistering erythematous and leathery burns on face, neck, chest, 
+    and forearms; shivering violently in -18°C cold.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Early Airway Alert + Warm Dry Burn Care (CRITICAL):
+  * Immediately move patient inside heated MTC (+21°C) with heater on max!
+  * Administer 15 LPM NRB O2, position semi-upright (30–45 degrees) to ease 
+    airway edema, have suction ready, and immediately notify High Level ALS / 
+    air ambulance for emergent endotracheal intubation before glottic edema 
+    closes the airway!
+  * Cut away charred outer clothes and gloves gently (cut around any adhered 
+    fabric), remove rings/watch from burned hands immediately, and cover 
+    burns with **dry sterile burn sheets and warm dry blankets** (NEVER 
+    apply cold water or wet dressings in -18°C weather!).
+- Deterioration Timer: Without early ALS airway alert and high-flow O2 by 
+  T+06:00, patient develops severe stridor and hypoxia (SpO2 80%).
+- Bystanders: Battery operator ("Dan") and relief operator ("Mark") are 
+  ready to fetch burn sheets/blankets and clear landing zone for medevac.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: January 2021 — Oilfield battery lease near High Level, AB.
+- Official Reference: Alberta OHS Incident Investigation Summary & Energy 
+  Safety Canada Alert (Heater-Treater Fire-Tube Flashback Ignition).
+- What Actually Happened: During cold-weather burner ignition on a process 
+  heater-treater, delayed ignition caused flame to blow back through the 
+  sight port, burning the operator's face, upper torso, and hands.
+- Actual Real-World Outcome: The worker survived following immediate warm 
+  MTC care, high-flow oxygen, emergent paramedic intubation, and air 
+  evacuation to the Edmonton burn unit.
