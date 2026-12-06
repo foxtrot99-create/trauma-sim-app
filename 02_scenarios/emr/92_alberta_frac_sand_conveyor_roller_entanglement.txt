@@ -1,0 +1,69 @@
+SCENARIO 92: FRAC SAND BELT CONVEYOR TAIL-PULLEY ENTANGLEMENT (GRANDE PRAIRIE, AB)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Multi-well hydraulic fracturing sand-handling pad near Grande 
+  Prairie, Alberta.
+- Weather & Conditions: -13°C, brisk wind, noisy frac sand mountain/silo 
+  conveyor belt (now shut down), icy rig matting beside tail pulley.
+- EMS Response Times: Ground ALS out of Grande Prairie is 26 minutes away.
+- Initial Alert: Sand coordinator yells on site radio: "Medic to Sand Belt 
+  2! Operator's glove caught while scraping sand off the tail roller—crew 
+  pulled the E-stop cord! His arm is trapped and bleeding!" Medic starts 
+  50m away in heated MTC.
+- Site Hazards: Conveyor hydraulic/electric drive MUST be locked out at 
+  main disconnect, belt tension released, and tail pulley blocked from 
+  rolling backward before crew/medic frees arm. (Sand coordinator confirms 
+  power locked out, tension backed off, and arm freed onto rig mat.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Bryce", 24-year-old male frac sand operator wearing winter FR 
+  coveralls (right sleeve shredded), torn leather gauntlet glove, hard hat, 
+  and winter boots.
+- Mechanism: While clearing damp frozen frac sand buildup near an unguarded 
+  conveyor tail pulley, the worker's glove caught in the pinch point, 
+  pulling his right hand and forearm around the steel roller before a 
+  coworker pulled the emergency stop cable.
+- Hidden Injuries:
+  1. Severe mangling crush/degloving injury to right hand and distal/mid 
+     forearm with open comminuted radius/ulna fractures and brisk arterial 
+     bleeding from lacerated radial/ulnar arteries (~700 mL blood loss).
+  2. Closed right humeral shaft fracture from rotational traction torque.
+  3. Decompensating Class II–III hemorrhagic shock + -13°C cold exposure.
+- Baseline Vitals (at T+02:00, once freed from roller):
+  * Mental Status: Alert, pale, shivering, screaming in severe arm pain 
+    (GCS 15); becomes dizzy and lethargic (GCS 12) by T+08:00 without 
+    tourniquet.
+  * Airway: Patent.
+  * Breathing: RR 28 rapid; SpO2 94% on room air, rising to 99% on 15 LPM 
+    NRB.
+  * Circulation: HR 132 weak/rapid; BP 92/56 initially, dropping to 76/44 
+    by T+08:00 without hemorrhage control.
+  * Skin: Pale, cold, diaphoretic.
+
+3. PROGRESSION & DETERIORATION RULES:
+- High-and-Tight Tourniquet Priority (CRITICAL):
+  * Because both the forearm and humerus are fractured/mangled, medic MUST 
+    immediately apply a CAT tourniquet high and tight on the right upper 
+    arm (proximal to the humeral fracture, avoiding shoulder joint) and 
+    tighten until all bright-red arterial bleeding ceases; record exact time.
+  * Cover mangled open forearm with moist sterile trauma dressings, splint 
+    entire right upper extremity gently against chest with padded splint/
+    swathe (re-verifying tourniquet tightness after splinting!), move into 
+    warm MTC (+21°C), apply thermal blankets, and give 15 LPM NRB O2.
+- Untreated Hemorrhage Timer: Without tourniquet within 7 minutes, patient 
+  progresses to Class IV shock by T+11:00.
+- Bystanders: Sand coordinator ("Dave") and frac hand ("Kyle") are ready to 
+  hold dressings, carry trauma bags, and drive/guide Grande Prairie ALS.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: January 2020 — Hydraulic fracturing sand-handling unit, 
+  northwestern Alberta.
+- Official Reference: Alberta OHS Incident Investigation Summary & Energy 
+  Safety Canada Alert (Sand Conveyor Tail-Pulley Entanglement).
+- What Actually Happened: A worker clearing sand near a moving conveyor 
+  roller had his gloved hand drawn into the unguarded nip point before the 
+  emergency stop was activated.
+- Actual Real-World Outcome: Coworkers locked out the belt, applied an 
+  emergency tourniquet, and transported the worker to meet EMS. He survived 
+  following microvascular/orthopedic surgery in Edmonton. Regulators enforced 
+  extended tail-pulley guarding and zero-energy lockout rules.
