@@ -1,0 +1,61 @@
+SCENARIO 39: INDOOR BASKETBALL ELBOW STRIKE / KNOCKED-OUT TOOTH (SCHOOL GYM)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: High school gymnasium hardwood court during intramural basketball.
+- Weather & Conditions: +20°C (68°F) indoors, bright gym lighting, first-aid 
+  kit (nitrile gloves, sterile gauze, cold pack) on bleachers.
+- EMS Response Times: Urgent dental/ER transport via parent/EMS (EMS 8 mins 
+  away if needed).
+- Initial Alert: A gym teacher waves you onto the court: "Hey! Two players 
+  collided going for a rebound—one took an elbow to the mouth and his front 
+  tooth flew right out onto the floor!"
+- Site Hazards: Stop play on the court so nobody steps on the knocked-out 
+  tooth or collides with the injured student.
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Jordan", 15-year-old male student wearing gym t-shirt, shorts, 
+  and basketball sneakers, sitting on the court holding his bleeding upper lip.
+- Mechanism: Blunt elbow impact to upper lip/maxilla knocked out his permanent 
+  right upper central incisor cleanly (tooth intact with root attached, lying 
+  on the clean hardwood floor 2 meters away).
+- Hidden Clinical State:
+  1. Avulsed permanent tooth (time-critical dental emergency—best survival 
+     if kept moist and reimplanted within 30–60 minutes!).
+  2. Minor gingival socket bleeding and bruised/lacerated upper lip (alert, 
+     oriented, denies head/neck pain, no loss of consciousness, normal jaw 
+     alignment).
+- Baseline Observations (at T+01:30):
+  * Responsiveness: Alert, upset, spitting small amounts of blood, holding 
+    hand over mouth (GCS 15).
+  * Airway & Breathing: Patent airway; normal breathing (~20/min).
+  * Circulation: Strong radial pulse (~104 bpm); minor bleeding from upper 
+    gum socket.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Avulsed Tooth Handling & Storage Rules (CRITICAL):
+  * Put on nitrile gloves immediately.
+  * Have Jordan bite down gently on a folded **sterile gauze pad** placed 
+    over the bleeding gum socket to control bleeding.
+  * **Tooth Handling Rules (CRITICAL):**
+    - Pick up the knocked-out tooth strictly by the **crown (white chewing 
+      top)**—**NEVER touch, rub, or scrub the root surface** (destroys 
+      delicate periodontal ligament cells needed for reattachment!).
+    - If visibly dirty, rinse briefly (<10 seconds) under gentle cool running 
+      water or saline without scrubbing.
+    - Store the tooth immediately in a small cup of **cold whole/low-fat milk** 
+      (or balanced salt solution / inside the patient's own saliva in a cup—
+      NEVER store dry in tissue/napkin and NEVER store in plain tap water!).
+  * Contact Jordan's parents/guardians immediately so he can be transported 
+    to an emergency dentist or ER within 30 minutes with the tooth in milk.
+- Deterioration Trap: If responder scrubs the root, wraps the tooth dry in a 
+  paper towel, or puts it in tap water, root cells die.
+- Bystanders: Gym teacher ("Coach Dan") is calm and ready to grab milk from 
+  the cafeteria/staff fridge, bring the first-aid kit, and call Jordan's 
+  parents.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Clinical Guideline: Canadian Red Cross & AHA/American Red Cross First Aid 
+  Guidelines (Dental Injuries / Knocked-Out Permanent Tooth).
+- Key Teaching Point: Handle an avulsed permanent tooth only by the crown, 
+  never scrub the root, control socket bleeding with gauze, and transport 
+  the tooth submerged in cold milk (or saliva) to a dentist immediately.
