@@ -1,0 +1,66 @@
+SCENARIO 62: TRENCH EXCAVATOR BUCKET PINNING (EDMONTON, AB)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Deep sewer mainline installation trench in industrial Edmonton, AB.
+- Weather & Conditions: +4°C, light mist, 3.0m deep steel trench box with 
+  aluminum access ladder, damp clay floor.
+- EMS Response Times: Ground ALS out of Edmonton is 10 minutes away.
+- Initial Alert: Pipe foreman calls on site radio: "Medic to Trench Box 2! 
+  Excavator bucket swung inside the box and pinned the pipelayer against 
+  the spreader bar!" Medic starts 45 meters away in emergency response truck.
+- Site Hazards: Excavator hydraulic lockout lever MUST be engaged, bucket 
+  swung completely clear of trench box, and engine shut off before medic 
+  descends ladder into trench box. (Operator confirms boom swung clear, 
+  hydraulics locked out, and engine off when requested.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Mitch", 33-year-old male pipelayer wearing high-vis rain suit, 
+  hard hat, safety glasses, and rubber steel-toe boots.
+- Mechanism: Blind-spot swing of a 35-ton excavator bucket inside a steel 
+  trench shield compressed the worker's anterior-lateral right chest and 
+  upper abdomen against the steel spreader pipe for ~15 seconds before 
+  operator reversed swing.
+- Hidden Injuries:
+  1. Right-sided blunt chest trauma with fractures of ribs 5–8 and developing 
+     hemopneumothorax (diminished/absent breath sounds at right base, dullness 
+     to percussion, subcutaneous emphysema, progressive dyspnea).
+  2. Blunt right upper quadrant abdominal trauma / suspected liver contusion 
+     (RUQ tenderness/guarding, internal bleeding).
+  3. Developing combined hemorrhagic and obstructive shock.
+- Baseline Vitals (at T+02:00):
+  * Mental Status: Alert, pale, gasping in severe right chest and upper belly 
+    pain (GCS 15); becomes dizzy and confused (GCS 12) by T+09:00.
+  * Airway: Patent; short 2–3 word phrases.
+  * Breathing: RR 28 shallow/labored; SpO2 87% on room air, rising to 95% 
+    on 15 LPM NRB.
+  * Circulation: HR 128 weak/rapid; BP 96/60 initially, dropping to 80/48 
+    by T+09:00.
+  * Skin: Pale, cool, diaphoretic.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Hypoxia & Trench Extrication: Immediately apply 15 LPM NRB O2, maintain 
+  C-spine stabilization, secure patient onto scoop stretcher/backboard, and 
+  coordinate vertical/angled hoist or ladder-assisted extrication out of 
+  the 3.0m trench box with crew (or arriving Fire Rescue if needed, though 
+  4 trained crew with scoop ropes can hoist out of 3m box smoothly).
+- Hemopneumothorax Monitoring: Reassess lung sounds and trachea every 5 
+  minutes; if right breath sounds disappear completely with worsening JVD 
+  and BP <85 systolic, alert responding Edmonton ALS immediately for urgent 
+  chest decompression/IV resuscitation.
+- Deterioration Timer: Without high-flow O2 by T+05:00, SpO2 falls to 80% 
+  with severe respiratory distress.
+- Bystanders: Pipe foreman ("Doug") and three utility workers ("Ken", "Joe", 
+  "Al") are topside with retrieval lines and ready to assist with scoop lift 
+  and flagging ALS.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: October 2021 — Municipal utility trench project, Edmonton, AB.
+- Official Reference: Alberta OHS Incident Investigation Summary & Safety 
+  Bulletin (Excavator Bucket Struck-By / Pinning Inside Trench Shield).
+- What Actually Happened: A pipelayer working inside a trench box was 
+  pinned against the steel spreader bar when an excavator bucket swung into 
+  the shield due to obstructed visibility.
+- Actual Real-World Outcome: The worker survived with multiple rib fractures, 
+  hemopneumothorax, and liver laceration following prompt trench extrication 
+  and trauma hospital surgery. Alberta OHS enforced positive spotter eye 
+  contact and swing-radius exclusion rules.
