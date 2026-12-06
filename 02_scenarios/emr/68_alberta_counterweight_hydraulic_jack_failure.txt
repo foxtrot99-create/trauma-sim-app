@@ -1,0 +1,69 @@
+SCENARIO 68: DRILLING RIG SUBSTRUCTURE JACK COLLAPSE CRUSH (GRANDE PRAIRIE, AB)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Land drilling rig move / rig-up pad near Grande Prairie, AB.
+- Weather & Conditions: -12°C, clear, packed snow and rig matting under 
+  substructure beams.
+- EMS Response Times: Ground ALS out of Grande Prairie is 28 minutes away.
+- Initial Alert: Rig manager yells over site radio: "Medic to the sub-base! 
+  Hydraulic jack kicked out while leveling—roughneck's chest and arm got 
+  caught under the steel beam! Crew jacked it back up and pulled him out!" 
+  Medic starts 55m away in heated MTC.
+- Site Hazards: Substructure must be pinned and supported on solid hardwood 
+  cribbing with hydraulic power pack shut down before medic approaches 
+  sub-base perimeter. (Rig manager confirms pins locked, timber cribbing 
+  set, and patient pulled onto rig mat 5m clear.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Cody", 24-year-old male roughneck wearing winter FR coveralls, 
+  hard hat (crushed/cracked), safety glasses, and winter boots (compressed 
+  for ~20 seconds before crew raised beam).
+- Mechanism: A 50-ton hydraulic toe jack slipped on icy steel during rig-up 
+  leveling, dropping a substructure steel cross-beam onto the worker's 
+  upper torso, left shoulder, and face/neck before crew re-lifted it.
+- Hidden Injuries:
+  1. Traumatic asphyxia syndrome from severe transient thoracic compression 
+     (classic deep violaceous/blue-purple discoloration and petechiae across 
+     face, neck, and upper chest; bilateral subconjunctival hemorrhages in 
+     eyes; facial edema—looks dramatic, but survivable with aggressive 
+     airway/oxygen support!).
+  2. Left-sided blunt chest trauma (fractures of left ribs 3–6) with 
+     pulmonary contusion (coarse crackles, hypoxemia).
+  3. Closed left clavicle and scapular fracture.
+- Baseline Vitals (at T+02:00):
+  * Mental Status: GCS 13 (E3 V4 M6) — confused, agitated, gasping for air, 
+    bloodshot eyes, complaining of severe chest and left shoulder pain.
+  * Airway: Patent, mild tongue/facial swelling; requires close monitoring.
+  * Breathing: RR 28 shallow/labored; SpO2 85% on room air, rising to 95% 
+    on 15 LPM NRB.
+  * Circulation: HR 128 regular; BP 108/70.
+  * Skin: Striking cyanotic/purple petechial discoloration from nipple line 
+    upward (traumatic asphyxia); pale and cold below chest.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Recognizing Traumatic Asphyxia + Hypoxia Priority:
+  * Do NOT mistake upper-body purple petechiae for unsurvivable cardiac 
+    arrest—the patient has a pulse and is breathing! Immediately administer 
+    high-flow 15 LPM NRB O2, apply C-spine stabilization, and move patient 
+    via scoop stretcher into heated MTC (+21°C).
+  * Elevate head of cot slightly (20–30 degrees, keeping spine aligned in 
+    reverse Trendelenburg if C-spine precautions maintained) to reduce 
+    intracranial/facial venous congestion, and monitor airway closely for 
+    swelling.
+- Deterioration Timer: Without high-flow O2 and rapid warming by T+06:00, 
+  pulmonary contusion worsens hypoxia (SpO2 drops to 79%, GCS drops to 9, 
+  requiring jaw thrust, NPA, and BVM ventilations).
+- Bystanders: Rig manager ("Bob") and two floorhands ("Jake" and "Luke") 
+  are calm and ready to carry scoop stretcher and drive/guide ALS rendezvous.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: February 2021 — Drilling rig lease near Grande Prairie, AB.
+- Official Reference: Alberta OHS Incident Investigation Summary & Energy 
+  Safety Canada Alert (Rig Substructure Hydraulic Jack Slip).
+- What Actually Happened: During rig-up leveling operations in winter 
+  conditions, a hydraulic jack shifted under load, pinning a worker beneath 
+  a structural beam before coworkers raised the load and freed him.
+- Actual Real-World Outcome: The worker survived with traumatic asphyxia, 
+  rib fractures, and shoulder trauma following immediate high-flow oxygen, 
+  spinal immobilization, and trauma hospital care. Regulators mandated 
+  progressive cribbing during all jacking operations.
