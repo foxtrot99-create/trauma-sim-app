@@ -1,0 +1,69 @@
+SCENARIO 74: COMMERCIAL GRAIN DRYER PROPANE FLASH IGNITION (LETHBRIDGE, AB)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Commercial grain elevator and dryer complex near Lethbridge, AB.
+- Weather & Conditions: -2°C, gusty chinook wind (40 km/h), dry gravel yard 
+  beside continuous-flow tower grain dryer.
+- EMS Response Times: Ground ALS out of Lethbridge is 15 minutes away.
+- Initial Alert: Elevator superintendent yells on radio: "Medic to the South 
+  Dryer! Pilot burner flashed back when lighting—operator got blown back 
+  onto the gravel!" Medic starts 50m away at scale house first-aid room.
+- Site Hazards: Main liquid propane supply valve to grain dryer must be shut 
+  off, electrical breakers isolated, and area checked with LEL gas monitor 
+  before medic approaches dryer burner housing. (Superintendent confirms 
+  propane main shut off, power isolated, and LEL 0%.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Trevor", 45-year-old male grain elevator operator wearing cotton 
+  coveralls, fleece jacket, hard hat (blown off), and work boots.
+- Mechanism: Accumulated unburned propane vapor inside a grain dryer plenum 
+  ignited during manual relight, creating a flash fireball and blast wave 
+  that struck the worker's face, neck, and hands and threw him 2.5 meters.
+- Hidden Injuries:
+  1. Partial-thickness (2nd-degree) flash burns to face, ears, neck, and 
+     bilateral hands/wrists (~10% TBSA; singed eyebrows/nasal hair, soot in 
+     nostrils, blistering hands).
+  2. Acute upper airway thermal inhalation burn (hoarse raspy voice, dry 
+     cough, progressive supraglottic airway edema—high risk of complete 
+     airway obstruction within 10–15 minutes!).
+  3. Mild concussion / closed right wrist sprain from backward fall.
+- Baseline Vitals (at T+02:00):
+  * Mental Status: Alert, anxious, coughing hoarsely, complaining of throat 
+    burning and hand pain (GCS 15).
+  * Airway: Patent initially, but hoarse voice + nasal soot + facial burns 
+    indicate impending airway closure; progresses to loud inspiratory stridor 
+    by T+10:00.
+  * Breathing: RR 26 shallow; SpO2 93% on room air, rising to 98% on 15 LPM 
+    NRB.
+  * Circulation: HR 128 regular; BP 142/86.
+  * Skin: Erythematous blistering burns on face, neck, and hands; cool 
+    elsewhere in -2°C wind.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Inhalation Airway Emergency Priority (CRITICAL):
+  * Medic MUST immediately recognize thermal inhalation red flags (singed 
+    nasal hairs, facial burns, hoarseness) and call Lethbridge ALS / ER 
+    immediately for emergent endotracheal intubation before glottic swelling 
+    makes intubation impossible!
+  * Apply 15 LPM NRB O2, position patient upright (semi-Fowler/high-Fowler 
+    once C-spine cleared or tilted) inside warm scale house/MTC (+21°C), 
+    remove rings/watch from burned hands immediately before edema swells 
+    fingers, and cover burned hands/face loosely with dry sterile burn 
+    dressings (never apply ointments or ice).
+- Deterioration Timer: Without early ALS airway alert and high-flow O2 by 
+  T+06:00, patient develops severe stridor, cyanosis (SpO2 82%), and panic.
+- Bystanders: Superintendent ("Walt") and operator ("Brad") are ready to 
+  guide Lethbridge ALS in from Highway 3 and bring burn kit/blankets.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: November 2019 — Commercial grain drying facility, southern 
+  Alberta.
+- Official Reference: Alberta OHS Incident Investigation Summary & Safety 
+  Bulletin (Grain Dryer Propane Ignition Flash Fire).
+- What Actually Happened: During burner ignition on an agricultural grain 
+  dryer, delayed ignition of accumulated propane caused a flash explosion 
+  that burned the operator's face and hands.
+- Actual Real-World Outcome: The worker survived following immediate high-flow 
+  oxygen, early airway intubation at Chinook Regional Hospital, and burn 
+  center transfer to Calgary. Alberta OHS enforced automatic purge timers 
+  and electronic flame-safeguard controls.
