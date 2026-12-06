@@ -1,0 +1,72 @@
+SCENARIO 38: PERMIAN BASIN FLARE KNOCKOUT DRUM VAPOR FLASH BURN (CARLSBAD, NM)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Oil & gas central tank battery / flare knockout drum pad near 
+  Carlsbad, New Mexico.
+- Weather & Conditions: 84°F (29°C), dry desert wind, sandy caliche pad 
+  beside flare knockout drum and vent piping.
+- EMS Response Times: Eddy County ground ALS out of Carlsbad is 18 minutes 
+  away upon calling emergency services; regional air medical 24 minutes out.
+- Initial Alert: Production operator yells over site radio: "Site Medic to 
+  Flare Pad! Hydrocarbon vapors flashed while draining liquids from the 
+  knockout drum—operator got burned on his face, chest, and arms and rolled 
+  in the dirt to put out his shirt!" Medic starts 50 yards away in air-
+  conditioned medical trailer.
+- Site Hazards: Tank battery ESD must be tripped, knockout drum valves closed, 
+  and 4-gas LEL/H2S monitor verified 0% before medic approaches pad. 
+  (Operator confirms ESD tripped, valves closed, and patient 30 yards upwind.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Carlos", 33-year-old male lease operator wearing charred cotton/
+  FR work shirt, jeans, hard hat (scorched brim), and leather work boots.
+- Mechanism: Static/hot-surface ignition of vented condensate vapors flashed 
+  across the worker's face, neck, anterior chest, and bilateral arms/hands!
+- Hidden Injuries:
+  1. Partial-thickness (2nd-degree) and focal full-thickness (3rd-degree) 
+     thermal flash burns to face, ears, neck, anterior chest, and bilateral 
+     forearms/hands (~21% TBSA; blistering red skin and focal waxy/leathery 
+     areas on forearms).
+  2. Acute upper airway thermal inhalation burn (singed eyebrows/nasal hairs, 
+     carbonaceous soot in nostrils/sputum, hoarse raspy voice, progressive 
+     glottic edema—high risk of complete airway closure within 10–12 minutes!).
+  3. Early burn capillary-leak shock risk (>20% TBSA major burn!).
+- Baseline Vitals (at T+01:30):
+  * Mental Status: GCS 15 — alert, agitated, coughing hoarsely, severe burning 
+    pain in hands, chest, and face.
+  * Airway & Breathing: **Threatened airway** — hoarse raspy voice + soot + 
+    singed nasal hairs; **RR 28 shallow**; SpO2 90% on room air, rising to 
+    97% on 15 LPM NRB.
+  * Circulation: HR 136 regular; BP 144/88 initially, trending down to 108/68 
+    by T+11:00 as burn fluid shift starts.
+  * Skin: Blistering erythematous and leathery burns across ~21% TBSA.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Early Airway Intubation Alert + Major Burn (>20% TBSA) Dry Dressing Care (CRITICAL):
+  * Move Carlos immediately into the **air-conditioned medical trailer (70°F / 
+    21°C)**!
+  * **Airway Priority:** Position Carlos **semi-upright (30–45 degrees)** to 
+    ease airway edema, immediately administer **15 LPM NRB O2**, keep suction 
+    powered on, and **notify emergency services / Carlsbad ALS / Air Medical immediately for 
+    emergent endotracheal intubation** before laryngeal edema closes the airway!
+  * **Major Burn (>20% TBSA) Rules:** Gently cut away charred clothing around 
+    any adhered fabric (**never peel stuck cloth off skin!**), remove watch 
+    and rings from burned hands immediately before edema swells fingers, 
+    document Rule of Nines (~21% TBSA), and cover burns with **dry sterile 
+    burn sheets** and a light clean blanket (**DO NOT apply wet dressings, 
+    ice, or cold water over a >20% TBSA burn**, which triggers hypothermia!).
+- Deterioration Timer: Without early ALS airway alert and high-flow O2 by 
+  T+06:00, Carlos develops loud inspiratory stridor and hypoxia (SpO2 79%).
+- Bystanders: Production operator ("Hank") and gauger ("Sam") are calm and 
+  ready to fetch burn sheets, clear helicopter landing zone, and flag ALS.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: June 2020 — Oil & gas production facility, Delaware Basin, 
+  near Carlsbad, NM.
+- Official Reference: U.S. OSHA & CSB Hydrocarbon Vapor Flash Fire Investigation 
+  Summary.
+- What Actually Happened: During liquid draining operations near a flare 
+  knockout drum, vented hydrocarbon vapors ignited, burning an operator's 
+  upper body and airway.
+- Actual Real-World Outcome: Immediate high-flow oxygen, early paramedic 
+  intubation, dry sterile burn care, and air-medical evacuation to Lubbock 
+  burn unit resulted in full survival.
