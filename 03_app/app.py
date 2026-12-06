@@ -141,8 +141,7 @@ else:
     else:
         done = st.session_state.get("debriefed", False)
         hint = "Scenario complete — click Start Next Scenario below." if done else "State your exact actions, assessments, and tools..."
-            typed = st.chat_input(hint, disabled=done, key="main_chat_input")
-
+        typed = st.chat_input(hint, disabled=done, key="main_chat_input")
         ui = typed.strip() if typed else st.session_state.pop("queued", None)
     if ui:
         st.session_state.msgs.append({"role": "user", "content": ui})
