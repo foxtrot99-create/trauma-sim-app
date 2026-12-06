@@ -1,0 +1,67 @@
+SCENARIO 41: EAGLE FORD SHALE HIGH-PRESSURE TREATING IRON BLEED STRIKE (COTULLA, TX)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Multi-well hydraulic fracturing lease near Cotulla, Texas.
+- Weather & Conditions: 98°F (37°C), blazing South Texas afternoon sun, 
+  caliche pad beside frac missile manifold and high-pressure iron.
+- EMS Response Times: La Salle County ground ALS out of Cotulla is 17 
+  minutes away upon contacting emergency services; regional air medical helicopter 22 minutes.
+- Initial Alert: Frac supervisor yells over site radio: "Site Medic to the 
+  Missile! Needle valve stem blew out while bleeding trapped pressure—hand 
+  got hit right in the groin and upper thigh!" Medic starts 45 yards away 
+  in air-conditioned mobile medical trailer.
+- Site Hazards: Frac pumps must be shut down, wellhead crown/master valves 
+  closed, and treating iron pressure confirmed at 0 PSI before medic 
+  approaches manifold. (Frac supervisor confirms pumps off and gauges at 0.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Colton", 27-year-old male frac equipment operator wearing FR 
+  shirt/jeans (right groin/upper thigh soaked with bright-red blood), hard 
+  hat, safety glasses, and steel-toe boots.
+- Mechanism: Ejected needle valve stem under 4,800 PSI trapped pressure 
+  penetrated worker's right proximal thigh / inguinal crease.
+- Hidden Injuries:
+  1. Deep 5 cm junctional penetrating wound directly at the right inguinal 
+     crease (too high for a standard limb tourniquet!) with brisk arterial/
+     venous hemorrhage from proximal femoral branches (~900 mL blood loss).
+  2. Closed right superior pubic ramus contusion + rapid Class III hemorrhagic 
+     shock + 98°F (37°C) heat exposure.
+- Baseline Vitals (at T+01:30):
+  * Mental Status: GCS 15 — alert, pale, anxious, complaining of severe right 
+    groin pain and feeling faint; becomes lethargic (GCS 11) by T+07:30 if 
+    junctional bleeding continues.
+  * Airway & Breathing: Patent airway; RR 26 rapid; SpO2 94% on room air, 
+    rising to 99% on 15 LPM NRB.
+  * Circulation: HR 134 weak/rapid; BP 88/54 initially, dropping to 70/40 
+    by T+07:30 without wound packing.
+  * Skin: Pale, hot/sweaty, diaphoretic.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Junctional Hemorrhage Wound Packing Priority (CRITICAL):
+  * Because the wound is directly at the inguinal crease, a standard CAT 
+    tourniquet cannot be placed proximal to the bleed! Medic MUST cut away 
+    jeans immediately, **pack the deep wound cavity tightly to the bone with 
+    hemostatic gauze (QuikClot Combat Gauze) or sterile rolled gauze**, and 
+    maintain **continuous, firm direct manual pressure for at least 3–5 full 
+    minutes** before securing a heavy pressure bandage!
+  * Untreated Hemorrhage Timer: Without aggressive wound packing and direct 
+    pressure within 6 minutes, Colton progresses to Class IV shock and arrests 
+    at T+10:00.
+  * Move via scoop stretcher into the **air-conditioned medical trailer 
+    (68°F / 20°C)** while maintaining continuous groin pressure, administer 
+    **15 LPM NRB O2**, cover with a light blanket to prevent shock coagulopathy, 
+    and expedite **emergency services / Cotulla ALS / Air Medical**!
+- Bystanders: Frac supervisor ("Hank") and pump operator ("Jake") are calm 
+  and ready to hold continuous groin pressure once packed and clear LZ.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: August 2020 — Hydraulic fracturing wellpad, Eagle Ford 
+  Shale, TX.
+- Official Reference: U.S. OSHA Fatality and Catastrophe Investigation 
+  Summary (Trapped Pressure Needle Valve Ejection).
+- What Actually Happened: A worker bleeding trapped pressure from high-
+  pressure treating iron was struck in the upper thigh/groin when a valve 
+  component failed under pressure.
+- Actual Real-World Outcome: Coworkers and the on-site medic controlled 
+  junctional bleeding with hemostatic wound packing and direct pressure, 
+  resulting in full survival after vascular surgery in San Antonio.
