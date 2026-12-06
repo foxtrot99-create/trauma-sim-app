@@ -1,0 +1,59 @@
+SCENARIO 15: OPEN-WATER TRIATHLON SWIM COLD-WATER SHOCK / NEAR-DROWNING (LAKE)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Lakeside beach swim-exit chute at morning sprint triathlon.
+- Weather & Conditions: +13°C (55°F) air, +14°C (57°F) cold lake water, 
+  breezy, sandy beach medical tent 20 meters from water's edge.
+- EMS Response Times: Dedicated on-site ALS ambulance staged 50m away at 
+  transition parking lot (2 minutes upon radio call).
+- Initial Alert: Lifeguard kayak / swim-exit spotter yells over radio: "Water 
+  Safety to Swim Exit! Swimmer panicked 40 meters out, swallowed water, and 
+  kayakers just hauled him onto the beach—he's coughing hard, blue, and 
+  dizzy!"
+- Site Hazards: Wet sand shoreline; move patient 10m up onto firm dry beach 
+  matting / into medical tent before using electronic monitor/AED.
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Trevor", 47-year-old male triathlete wearing sleeveless neoprene 
+  wetsuit, swim cap, and goggles.
+- Mechanism: Cold-water immersion gasping reflex + panicky aspiration of 
+  fresh lake water during mass swim start ("swimming-induced pulmonary 
+  edema" / near-drowning hypoxia).
+- Hidden Injuries:
+  1. Acute submersion hypoxia & early non-cardiogenic pulmonary edema 
+     (coughing pink-tinged frothy sputum, diffuse bilateral basilar crackles, 
+     hypoxemia, shortness of breath).
+  2. Mild immersion hypothermia (+14°C water exposure, shivering).
+- Baseline Vitals (at T+01:30):
+  * Mental Status: Alert, anxious, gasping between bouts of wet coughing 
+    (GCS 15).
+  * Airway: Patent, coughing watery/pink-tinged sputum (suction ready).
+  * Breathing: RR 30 labored; diffuse wet crackles in lower lung fields; 
+    SpO2 84% on room air, rising to 95% on 15 LPM NRB.
+  * Circulation: HR 126 irregular (occasional premature atrial/ventricular 
+    beats from cold/hypoxia); BP 148/90.
+  * Skin: Pale, cold, wet, shivering; slightly cyanotic lips.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Submersion Hypoxia + Pulmonary Edema Management (CRITICAL):
+  * Even though Trevor is awake and talking, near-drowning victims with 
+    crackles and hypoxemia (SpO2 84%) can deteriorate rapidly into fulminant 
+    pulmonary edema!
+  * Position Trevor **upright (high-Fowler / sitting)** to ease breathing, 
+    immediately administer **15 LPM NRB O2**, move him into the heated medical 
+    tent (+22°C / 72°F), strip off the cold wet neoprene wetsuit, dry his 
+    skin, wrap in warm blankets, apply cardiac monitor/AED pads proactively, 
+    and call **on-site ALS immediately for hospital transport** (all 
+    symptomatic submersion patients require ER observation for delayed 
+    pulmonary edema!).
+- Deterioration Timer: If laid flat supine or kept in wet wetsuit without 
+  high-flow O2 by T+06:00, SpO2 drops to 78% with severe respiratory distress.
+- Bystanders: Two lifeguards ("Jake" and "Maya") are calm and ready to help 
+  peel off the tight wetsuit, carry scoop stretcher into tent, and flag ALS.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Event Medicine Standard: Open-Water Swim Submersion & Swimming-Induced 
+  Pulmonary Edema (SIPE).
+- Key Teaching Point: Position conscious submersion victims upright, give 
+  high-flow O2 immediately, strip wet gear to prevent hypothermia, and 
+  transport every symptomatic near-drowning patient for hospital evaluation.
