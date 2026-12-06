@@ -1,0 +1,63 @@
+SCENARIO 40: DRIVEWAY CAR JACK SLIP / CRUSHED FOREARM (HOME GARAGE)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Residential concrete driveway / open garage bay during tire change.
+- Weather & Conditions: +13°C (55°F), dry afternoon, concrete slab beside 
+  compact sedan with front right corner resting on a collapsed scissor jack.
+- EMS Response Times: Local EMS / paramedics are 8 minutes away upon call.
+- Initial Alert: A teenager runs out of the open garage yelling: "Help! The 
+  jack slipped while my dad was changing the brake pads and pinned his arm 
+  under the rotor/control arm! I grabbed the floor jack and lifted it off him 
+  a minute ago!" You have a vehicle first-aid kit (gloves, gauze, roller 
+  bandages, CAT tourniquet, splint) 15 meters away.
+- Site Hazards: Vehicle parking brake must be set, wheels chocked, and hydraulic 
+  floor jack backed up with a solid **jack stand** (never rely on a hydraulic 
+  jack alone!) before responder kneels next to the car. (Teenager confirms 
+  car is in Park with emergency brake on and jack stand placed.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Gregory", 50-year-old male homeowner wearing t-shirt, jeans, and 
+  work gloves (right forearm/wrist bruised, swollen, and deformed).
+- Mechanism: Lower control arm / brake rotor dropped onto worker's right 
+  forearm for ~2 minutes before son jacked vehicle back up and freed him.
+- Hidden Injuries:
+  1. Closed displaced fractures of right radius and ulna with severe soft-tissue 
+     crush swelling and developing compartment pressure (tense, swollen forearm, 
+     severe pain on passive finger stretch, intact weak radial pulse, tingling 
+     fingers).
+  2. Minor dorsal hand skin abrasion (minimal oozing, no major arterial bleed).
+  3. Early pain-induced presyncope / mild shock.
+- Baseline Observations (at T+01:30):
+  * Responsiveness: Alert, pale, sweating, sitting on garage floor cradling 
+    right forearm in severe 9/10 pain (GCS 15).
+  * Airway & Breathing: Patent airway; rapid breathing (~24/min).
+  * Circulation: Rapid radial pulse on left wrist (~114 bpm); weak radial 
+    pulse and capillary refill ~3 seconds on injured right hand with 
+    tingling fingers.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Crush / Fracture Assessment + Splinting Rules (CRITICAL):
+  * Confirm vehicle is safely blocked/stabilized on a jack stand, don nitrile 
+    gloves, and have the son call emergency services immediately (crush injury 
+    + rapidly swelling forearm requires urgent hospital/surgical evaluation!).
+  * Remove watch, rings, and glove from Gregory's right hand/wrist **immediately** 
+    before swelling traps them and cuts off circulation!
+  * Check distal circulation, sensation, and movement (CMS) in the right hand/
+    fingers before and after splinting.
+  * **Splint the forearm/wrist gently in the position found** using a padded 
+    rigid/cardboard splint and supportive sling (do NOT try to straighten 
+    deformed bones, and do NOT wrap bandages tightly—rapid crush swelling 
+    causes dangerous constriction!).
+  * Help Gregory lie down or sit comfortably against a wall/cushion, cover 
+    with a blanket to prevent shock/chill, and monitor hand circulation/
+    sensation every 5 minutes until paramedics arrive.
+- Bystanders: Son ("Lucas", 17) is shaken but cooperative—assign him to call 
+  emergency services, fetch your first-aid kit and a blanket, and flag 
+  paramedics at the street.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Clinical Guideline: Canadian Red Cross & AHA/American Red Cross First Aid 
+  Guidelines (Musculoskeletal & Crush Injuries).
+- Key Teaching Point: Always stabilize vehicles with jack stands, remove rings/
+  watches immediately before crush swelling develops, check distal CMS, and 
+  splint loosely in the position found.
