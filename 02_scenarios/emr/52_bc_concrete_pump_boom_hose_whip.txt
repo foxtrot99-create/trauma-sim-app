@@ -1,0 +1,67 @@
+SCENARIO 52: CONCRETE PUMP HOSE BLOCKAGE / WHIP STRIKE (KELOWNA, BC)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Multi-story commercial concrete pour site in Kelowna, BC.
+- Weather & Conditions: +22°C, sunny, dry rebar-reinforced deck slab 
+  (ground level, 15m from street access).
+- EMS Response Times: BC EHS ground ALS out of Kelowna is 10 minutes away.
+- Initial Alert: Site superintendent yells on radio: "Medic to the south 
+  pour deck! Pump hose plugged and whipped—knocked the hoseman down across 
+  the rebar!" Medic starts 60 meters away at first-aid trailer.
+- Site Hazards: Concrete pump boom must be shut down, hydraulic pressure 
+  bled/reversed, and boom swung clear overhead before medic steps onto 
+  rebar mat. (Pump operator confirms shutoff and boom parked clear when 
+  requested.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Tyson", 28-year-old male concrete hoseman wearing wet cement-
+  splattered shirt, jeans, rubber boots, hard hat (knocked off), and safety 
+  glasses.
+- Mechanism: A dry-pack plug cleared abruptly inside a 5-inch concrete 
+  delivery hose under 600 PSI, causing the heavy rubber end-hose to whip 
+  violently and strike the worker's abdomen/flank, throwing him onto exposed 
+  rebar caps.
+- Hidden Injuries:
+  1. Blunt abdominal trauma with suspected splenic laceration / internal 
+     hemorrhage (left upper quadrant guarding, bruising across left flank, 
+     referred left shoulder pain / Kehr's sign).
+  2. Closed fracture of left femur mid-shaft (swollen, deformed left thigh 
+     from impact against rebar form).
+  3. Alkaline wet concrete contamination on arms/face (risk of chemical eye 
+     and skin burns if not flushed promptly).
+- Baseline Vitals (at T+02:00):
+  * Mental Status: Alert, anxious, complaining of severe left thigh and 
+    belly pain, plus burning in eyes from wet concrete splash (GCS 15).
+  * Airway: Patent.
+  * Breathing: RR 24 shallow; SpO2 95% on room air.
+  * Circulation: HR 124 weak/rapid; BP 100/66 initially, trending down to 
+    84/52 by T+09:00 due to occult splenic + femur bleeding.
+  * Skin: Pale, cool, clammy; grey wet concrete slurry on face and forearms.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Chemical Eye Irrigation + Shock Priority: Immediately flush eyes with 
+  sterile saline/water for wet alkaline concrete (prevents corneal alkali 
+  burn) while simultaneously treating hemorrhagic shock (15 LPM NRB O2, 
+  supine positioning, C-spine stabilization).
+- Traction Splint Contraindication Check: Assess pelvis carefully before 
+  applying a traction splint to the left femur; if pelvis is stable, apply 
+  traction splint to reduce thigh pain and internal bleeding, and extricate 
+  off rebar mat via scoop stretcher.
+- Deterioration Timer: Without rapid ALS notification, high-flow O2, and 
+  femur immobilization by T+08:00, patient develops decompensated Class III 
+  shock (HR 138, BP 80/48, dizzy/confused GCS 13).
+- Bystanders: Concrete finisher ("Rob") and safety officer ("Lisa") are 
+  ready to flush eyes with saline bottles, assist with scoop lift across 
+  rebar, and flag BC EHS at the street gate.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: July 2020 — Commercial construction site in Kelowna, BC.
+- Official Reference: WorkSafeBC Incident Investigation Report Summary 
+  (Notice of Incident No. 2020183140042, Concrete Pump Delivery Hose Whip).
+- What Actually Happened: During a concrete pour, a blockage cleared suddenly 
+  in the pump delivery line, causing the pressurized rubber discharge hose 
+  to whip violently and strike the hoseman, knocking him onto the rebar deck.
+- Actual Real-World Outcome: The worker survived following on-site first aid, 
+  eye decontamination, and emergency hospital surgery for internal abdominal 
+  and orthopedic injuries. WorkSafeBC highlighted restraining straps on end 
+  hoses and clearing personnel during plug-clearing procedures.
