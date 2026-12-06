@@ -1,0 +1,58 @@
+SCENARIO 43: BACKYARD GRILL FLARE-UP / CLOTHING FIRE BURN (PATIO)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Residential backyard concrete patio during summer barbecue.
+- Weather & Conditions: +25°C (77°F), dry afternoon, garden hose with spray 
+  nozzle 5 meters away, patio chairs and charcoal/propane grill nearby.
+- EMS Response Times: Local EMS / paramedics are 9 minutes away upon call.
+- Initial Alert: Guests scream as a man's cotton-blend shirt catches fire 
+  from a grill lighter-fluid flare-up—he drops and rolls on the grass/patio 
+  to put out the flames, groaning in pain with smoldering shirt fabric on 
+  his chest and right arm!
+- Site Hazards: Confirm grill valve is shut off / lighter fluid moved clear 
+  and all smoldering embers on clothing are completely extinguished.
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Marcus", 44-year-old male wearing charred/smoldering synthetic-
+  blend polo shirt, shorts, and sneakers.
+- Mechanism: Flash flame ignited shirt front and right sleeve for ~8 seconds 
+  before drop-and-roll extinguished flames.
+- Hidden Injuries:
+  1. Partial-thickness (2nd-degree) and focal full-thickness (3rd-degree) 
+     thermal burns across anterior chest (~9% TBSA) and right arm/hand (~6% 
+     TBSA) = ~15% total TBSA burn (blistering red skin on chest, waxy/charred 
+     patch on right forearm, synthetic shirt fibers melted/adhered to skin).
+  2. No inhalation burn (turned head away during flash; clear voice, no 
+     singed nasal hairs or soot in mouth).
+- Baseline Observations (at T+01:30):
+  * Responsiveness: Alert, agitated, in severe 9/10 burning pain (GCS 15).
+  * Airway & Breathing: Patent airway, clear voice; rapid breathing (~24/min) 
+    from pain.
+  * Circulation: Rapid radial pulse (~122 bpm); unburned skin warm/sweaty.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Stop-the-Burning + Cool-Then-Cover Protocol (CRITICAL):
+  * Immediately douse any smoldering fabric with clean cool water from the 
+    garden hose/pitcher, and have a bystander **call emergency services** 
+    immediately (~15% TBSA burn + hand involvement requires hospital burn 
+    care!).
+  * **Clothing & Jewelry Rules:** Gently cut/remove loose burned clothing 
+    around the burns, **leaving any melted synthetic fabric stuck to skin 
+    strictly in place** (never peel or rip adhered cloth off burned skin!), 
+    and remove his watch and wedding ring immediately before hand swelling 
+    traps them.
+  * Cool the burned chest and arm with **clean cool running/poured water** 
+    for **10 to 15 minutes** (avoid prolonged ice-cold soaking over large 
+    areas to prevent shivering/hypothermia), leave all blisters intact, cover 
+    burns loosely with **clean, dry, non-stick sterile dressings** (or clean 
+    plastic wrap / dry sheet), and keep him lying down and warm with a dry 
+    blanket over unburned areas.
+- Bystanders: Wife ("Jen") and neighbor ("Tom") are ready to call emergency 
+  services, bring clean water/blankets/first-aid kit, and flag paramedics.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Clinical Guideline: Canadian Red Cross & AHA/American Red Cross First Aid 
+  Guidelines (Major Thermal Burns & Clothing Fires).
+- Key Teaching Point: Extinguish flames, cool burns with clean cool water 
+  for 10–15 minutes, never peel melted clothing off skin, remove jewelry 
+  early, leave blisters intact, and cover loosely with dry sterile dressings.
