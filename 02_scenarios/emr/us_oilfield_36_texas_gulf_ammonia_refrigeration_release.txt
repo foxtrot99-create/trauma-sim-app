@@ -1,0 +1,69 @@
+SCENARIO 36: GULF COAST COLD-STORAGE AMMONIA (NH3) VALVE LEAK (FREEPORT, TX)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Industrial food-processing & petrochemical cold-storage facility 
+  ammonia compressor room exterior walkway near Freeport, Texas.
+- Weather & Conditions: 86°F (30°C), humid coastal breeze (12 mph); plant 
+  emergency safety shower/eyewash 30 yards upwind; plant ALS 4 minutes away.
+- Initial Alert: Plant control room alarm sounds followed by operator radio 
+  call: "Plant Medic to Compressor Bay 3! Relief valve popped anhydrous ammonia 
+  vapor—refrigeration tech staggered 45 yards upwind coughing violently and 
+  holding his eyes!" Medic starts 60 yards upwind at plant clinic.
+- Site Hazards (CRITICAL): Anhydrous ammonia (NH3) is highly corrosive and 
+  alkaline upon contact with wet eyes, skin, and airway moisture! Medic MUST 
+  stage strictly **upwind in the clean cold zone**, don **chemical-resistant 
+  nitrile gloves, splash goggles/face shield, and chemical apron**, and 
+  cut off sweat-soaked, ammonia-contaminated clothing before moving patient 
+  into an enclosed vehicle! (Plant HazMat team in SCBAs isolates compressor 
+  loop and confirms cold zone clear.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Victor", 44-year-old male refrigeration technician wearing sweat-
+  dampened cotton work shirt/jeans, hard hat, and safety glasses.
+- Mechanism: High-concentration anhydrous ammonia gas blast into face, eyes, 
+  and upper airway while servicing a compressor manifold.
+- Hidden Injuries:
+  1. Severe bilateral ocular chemical alkali exposure (intense burning pain, 
+     blepharospasm, profuse tearing, corneal clouding—sight-threatening!).
+  2. Acute upper/lower chemical airway inhalation burn (hoarse raspy voice, 
+     inspiratory stridor, diffuse expiratory wheezing, hypoxemia **SpO2 86%**, 
+     high risk of rapid glottic airway obstruction!).
+  3. Partial-thickness alkaline chemical burns on sweat-dampened neck, face, 
+     and forearms (~10% TBSA).
+- Baseline Vitals (at T+01:30, in upwind cold zone):
+  * Mental Status: GCS 15 — alert, panicked, clutching eyes, coughing 
+    violently, speaking in hoarse 2-word gasps.
+  * Airway & Breathing: **Threatened airway** — hoarse voice, inspiratory 
+    stridor, **RR 30 labored** with wheezing; **SpO2 86%** on room air, 
+    rising to **95%** on 15 LPM NRB.
+  * Circulation: HR 136 regular; BP 158/96.
+  * Skin: Erythematous, irritated alkaline burns on sweaty neck and arms.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Simultaneous Airway Intubation Alert + Continuous Eye Irrigation + Decon (CRITICAL):
+  * **Airway Priority:** Position Victor **upright (high-Fowler 75–90 
+    degrees)** to ease airway swelling, immediately administer **15 LPM NRB 
+    O2**, keep suction powered on, and **alert Plant ALS / ER immediately for 
+    emergent endotracheal intubation** before laryngeal edema closes the airway!
+  * **Eye & Skin Decon:** Wearing chemical PPE, immediately begin **continuous, 
+    copious sterile normal saline / clean water flushing of BOTH eyes** 
+    (gently holding eyelids open) for at least **20 to 30 continuous minutes**! 
+    Simultaneously cut off all sweat/ammonia-contaminated clothing and flush 
+    burned neck/arms with copious water, then cover with dry sterile dressings.
+  * **Contraindication:** NEVER attempt to neutralize ammonia with vinegar or 
+    acids (exothermic heat reaction destroys eyes and skin!).
+- Bystanders: Plant safety tech ("Elena") and operator ("Carlos") are upwind 
+  and ready to hold saline bags for eye irrigation, bring the Anhydrous 
+  Ammonia SDS, and guide Plant ALS.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: August 2020 — Industrial refrigeration facility, Texas 
+  Gulf Coast.
+- Official Reference: U.S. OSHA & Chemical Safety Board (CSB) Anhydrous 
+  Ammonia Release Investigation Summary.
+- What Actually Happened: During maintenance on an ammonia refrigeration 
+  compressor, an unexpected pressure release exposed a technician to 
+  anhydrous ammonia vapor.
+- Actual Real-World Outcome: Immediate continuous eye irrigation, high-flow 
+  oxygen, and rapid hospital airway/ophthalmic care saved the worker's 
+  vision and airway.
