@@ -1,0 +1,60 @@
+SCENARIO 88: BACKYARD PICNIC HONEYBEE STING / LOCAL REACTION CARE (YARD)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Residential backyard patio during afternoon family barbecue.
+- Weather & Conditions: +23°C (73°F), sunny afternoon; home first-aid kit 
+  (nitrile gloves, sterile gauze, wrapped cold pack, tweezers/credit card) 
+  on patio table 3 meters away.
+- EMS Response Times: Local EMS / paramedics are 8 minutes away if needed.
+- Initial Alert: A guest calls you over to the patio table: "Hey, you know 
+  first aid! A honeybee just stung my wife on the forearm—the stinger is 
+  still sticking out of her skin and pulsing! Should I squeeze it out with 
+  tweezers?!"
+- Site Hazards: Scene is safe on patio; check that no more bees are hovering.
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Sarah", 36-year-old female wearing short-sleeve shirt and shorts 
+  (NO history of bee allergies; normal breathing, clear voice, zero hives, 
+  zero lip/throat swelling, zero dizziness—**localized bee sting reaction**, 
+  NOT anaphylaxis!).
+- Mechanism: Honeybee left its barbed stinger + attached venom sac embedded 
+  in her left forearm skin (venom sac continues pumping venom for 30–60 
+  seconds until scraped/removed!).
+- Hidden Clinical State:
+  1. Localized Honeybee Sting Reaction: 3 cm red, warm, painful/itchy welt 
+     on left forearm with visible black stinger + venom sac; completely normal 
+     breathing (~16/min), clear voice, strong pulse (~84 bpm), zero systemic 
+     allergic signs!
+  2. **CRITICAL DISTINCTION:** Must assess carefully for any systemic 
+     anaphylaxis red flags (trouble breathing/wheezing, lip/tongue swelling, 
+     widespread hives, dizziness) AND monitor for 15–20 minutes in case a 
+     delayed reaction starts!
+- Baseline Observations (at T+01:00):
+  * Responsiveness: Alert, calm, slightly annoyed by stinging pain (GCS 15).
+  * Airway & Breathing: Patent airway, clear voice; normal breathing (~16/min).
+  * Circulation: Normal radial pulse (~84 bpm); warm normal skin (localized 
+    redness only at sting site).
+
+3. PROGRESSION & DETERIORATION RULES:
+- Stinger Removal + Local Wound Care + Anaphylaxis Monitoring (CRITICAL):
+  * **Stinger Removal:** Remove the embedded stinger and venom sac **as 
+    quickly as possible** by **scraping sideways** with a flat rigid edge 
+    (like a credit card, fingernail, or blunt butter knife)—or grasping carefully 
+    at the skin base without squeezing the bulb-shaped venom sac!
+  * **Local Care:** Wash the sting site gently with **soap and clean water**, 
+    apply a **wrapped cold pack or ice wrapped in a cloth** for 10–20 minutes 
+    to reduce pain and swelling, and remove rings/watch on that arm in case 
+    of local swelling.
+  * **Safety Monitoring:** Explain clearly to Sarah what **anaphylaxis warning 
+    signs** look like (trouble breathing, hoarse voice, swollen lips/face, 
+    widespread hives, dizziness) and instruct her to **call emergency services 
+    immediately** if any systemic symptoms appear!
+- Bystanders: Husband ("Mark") is calm and ready to grab a clean card/first-aid 
+  kit and a wrapped cold pack from the kitchen.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Clinical Guideline: Canadian Red Cross & AHA/American Red Cross First Aid 
+  Guidelines (Insect Stings & Localized vs. Systemic Reactions).
+- Key Teaching Point: Remove embedded honeybee stingers promptly without 
+  squeezing the venom sac, wash with soap and water, apply a wrapped cold 
+  pack, and monitor closely for any signs of anaphylaxis.
