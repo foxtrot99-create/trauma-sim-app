@@ -1,0 +1,68 @@
+SCENARIO 45: RURAL TRANSFER TIRE BLOWOUT / HIDDEN PEANUT SNACK ANAPHYLAXIS (VAN)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Rural two-lane highway gravel shoulder 24 km (15 miles) outside 
+  town during an outpatient rehab transfer.
+- Weather & Conditions: +18°C (64°F), sunny afternoon; NEMT van pulled 
+  safely onto wide gravel highway shoulder with a **blown front-right tire** 
+  (hazard lights flashing, engine idling).
+- EMS Response Times: Emergent ALS ambulance out of town is 16 minutes away 
+  upon emergency services call.
+- Initial Alert: Just as your partner pulls safely onto the highway shoulder 
+  for the blown front tire, the 28-year-old patient in the back—who ate 
+  a packaged trail-mix cookie from his backpack 3 minutes ago—begins scratching 
+  his neck furiously, coughing, and gasping with swollen lips: "Help... 
+  that cookie had peanut butter in it... my throat is closing up!"
+- Site Hazards: Highway traffic passing on left side—keep yourself and 
+  patient **inside the safe rear cabin** (do NOT step out into traffic or 
+  attempt tire repair!), and have partner place warning triangles strictly 
+  on the safe ditch side.
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Tyler", 28-year-old male wearing hoodie and sweatpants (severe 
+  peanut allergy; carries **two prescribed 0.3 mg epinephrine auto-injectors** 
+  inside his backpack front pocket—also carried in EMR jump kit!).
+- Mechanism: Accidental peanut ingestion triggered rapid, severe **anaphylactic 
+  shock** (swollen lips/tongue, hoarse stridor, loud expiratory wheezing, 
+  generalized hives, hypotension **BP 82/48**, tachycardia **HR 136**, **SpO2 
+  87%** on room air) right while stranded with a flat tire on a rural highway!
+- Hidden Clinical State:
+  1. Fulminant Anaphylactic Shock: Threatened airway (lip/tongue edema, 
+     hoarse voice), bronchospasm (**SpO2 87%**), distributive hypotension 
+     (**BP 82/48**), tachycardia (**HR 136**), generalized urticaria (hives).
+  2. Symptoms partially improve after first 0.3 mg epinephrine dose at T+02:30, 
+     then rebound at T+08:30 while ALS is still 7 minutes away—requiring a 
+     **second 0.3 mg epinephrine dose**!
+- Baseline Vitals (at T+01:30):
+  * Mental Status: GCS 15 — alert, panicked, dizzy, speaking in strained 
+    2-word gasps ("EpiPen... backpack... can't breathe...").
+  * Airway & Breathing: Threatened — swollen lips, raspy voice, **RR 30 
+    labored** with loud wheezing; **SpO2 87%** on room air, rising to 96% 
+    on 15 LPM NRB after epinephrine.
+  * Circulation: **HR 136 weak/rapid**; **BP 82/48 (anaphylactic shock!)**.
+  * Skin: Flushed red, warm, covered in raised hives on neck, chest, and arms.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Immediate IM Epinephrine + Supine Positioning + High-Flow O2 + Second Dose (CRITICAL):
+  * **Step 1 (Epinephrine):** Immediately administer **0.3 mg epinephrine IM** 
+    into the **outer mid-thigh** (vastus lateralis, using his prescribed 
+    auto-injector or EMR kit epinephrine) and log exact time!
+  * **Step 2 (Positioning & O2):** Lay Tyler **flat supine with legs elevated** 
+    on the cot (because BP is 82/48—NEVER sit him upright or let him stand!), 
+    administer **15 LPM NRB O2**, apply cardiac monitor/AED pads proactively, 
+    and **call emergency services / dispatch immediately for an emergent ALS intercept** 
+    with exact highway kilometer/mile marker!
+  * **Step 3 (Rebound Second Dose):** At T+08:30 (6 minutes after the first 
+    dose), wheezing and throat tightness flare back up while ALS is still 
+    7 minutes out—administer a **second 0.3 mg epinephrine IM dose** in the 
+    opposite outer thigh!
+- Bystanders: Driving partner ("Dan") stays safely on the passenger/ditch 
+  side to place reflective warning triangles and flag approaching ALS.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- NEMT & Allergy/Immunology Standard: Rural Roadside Anaphylactic Shock & 
+  Repeat Epinephrine Dosing.
+- Key Teaching Point: Administer IM epinephrine (0.3 mg) into the outer 
+  thigh immediately, keep hypotensive anaphylaxis patients flat supine, 
+  give high-flow O2, summon ALS with exact highway location, and give a 
+  second dose after 5–15 minutes if symptoms rebound.
