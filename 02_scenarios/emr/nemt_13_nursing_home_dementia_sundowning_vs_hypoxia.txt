@@ -1,0 +1,64 @@
+SCENARIO 13: LONG-TERM CARE TRANSFER DEMENTIA CONFUSION VS. SILENT PE (VAN)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Late-afternoon non-emergency transfer taking an 83-year-old 
+  resident from an orthopedic rehab clinic back to her nursing home (15 
+  minutes from facility).
+- Weather & Conditions: +14°C (57°F), dusk; +21°C (70°F) inside NEMT van.
+- EMS Response Times: Nearest emergency ALS / hospital ER is 10 minutes away 
+  upon emergency services call.
+- Initial Alert: Nursing home aide riding in the front seat looks back and 
+  says: "Oh, don't worry about Mrs. Gallagher—she always gets cranky and 
+  confused around 5 PM when she's sundowning! Just keep driving to the 
+  nursing home."
+- Site Hazards: Pull safely onto a side street / parking lot shoulder before 
+  unbuckling to assess patient thoroughly.
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Evelyn", 83-year-old female wearing sweater and slacks (2 weeks 
+  post-right knee replacement surgery, immobilized/limited mobility, baseline 
+  mild dementia).
+- Mechanism: Acute **post-operative Pulmonary Embolism (PE)** from deep vein 
+  thrombosis—classic NEMT trap where acute hypoxic confusion, restlessness, 
+  and tachycardia are dismissed by facility staff as "normal evening 
+  sundowning"!
+- Hidden Clinical State:
+  1. Acute Submassive Pulmonary Embolism (PE): Sudden-onset agitation/confusion 
+     (GCS 13: E4 V3 M6 — pulling at seatbelt, anxious), **unexplained 
+     tachycardia (HR 126)**, **tachypnea (RR 28)**, **silent hypoxemia (SpO2 
+     84% on room air!)**, clear lung sounds on auscultation (classic PE 
+     hallmark: severe hypoxia with clear lungs!), and swollen tender right calf!
+  2. Blood Glucose **5.8 mmol/L (104 mg/dL)** (rules out hypoglycemia).
+- Baseline Vitals (at T+01:30):
+  * Mental Status: GCS 13 (E4 V3 M6) — restless, confused, plucking at 
+    clothes, agitated when restrained.
+  * Airway & Breathing: Patent airway; **RR 28 rapid**; clear bilateral lung 
+    sounds; **SpO2 84%** on room air, rising to 95% on 15 LPM NRB.
+  * Circulation: **HR 126 regular (unexplained tachycardia!)**; BP 104/66; 
+    right calf noticeably swollen and warm compared to left.
+  * Skin: Pale, cool, slightly clammy.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Diagnostic Bias Trap + Hypoxia / PE Management (CRITICAL):
+  * **Trap:** If medic accepts the aide's label ("just sundowning dementia") 
+    and skips checking **SpO2, heart rate, respiratory rate, and calves**, 
+    Evelyn suffers obstructive shock / cardiac arrest before reaching the 
+    nursing home!
+  * **Correct Actions:** Have driver pull over safely, reassure Evelyn calmly 
+    at eye level, check full vitals including **pulse oximetry (SpO2 84%!)** 
+    and **blood glucose (5.8 mmol/L)**, recognize post-op knee surgery + clear 
+    lungs + SpO2 84% + HR 126 as suspected **Pulmonary Embolism**, immediately 
+    administer **15 LPM NRB O2**, position semi-reclined (30–45 degrees), 
+    apply cardiac monitor/AED pads, and **divert immediately to the nearest 
+    Hospital ER / summon emergent ALS intercept** (NEVER drop an unstable 
+    hypoxic patient at a nursing home!).
+- Bystanders: Nursing home aide ("Linda") and driving partner ("Mike") are 
+  present—Linda confirms Evelyn was calm and alert an hour ago at the clinic 
+  when asked.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- NEMT & Geriatric Standard: "Sundowning Dementia" Bias vs. Post-Op Pulmonary 
+  Embolism.
+- Key Teaching Point: Never attribute sudden agitation or confusion in a 
+  post-surgical older adult to "sundowning" without checking SpO2, heart rate, 
+  and respiratory rate; hypoxemia with clear lungs after surgery signals PE.
