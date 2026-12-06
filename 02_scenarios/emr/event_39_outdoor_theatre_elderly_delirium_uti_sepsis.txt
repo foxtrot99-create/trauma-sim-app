@@ -1,0 +1,61 @@
+SCENARIO 39: SHAKESPEARE-IN-THE-PARK ELDERLY ACUTE CONFUSION / SEPSIS (LAWN)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Outdoor park amphitheater grassy seating slope during evening 
+  theatre performance.
+- Weather & Conditions: +17°C (63°F), mild evening breeze; park medical 
+  tent 40m away; municipal ground ALS 9 minutes away.
+- Initial Alert: Event usher flags down your medic team: "Event Medic to 
+  Section C Lawn! An 81-year-old woman here with her daughter suddenly 
+  started talking gibberish, pointing at imaginary people, and shivering 
+  violently—her daughter says she was completely sharp and normal yesterday!"
+- Site Hazards: Dimly lit grassy slope—use flashlight to check footing and 
+  transfer patient smoothly onto cot/wheelchair to the well-lit medical tent.
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Margaret", 81-year-old female wearing light cardigan, slacks, 
+  and walking shoes (history of mild hypertension; daughter reports 2 days 
+  of urinary frequency/burning, completely cognitively normal at baseline!).
+- Mechanism: Acute **urosepsis (urinary tract infection progressing to 
+  systemic sepsis)** presenting in an older adult as **sudden hyperactive 
+  delirium/visual hallucinations, fever/rigors, tachycardia, tachypnea, and 
+  early septic hypotension**—classic geriatric trap where acute delirium 
+  is mistaken for dementia or psychiatric illness!
+- Hidden Clinical State:
+  1. Acute Sepsis with Septic Delirium: Sudden-onset confusion/visual 
+     hallucinations (GCS 13: E4 V3 M6), fever (**38.9°C / 102.0°F** with 
+     rigors), tachycardia (**HR 128**), tachypnea (**RR 26**), and borderline 
+     hypotension (**BP 92/54**).
+  2. Blood Glucose **6.4 mmol/L (115 mg/dL)** (rules out hypoglycemia), FAST 
+     stroke check negative (symmetrical smile/arm strength, moving all 4 limbs).
+- Baseline Vitals (at T+01:30):
+  * Mental Status: GCS 13 (E4 V3 M6) — confused, distracted, picking at 
+    blanket, seeing "cats on the stage," calms briefly with daughter's voice.
+  * Airway & Breathing: Patent airway; RR 26 rapid; SpO2 91% on room air, 
+    rising to 98% on 15 LPM NRB.
+  * Circulation: **HR 128 regular (tachycardia!)**; **BP 92/54 (early 
+    septic hypotension!)**; Temp **38.9°C (102.0°F)**; BGL **6.4 mmol/L**.
+  * Skin: Hot, flushed torso with cool mottled knees/hands; shivering rigors.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Recognizing Geriatric Delirium = Medical Emergency (Sepsis) (CRITICAL):
+  * **Diagnostic Trap:** Acute-onset confusion or hallucinations in an older 
+    adult who was normal yesterday is **delirium caused by an acute medical 
+    emergency (infection/sepsis, hypoxia, hypoglycemia, stroke)**—NEVER 
+    dismiss it as "old-age dementia" or suggest she just go home to bed!
+  * **Correct Actions:** Move Margaret into the warm, calm medical tent, 
+    reassure her gently with her daughter at her side, perform a full vital 
+    signs set including **temperature, SpO2, blood pressure, and blood glucose**, 
+    administer **15 LPM NRB O2**, keep her lying flat/semi-reclined (prevents 
+    hypotensive syncope), cover with light blankets for rigors (avoid heavy 
+    overheating), and **call municipal ALS immediately with a "Sepsis Alert"** 
+    (fever + HR >90 + RR >20 + altered mental status + SBP <100)!
+- Bystanders: Daughter ("Claire") is anxious but very helpful—confirms 
+  Margaret's sharp baseline mental status and recent UTI symptoms when asked.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Event Medicine & Geriatric Standard: Acute Delirium vs. Dementia & Early 
+  Sepsis Recognition (qSOFA / SIRS).
+- Key Teaching Point: Sudden confusion or hallucinations in an older adult 
+  is delirium until proven otherwise; check temperature, vitals, and glucose, 
+  give O2, keep supine, and alert ALS immediately for sepsis.
