@@ -1,0 +1,63 @@
+SCENARIO 25: POWER OUTAGE GENERATOR CARBON MONOXIDE POISONING (ATTACHED GARAGE)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Residential attached two-car garage during a winter ice-storm 
+  power outage.
+- Weather & Conditions: -4°C (25°F) outside, freezing rain; garage overhead 
+  door is only open 30 cm (1 foot) with a portable gasoline generator running 
+  inside near the door.
+- EMS Response Times: Local EMS / paramedics are 11 minutes away upon call.
+- Initial Alert: A neighbor knocks urgently on your front door: "My dad went 
+  out to the garage to refuel the generator 15 minutes ago and now he's slumped 
+  against the car bumper barely waking up!"
+- Site Hazards (LETHAL TRAP): High-concentration colorless, odorless carbon 
+  monoxide (CO) gas inside the closed/partially open garage! Responder MUST 
+  hold breath / stay at doorway, shut off generator or open the big garage 
+  door wide immediately, and **drag/move the patient out into fresh outdoor 
+  air** before kneeling down to assess! (If responder stays inside closed 
+  garage >2 minutes without opening door/moving patient outside, responder 
+  becomes dizzy and incapacitated.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Arthur", 67-year-old male homeowner wearing winter jacket, jeans, 
+  and boots.
+- Mechanism: Portable gasoline generator operated inside an attached garage 
+  with insufficient ventilation filled the space with lethal carbon monoxide 
+  gas, causing acute hypoxic/cellular CO poisoning.
+- Hidden Clinical State:
+  1. Acute moderate-to-severe carbon monoxide (CO) poisoning (drowsy/confused 
+     GCS ~11, severe headache, nausea/vomiting risk, dizziness, chest tightness).
+  2. Mild environmental cold exposure (-4°C / 25°F once moved outside).
+- Baseline Observations (at T+01:30, once moved to fresh outdoor air):
+  * Responsiveness: Drowsy, groaning, confused ("What happened... my head 
+    is pounding..."), responds to voice and touch; gradually becomes more 
+    alert after 5–6 minutes in fresh air.
+  * Airway: Patent currently, but nauseous/gagging (high aspiration risk if 
+    left flat on back!).
+  * Breathing: Rapid, deep breathing (~24/min); pale/flushed skin (note: 
+    cherry-red skin is rare and unreliable).
+  * Circulation: Rapid, bounding radial/carotid pulse (~124 bpm).
+
+3. PROGRESSION & DETERIORATION RULES:
+- Fresh Air + Recovery Position + Thermal Care (CRITICAL):
+  * Immediately move patient out of the garage into fresh air, shut off the 
+    generator, and tell the neighbor to evacuate anyone else inside the 
+    attached house immediately (CO seeps through interior doors into the home!).
+  * Call emergency services immediately and report suspected carbon monoxide 
+    poisoning.
+  * Place patient in the **recovery position (on his side)** because CO 
+    poisoning frequently triggers sudden vomiting—at T+05:00, Arthur vomits 
+    once; if placed in recovery position, airway stays completely clear! (If 
+    left flat on his back, he chokes/aspirates.)
+  * Cover patient with dry blankets/coats to protect from -4°C (25°F) freezing 
+    rain while waiting for paramedics.
+- Bystanders: Adult daughter/neighbor ("Rachel") is on scene—assign her to 
+  call emergency services, bring warm blankets, and make sure nobody goes 
+  back into the house or garage until firefighters clear it with CO meters.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Clinical Guideline: Canadian Red Cross & AHA/American Red Cross First Aid 
+  Guidelines (Carbon Monoxide Poisoning & Environmental Emergencies).
+- Key Teaching Point: Never enter or stay in an enclosed space with a running 
+  fuel engine; move victims to fresh air immediately, evacuate adjacent 
+  living spaces, use the recovery position for vomiting risk, and keep warm.
