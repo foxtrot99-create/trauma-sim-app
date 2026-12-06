@@ -1,0 +1,63 @@
+SCENARIO 65: GROCERY PARKING LOT UNRESPONSIVE HYPOGLYCEMIC DRIVER (CAR)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Supermarket parking lot beside a parked sedan (car in Park, 
+  engine off, driver's door open).
+- Weather & Conditions: +15°C (59°F), dry afternoon; store AED and first-aid 
+  kit inside front entrance 25 meters away.
+- EMS Response Times: Local EMS / paramedics are 8 minutes away upon call.
+- Initial Alert: A shopper loading groceries calls out to you: "Hey! That 
+  guy sitting in the driver's seat is drenched in sweat, groaning, and won't 
+  wake up—there's an insulin pen and glucose meter on his passenger seat!"
+- Site Hazards: Confirm car transmission is in **Park** and engine/ignition 
+  is turned off so the vehicle cannot lurch forward!
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Marcus", 42-year-old male wearing sweater and jeans, slumped 
+  sideways in the driver's seat, unresponsive to voice.
+- Mechanism: Severe **neuroglycopenic hypoglycemia** (took insulin, drove 
+  to grocery store, and lapsed into hypoglycemic stupor/coma before eating).
+- Hidden Clinical State:
+  1. Severe Unresponsive Hypoglycemia: Unresponsive to loud voice (groans 
+     and moves arm weakly to firm shoulder tap), **unable to swallow safely 
+     (absent/sluggish gag reflex)**, drenched in cold clammy sweat, rapid 
+     bounding pulse (~124 bpm), normal breathing (~18/min).
+  2. **LETHAL ASPIRATION TRAP:** Because Marcus is **unresponsive / unable 
+     to swallow safely**, **NEVER squeeze oral glucose gel, honey, or juice 
+     into his mouth** (causes immediate airway choking and pulmonary 
+     aspiration—only ALS paramedics can give IV dextrose or IM glucagon to 
+     an unresponsive diabetic!).
+- Baseline Observations (at T+01:30):
+  * Responsiveness: Unresponsive to shout; groans weakly to firm shoulder 
+    tap; eyes stay closed; cannot follow commands or swallow.
+  * Airway & Breathing: Patent once head supported neutral/on side; normal 
+    breathing (~18/min).
+  * Circulation: Rapid bounding radial pulse (~124 bpm); pale, cool, drenched 
+    in cold sweat.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Airway Protection (Recovery Position) + Oral Contraindication + EMS (CRITICAL):
+  * Confirm car is in Park/off and immediately instruct the bystander to 
+    **call emergency services** and report an **unresponsive diabetic with 
+    suspected severe hypoglycemia** (and bring the store AED/first-aid kit).
+  * **STRICT CONTRAINDICATION (HARM RULE):** **DO NOT put glucose gel, 
+    candy, juice, or water into the mouth of an unresponsive or semi-conscious 
+    person who cannot swallow!**
+  * **Correct First Aid Actions:** Because there is no suspected neck trauma 
+    (parked car, slumped in seat), carefully assist Marcus out onto a 
+    blanket/jacket on the safe parking space beside the car (or recline seat 
+    and turn head/torso onto side) and place him in the **recovery position 
+    (on his side)** so his tongue falls forward and saliva drains cleanly!
+  * Cover him with a light jacket/blanket to prevent chill, gather his 
+    insulin pen/medication list from the passenger seat to hand to paramedics, 
+    and monitor breathing continuously until ALS arrives!
+- Bystanders: Shopper ("Sam") is calm and ready to call emergency services, 
+  fetch the store AED/blanket, and flag paramedics at the lot entrance.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Clinical Guideline: Canadian Red Cross & AHA/American Red Cross First Aid 
+  Guidelines (Diabetic Emergencies — Unresponsive Hypoglycemia).
+- Key Teaching Point: Never give oral sugar, gel, or liquids to an unresponsive 
+  or unable-to-swallow hypoglycemic person; place in the recovery position, 
+  activate emergency services immediately for ALS IV dextrose/glucagon, and 
+  monitor breathing.
