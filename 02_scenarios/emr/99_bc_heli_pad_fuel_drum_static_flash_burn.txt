@@ -1,0 +1,73 @@
+SCENARIO 99: REMOTE HELIPAD JET-A / AVGAS DRUM STATIC FLASH (TERRACE, BC)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Remote forestry / mineral exploration staging helipad near 
+  Terrace, BC.
+- Weather & Conditions: +4°C, dry crisp mountain air, gravel staging pad 
+  beside fuel drum cache (fire extinguished with 20-lb dry chemical ABC 
+  extinguisher).
+- EMS Response Times: Ground ALS out of Terrace is 28 minutes up forest 
+  service road; medevac helicopter requires 25 minutes.
+- Initial Alert: Helipad fueler yells on VHF radio: "Medic to Staging Pad 1! 
+  Static spark flashed on the fuel drum while pumping—helper got burned on 
+  his arms, chest, and face! We knocked the fire out with the extinguisher!" 
+  Medic starts 50m away at camp first-aid trailer.
+- Site Hazards: Electric fuel transfer pump must be shut off, battery 
+  disconnected, fuel drums isolated, and area confirmed clear of residual 
+  vapors/flames before medic approaches cache. (Fueler confirms pump off, 
+  fire out, and patient 25m clear near first-aid trailer.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Liam", 25-year-old male exploration camp fueler wearing charred/
+  fuel-soaked high-vis jacket over synthetic fleece, jeans, hard hat, and 
+  boots (coated in white monoammonium phosphate dry-chem extinguisher powder).
+- Mechanism: Pumping aviation fuel from a steel drum into a bladder without 
+  a bonding wire generated a static spark that ignited fuel vapors, causing 
+  a flash fire across the worker's face, neck, chest, and arms before a 
+  coworker discharged a dry-chemical extinguisher over him.
+- Hidden Injuries:
+  1. Partial-thickness (2nd-degree) thermal flash burns to face, neck, 
+     anterior chest, and bilateral forearms/hands (~17% TBSA; melted fleece 
+     fibers on forearms, dry-chem extinguisher powder irritating eyes/skin).
+  2. Acute upper airway thermal + dry-chemical powder inhalation irritation 
+     (coughing, hoarse voice, wheezing, mild glottic edema).
+  3. Ocular irritation from dry-chemical fire extinguisher powder + +4°C 
+     cold exposure.
+- Baseline Vitals (at T+02:00):
+  * Mental Status: Alert, anxious, coughing hoarsely, squinting from eye 
+    irritation, severe burning pain in arms/chest (GCS 15).
+  * Airway: Patent currently, raspy voice with coughing/wheezing.
+  * Breathing: RR 28 shallow; SpO2 91% on room air, rising to 97% on 15 LPM 
+    NRB.
+  * Circulation: HR 130 regular; BP 142/86.
+  * Skin: Blistering burns on face, neck, chest, and forearms coated in 
+    white extinguisher dust; shivering in +4°C air.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Airway Alert + Eye Flush + Warm Burn Care (CRITICAL):
+  * Move patient immediately inside heated first-aid trailer (+21°C).
+  * Administer 15 LPM NRB O2, position semi-upright (30–45 degrees), have 
+    suction ready, and notify Terrace ALS / medevac early for potential 
+    airway intubation (hoarse voice + facial burns + powder inhalation).
+  * Flush eyes gently with sterile normal saline to clear irritating dry-
+    chemical extinguisher powder!
+  * Cut away fuel-soaked and charred outer garments gently (cut around any 
+    melted synthetic fleece—never pull off!), remove rings/watch immediately, 
+    cover burns with **dry sterile burn sheets and warm blankets**, and keep 
+    warm.
+- Deterioration Timer: Without early ALS airway alert and high-flow O2 by 
+  T+07:00, patient develops worsening stridor/wheezing and hypoxia (SpO2 82%).
+- Bystanders: Camp fueler ("Sam") and drill foreman ("Pete") are ready to 
+  hold saline flush, fetch burn sheets/blankets, and flag Terrace ALS.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: October 2020 — Remote exploration staging site near 
+  Terrace, BC.
+- Official Reference: WorkSafeBC Incident Investigation Report Summary 
+  (Notice of Incident No. 2020183140066, Aviation Fuel Drum Static Flash).
+- What Actually Happened: During fuel transfer from a drum at a remote 
+  staging pad without proper static bonding, fuel vapors ignited, burning 
+  a worker's upper body before coworkers extinguished the fire.
+- Actual Real-World Outcome: The worker survived following immediate dry-
+  chemical extinguishment, eye irrigation, high-flow oxygen, and air 
+  evacuation to Vancouver burn care.
