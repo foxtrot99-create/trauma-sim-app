@@ -1,0 +1,58 @@
+SCENARIO 29: OUTDOOR BASKETBALL HEAT EXHAUSTION & SYNCOPE (COMMUNITY COURT)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Outdoor asphalt community basketball court during an afternoon 
+  heatwave.
+- Weather & Conditions: +34°C (93°F), bright sun, high humidity, shaded 
+  park picnic pavilion with water fountain 15 meters away.
+- EMS Response Times: Local EMS / paramedics are 9 minutes away upon call.
+- Initial Alert: Players on the court wave you over: "Hey! Our buddy got 
+  dizzy after playing for an hour and just slumped down by the baseline—he's 
+  awake but drenched in sweat and looks awful!" First-aid kit and cold water 
+  bottles are in a cooler at the shaded bench.
+- Site Hazards: Direct radiant heat on hot black asphalt (must move patient 
+  out of direct sun into shade immediately).
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Marcus", 27-year-old male wearing sweaty sleeveless jersey, 
+  basketball shorts, and sneakers.
+- Mechanism: Prolonged vigorous exertion in +34°C (93°F) heat with inadequate 
+  fluid/electrolyte intake caused fluid/salt depletion and heat exhaustion 
+  (distinguished from heat stroke by intact mental status—alert and oriented, 
+  profuse sweating, no neurological confusion/seizures).
+- Hidden Clinical State:
+  1. Moderate-to-severe heat exhaustion with orthostatic presyncope, painful 
+     calf muscle cramps, nausea, headache, and profuse diaphoresis.
+  2. Risk of progression to life-threatening heat stroke if left in the sun 
+     or forced to keep moving.
+- Baseline Observations (at T+01:30):
+  * Responsiveness: Alert and oriented to person/place/time (GCS 15), though 
+    weak, dizzy, nauseous, and complaining of headache and calf cramps.
+  * Airway & Breathing: Patent airway; rapid shallow breathing (~24/min).
+  * Circulation: Rapid, weak radial pulse (~118 bpm); pale, cool, clammy, 
+    profusely sweaty skin (classic heat exhaustion presentation).
+
+3. PROGRESSION & DETERIORATION RULES:
+- Heat Exhaustion Cooling & Hydration Protocol (CRITICAL):
+  * Immediately move Marcus out of direct sun off the hot asphalt into the 
+    **shaded pavilion / cool area** and help him lie flat supine (elevating 
+    legs slightly if comfortable).
+  * Loosen/remove excess clothing (jersey/shoes/socks), apply **cool wet 
+    towels/cloths** to his neck, armpits, groin, and forehead, and fan him 
+    to promote evaporative cooling.
+  * Because he is fully alert, oriented, and able to swallow safely without 
+    vomiting, give him **small, frequent sips of cool water or an electrolyte 
+    sports drink** (do NOT force large gulps, which trigger vomiting!).
+  * Call emergency services if symptoms do not improve within 15 minutes, 
+    if he vomits repeatedly, or if any confusion/altered mental status develops 
+    (which signals progression to heat stroke!).
+- Resolution Branch: After moving to shade, active cool-cloth fanning, and 
+  slow sips of cool electrolyte drink over 6–8 minutes, his dizziness fades, 
+  heart rate slows toward ~96 bpm, and color improves.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Clinical Guideline: Canadian Red Cross & AHA/American Red Cross First Aid 
+  Guidelines (Heat-Related Emergencies: Heat Exhaustion vs. Heat Stroke).
+- Key Teaching Point: Differentiate heat exhaustion (alert/oriented, pale/cool/
+  profusely sweaty) from heat stroke (hot/red skin + confusion/altered mental 
+  status); move to shade, cool aggressively, and hydrate slowly if alert.
