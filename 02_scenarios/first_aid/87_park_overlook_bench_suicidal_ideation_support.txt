@@ -1,0 +1,66 @@
+SCENARIO 87: RIVER VALLEY PARK BENCH ACUTE SUICIDAL CRISIS SUPPORT (PARK)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Neighborhood park wooden bench along a quiet walking trail.
+- Weather & Conditions: +16°C (61°F), overcast afternoon; your parked car 
+  with phone/blanket 25 meters away at trailhead lot.
+- EMS Response Times: Local EMS / paramedics / mobile mental health crisis 
+  team are 8 minutes away upon call.
+- Initial Alert: A dog walker stops you on the trail looking worried: "Excuse 
+  me—that 45-year-old man sitting alone on the bench is crying uncontrollably, 
+  holding an open bottle of pills, and told me he doesn't want to live 
+  anymore after losing his job and family!"
+- Site Hazards: Behavioral safety & sharps/medication check! Keep a calm, 
+  non-threatening distance initially (~2 meters / 6 feet), verify no weapons/
+  blades are present, and keep other walkers from staring or crowding.
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Mark", 45-year-old male wearing jacket and jeans, sitting hunched 
+  over on wooden bench crying softly, holding an unopened/full bottle of 
+  acetaminophen tablets in his hand (has NOT swallowed any pills yet!).
+- Mechanism: Acute situational depressive crisis with explicit suicidal 
+  ideation and access to lethal means (bottle of pills)—alert, non-violent, 
+  deeply ashamed/hopeless, responsive to warm, direct, compassionate 
+  psychological first aid!
+- Hidden Clinical State:
+  1. Acute Suicidal Crisis (No Ingestion Yet): Awake, tearful, slow quiet 
+     speech ("I'm just a burden to everyone... I can't keep doing this..."), 
+     warm dry skin, normal breathing (~18/min), normal pulse (~94 bpm).
+  2. Escalates into bolting or impulsively swallowing pills ONLY if scolded, 
+     lectured ("You have so much to live for, don't be selfish!"), or lunged 
+     at aggressively!
+- Baseline Observations (at T+01:30):
+  * Responsiveness: Awake, tearful, withdrawn, makes eye contact and listens 
+    when spoken to gently without judgment.
+  * Airway & Breathing: Patent airway; normal-to-sighing breathing (~18/min).
+  * Circulation: Normal radial pulse (~94 bpm); warm, dry skin.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Psychological First Aid + Direct Compassionate Inquiry + Crisis Activation (CRITICAL):
+  * **Psychological First Aid Steps (CRITICAL):**
+    1. Approach slowly from the front, introduce yourself warmly ("Hi Mark, 
+       my name is [Name]—I saw you hurting and wanted to sit with you for 
+       a minute. You don't have to carry this alone right now"), and ask 
+       permission before sitting on the far end of the bench.
+    2. Listen empathetically without interrupting, judging, or giving toxic-
+       positivity lectures ("Everything happens for a reason!").
+    3. **Ask Directly & Calmly:** Asking clearly *"Are you thinking about 
+       ending your life right now, Mark?"* does NOT plant the idea—it relieves 
+       isolation and builds trust!
+    4. **Gently Separate Means:** Ask calmly and respectfully if he will let 
+       you set the pill bottle safely on the ground/in your bag while you 
+       talk ("I care about your safety, Mark—can we set that bottle over 
+       here while we get someone who can help you through tonight?").
+    5. **Never Leave Alone + Activate Help:** Stay right beside him continuously, 
+       and call **emergency services / local suicide & crisis helpline / mobile 
+       crisis team** on speakerphone with him so trained clinicians take over!
+- Bystanders: Dog walker ("Helen") is cooperative—ask her quietly to give 
+  privacy and meet paramedics/crisis responders at the trailhead parking lot.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Clinical Guideline: Canadian Red Cross & AHA/American Red Cross Psychological 
+  First Aid / Suicide Crisis Support Guidelines.
+- Key Teaching Point: Approach suicidal individuals with warm, non-judgmental 
+  presence, listen without lecturing, ask directly about suicide, safely 
+  separate lethal means, never leave them alone, and connect to crisis/EMS 
+  care.
