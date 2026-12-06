@@ -1,0 +1,61 @@
+SCENARIO 81: HARDWARE STORE LUMBER CART TIP / FOOT & ANKLE CRUSH (AISLE)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Home improvement warehouse store lumber aisle concrete floor.
+- Weather & Conditions: +20°C (68°F) indoors, bright warehouse lighting, 
+  wall-mounted AED and store first-aid kit at contractor desk 20m away.
+- EMS Response Times: Local EMS / paramedics are 8 minutes away upon call.
+- Initial Alert: A store associate shouts from Aisle 14: "Help! A stack of 
+  heavy plywood sheets slid off a flatbed cart onto a customer's right foot 
+  and ankle—employees lifted the boards off him, he's screaming in pain 
+  and his foot is turning pale and cold!"
+- Site Hazards: Block off Aisle 14 with orange cones / associates so no 
+  forklifts or lumber carts enter while treating.
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Raymond", 49-year-old male wearing t-shirt, jeans, and canvas 
+  sneakers (right sneaker crushed and swelling rapidly).
+- Mechanism: ~250 kg (550 lbs) of shifting plywood sheets dropped onto right 
+  ankle and midfoot, causing a **displaced crush fracture-dislocation of the 
+  right ankle/midfoot with acute vascular compromise** (foot pale, cool, 
+  numb toes, absent pedal pulse!).
+- Hidden Injuries:
+  1. Closed Displaced Right Ankle/Midfoot Crush Fracture with **Vascular 
+     Compromise**: Severely swollen, deformed right ankle/foot; **foot is 
+     pale, ice-cold, and tingling with absent radial/pedal pulse** (time-
+     critical limb-threatening orthopedic emergency!).
+  2. Early pain-induced presyncope / mild shock (pale, sweaty, rapid pulse).
+- Baseline Observations (at T+01:30):
+  * Responsiveness: Alert, pale, sweating, sitting on concrete floor cradling 
+    right leg in severe 10/10 pain (GCS 15).
+  * Airway & Breathing: Patent airway; rapid breathing (~24/min).
+  * Circulation: Rapid radial pulse (~118 bpm); **right foot pale, cold, 
+    and pulseless** with sluggish capillary refill >4 seconds.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Vascular Compromise Recognition + Splint-in-Position-Found Rules (CRITICAL):
+  * Immediately cut/loosen the shoelaces and gently remove the tight canvas 
+    sneaker and sock (do NOT yank or twist the deformed ankle—cut laces/
+    fabric away cleanly so swelling doesn't constrict blood flow further!).
+  * Check distal **circulation, sensation, and movement (CMS)** in the right 
+    toes/foot and recognize the **pale, cold, pulseless foot** as a limb-
+    threatening emergency!
+  * Have a store associate **call emergency services immediately** and report 
+    a **crush ankle fracture with a cold, pale, pulseless foot**!
+  * **STRICT CONTRAINDICATIONS:** **DO NOT attempt to pull traction or 
+    straighten a deformed ankle/joint** in the field, and **DO NOT place ice 
+    directly over a pulseless foot** (worsens vasospasm!).
+  * **Splint the ankle gently in the exact position found** using a padded 
+    pillow or folded blankets/cardboard, cover Raymond with a warm blanket 
+    to prevent shock/vasospasm, re-check toes every 5 minutes, and keep him 
+    lying flat until paramedics arrive.
+- Bystanders: Store associate ("Dan") and manager ("Linda") are calm and 
+  ready to call emergency services, fetch the first-aid kit/blankets, and 
+  block off the aisle.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Clinical Guideline: Canadian Red Cross & AHA/American Red Cross First Aid 
+  Guidelines (Musculoskeletal & Crush Injuries).
+- Key Teaching Point: Cut away tight footwear before crush swelling peaks, 
+  check distal circulation/warmth/sensation, splint deformed joint injuries 
+  in the position found without straightening, and avoid ice on pulseless limbs.
