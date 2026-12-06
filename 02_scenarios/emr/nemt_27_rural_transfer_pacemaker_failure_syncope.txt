@@ -1,0 +1,66 @@
+SCENARIO 27: RURAL CARDIOLOGY TRANSFER / PACEMAKER FAILURE & BRADYCARDIA (VAN)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Rural two-lane highway transfer moving a 75-year-old male from a 
+  small community clinic to a regional cardiac center 40 minutes away 
+  (currently 22 minutes outside city limits).
+- Weather & Conditions: +11°C (52°F), overcast; +21°C (70°F) inside NEMT 
+  ambulance cabin.
+- EMS Response Times: Emergent ALS intercept out of the regional cardiac 
+  center is 15 minutes away upon emergency services call.
+- Initial Alert: Halfway through the transfer, the patient's head drops 
+  forward for 8 seconds while his eyes roll upward, then he gasps awake 
+  looking grey and confused: "Whoa... everything just went black for a 
+  second... my chest feels fluttering and weak!"
+- Site Hazards: Have driving partner pull safely onto a wide paved highway 
+  shoulder with hazard lights flashing immediately before unbuckling to 
+  assess!
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Bernard", 75-year-old male wearing button-down shirt and slacks 
+  (implanted cardiac pacemaker visible under left upper chest skin; battery 
+  at end-of-life causing intermittent **failure-to-capture / complete heart 
+  block**!).
+- Mechanism: Intermittent pacemaker failure causing **profound symptomatic 
+  bradycardia (HR 32 bpm)**, **cardiogenic hypotension (BP 76/42)**, and 
+  recurrent Stokes-Adams cerebral hypoperfusion syncope!
+- Hidden Clinical State:
+  1. Symptomatic Bradycardia / Pacemaker Malfunction: Slow, weak radial/
+     carotid pulse (**HR 32 bpm**), hypotension (**BP 76/42**), pale cool 
+     diaphoretic skin, lightheadedness/presyncope when elevated, and high 
+     risk of prolonged pause / asystolic arrest!
+  2. **CRITICAL AED PAD PLACEMENT PRECAUTION:** Visible implanted pacemaker 
+     generator lump under left upper clavicle skin—when applying AED/monitor 
+     pads, place pads **at least 2.5–8 cm (1–3 inches) away from the implanted 
+     pacemaker lump** (never stick an AED pad directly over a pacemaker!).
+- Baseline Vitals (at T+01:30, once pulled onto shoulder):
+  * Mental Status: GCS 14 (E4 V4 M6) — alert when laid flat, immediately 
+    becomes dizzy and fades toward syncope if sat upright!
+  * Airway & Breathing: Patent airway; RR 22; SpO2 91% on room air, rising 
+    to 98% on 15 LPM NRB.
+  * Circulation: **HR 32 regular (profound bradycardia!)**; **BP 76/42 
+    (hypotension!)**; Blood Glucose 5.8 mmol/L (104 mg/dL).
+  * Skin: Pale, cool, clammy/diaphoretic.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Supine Positioning + Pacemaker Pad Rule + Emergent ALS Intercept (CRITICAL):
+  * **Positioning:** Keep Bernard **completely flat supine** on the cot 
+    (elevate legs slightly if tolerated—NEVER keep him sitting upright!).
+  * **Oxygen & Monitor/AED Pads:** Administer **15 LPM NRB O2**, apply 
+    **AED / cardiac monitor pads proactively** (placing upper pad clear of 
+    the left-clavicle pacemaker generator!), check blood glucose (5.8 mmol/L), 
+    and **call emergency services / dispatch immediately to upgrade to an emergent ALS 
+    intercept** (requires emergent transcutaneous pacing and cardiac center 
+    resuscitation!).
+  * **Arrest Readiness:** At T+08:00 (just before ALS arrives), Bernard has 
+    a 12-second pause/syncope—if carotid pulse is absent for 10 seconds, 
+    begin immediate high-quality CPR!
+- Bystanders: Driving partner ("Sam") is calm and ready to call emergency services/dispatch 
+  with exact highway kilometer/mile marker and expedite toward ALS.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- NEMT & Cardiology Standard: Pacemaker Malfunction, Symptomatic Bradycardia 
+  & AED Pad Placement.
+- Key Teaching Point: Keep severely bradycardic patients flat supine, give 
+  high-flow O2, place AED/monitor pads clear of implanted pacemakers, and 
+  summon emergent ALS immediately.
