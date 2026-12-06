@@ -1,0 +1,65 @@
+SCENARIO 72: HIGH-PRESSURE TREATING IRON BLEED STRIKE (RED DEER, AB)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Multi-well hydraulic fracturing lease near Red Deer, Alberta.
+- Weather & Conditions: -8°C, brisk wind, icy lease pad beside frac missile 
+  manifold and blender unit.
+- EMS Response Times: Ground ALS out of Red Deer is 22 minutes away.
+- Initial Alert: Frac lead yells over site radio: "Medic to the missile! 
+  Needle valve blew out while bleeding trapped pressure—hand got hit in 
+  the thigh and groin!" Medic starts inside heated MTC parked 45m away.
+- Site Hazards: Frac pumps must be shut down, wellhead crown/master valves 
+  closed, and treating iron confirmed zero pressure before medic approaches 
+  manifold. (Frac supervisor confirms pumps off and zero pressure on gauges.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Justin", 28-year-old male frac equipment operator wearing winter 
+  FR coveralls, hard hat, safety glasses, and insulated boots.
+- Mechanism: While bleeding trapped 4,500 PSI pressure through a plugged 
+  needle valve on high-pressure treating iron, the valve stem ejected 
+  violently, striking the worker's right proximal thigh / inguinal crease.
+- Hidden Injuries:
+  1. Deep 6 cm junctional penetrating laceration right at the right inguinal 
+     crease (too high for a standard limb tourniquet!) with brisk arterial/
+     venous hemorrhage from proximal femoral branches (~900 mL blood loss).
+  2. Closed right superior pubic ramus / proximal femur contusion.
+  3. Rapid Class III hemorrhagic shock + -8°C cold exposure.
+- Baseline Vitals (at T+02:00):
+  * Mental Status: Alert, pale, anxious, complaining of severe right groin 
+    pain and feeling faint (GCS 15); becomes lethargic (GCS 11) by T+08:00 
+    if junctional bleeding continues.
+  * Airway: Patent.
+  * Breathing: RR 26 rapid; SpO2 94% on room air, rising to 99% on 15 LPM 
+    NRB.
+  * Circulation: HR 134 weak/rapid; BP 88/54 initially, dropping to 70/40 
+    by T+08:00 without wound packing.
+  * Skin: Pale, cool, diaphoretic.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Junctional Hemorrhage Control (CRITICAL):
+  * Because the wound is directly at the inguinal crease, a standard CAT 
+    tourniquet cannot be placed proximal to the bleed! Medic MUST cut away 
+    winter coveralls immediately, pack the deep wound cavity tightly to the 
+    bone with hemostatic gauze (e.g., QuikClot Combat Gauze) or sterile 
+    rolled gauze, and maintain continuous, firm direct manual pressure for 
+    at least 3–5 full minutes before securing a heavy pressure bandage.
+- Untreated Hemorrhage Timer: Without aggressive wound packing and direct 
+  pressure within 7 minutes, patient progresses to Class IV shock and 
+  arrests at T+11:00.
+- Hypothermia & Transport: Move via scoop stretcher into warm MTC (+21°C) 
+  while maintaining continuous groin pressure, apply thermal blankets, and 
+  expedite ALS rendezvous.
+- Bystanders: Frac supervisor ("Kyle") and pump operator ("Matt") are ready 
+  to hold continuous manual pressure once packed and drive/guide ALS.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: February 2020 — Hydraulic fracturing wellsite, central AB.
+- Official Reference: Alberta OHS Incident Investigation Summary & Energy 
+  Safety Canada Alert (Trapped Pressure Needle Valve Ejection).
+- What Actually Happened: A worker bleeding trapped pressure from a high-
+  pressure treating manifold was struck in the upper thigh/groin when a 
+  valve component failed under pressure.
+- Actual Real-World Outcome: Coworkers and the on-site medic controlled 
+  junctional hemorrhage with aggressive wound packing and direct pressure, 
+  leading to full survival after emergency vascular repair. Regulators 
+  mandated bleed-off diffusers and body positioning clear of valve stems.
