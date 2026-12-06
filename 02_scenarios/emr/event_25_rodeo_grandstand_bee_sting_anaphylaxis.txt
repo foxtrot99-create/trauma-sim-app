@@ -1,0 +1,56 @@
+SCENARIO 25: RODEO GRANDSTAND WASP STING ANAPHYLAXIS (BLEACHERS)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Outdoor rodeo arena wooden grandstand walkway near concession 
+  pop machines.
+- Weather & Conditions: +24°C (75°F), sunny afternoon, dusty arena breeze; 
+  on-site medical trailer and dedicated ALS ambulance 40 meters away.
+- EMS Response Times: On-site ALS ambulance is 2 minutes away upon radio call.
+- Initial Alert: Rodeo announcer / usher calls on event radio: "Event Medic 
+  to West Bleachers! Woman got stung on the neck by a yellowjacket wasp—her 
+  face is turning bright red, she's covered in hives, and she's wheezing!"
+- Site Hazards: Check area for active wasps/yellowjackets around pop cans; 
+  move patient smoothly into the clean, shaded medical trailer or onto cot.
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Rebecca", 36-year-old female wearing denim jacket, t-shirt, and 
+  jeans (known severe wasp allergy, forgot her personal EpiPen in her truck 
+  outside the fairgrounds—medic jump kit carries **0.3 mg epinephrine auto-
+  injector / ampoule per EMR protocol**!).
+- Mechanism: Yellowjacket wasp sting to left lateral neck triggered fulminant 
+  anaphylactic shock with rapid airway edema, bronchospasm, and hypotension.
+- Hidden Clinical State:
+  1. Severe anaphylactic shock: Swollen lips/eyelids, hoarse raspy voice, 
+     loud expiratory wheezing, generalized urticaria (hives), dizziness/
+     presyncope, and falling blood pressure (BP 84/50).
+  2. Stinger is NOT left in skin (wasps do not leave barbed stingers).
+- Baseline Vitals (at T+01:30):
+  * Mental Status: GCS 14 (E4 V4 M6) — anxious, frightened, dizzy, speaking 
+    in strained hoarse 2–3 word phrases ("Can't... swallow... dizzy...").
+  * Airway & Breathing: Threatened — swollen lips, hoarse voice, RR 28 
+    labored with audible wheezing; SpO2 89% on room air, rising to 97% on 
+    15 LPM NRB after epinephrine.
+  * Circulation: HR 136 weak/rapid; BP 84/50 (distributive anaphylactic shock).
+  * Skin: Flushed red, warm, covered in raised hives on neck, chest, and arms.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Immediate Epinephrine + Positioning + High-Flow O2 (CRITICAL):
+  * Immediately administer **epinephrine 0.3 mg IM** (via auto-injector or 
+    1:1,000 IM syringe per EMR scope) into the **outer mid-thigh** (vastus 
+    lateralis) and note exact time!
+  * **Positioning Rule:** Keep Rebecca **lying flat supine with legs elevated** 
+    (because BP is 84/50—NEVER let her walk or stand up, which causes fatal 
+    cardiovascular collapse!), administer **15 LPM NRB O2**, apply cardiac 
+    monitor/AED pads, and call **on-site ALS immediately for IV fluids, 
+    adjuncts, and hospital transport**!
+  * Deterioration Timer: Without epinephrine within 5 minutes, airway swells 
+    shut with severe stridor and hypoxia (SpO2 drops to 78%, BP 68/40) by 
+    T+07:00.
+- Bystanders: Rebecca's husband ("Mark") and rodeo usher ("Dan") are calm 
+  and ready to bring the medical cot and guide on-site ALS.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Event Medicine Standard: Hymenoptera Sting Anaphylactic Shock Management.
+- Key Teaching Point: Administer IM epinephrine (0.3 mg) into the outer 
+  thigh immediately, keep hypotensive anaphylaxis patients lying supine 
+  (never upright/walking), give high-flow O2, and transport via ALS.
