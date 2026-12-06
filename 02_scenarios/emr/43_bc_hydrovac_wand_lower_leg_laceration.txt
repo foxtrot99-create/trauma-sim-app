@@ -1,0 +1,67 @@
+SCENARIO 43: HIGH-PRESSURE HYDROVAC WAND STRIKE (PRINCE GEORGE, BC)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Utility pipeline daylighting trench near Prince George, BC.
+- Weather & Conditions: +2°C, steady cold rain, muddy clay trench 1.5m deep.
+- EMS Response Times: BC EHS ground ambulance out of Prince George is 22 
+  minutes away.
+- Initial Alert: Radio call from hydrovac operator: "Medic to the trench! 
+  Swamper slipped and caught the pressurized water wand across his leg—bad 
+  bleeding!" Medic is parked 60 meters away in the MTC.
+- Site Hazards: Hydrovac high-pressure water pump and vacuum blower must be 
+  shut off and trench edges confirmed stable before medic enters. (Operator 
+  shuts down truck and lowers trench ladder immediately upon request.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Devon", 26-year-old male hydrovac swamper wearing rain gear over 
+  coveralls, hard hat, and rubber steel-toe boots (left boot sliced open).
+- Mechanism: Worker lost footing on slick clay edge of 1.5m trench while 
+  operating a 3,000 PSI hydrovac digging wand; high-pressure water jet swept 
+  across his anterior/medial left lower leg and ankle.
+- Hidden Injuries:
+  1. Deep 14 cm ragged high-pressure water-injection laceration across the 
+     medial left distal leg/ankle severing the posterior tibial artery and 
+     great saphenous vein (pulsatile bright-red arterial bleeding mixed with 
+     muddy water).
+  2. Non-displaced medial malleolus fracture with heavily contaminated soft 
+     tissue pocket (mud and gravel driven deep into tissue planes).
+  3. Early wet hypothermia (+2°C rain, soaked clothing, muddy trench).
+- Baseline Vitals (at T+02:00):
+  * Mental Status: Alert, anxious, shouting in pain (GCS 15); becomes dizzy 
+    and confused (GCS 13) by T+08:00 if hemorrhage is not controlled.
+  * Airway: Patent.
+  * Breathing: RR 24, SpO2 95% on room air.
+  * Circulation: HR 122 weak/rapid; BP 102/64 initially, trending down to 
+    86/52 by T+08:00 without hemorrhage control.
+  * Skin: Pale, wet, cold; shivering.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Hemorrhage Control: Direct pressure with trauma dressings slows venous 
+  ooze but fails to control arterial spurting from the deep jagged cavity. 
+  Medic MUST apply a CAT tourniquet high and tight on the left thigh (or 
+  5–8 cm above the wound below the knee if clear of fracture/joint, though 
+  high-and-tight thigh placement is safest in muddy/low-visibility trench) 
+  and record application time.
+- Extrication & Hypothermia: Once bleeding is stopped, extricate from the 
+  1.5m trench using scoop stretcher/backboard with two coworkers assisting, 
+  move into warm MTC (+21°C), cut away wet muddy clothing, and actively 
+  rewarm with blankets.
+- Wound Care & Splinting: Do NOT probe or aggressively flush deep high-
+  pressure contaminated tissue in the field; cover with moist sterile burn/
+  trauma dressing and immobilize ankle/lower leg with padded splint.
+- Bystanders: Hydrovac operator ("Sam") and a utility spotter ("Greg") are 
+  ready to shut down equipment, hold pressure, and assist with trench lift.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: June 2020 — Utility excavation site near Prince George, BC.
+- Official Reference: WorkSafeBC Incident Investigation Report Summary 
+  (Notice of Incident No. 2020183140021, Hydrovac Excavation Operations).
+- What Actually Happened: While daylighting underground utilities with a 
+  pressurized hydrovac wash wand, a swamper slipped on wet ground and the 
+  high-pressure water stream struck his lower leg, penetrating his boot and 
+  causing severe soft-tissue and vascular trauma.
+- Actual Real-World Outcome: Co-workers shut down the pump, applied an 
+  emergency tourniquet/pressure bandage, and assisted paramedics with trench 
+  extrication. The worker survived following emergency vascular and orthopedic 
+  surgery. WorkSafeBC mandated dead-man trigger controls and minimum wand 
+  extension lengths.
