@@ -1,0 +1,64 @@
+SCENARIO 29: HOCKEY GAME SKATE BLADE NECK / SHOULDER LACERATION (ICE RINK)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Indoor community ice arena boards near home player bench.
+- Weather & Conditions: +6°C (43°F) rink-side cold air, ice surface (rubber 
+  matting at bench door); arena medical room and AED 20 meters away.
+- EMS Response Times: Municipal ground ALS is 8 minutes away upon call.
+- Initial Alert: Referee blows whistle frantically and waves at bench: 
+  "Medic to the home bench NOW! Player took a skate blade across the side 
+  of his neck and collarbone—bleeding heavy!"
+- Site Hazards: Ice surface slip hazard (wear cleats/traction if stepping on 
+  ice, or treat right at the rubber-matted bench gate as trainer helps player 
+  to bench!). (Team trainer helps player sit at bench doorway immediately.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Connor", 18-year-old male junior hockey player wearing full 
+  hockey gear (helmet with visor, shoulder pads, jersey cut/pulled open at 
+  collar).
+- Mechanism: Falling player's skate blade sliced across left anterior-lateral 
+  lower neck / supraclavicular fossa just above the left collarbone, lacerating 
+  the external jugular vein and superficial muscular branches (brisk dark-red 
+  venous/mixed bleeding—**air embolism risk** if deep neck vein left open to 
+  air!).
+- Hidden Injuries:
+  1. Deep 7 cm laceration across left lower lateral neck / supraclavicular 
+     area with brisk continuous venous hemorrhage (~550 mL) and open vein 
+     air-embolism risk.
+  2. Early Class II hemorrhagic shock + acute panic/hyperventilation.
+- Baseline Vitals (at T+01:30):
+  * Mental Status: GCS 15 — alert, terrified, pale, clutching blood-soaked 
+    towel to left side of neck.
+  * Airway & Breathing: Patent airway (trachea intact, speaking clearly though 
+    panicked); RR 28 rapid; SpO2 95% on room air, rising to 99% on 15 LPM NRB.
+  * Circulation: HR 134 rapid; BP 98/62 initially, dropping to 82/50 by 
+    T+08:00 without continuous direct pressure.
+  * Skin: Pale, cool, sweaty.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Neck Hemorrhage Control + Occlusive Pressure Rule (CRITICAL):
+  * **STRICT CONTRAINDICATION (HARM RULE):** **NEVER apply a circumferential 
+    pressure wrap or tourniquet around the neck** (strangles airway and bilateral 
+    carotid blood flow!).
+  * **Correct Neck Bleeding Control:** Immediately put on nitrile gloves, 
+    lay Connor **flat supine** (prevents fainting AND reduces negative venous 
+    pressure/air embolism risk in open neck veins!), pack/cover the neck 
+    wound with **sterile gauze + non-porous occlusive dressing** (seals open 
+    vein against air entry), and maintain **continuous, firm manual direct 
+    pressure** against the wound with your gloved hand (or tape diagonally 
+    across the opposite axilla/armpit—never around the neck!) until EMS 
+    arrives!
+  * Administer **15 LPM NRB O2**, keep warm with blankets in the cold +6°C 
+    rink, and call **municipal ALS immediately for rapid trauma center 
+    transport**!
+- Bystanders: Team athletic trainer ("Mike") and coach ("Dan") are calm and 
+  ready to call ALS, hold continuous manual pressure once positioned, and 
+  bring O2/blankets.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Event Medicine & Sports Trauma Standard: Neck / Junctional Vascular Laceration 
+  (Ice Hockey Skate Injury).
+- Key Teaching Point: Never wrap circumferential bandages around the neck; 
+  lay the patient flat supine, apply occlusive gauze with continuous direct 
+  manual pressure (or diagonal axillary wrap), give high-flow O2, and 
+  expedite ALS transport.
