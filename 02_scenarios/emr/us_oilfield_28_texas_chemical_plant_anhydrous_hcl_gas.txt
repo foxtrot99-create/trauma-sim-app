@@ -1,0 +1,70 @@
+SCENARIO 28: PETROCHEMICAL PLANT HYDROGEN CHLORIDE GAS LEAK (PASADENA, TX)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Gulf Coast chemical manufacturing plant acid-scrubbing unit 
+  near Pasadena, Texas.
+- Weather & Conditions: 91°F (33°C), humid, light southeast breeze (10 mph); 
+  unit eyewash/safety shower 20 yards upwind; plant ALS ambulance 4 mins.
+- Initial Alert: Plant control room siren sounds followed by operator radio 
+  call: "Plant Medic to Acid Unit North! Relief valve wept anhydrous hydrogen 
+  chloride (HCl) gas—operator stumbled 40 yards upwind choking, blinded, 
+  and coughing violently!"
+- Site Hazards (CRITICAL): Corrosive anhydrous hydrogen chloride (HCl) gas 
+  turns into **hydrochloric acid immediately upon contact with wet eyes, 
+  sweat, and airway moisture**! Medic MUST stage upwind in the clean cold 
+  zone, don **chemical-resistant nitrile gloves, splash goggles/face shield, 
+  and chemical apron**, and cut off the patient's sweat-dampened, acid-
+  contaminated clothes before placing him inside an enclosed ambulance! 
+  (Plant HazMat team in SCBAs isolates valve and confirms cold zone clear.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Carlos", 38-year-old male chemical operator wearing sweat-soaked 
+  FR shirt/pants, hard hat, and safety glasses (gas penetrated behind glasses).
+- Mechanism: Brief high-concentration inhalation and ocular/skin exposure 
+  to anhydrous HCl vapor, causing acute chemical eye burns, upper-airway 
+  laryngeal edema/bronchospasm, and acid skin irritation.
+- Hidden Injuries:
+  1. Acute bilateral ocular chemical acid exposure (severe tearing, burning 
+     pain, blepharospasm, corneal irritation—sight-threatening emergency!).
+  2. Acute upper/lower chemical airway inhalation injury (hoarse raspy voice, 
+     inspiratory stridor, diffuse expiratory wheezing, hypoxemia **SpO2 87%**, 
+     high risk of rapid glottic airway closure!).
+  3. Superficial/partial-thickness chemical acid burns on sweaty neck, face, 
+     and forearms (~9% TBSA).
+- Baseline Vitals (at T+01:30, in upwind cold zone):
+  * Mental Status: GCS 15 — alert, panicked, clutching eyes, coughing 
+    violently, speaking in hoarse 2-word gasps.
+  * Airway & Breathing: **Threatened airway** — hoarse voice, inspiratory 
+    stridor, **RR 30 labored** with diffuse wheezing; **SpO2 87%** on room 
+    air, rising to **95%** on 15 LPM NRB.
+  * Circulation: HR 136 regular; BP 156/94.
+  * Skin: Red, irritated acid burns on sweat-dampened neck and forearms.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Simultaneous Airway Protection + Continuous Eye Irrigation + Decon (CRITICAL):
+  * **Airway Priority:** Position Carlos **upright (high-Fowler 75–90 
+    degrees)** to ease breathing, immediately administer **15 LPM NRB O2**, 
+    have suction ready, and **alert Plant ALS / ER immediately for emergent 
+    endotracheal intubation** before laryngeal edema swells the airway shut!
+  * **Eye & Skin Decon:** Wearing chemical PPE, immediately begin **continuous, 
+    copious sterile normal saline / clean water flushing of BOTH eyes** 
+    (gently holding eyelids open) for at least **20 continuous minutes**! 
+    Simultaneously cut off all sweat/acid-contaminated clothing and flush 
+    burned neck/arms with copious water, then cover with dry sterile dressings.
+  * **Contraindication:** NEVER attempt to neutralize acid with alkaline 
+    solutions (exothermic heat reaction worsens burns!).
+- Bystanders: Unit operator ("Victor") and safety tech ("Elena") are upwind 
+  and ready to hold saline bags for continuous eye irrigation, bring the 
+  HCl SDS, and guide Plant ALS.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: September 2020 — Chemical processing facility, Houston 
+  Ship Channel / Pasadena, TX.
+- Official Reference: U.S. Chemical Safety Board (CSB) & OSHA Corrosive Gas 
+  Release Investigation Summary.
+- What Actually Happened: A pressure-relief valve release exposed an operator 
+  to anhydrous hydrogen chloride gas, causing severe eye and respiratory 
+  irritation before he evacuated upwind.
+- Actual Real-World Outcome: Immediate continuous eye irrigation, high-flow 
+  oxygen, and rapid hospital airway/ophthalmic care resulted in full 
+  survival and preserved vision.
