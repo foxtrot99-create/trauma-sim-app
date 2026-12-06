@@ -1,0 +1,65 @@
+SCENARIO 20: POST-DIALYSIS RETURN TRANSFER / HYPOTENSIVE SYNCOPE & CRAMPS (VAN)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Suburban arterial road transfer returning a 62-year-old female 
+  home 10 minutes after completing a 4-hour outpatient hemodialysis session.
+- Weather & Conditions: +20°C (68°F), sunny afternoon; +21°C (70°F) inside 
+  NEMT ambulance cabin.
+- EMS Response Times: Nearest emergency ALS / hospital ER is 9 minutes away 
+  upon emergency services call.
+- Initial Alert: Your partner driving notices the patient slumping sideways 
+  in the rear captain's chair: "Hey, check on Ms. Vance—she just finished 
+  dialysis and looks ghost-white and slumped over!"
+- Site Hazards: Have driving partner pull safely out of traffic onto a 
+  curb / parking lot immediately before unbuckling to lay patient flat!
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Brenda", 62-year-old female wearing cardigan sweater and slacks 
+  (left forearm arteriovenous [AV] dialysis fistula with fresh gauze dressing; 
+  too much fluid removed during dialysis caused **severe post-dialysis 
+  intradialytic/post-dialysis hypotension**!).
+- Mechanism: Excessive ultrafiltration (fluid removal) during hemodialysis 
+  caused acute **hypovolemic hypotension (BP 76/44)**, painful muscle cramps, 
+  nausea, and cerebral hypoperfusion presyncope!
+- Hidden Clinical State:
+  1. Severe Post-Dialysis Hypotension: Drowsy/lightheaded when upright (GCS 13), 
+     waking up alert (GCS 15) once laid flat supine! **BP 76/44**, **HR 118 
+     weak/rapid**, pale cool diaphoretic skin, painful calf cramps, and 
+     nausea.
+  2. **CRITICAL ARM PRECAUTION:** Left forearm has a functioning **dialysis 
+     AV fistula** (palpable thrill / bruit)—**NEVER take a blood pressure 
+     cuff reading or place tight straps on the left fistula arm** (crushes 
+     and clots her life-sustaining dialysis access)!
+  3. Blood Glucose **5.4 mmol/L (97 mg/dL)** (rules out post-dialysis 
+     hypoglycemia).
+- Baseline Vitals (at T+01:30, once pulled onto curb):
+  * Mental Status: GCS 13 (E3 V4 M6) while slumped upright — drowsy, pale, 
+    nauseous, groaning with calf cramps; improves rapidly to GCS 15 once 
+    laid flat supine!
+  * Airway & Breathing: Patent airway (have emesis bag/suction ready for 
+    nausea); RR 22; SpO2 95% on room air, rising to 99% on 15 LPM NRB.
+  * Circulation: HR 118 weak/rapid; **BP 76/44 (checked strictly on RIGHT 
+    arm!)**; BGL **5.4 mmol/L (97 mg/dL)**.
+  * Skin: Pale, cool, clammy/diaphoretic.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Supine Positioning + AV Fistula Protection + ALS / ER Transport (CRITICAL):
+  * **Arm Protection Rule (CRITICAL):** Always check for a dialysis fistula/
+    graft and take **blood pressure strictly on the opposite (RIGHT) arm**—
+    never compress or wrap anything tight around the left AV fistula arm!
+  * **Immediate Interventions:** Transfer Brenda immediately from the upright 
+    captain's chair onto the **flat supine cot** (elevate legs slightly if 
+    tolerated—rapidly restores cerebral perfusion!), check **capillary blood 
+    glucose** (5.4 mmol/L—rules out hypoglycemia), administer **15 LPM NRB O2**, 
+    cover with warm blankets, inspect the left forearm fistula dressing to 
+    ensure it is not bleeding, and **call emergency services / divert to the Hospital ER / 
+    ALS intercept** (BP 76/44 post-dialysis requires IV normal saline bolus 
+    and physician evaluation!).
+- Bystanders: Driving partner ("Alex") is calm and ready to pull over safely, 
+  call emergency services/dispatch, and divert smoothly to the Hospital ER.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- NEMT & Renal Standard: Post-Dialysis Hypotension & AV Fistula Protection.
+- Key Teaching Point: Lay post-dialysis hypotensive patients flat supine 
+  immediately, check blood glucose, never take blood pressure on an AV 
+  fistula arm, and divert to the ER/ALS for IV fluid resuscitation.
