@@ -1,0 +1,67 @@
+SCENARIO 89: PULP & PAPER DRYER ROLLER NIP-POINT CRUSH (POWELL RIVER, BC)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Paper machine dry-end winder floor in Powell River, BC.
+- Weather & Conditions: +23°C indoors, warm humid paper-machine hall, clean 
+  concrete floor beside locked-out calender/winder roll stack.
+- EMS Response Times: BC EHS ground ALS out of Powell River is 9 minutes away.
+- Initial Alert: Mill emergency phone / radio blares: "First Aid / Medic to 
+  Paper Machine 3 Winder! Operator's arm got drawn into the nip roll—crew 
+  hit the E-stop and released the air-loaded nip! He's bleeding bad!" Medic 
+  starts 55m away at mill health center.
+- Site Hazards: Main electrical disconnect must be locked out, hydraulic/
+  pneumatic roll pressure bled to zero, and heavy rolls chocked from rolling 
+  before medic approaches winder frame. (Machine tender confirms main breaker 
+  locked out and nip rolls raised/chocked.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Greg", 47-year-old male paper machine backtender wearing short-
+  sleeve cotton mill shirt, jeans, hearing protection, safety glasses, and 
+  steel-toe boots.
+- Mechanism: While feeding a paper tail into a rotating steel winder nip 
+  without a tail-cutter/air chute, worker's right hand and forearm were 
+  pulled into the high-pressure steel roller nip before emergency stop and 
+  quick-release unloaded the rolls.
+- Hidden Injuries:
+  1. Severe degloving and crush injury to right forearm and hand (open 
+     fractures of radius/ulna, stripped dorsal forearm skin flap, brisk 
+     arterial/venous bleeding from lacerated radial artery ~650 mL).
+  2. Closed right elbow dislocation / proximal forearm compartment swelling.
+  3. Early Class II–III hemorrhagic shock.
+- Baseline Vitals (at T+02:00):
+  * Mental Status: Alert, pale, sweating, groaning in severe arm pain 
+    (GCS 15); becomes dizzy/presyncopal (GCS 13) by T+08:00 without 
+    bleeding control.
+  * Airway: Patent.
+  * Breathing: RR 26 rapid; SpO2 95% on room air, rising to 99% on 15 LPM 
+    NRB.
+  * Circulation: HR 128 weak/rapid; BP 96/60 initially, dropping to 80/48 
+    by T+08:00 without tourniquet.
+  * Skin: Pale, cool, clammy.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Tourniquet + Degloving Care Priority (CRITICAL):
+  * Direct pressure over a crushed, degloved open forearm fails to stop 
+    arterial spurting. Medic MUST apply a CAT tourniquet high and tight on 
+    the right upper arm (proximal to the elbow injury, avoiding shoulder 
+    joint) until all arterial bleeding stops completely; record exact time.
+  * Gently lay avulsed skin flaps back over exposed tissue (never trim or 
+    pull off skin flaps!), cover with moist sterile saline trauma dressings 
+    and bulky bandage, splint upper extremity in position of function, place 
+    patient supine with 15 LPM NRB O2, and keep warm for BC EHS handover.
+- Untreated Hemorrhage Timer: Without tourniquet within 8 minutes, patient 
+  progresses to Class IV shock by T+12:00.
+- Bystanders: Machine tender ("Paul") and millwright ("Dan") are ready to 
+  hold dressings, fetch trauma kit/blankets, and guide Powell River ALS.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: July 2020 — Pulp and paper manufacturing facility, coastal 
+  BC.
+- Official Reference: WorkSafeBC Incident Investigation Report Summary 
+  (Notice of Incident No. 2020183140038, Paper Winder In-Running Nip Crush).
+- What Actually Happened: A paper machine operator guiding a sheet into a 
+  winder had his hand and forearm drawn into an unguarded in-running nip 
+  point before coworkers hit the emergency trip wire.
+- Actual Real-World Outcome: Coworkers released the nip load, applied an 
+  emergency tourniquet/pressure dressing, and handed off to BC EHS. The 
+  worker survived following microvascular and orthopedic surgery in Vancouver.
