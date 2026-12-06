@@ -1,0 +1,64 @@
+SCENARIO 55: HOT OIL / GLYCOL LINE SCALD BURN (LLOYDMINSTER, AB)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Heavy oil battery / heater-treater lease near Lloydminster, AB.
+- Weather & Conditions: -7°C, light wind, icy gravel pad beside hot oiler 
+  truck and battery manifold.
+- EMS Response Times: Ground ALS out of Lloydminster is 22 minutes away.
+- Initial Alert: Hot oiler operator calls on site radio: "Medic to Battery 3! 
+  Hose coupling wept hot glycol onto my partner's chest and legs—he's out 
+  of the unit screaming!" Medic starts in MTC parked 45 meters away.
+- Site Hazards: Hot oiler burner and circulation pump must be shut down and 
+  depressurized before anyone approaches the manifold. (Operator confirms 
+  burners off and patient 25m clear near truck cab when medic arrives.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Ryan", 30-year-old male hot oil assistant wearing winter FR 
+  coveralls (front soaked with hot 140°C triethylene glycol), thermal base 
+  layer, and work boots.
+- Mechanism: While bleeding air from a circulation loop on a hot oil unit, a 
+  loose camlock/threaded fitting sprayed heated glycol across the worker's 
+  anterior chest, abdomen, and anterior thighs.
+- Hidden Injuries:
+  1. Partial-thickness (2nd-degree) and focal full-thickness (3rd-degree) 
+     thermal scald burns to anterior chest/abdomen (~12% TBSA) and bilateral 
+     anterior thighs (~8% TBSA) = ~20% total TBSA burn.
+  2. Rapid heat-loss / hypothermia risk once hot soaked coveralls are 
+     removed in -7°C ambient temperature.
+- Baseline Vitals (at T+02:00):
+  * Mental Status: Alert, agitated, in agonizing 10/10 pain (GCS 15).
+  * Airway: Patent (liquid splash stayed below neck; no inhalation burn).
+  * Breathing: RR 26 rapid from pain; SpO2 96% on room air.
+  * Circulation: HR 130 regular; BP 142/86 (pain response), trending toward 
+    102/64 by T+12:00 as fluid shift and hypothermia begin.
+  * Skin: Unburned skin pale/cold; burned areas blistering, erythematous, 
+    and peeling on chest and thighs.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Stop-the-Burning vs. Hypothermia Balance (CRITICAL): Hot glycol retains 
+  heat inside soaked winter coveralls! Medic MUST immediately move patient 
+  into the heated MTC (+21°C), cut away soaked coveralls/base layers (gently 
+  cutting around any fabric melted/adhered to skin—never rip adhered cloth), 
+  and briefly cool active burning (<1–2 minutes with tepid sterile saline/
+  water) before covering with **dry sterile burn sheets and warm blankets**.
+- Hypothermia Contraindication: Prolonged cold-water cooling or wet dressings 
+  on a 20% TBSA burn in -7°C weather rapidly induces severe hypothermia and 
+  coagulopathy. Keep MTC heater on high!
+- Supportive Care: Administer 15 LPM NRB O2, remove belt/boots/watch before 
+  edema develops, estimate % TBSA using Rule of Nines (~20%), and call ALS 
+  early for IV fluid resuscitation and analgesia.
+- Bystanders: Hot oiler operator ("Keith") is shaken but able to hold warm 
+  blankets, fetch burn kit from MTC cabinet, and meet ALS at lease gate.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: December 2020 — Oilfield battery lease near Lloydminster, AB.
+- Official Reference: Alberta OHS Incident Investigation Summary & Energy 
+  Safety Canada Alert (Hot Oil / Heated Glycol Release Scald Injury).
+- What Actually Happened: During heating circulation operations at a heavy 
+  oil battery, pressurized hot glycol escaped from a fitting and soaked a 
+  worker's winter outerwear, causing extensive thermal scald burns.
+- Actual Real-World Outcome: The worker survived and recovered following 
+  rapid removal of soaked garments, dry sterile burn care, hypothermia 
+  prevention, and transfer to the Edmonton burn unit. Regulators reinforced 
+  positive-locking fittings, depressurization verification, and thermal splash 
+  PPE.
