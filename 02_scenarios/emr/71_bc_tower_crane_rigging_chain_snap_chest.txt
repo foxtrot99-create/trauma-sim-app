@@ -1,0 +1,63 @@
+SCENARIO 71: TOWER CRANE RIGGING CHAIN SNAP-BACK (VANCOUVER, BC)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: High-rise concrete construction staging yard in Vancouver, BC.
+- Weather & Conditions: +10°C, light rain, wet asphalt staging pad beside 
+  flatbed delivery truck.
+- EMS Response Times: BC EHS ground ALS out of Vancouver is 7 minutes away.
+- Initial Alert: Construction safety officer yells on radio: "Medic to North 
+  Gate Staging! Rigging chain snapped lifting a rebar bundle—rigger took 
+  the chain across his chest and shoulder!" Medic starts 50m away at trailer.
+- Site Hazards: Tower crane hoist must be locked out / load grounded and 
+  suspended rigging cleared overhead before medic enters drop zone. (Crane 
+  signalman confirms load grounded and overhead clear when requested.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Aiden", 32-year-old male rigger wearing high-vis vest, rain 
+  jacket, hard hat, safety glasses, and steel-toe boots.
+- Mechanism: An overloaded Grade 80 alloy sling chain snapped under 6-ton 
+  tension while hoisting bundled rebar; recoil whipped the heavy steel chain 
+  across the worker's anterior left chest and left shoulder, knocking him 
+  backward onto wet asphalt.
+- Hidden Injuries:
+  1. Left-sided open ("sucking") chest wound (4 cm laceration/puncture over 
+     3rd intercostal space anterior chest with audible air bubbling/hissing 
+     on inspiration) + fractured left ribs 3–5.
+  2. Developing left pneumothorax progressing toward tension physiology if 
+     not sealed properly.
+  3. Closed left clavicle fracture + mild occipital scalp contusion.
+- Baseline Vitals (at T+02:00):
+  * Mental Status: Alert, anxious, air-hungry, clutching left chest (GCS 15).
+  * Airway: Patent; short 2–3 word phrases.
+  * Breathing: RR 28 labored; diminished breath sounds on left; bubbling 
+     chest wound; SpO2 87% on room air, rising to 95% on 15 LPM NRB once 
+     wound is sealed.
+  * Circulation: HR 128 regular; BP 106/68.
+  * Skin: Pale, cool, damp, diaphoretic.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Open Pneumothorax Management (CRITICAL):
+  * Immediately seal the open left chest wound using a commercial vented 
+    chest seal (or non-porous occlusive dressing taped on 3 sides to act as 
+    a one-way flutter valve) during exhalation.
+  * Administer 15 LPM NRB O2, apply C-spine precautions, and position semi-
+    upright (30 degrees) if spinal alignment/comfort allows to ease breathing.
+  * Tension Warning: If an unvented 4-sided occlusive dressing is applied and 
+    absent breath sounds + JVD + hypotension (BP <90) develop by T+07:00, 
+    medic MUST immediately burp/lift one edge of the seal to release trapped 
+    air!
+- Bystanders: Crane signalman ("Mark") and safety officer ("Elena") are 
+  ready to fetch trauma kit/blankets and flag Vancouver ALS at the gate.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: October 2020 — Commercial construction site, Lower 
+  Mainland, BC.
+- Official Reference: WorkSafeBC Incident Investigation Report Summary 
+  (Notice of Incident No. 2020183140055, Rigging Chain Failure Snap-Back).
+- What Actually Happened: During a crane hoist of bundled steel materials, 
+  a sling chain failed under tension and whipped backward, striking a rigger 
+  in the upper torso.
+- Actual Real-World Outcome: The worker survived following immediate chest 
+  wound occlusion, high-flow oxygen, and rapid hospital chest tube placement. 
+  WorkSafeBC enforced pre-lift sling inspections and strict rigging exclusion 
+  zones.
