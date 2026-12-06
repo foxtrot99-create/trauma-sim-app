@@ -1,0 +1,61 @@
+SCENARIO 21: INFANT SEVERE AIRWAY OBSTRUCTION / CHOKING (HOME DAYCARE)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Suburban home daycare kitchen / dining area during snack time.
+- Weather & Conditions: +21°C (70°F) indoors, bright lighting, hardwood floor 
+  beside highchair.
+- EMS Response Times: Local EMS / paramedics are 7 minutes away upon call.
+- Initial Alert: Daycare provider runs toward you holding a 9-month-old baby 
+  girl in her arms, panicking: "Help! She grabbed a whole grape off my toddler's 
+  plate and stopped making any sound! Please help her!"
+- Site Hazards: Scene is safe indoors; first-aid kit and phone are on the 
+  kitchen counter 3 meters away.
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Mia", 9-month-old female infant (~9 kg / 20 lbs) wearing a cotton 
+  onesie.
+- Mechanism: Whole green grape aspirated into upper airway, causing complete 
+  (severe) airway obstruction.
+- Hidden Clinical State:
+  1. Complete airway obstruction: Infant is conscious initially, eyes wide in 
+     terror, silent (unable to cry, cough, or breathe), silent chest retractions, 
+     rapidly developing cyanosis around lips and nailbeds.
+  2. Progression if untreated: Becomes limp and unresponsive at T+02:30 due 
+     to severe hypoxia, progressing to hypoxic cardiac arrest if grape is not 
+     dislodged and CPR started.
+- Baseline Observations (at T+01:00):
+  * Responsiveness: Awake, panicked, silent gagging/gasping with zero airflow.
+  * Airway: Completely obstructed by whole grape (not visible without opening 
+    mouth after unresponsive).
+  * Breathing: Silent suprasternal and intercostal retractions; zero air 
+    movement; lips turning dusky blue.
+  * Circulation: Rapid carotid/brachial pulse initially (~160 bpm), weakening 
+    and slowing rapidly as hypoxia worsens.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Infant Choking Sequence (CRITICAL):
+  * Immediately instruct the daycare provider to call emergency services on 
+    speakerphone!
+  * **STRICT CONTRAINDICATION:** DO NOT perform abdominal thrusts (Heimlich 
+    maneuver) on an infant under 1 year old (causes severe liver/organ rupture!).
+  * Correct Infant Technique: Support the infant's head/jaw carefully, place 
+    her **face-down along your forearm** (head lower than chest) resting on 
+    your thigh, and deliver **5 firm back blows** between the shoulder blades 
+    with the heel of your hand; then sandwich and turn her **face-up** (head 
+    lower than chest) and deliver **5 downward chest thrusts** (2 fingers in 
+    center of chest just below nipple line).
+- Resolution Branch: After **2 full cycles** (5 back blows + 5 chest thrusts, 
+  repeated once), the whole grape pops cleanly out of Mia's mouth! She 
+  immediately lets out a loud cry, coughs, and her lips pink up within 30 
+  seconds.
+- Unresponsive Deterioration Branch: If rescuer performs abdominal thrusts or 
+  delays >2 minutes, Mia goes limp/unresponsive; rescuer must lower her onto 
+  firm flat surface, begin infant CPR (30 compressions : 2 breaths, looking 
+  inside mouth for object before giving breaths—never blind finger sweep!).
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Clinical Guideline: Canadian Red Cross & AHA/American Red Cross First Aid / 
+  CPR Guidelines (Infant Severe Airway Obstruction Management).
+- Key Teaching Point: Infants (<1 year) require alternating cycles of 5 back 
+  blows and 5 chest thrusts with head dependent—never abdominal thrusts and 
+  never blind finger sweeps.
