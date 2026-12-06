@@ -1,0 +1,64 @@
+SCENARIO 13: COUNTRY CONCERT ALCOHOL INTOXICATION VS. SUBDURAL HEMATOMA (LOT)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Outdoor country music amphitheater gravel tailgate parking lot 
+  at dusk.
+- Weather & Conditions: +14°C (57°F), cool evening breeze, dusk lighting; 
+  medical tent 80 meters away, dedicated on-site ALS unit 4 minutes away.
+- EMS Response Times: On-site ALS ambulance is 4 minutes away upon radio call.
+- Initial Alert: Event security flags down your medical cart: "Medic, we've 
+  got another drunk guy passed out behind the pickup trucks—smells like 
+  whiskey, friends say he's been drinking since noon and just wants to sleep 
+  it off!"
+- Site Hazards: Clear parked vehicles/tailgate partygoers back so medical 
+  cart and ambulance have unobstructed access.
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Brett", 43-year-old male wearing cowboy boots, jeans, and flannel 
+  shirt, lying slumped beside a pickup truck rear bumper.
+- Mechanism: While intoxicated, patient tripped backward over a trailer 
+  hitch ~35 minutes ago and struck the back of his head on the bumper/gravel 
+  (friends assumed he just "passed out drunk" and left him to sleep!).
+- Hidden Injuries:
+  1. Acute traumatic subdural hematoma with rapidly rising intracranial 
+     pressure (ICP): Unresponsive/groaning to pain (GCS 8: E1 V2 M5), 
+     **unequal pupils (left pupil 6 mm dilated and non-reactive; right pupil 
+     3 mm reactive)**, 4 cm occipital scalp hematoma/laceration, and early 
+     Cushing's triad (hypertension + bradycardia!).
+  2. Concomitant acute alcohol intoxication (strong odor of alcohol on breath—
+     classic diagnostic anchor bias trap!).
+- Baseline Vitals (at T+01:30):
+  * Mental Status: GCS 8 (E1 V2 M5) — does not open eyes to shout, groans 
+    and withdraws left arm weakly to trapezius pinch.
+  * Airway: Intermittent snoring respirations while slumped (requires C-spine 
+     precautions, jaw thrust, suction readiness, and OPA/NPA!).
+  * Breathing: RR 12 slow/irregular; SpO2 90% on room air, rising to 98% on 
+    15 LPM NRB.
+  * Circulation: **HR 54 regular (bradycardia!)**; **BP 178/104 (widening 
+    pulse pressure / Cushing's response!)**; Blood Glucose 6.2 mmol/L (112 
+    mg/dL).
+  * Pupils: **Left 6 mm fixed/sluggish, Right 3 mm reactive** (blown pupil!).
+
+3. PROGRESSION & DETERIORATION RULES:
+- Diagnostic Bias Trap + Traumatic Brain Injury Protocol (CRITICAL):
+  * **Trap:** If medic accepts security's label ("just sleeping off alcohol") 
+    and skips a full head-to-toe trauma/neuro exam, Brett herniates and 
+    arrests at T+10:00!
+  * **Correct Actions:** Spot the occipital scalp hematoma, GCS 8, unequal 
+    pupils, and Cushing's triad (BP 178/104 + HR 54); immediately maintain 
+    **manual C-spine stabilization**, open airway with **jaw thrust + OPA** 
+    (suction ready), administer **15 LPM NRB O2**, keep warm with thermal 
+    blankets, and call **on-site ALS immediately for emergent neurosurgical/
+    trauma center transport**!
+  * Avoid hyperventilation unless signs of active cerebral herniation worsen 
+    and BVM is required (if BVM needed for bradypnea RR <10, ventilate gently 
+    at 10–12 breaths/min).
+- Bystanders: Security guard ("Mark") and Brett's sober designated driver 
+  ("Kyle") are present—Kyle confirms Brett fell backward onto the hitch 
+  earlier when asked specifically about falls!
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Event Medicine & Trauma Standard: "Sleeping Drunk" Subdural Hematoma Trap.
+- Key Teaching Point: Never attribute depressed level of consciousness solely 
+  to alcohol without checking pupils, blood glucose, vital signs (Cushing's 
+  triad), and a full head-to-toe trauma check for occult head injury.
