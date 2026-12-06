@@ -92,7 +92,7 @@ if st.sidebar.button("🚨 Start / Reset Simulation", use_container_width=True, 
 st.sidebar.link_button("💬 Send Feedback / Request Scenarios", FEEDBACK_URL, use_container_width=True)
 
 cur_reg, cur_scope, cur_stg = st.session_state.get("active_reg", reg), st.session_state.get("active_scope", scope), st.session_state.get("active_setting", sb_stg)
-st.title("🚨 TrauMax • Interactive Emergency & First Aid Simulator")
+st.title("🚨 TrauMax - Interactive\n\nEmergency & First Aid Simulator")
 
 st.caption(REGIONS[cur_reg][cur_scope][2])
 
