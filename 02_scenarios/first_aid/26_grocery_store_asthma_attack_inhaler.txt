@@ -1,0 +1,62 @@
+SCENARIO 26: SEVERE ACUTE ASTHMA EXACERBATION (GROCERY STORE AISLE)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Supermarket / grocery store checkout aisle during cold winter weather.
+- Weather & Conditions: +20°C (68°F) indoors; -15°C (5°F) freezing dry air 
+  outside (cold air triggered bronchospasm upon entering store).
+- EMS Response Times: Local EMS / paramedics are 8 minutes away upon call.
+- Initial Alert: A grocery clerk waves you over to Lane 3: "Excuse me! This 
+  teenager just walked in from the cold and can barely breathe—she's wheezing 
+  really loud!" Store AED and standard first-aid kit are at the customer 
+  service desk 15 meters away.
+- Site Hazards: Scene is safe indoors; keep onlookers back to give the patient 
+  space and reduce panic.
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Chloe", 16-year-old female wearing winter parka, scarf, and jeans, 
+  carrying a backpack.
+- Mechanism: Sudden exposure to freezing dry winter air triggered severe 
+  acute asthma bronchospasm.
+- Hidden Clinical State:
+  1. Severe acute asthma attack: Upright tripod posture, audible high-pitched 
+     expiratory wheezing, intercostal/neck muscle retractions, speaking only 
+     1–2 words per breath ("Can't... breathe... inhaler... bag...").
+  2. Prescribed albuterol/salbutamol rescue inhaler (blue MDI + spacer) is 
+     inside the front pocket of her backpack.
+  3. Progression if untreated: Worsening hypoxia and exhaustion by T+06:00 
+     (wheezing becomes quieter/"silent chest", drowsiness/confusion, risk of 
+     respiratory arrest if inhaler is not given and emergency services called).
+- Baseline Observations (at T+01:00):
+  * Responsiveness: Awake, anxious, sitting upright leaning forward on hands 
+    (tripod position), speaking 1–2 words at a time.
+  * Airway & Breathing: Labored, rapid breathing (~30/min), loud expiratory 
+    wheezing, pale skin with slight duskiness around lips.
+  * Circulation: Rapid radial pulse (~126 bpm); warm/sweaty skin.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Positioning + Prescribed Inhaler Assistance (CRITICAL):
+  * Keep Chloe in a comfortable **upright / tripod sitting position** (NEVER 
+    force her to lie flat supine, which worsens breathing distress!).
+  * Have the store clerk call emergency services immediately (inability to 
+    speak full sentences = severe life-threatening asthma emergency!).
+  * Retrieve her prescribed rescue inhaler (and spacer if present) from her 
+    backpack, shake the inhaler well, attach spacer if available, and assist 
+    her in taking **1–2 puffs** (inhale slowly and hold breath for up to 10 
+    seconds; repeat after 30–60 seconds if needed per label/directions).
+- Resolution vs. Deterioration Branch:
+  * If positioned upright, calmed, emergency services called, and assisted with 
+    2 puffs of her inhaler by T+04:00, her wheezing eases noticeably by T+06:00 
+    and she can speak 4–5 word phrases while awaiting paramedics.
+  * If laid flat or inhaler is delayed >5 minutes, she becomes drowsy and 
+    exhausted with quiet breathing (impending respiratory arrest—prepare AED 
+    and pocket mask).
+- Bystanders: Grocery clerk ("Sam") and customer service manager ("Linda") 
+  are calm and ready to call emergency services, fetch the first-aid kit/AED, 
+  and clear crowds.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Clinical Guideline: Canadian Red Cross & AHA/American Red Cross First Aid 
+  Guidelines (Asthma & Severe Breathing Emergencies).
+- Key Teaching Point: Keep severe asthma patients sitting upright in a 
+  position of comfort, call emergency services when speech is limited to 
+  1–2 words, and assist with the person's own prescribed rescue inhaler.
