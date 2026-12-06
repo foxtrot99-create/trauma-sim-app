@@ -1,0 +1,70 @@
+SCENARIO 11: COPD HOSPITAL DISCHARGE / HYPOXIC AGITATION & O2 REFUSAL (TRANSFER)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Rural highway transfer returning a recently discharged patient 
+  from a regional hospital back to his assisted-living facility 45 minutes 
+  away (currently 20 minutes from town).
+- Weather & Conditions: -4°C (25°F) outside; +21°C (70°F) inside NEMT 
+  ambulance/van cabin, traveling at 90 km/h (55 mph) on a two-lane highway.
+- EMS Response Times: Nearest emergency ALS intercept / hospital turnaround 
+  is 18 minutes away upon dispatch call.
+- Initial Alert: Your partner driving calls back through the partition: "Hey, 
+  Mr. Henderson is yelling and slapping at his nasal cannula—he just ripped 
+  the oxygen tubing off his face and says he's fine!"
+- Site Hazards: Have driving partner pull safely onto a wide paved highway 
+  shoulder with hazard lights flashing before unbuckling to manage an 
+  agitated patient! (Driver pulls safely onto wide shoulder when instructed.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "frank", 71-year-old male wearing hospital discharge sweatshirt 
+  and sweatpants (history of severe end-stage COPD on home O2 at 2 LPM, 
+  congestive heart failure, and stubborn denial about his declining health).
+- Mechanism: Acute **hypercapnic & hypoxic COPD exacerbation** triggered 
+  during transfer—classic clinical trap where **cerebral hypoxia causes 
+  sudden anger, paranoia, and combativeness** ("Get that plastic garbage 
+  off my nose! I don't need oxygen, I'm tough as nails!"), making the patient 
+  rip off his O2 right when he needs it most!
+- Hidden Clinical State:
+  1. Severe COPD Exacerbation with Hypoxemia: **SpO2 drops from 91% down to 
+     81%** within 2 minutes of ripping off his nasal cannula! Audible expiratory 
+     wheezes, pursed-lip breathing, barrel chest, accessory neck muscle use, 
+     and hypoxic agitation/anger (GCS 14: E4 V4 M6).
+  2. Becomes drowsy/lethargic (CO2 narcosis, GCS 10) by T+08:00 if oxygen 
+     is not restored and ALS intercept activated!
+- Baseline Vitals (at T+01:30, once pulled onto shoulder):
+  * Mental Status: GCS 14 (E4 V4 M6) — angry, red-faced, swatting away nasal 
+    cannula ("Leave me alone! I'm not sick, take me home right now!").
+  * Airway & Breathing: Patent airway; **RR 30 labored** with pursed-lip 
+    exhalation and prolonged expiratory wheezes; **SpO2 81%** on room air.
+  * Circulation: HR 128 irregular; BP 164/94; Blood Glucose 6.2 mmol/L (112 
+    mg/dL).
+  * Skin: Flushed/dusky lips, sweaty forehead.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Empathetic De-escalation + Targeted Oxygen Titration + ALS Upgrade (CRITICAL):
+  * **Behavioral Trap:** Do NOT argue, scold, or forcibly strap a mask onto a 
+    frightened, hypoxic COPD patient's face (triggers panic and combativeness!). 
+    Instead, validate his frustration calmly at eye level ("Frank, I hear 
+    you—you're tired of hospitals and just want to get home, and I'm on your 
+    side. Your lungs are working overtime right now—let's just give you a 
+    little breeze of oxygen so you don't feel so winded").
+  * **COPD Oxygen Protocol:** Position Frank **upright (high-Fowler 60–90 
+    degrees)**, restart **nasal cannula at 2–4 LPM** (or simple face mask/NRB 
+    if SpO2 stays <88%, **titrating oxygen to target SpO2 88–92%** in severe 
+    COPD while never withholding O2 when severely hypoxic!), coach slow 
+    pursed-lip breathing, and **call emergency services / dispatch to upgrade to emergent ALS 
+    intercept / hospital return** (a deteriorating discharge patient with 
+    SpO2 81% cannot be dropped off at an assisted-living facility!).
+  * Deterioration Timer: If medic argues with Frank or continues to assisted 
+    living without O2 and ALS upgrade, SpO2 falls to 74% and Frank becomes 
+    unresponsive (GCS 8) at T+08:30 (requiring OPA/NPA and assisted BVM 
+    ventilations).
+- Bystanders: Driving partner ("Sam") is calm and ready to call dispatch 
+  for ALS intercept and turn around toward the hospital.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- NEMT & Respiratory Standard: Hypoxic Agitation in COPD & Refusal of Care 
+  De-escalation.
+- Key Teaching Point: Sudden anger or refusal of oxygen in a COPD patient 
+  is a hallmark sign of cerebral hypoxia; use calm validation rather than 
+  confrontation, titrate oxygen to 88–92%, and upgrade to ALS/ER transport.
