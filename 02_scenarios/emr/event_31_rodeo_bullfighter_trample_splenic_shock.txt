@@ -1,0 +1,58 @@
+SCENARIO 31: RODEO ARENA BULL TRAMPLE / BLUNT ABDOMINAL SHOCK (INFIELD)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Outdoor community rodeo arena dirt infield near bucking chutes.
+- Weather & Conditions: +21°C (70°F), sunny afternoon, dusty arena dirt; 
+  dedicated on-site ALS ambulance staged at arena south gate (2 minutes).
+- Initial Alert: Arena safety coordinator yells on medical radio: "Event 
+  Medic to Chute 3! Bullfighter took a direct hoof strike to the ribs and 
+  belly protecting a downed rider—he walked behind the fence saying he just 
+  got the wind knocked out of him, now he's pale and dizzy!"
+- Site Hazards: Confirm bucking chute gate is latched and bull is cleared 
+  into catch pen before treating behind chute fence. (Arena boss confirms 
+  animal penned and chute gate locked.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Colton", 26-year-old male rodeo bullfighter wearing protective 
+  padded vest, athletic jersey, jeans, and cleats.
+- Mechanism: High-force bovine hoof kick/trample to left lower lateral ribcage 
+  and left upper quadrant abdomen, causing blunt splenic rupture with rapid 
+  occult internal bleeding (~1,100 mL hemoperitoneum).
+- Hidden Injuries:
+  1. Blunt splenic laceration with severe intra-abdominal hemorrhage (left 
+     upper quadrant tenderness/rigidity, bruising over left lower ribs 9–11, 
+     referred left shoulder pain / Kehr's sign).
+  2. Closed fractures of left ribs 9–11 (guarded shallow breathing).
+  3. Decompensating Class III hemorrhagic shock (initially "walkie-talkie" 
+     then crashes rapidly by T+06:30!).
+- Baseline Vitals (at T+01:30):
+  * Mental Status: GCS 15 — alert, pale, anxious, holding left upper belly 
+    and rubbing left shoulder ("My left shoulder hurts weirdly and I feel 
+    really lightheaded"); becomes lethargic (GCS 12) by T+07:30.
+  * Airway & Breathing: Patent airway; RR 26 shallow/guarded; SpO2 94% on 
+    room air, rising to 99% on 15 LPM NRB.
+  * Circulation: HR 132 weak/rapid; BP 92/58 initially, dropping to 74/44 
+    by T+07:30.
+  * Skin: Pale, cool, clammy/diaphoretic.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Occult Internal Hemorrhage + Rapid ALS Transport Priority (CRITICAL):
+  * Recognize classic blunt splenic rupture + Class III shock (left lower 
+    rib impact + LUQ guarding + Kehr's sign + HR 132 + BP 92/58)!
+  * Immediately lay Colton **flat supine** on a scoop stretcher/cot, apply 
+    **C-spine precautions** (high-energy impact/throw), administer **15 LPM 
+    NRB O2**, cover with **warm blankets** to prevent hypothermia coagulopathy, 
+    strictly withhold all oral fluids/medications, and call **on-site ALS 
+    immediately for emergent trauma center transport**!
+- Deterioration Timer: If left sitting upright or given water, Colton faints 
+  at T+06:00 and BP drops to 68/40.
+- Bystanders: Arena boss ("Hank") and fellow bullfighter ("Tyler") are calm 
+  and ready to carry scoop stretcher to the south gate and guide ALS.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Event Medicine & Rodeo Trauma Standard: Blunt Splenic Injury & Occult 
+  Hemorrhagic Shock.
+- Key Teaching Point: Athletes often mask severe internal trauma right after 
+  impact; recognize referred left shoulder pain (Kehr's sign), tachycardia, 
+  and pale diaphoresis as decompensating internal bleeding requiring immediate 
+  supine positioning, O2, warmth, and ALS transport.
