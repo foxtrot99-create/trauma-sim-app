@@ -1,0 +1,64 @@
+SCENARIO 95: OUTDOOR BASKETBALL COURT BLOWN GRIT / FOREIGN OBJECT IN EYE
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Neighborhood outdoor basketball court sideline bench beside 
+  park drinking fountain / water bottle station.
+- Weather & Conditions: +22°C (72°F), dry gusty afternoon breeze; your 
+  daypack first-aid kit (nitrile gloves, sterile gauze, clean water bottles) 
+  on bench.
+- EMS Response Times: Urgent care / optometrist transport if grit does not 
+  flush out (not life-threatening, sight-precaution care).
+- Initial Alert: A basketball player walks off the court squinting tightly 
+  and rubbing his right eye: "Hey, do you have first aid? A gust of wind 
+  blew sand/grit straight into my right eye—it feels like something sharp 
+  is scratching every time I blink!"
+- Site Hazards: Scene is safe on sideline bench; stop player from rubbing 
+  his eye immediately!
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Marcus", 24-year-old male wearing athletic tank top and shorts, 
+  squinting right eye shut with profuse clear tearing.
+- Mechanism: Windblown sand/dust particle resting under upper/lower right 
+  eyelid on the conjunctiva (NOT embedded into the colored iris/pupil and 
+  NOT a chemical splash or sharp penetrating object!).
+- Hidden Clinical State:
+  1. Superficial Foreign Particle on Eye Surface: Profuse tearing, mild 
+     redness, sharp scratchy sensation when blinking, normal vision when 
+     eye opened briefly, NO blood in front of iris (hyphema), NO object 
+     impaled into eyeball!
+  2. **CRITICAL EYE CONTRAINDICATION:** Rubbing the eye grinds the sand grain 
+     across the cornea and causes a painful corneal ulcer/scratch!
+- Baseline Observations (at T+01:00):
+  * Responsiveness: Alert, uncomfortable, squinting right eye (GCS 15).
+  * Airway & Breathing: Patent airway; normal breathing (~18/min).
+  * Circulation: Strong radial pulse (~92 bpm); warm skin.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Stop Rubbing + Gentle Clean Water/Saline Flush + Upper Lid Technique (CRITICAL):
+  * **Stop Rubbing Immediately:** Instruct Marcus firmly to **keep his hands 
+    away from his eye**!
+  * **Gentle Irrigation First:** Wash your hands / put on nitrile gloves, 
+    tilt Marcus's head slightly back and toward the injured right side, 
+    gently hold his right eyelids open, and **flush the eye gently with clean 
+    cool water or sterile saline** (pouring from the inner corner near the 
+    nose toward the outer corner so grit washes out away from the other eye!).
+  * **If Grit Remains Under Eyelid:** Ask him to blink several times while 
+    gently pulling the **upper eyelid down and over the lower eyelashes** 
+    (lower lashes act as a natural brush to sweep loose particles off the 
+    underside of the upper lid!), or gently pull down the lower lid to blot 
+    a visible loose speck with a **moistened sterile gauze corner** (NEVER 
+    touch the colored cornea/pupil directly and NEVER use tweezers or dry 
+    cotton swabs on the eye!).
+  * **Resolution & Referral:** After gentle water flushing, the sand speck 
+    washes cleanly out onto his cheek and pain relieves dramatically! Advise 
+    him not to rub the eye and to see an optometrist/doctor if scratchy pain, 
+    blurry vision, or redness persists (indicating a corneal abrasion).
+- Bystanders: Teammate ("Kyle") is calm and ready to hold a clean water bottle 
+  and sterile gauze from your kit.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Clinical Guideline: Canadian Red Cross & AHA/American Red Cross First Aid 
+  Guidelines (Eye Injuries — Foreign Particle on Eye Surface).
+- Key Teaching Point: Never rub an irritated eye or use tweezers/dry cotton 
+  on the eyeball; flush gently with clean water or saline from inner to 
+  outer corner, and seek medical care if pain or blurry vision persists.
