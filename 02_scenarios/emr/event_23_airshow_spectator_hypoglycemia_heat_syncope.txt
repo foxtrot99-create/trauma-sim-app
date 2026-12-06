@@ -1,0 +1,63 @@
+SCENARIO 23: OUTDOOR AIRSHOW SPECTATOR HYPOGLYCEMIA VS. HEAT SYNCOPE (RAMP)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Outdoor airport tarmac spectator viewing zone at summer airshow.
+- Weather & Conditions: +32°C (90°F), bright sun reflecting off concrete 
+  apron; air-conditioned mobile medical trailer 50 meters away.
+- EMS Response Times: Dedicated on-site ALS ambulance staged at hangar 
+  entrance (3 minutes upon radio call).
+- Initial Alert: Airshow volunteer flags down your medical cart: "Medic to 
+  Static Display 4! Older man standing in the sun suddenly got shaky, 
+  sweaty, and confused—now he's slumped on a folding chair barely making 
+  sense!"
+- Site Hazards: Intense radiant heat on concrete tarmac—move patient into 
+  shaded/air-conditioned medical trailer promptly.
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "George", 68-year-old male wearing polo shirt, shorts, sun hat, 
+  and sneakers (Type 2 diabetic taking sulfonylurea/insulin medication; ate 
+  light breakfast at 07:00, skipped lunch at 13:30).
+- Mechanism: Severe hypoglycemia (Blood Glucose = **2.1 mmol/L / 38 mg/dL**) 
+  compounded by standing in +32°C (90°F) sun—easily mistaken for simple 
+  heat exhaustion or stroke if blood glucose is not checked!
+- Hidden Clinical State:
+  1. Severe hypoglycemia (BGL **2.1 mmol/L / 38 mg/dL**): Confused, slurred 
+     speech, tremors, cold clammy sweat, tachycardia, able to swallow safely 
+     when coached slowly.
+  2. FAST stroke check: Symmetrical smile, equal bilateral grip strength 
+     (rules out unilateral stroke once BGL checked!).
+- Baseline Vitals (at T+01:30):
+  * Mental Status: GCS 13 (E4 V3 M6) — confused, irritable, slurring words, 
+    trembling hands, able to follow simple commands and swallow safely.
+  * Airway & Breathing: Patent airway; RR 22; SpO2 96% on room air.
+  * Circulation: HR 122 bounding/regular; BP 148/88.
+  * Skin: Pale, cool, drenched in cold diaphoresis (vs. hot flushed heat 
+    stroke).
+  * Blood Glucose (if checked by EMR): **2.1 mmol/L (38 mg/dL)**.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Blood Glucose Check + Oral Glucose + Sulfonylurea Transport Rule (CRITICAL):
+  * Move George out of direct sun into the shaded/air-conditioned medical 
+    trailer (+21°C / 70°F), check full vitals including **capillary blood 
+    glucose** and **FAST stroke screen**!
+  * Because George is awake with an intact gag/swallow reflex, administer 
+    **oral glucose gel (15–20 g)** (or juice/glucose tablets), followed by 
+    complex carbohydrate/snack once alert!
+  * Within 4–5 minutes, George becomes fully alert and oriented (GCS 15) and 
+    repeat BGL rises to **5.6 mmol/L (101 mg/dL)**!
+  * **Transport Caution:** Because George takes long-acting oral diabetes 
+    pills (sulfonylurea)/insulin and was out in extreme heat, recommend 
+    **on-site ALS evaluation / hospital transport** (oral diabetes meds can 
+    cause dangerous rebound hypoglycemia hours later!).
+- Deterioration Trap: If medic assumes "heat exhaustion" and gives plain 
+  water without checking BGL, George progresses to hypoglycemic seizure and 
+  unresponsiveness (GCS 6) at T+07:00!
+- Bystanders: George's wife ("Martha") is on scene and confirms his Type 2 
+  diabetes medications when asked.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Event Medicine Standard: Altered Mental Status Differential (Hypoglycemia 
+  vs. Heat Exhaustion vs. Stroke).
+- Key Teaching Point: Always check capillary blood glucose in confused/slurred 
+  patients during hot events; treat conscious hypoglycemia with oral glucose 
+  and ensure medical follow-up for long-acting diabetes medications.
