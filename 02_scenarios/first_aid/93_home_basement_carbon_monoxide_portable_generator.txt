@@ -1,0 +1,70 @@
+SCENARIO 93: POWER OUTAGE INDOOR GARAGE GENERATOR / CO POISONING (HOME)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Residential home front porch / driveway during an autumn windstorm 
+  power outage.
+- Weather & Conditions: +9°C (48°F), overcast breezy afternoon; portable 
+  gasoline generator running inside the attached garage with the main garage 
+  door only cracked 30 cm (1 foot) open!
+- EMS Response Times: Local EMS / paramedics are 9 minutes away upon call.
+- Initial Alert: A neighbor stumbles out her front door coughing and holding 
+  her head: "Help! We've been running our portable generator in the garage 
+  since the power went out—my husband just passed out on the kitchen floor 
+  right inside the garage door and I feel super dizzy and sick!"
+- Site Hazards (LETHAL TRAP): Lethal **carbon monoxide (CO)** pouring from 
+  the indoor garage generator! Responder MUST **NOT walk deep into the house 
+  or garage**, have the neighbor turn off the generator ONLY if reachable 
+  from outside without breathing fumes (or leave it for Fire Department!), 
+  assist the conscious wife **outdoors into fresh air**, and confirm whether 
+  the unconscious husband can be dragged safely just inside the open front 
+  doorway without entering toxic rooms—otherwise **stay outdoors and wait 
+  for Firefighters with SCBAs**! (Husband is lying 1.5 meters inside the wide-
+  open front door—responder can hold breath/stay in fresh-air threshold to 
+  slide him onto the front porch within 5 seconds safely!)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Arthur" (61-year-old male, unresponsive on front porch after quick 
+  threshold drag) and his wife "Helen" (59-year-old female, awake on porch 
+  with severe headache, nausea, and dizziness).
+- Mechanism: Portable gasoline generator operated inside an attached garage 
+  produces the CO equivalent of 100+ idling cars, causing acute life-
+  threatening **carbon monoxide poisoning**!
+- Hidden Clinical State:
+  1. Severe Acute CO Poisoning (Arthur): Unresponsive to shout (groans and 
+     stirs weakly to firm shoulder tap), snoring airway obstruction if flat 
+     on back, high vomiting/aspiration risk, rapid breathing (~24/min), rapid 
+     pulse (~128 bpm).
+  2. Moderate CO Poisoning (Helen): Awake, pale, severe throbbing headache, 
+     nauseous, dizzy—improves in fresh outdoor air!
+- Baseline Observations (at T+01:30, outdoors on front porch):
+  * Responsiveness: Arthur is unresponsive to voice (responds weakly to firm 
+    tap); Helen is awake and anxious.
+  * Airway & Breathing: Arthur has snoring airway when supine (clears when 
+    rolled onto side in recovery position!); breathing ~24/min.
+  * Circulation: Rapid radial pulses (Arthur ~128 bpm, Helen ~118 bpm).
+
+3. PROGRESSION & DETERIORATION RULES:
+- Scene Safety + Outdoor Evacuation + Recovery Position + Emergency Services (CRITICAL):
+  * **Scene Safety:** Keep BOTH victims strictly **outdoors in fresh air** 
+    and prevent anyone from re-entering the house/garage!
+  * **Call Emergency Services & Fire Department:** Call **emergency services** 
+    immediately and report **two carbon monoxide poisoning victims (one 
+    unresponsive) from a generator in an attached garage** so both EMS and 
+    Firefighters respond!
+  * **Airway & Thermal Care:** Place unresponsive Arthur **on his side in 
+    the recovery position** on a blanket on the porch (tilting head slightly 
+    back to keep airway open and protect against vomiting!), seat Helen 
+    comfortably beside him, cover BOTH with **warm blankets** against the 
+    +9°C (48°F) breeze, and monitor Arthur's breathing continuously (be ready 
+    for CPR if breathing stops)!
+- Bystanders: Neighbor ("Dan") runs over—keep him strictly outdoors, have 
+  him call emergency services on speakerphone, bring blankets from his own 
+  house, and flag EMS/Fire at the street.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Clinical Guideline: Canadian Red Cross & AHA/American Red Cross First Aid 
+  Guidelines (Carbon Monoxide Poisoning & Scene Safety).
+- Key Teaching Point: Never run generators inside garages or homes; never 
+  enter toxic gas environments without breathing apparatus, place unresponsive 
+  CO victims in the recovery position outdoors, keep warm, and call emergency 
+  services.
