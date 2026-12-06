@@ -1,0 +1,68 @@
+SCENARIO 56: WIRELINE LUBRICATOR PRESSURE RELEASE (BONNYVILLE, AB)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Heavy oil / thermal wellsite pad near Bonnyville, Alberta.
+- Weather & Conditions: -11°C, light snow, icy matting around wellhead 
+  and wireline mast truck.
+- EMS Response Times: Ground ALS out of Bonnyville is 24 minutes away.
+- Initial Alert: Wireline operator yells over site radio: "Medic to Pad 7! 
+  Lubricator bleed valve blew apart—assistant took a blast to the chest 
+  and arm!" Medic starts inside heated MTC parked 50 meters away.
+- Site Hazards: Wellhead master valve and wireline BOP must be closed and 
+  lubricator pressure confirmed bled to zero, plus H2S/LEL gas sweep clear 
+  before medic enters exclusion zone. (Wireline supervisor confirms shut-in 
+  and zero gas readings when requested.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Cole", 27-year-old male wireline assistant wearing winter FR 
+  coveralls, hard hat, safety glasses, and winter work boots.
+- Mechanism: While bleeding down a pressurized wireline lubricator stack 
+  without proper whip restraints, a threaded bleed assembly ejected at 
+  1,400 PSI, striking the worker's upper left chest and left clavicle/arm.
+- Hidden Injuries:
+  1. Left-sided tension pneumothorax developing rapidly from blunt/penetrating 
+     chest wall trauma (fractured left ribs 2–4, absent breath sounds on 
+     left, progressive dyspnea, jugular venous distension, and late tracheal 
+     shift to right).
+  2. Open fracture of left clavicle / proximal humerus with moderate venous 
+     oozing (~250 mL).
+  3. Environmental hypothermia accelerated by -11°C snow contact.
+- Baseline Vitals (at T+02:00):
+  * Mental Status: Alert, anxious, air-hungry, clutching left chest (GCS 15); 
+    becomes agitated and confused (GCS 12) by T+08:00 as tension physiology 
+    worsens.
+  * Airway: Patent; short 2–3 word gasps.
+  * Breathing: RR 30 labored; absent breath sounds on left, hyperresonant 
+    percussion on left; SpO2 85% on room air, rising only to 91% on 15 LPM 
+    NRB due to worsening intrathoracic pressure.
+  * Circulation: HR 136 weak/rapid; BP 94/62 initially, dropping to 76/48 
+    by T+09:00 (obstructive shock).
+  * Skin: Pale, cold, cyanotic nailbeds, diaphoretic.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Obstructive Shock Recognition (CRITICAL): Because EMRs in Alberta do not 
+  perform needle thoracostomy, medic MUST recognize classic tension 
+  pneumothorax signs early (absent unilateral breath sounds + JVD + falling 
+  BP), administer 15 LPM NRB O2, expedite immediate ALS intercept / load-
+  and-go rendezvous (do NOT stay on scene waiting!), and avoid positive-
+  pressure BVM ventilation unless patient stops breathing (BVM rapidly 
+  worsens tension pneumothorax).
+- Extrication & Positioning: Move patient via scoop stretcher into warm MTC 
+  (+21°C), position semi-upright (30 degrees) if BP tolerates to ease 
+  breathing, immobilize left arm/clavicle with sling-and-swathe, and initiate 
+  immediate transport toward Bonnyville ALS.
+- Bystanders: Wireline supervisor ("Terry") and truck operator ("Shane") 
+  are available to carry scoop stretcher and drive/guide ALS rendezvous.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: January 2019 — Oilfield well servicing site near 
+  Bonnyville, Alberta.
+- Official Reference: Alberta OHS Incident Investigation Summary & Energy 
+  Safety Canada Alert (Pressurized Wireline Lubricator Bleed Failure).
+- What Actually Happened: During wireline rig-down operations, trapped 
+  pressure inside a lubricator assembly caused a bleed fitting to separate 
+  violently, striking a worker standing in the line of fire.
+- Actual Real-World Outcome: The worker survived following rapid site 
+  shut-in, immediate high-flow oxygen, and urgent ALS rendezvous/hospital 
+  chest tube decompression. Regulators mandated dual bleed valves, whip 
+  restraints, and strict line-of-fire exclusion zones.
