@@ -1,0 +1,69 @@
+SCENARIO 67: COMMUNITY PARK WALKWAY ACUTE MANIC DELUSIONS / DE-ESCALATION
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Wide paved walkway in a neighborhood park beside a shaded picnic 
+  shelter.
+- Weather & Conditions: +22°C (72°F), mild sunny afternoon; park pavilion 
+  restrooms and water fountain 15 meters away.
+- EMS Response Times: Local EMS / paramedics / crisis response are 9 minutes 
+  away upon call.
+- Initial Alert: A park walker approaches you looking nervous: "Excuse me, 
+  do you have first-aid training? That young man by the picnic shelter is 
+  pacing back and forth talking super fast about invisible radio signals 
+  controlling the trees—his mom is right behind him looking exhausted and 
+  doesn't know what to do!"
+- Site Hazards: Behavioral safety & personal space! Keep a respectful distance 
+  (>2 meters / 6 feet away), maintain an unobstructed exit path behind you, 
+  verify no weapons in hands, and ask bystanders to give space so he does 
+  not feel cornered.
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Jordan", 26-year-old male wearing t-shirt, jeans, and sneakers 
+  (history of Bipolar I Disorder; stopped taking his mood stabilizer 10 
+  days ago and has barely slept in 4 days; mother confirms zero alcohol or 
+  street drug use, and he ate lunch an hour ago).
+- Mechanism: Acute **manic episode with grandiose/persecutory delusions**—
+  non-violent, frightened/overstimulated when crowded, responds well to 
+  calm, non-argumentative psychological first aid!
+- Hidden Clinical State:
+  1. Acute Bipolar Mania / Delusional State: Pacing, rapid pressured speech, 
+     flight of ideas ("They're broadcasting thoughts through the park speakers—
+     I have to decode them before sunset!"), warm slightly sweaty skin from 
+     pacing, normal breathing (~20/min), no physical injury or hypoglycemia.
+  2. Escalates into yelling/agitation ONLY if argued with, mocked, cornered, 
+     or grabbed physically!
+- Baseline Observations (at T+01:30):
+  * Responsiveness: Awake, hyper-alert, pacing, talking rapidly, cooperative 
+    and calms down within 2 minutes when approached calmly from the front 
+    with respectful space.
+  * Airway & Breathing: Patent airway; slightly rapid breathing (~20/min).
+  * Circulation: Rapid radial pulse (~108 bpm from pacing/excitement); warm 
+    skin.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Psychological First Aid + Verbal De-escalation + Safe Support (CRITICAL):
+  * **De-escalation Rules (CRITICAL):**
+    1. Approach slowly from the front at eye level, keep >2 meters of open 
+       personal space, and keep your hands visible and relaxed.
+    2. Speak in a **calm, warm, low, unhurried voice** ("Hi Jordan, my name 
+       is [Name]—I'm here with your mom, and nobody is going to hurt you").
+    3. **STRICT CONTRAINDICATIONS:** **NEVER argue with, confront, or mock 
+       his delusions** ("That's crazy, there are no radio signals!"), and 
+       **NEVER lie or reinforce the delusion** ("Yes, I hear the signals too!")—
+       instead validate his feelings and redirect gently to physical comfort 
+       ("It sounds exhausting carrying all that on your mind for four days. 
+       Let's sit down at the shaded picnic table and get a cool drink of 
+       water while we figure out next steps with your mom").
+  * **Activation & Supervision:** Speak quietly with his mother ("Carol") 
+    to confirm his medical/psychiatric history and medications, **call 
+    emergency services / local mental health crisis team** for safe medical/
+    psychiatric evaluation, and stay calmly with them until help arrives.
+- Bystanders: Mother ("Carol") is exhausted and grateful—keep other park 
+  visitors from staring or filming on phones.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Clinical Guideline: Canadian Red Cross & AHA/American Red Cross Psychological 
+  First Aid / Behavioral Crisis Guidelines.
+- Key Teaching Point: Maintain safe personal space, use calm low-volume 
+  communication, never argue with or reinforce delusions, validate feelings, 
+  and activate emergency/crisis services.
