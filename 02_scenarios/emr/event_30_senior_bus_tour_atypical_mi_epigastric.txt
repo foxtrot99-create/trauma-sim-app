@@ -1,0 +1,66 @@
+SCENARIO 30: HERITAGE TOUR BUS SENIOR ATYPICAL MYOCARDIAL INFARCTION (LOT)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Outdoor botanical garden & museum visitor parking lot beside a 
+  chartered senior tour coach bus.
+- Weather & Conditions: +19°C (66°F), partly cloudy, mild breeze; mobile 
+  event first-aid post 35 meters away.
+- EMS Response Times: Municipal ground ALS is 9 minutes away upon call.
+- Initial Alert: Tour group guide flags down your medical cart: "Event Medic! 
+  One of our 74-year-old guests got off the bus complaining of awful heartburn, 
+  sweating, and weakness—she says she doesn't have chest pain, just terrible 
+  indigestion, and wants to take an antacid and sit on the bus!"
+- Site Hazards: Scene is safe in shaded bus drop-off lane; clear tour group 
+  onlookers back for privacy.
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Dorothy", 74-year-old female wearing light sweater and slacks 
+  (history of high blood pressure and high cholesterol; no Aspirin allergy, 
+  no GI bleeding, has not taken Aspirin today).
+- Mechanism: Acute inferior-wall **ST-Elevation Myocardial Infarction (STEMI)** 
+  presenting with classic female/geriatric **atypical cardiac symptoms** 
+  (epigastric "indigestion" pain radiating to jaw and upper back, nausea, 
+  profound fatigue, cold sweat, and mild shortness of breath—zero classic 
+  left-chest crushing pain!).
+- Hidden Clinical State:
+  1. Acute Myocardial Infarction (ACS / STEMI) with borderline low blood 
+     pressure (BP 102/64) and mild bradycardia (HR 58—classic inferior MI 
+     vagal tone!).
+  2. Risk of sudden ventricular fibrillation (VF) cardiac arrest if allowed 
+     to walk back onto the bus or if Aspirin/ALS activation is delayed!
+- Baseline Vitals (at T+01:30):
+  * Mental Status: GCS 15 — alert, anxious, exhausted, rubbing upper stomach 
+    and lower jaw ("It's just awful acid reflux... I feel so wiped out").
+  * Airway & Breathing: Patent airway; RR 22 slightly labored; clear lung 
+    sounds; SpO2 93% on room air, rising to 98% on nasal cannula / NRB O2.
+  * Circulation: HR 58 regular; BP 102/64; Blood Glucose 6.1 mmol/L (110 mg/dL).
+  * Skin: Pale, cool, clammy/diaphoretic.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Recognizing Atypical Cardiac Ischemia + ASA Protocol (CRITICAL):
+  * **Diagnostic Trap:** Do NOT dismiss epigastric "indigestion" + jaw/back 
+    ache + cold sweat + exhaustion in an older woman as simple heartburn! 
+    Keep Dorothy seated/semi-reclined in a **position of comfort** (do NOT 
+    let her walk back up the bus stairs!).
+  * Immediately call **municipal ALS** for a **12-lead ECG and cardiac catheterization 
+    alert**, apply **cardiac monitor / AED pads** proactively right beside 
+    her, and administer **Oxygen** (titrate to SpO2 >=94%, e.g., 2–4 LPM nasal 
+    cannula or NRB per EMR protocol).
+  * **Aspirin (ASA) Administration (CRITICAL):** Screen quickly for ASA 
+    contraindications (no allergy, no active GI bleed, no suspected stroke) 
+    and have Dorothy **chew and swallow 160–325 mg of uncoated Aspirin (ASA)** 
+    (e.g., two to four 81 mg chewable tablets) immediately!
+  * **Nitroglycerin Caution:** If Dorothy asks about a friend's nitroglycerin, 
+    strictly prohibit taking anyone else's nitroglycerin (and note her HR 58 / 
+    BP 102/64 inferior MI presentation makes nitroglycerin dangerous without 
+    ALS 12-lead ECG!).
+- Bystanders: Tour guide ("Linda") and Dorothy's sister ("Ruth") are calm 
+  and ready to confirm her medical history/allergies and flag municipal ALS.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Event Medicine & Cardiology Standard: Atypical Acute Coronary Syndrome (ACS) 
+  in Women & Older Adults.
+- Key Teaching Point: Epigastric discomfort, jaw/back ache, nausea, fatigue, 
+  and cold sweat in women and seniors signal acute myocardial infarction 
+  until proven otherwise; stop exertion, give chewable Aspirin (160–325 mg), 
+  stage an AED, and call ALS immediately.
