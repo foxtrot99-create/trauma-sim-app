@@ -1,0 +1,65 @@
+SCENARIO 26: OFFSHORE PLATFORM HELIDECK DOWNWASH FALL / PELVIC CRUSH (GULF OF MEXICO)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Offshore oil & gas production platform helideck / stair landing 
+  in the Gulf of Mexico (110 miles offshore Louisiana).
+- Weather & Conditions: 84°F (29°C), sunny, brisk 18-knot sea breeze, metal 
+  grating helideck walkway; platform sickbay / clinic 25 yards down one flight 
+  of stairs; USCG / company medevac helicopter 35 minutes out upon alert.
+- Initial Alert: Helideck landing officer (HLO) yells over platform PA/radio: 
+  "Platform Medic to Helideck West! Rotor wash blew a heavy cargo tote off 
+  the staging rack—pinned a roustabout's hips and legs against the perimeter 
+  netting!"
+- Site Hazards: Helicopter engines must be shut down / rotor blades fully 
+  stopped (or helicopter departed clear of helideck) before medic steps onto 
+  helideck! (HLO confirms aircraft departed clear and helideck safe.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Devin", 27-year-old male offshore roustabout wearing FR coveralls, 
+  cranial helmet, safety glasses, and steel-toe boots (pinned under 550-lb 
+  steel cargo tote for ~4 minutes before deck crew lifted it clear).
+- Mechanism: High-velocity rotor downwash propelled an unlashed steel cargo 
+  box into the worker's pelvis and right thigh against perimeter stanchions.
+- Hidden Injuries:
+  1. Unstable lateral-compression / open-book pelvic ring fracture with severe 
+     occult retroperitoneal hemorrhage (~1,050 mL internal blood loss).
+  2. Closed right proximal femur shaft fracture with tense thigh hematoma.
+  3. Decompensating Class III hemorrhagic shock.
+- Baseline Vitals (at T+01:30):
+  * Mental Status: GCS 15 — alert, pale, anxious, complaining of severe groin, 
+    hip, and right thigh pain; becomes drowsy/confused (GCS 12) by T+08:30 
+    without pelvic stabilization.
+  * Airway & Breathing: Patent airway; RR 26 shallow; SpO2 94% on room air, 
+    rising to 99% on 15 LPM NRB.
+  * Circulation: HR 132 weak/rapid; BP 90/56 initially, dropping to 74/44 
+    by T+08:30 without pelvic binder.
+  * Skin: Pale, cool, clammy/diaphoretic.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Pelvic Binder + Traction Splint Contraindication + Scoop Extrication (CRITICAL):
+  * Apply a **commercial pelvic binder (SAM Pelvic Sling)** centered directly 
+    over the **greater trochanters (hips, NOT high on the waist/iliac crests!)** 
+    and secure knees/ankles together softly with cravats to tamponade pelvic 
+    bleeding!
+  * **STRICT CONTRAINDICATIONS:**
+    - **NEVER spring or rock the pelvis** on physical exam!
+    - **DO NOT apply a traction splint** to the right femur fracture when an 
+      unstable pelvic fracture is present (pulling traction against an unstable 
+      pelvis tears pelvic vessels and causes fatal hemorrhage—use a padded 
+      box/vacuum splint or secure gently to scoop stretcher!).
+  * Lift via **scoop stretcher** (clamshell lift—zero log-rolling!) down to 
+    the air-conditioned platform sickbay (70°F / 21°C), administer **15 LPM 
+    NRB O2**, cover with blankets to prevent shock coagulopathy, and alert 
+    company medevac / USCG helicopter immediately!
+- Bystanders: HLO ("Andre") and two deckhands ("Jake" and "Sam") are calm 
+  and ready to carry the scoop stretcher and prep the helideck for medevac.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: June 2020 — Offshore production platform, Gulf of Mexico.
+- Official Reference: U.S. BSEE (Bureau of Safety and Environmental Enforcement) 
+  & OSHA Offshore Helideck Cargo Securement Safety Alert.
+- What Actually Happened: An unsecured cargo container on a helideck shifted 
+  in helicopter rotor wash, pinning an offshore worker's pelvis and leg.
+- Actual Real-World Outcome: The platform medic applied a pelvic binder and 
+  oxygen prior to medevac helicopter transport to New Orleans trauma surgery. 
+  The worker survived with full recovery.
