@@ -1,0 +1,75 @@
+SCENARIO 23: PSYCHIATRIC HOSPITAL DISCHARGE / SEVERE AKATHISIA & PANIC (VAN)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: City roadway transfer taking a 34-year-old male from an inpatient 
+  psychiatric unit to a community transitional housing residence (15 minutes 
+  away).
+- Weather & Conditions: +15°C (59°F), overcast; +21°C (70°F) inside NEMT van.
+- EMS Response Times: Originating hospital psychiatric/medical ER is 6 
+  minutes behind you; municipal ALS is 7 minutes away.
+- Initial Alert: Ten minutes into the drive, the patient starts bouncing his 
+  legs violently, unclicks his seatbelt, grips the cot rail with white 
+  knuckles, and yells in sheer terror: "Stop the van! Let me out right now—
+  my skin is crawling from the inside, I can't sit still for one second, 
+  I'm going to jump out if you don't stop!"
+- Site Hazards (CRITICAL): Moving van with a panicked patient threatening 
+  to jump out! Medic MUST immediately tell driving partner to **slow down 
+  smoothly and pull into a safe, quiet parking lot** (and ensure child-safety 
+  door locks / rear exit control prevent jumping into traffic while slowing 
+  down!). (Driver pulls safely into a quiet park lot within 25 seconds.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Marcus", 34-year-old male wearing hoodie and sweatpants (started 
+  on a high-potency antipsychotic medication—haloperidol/risperidone—at the 
+  hospital 12 hours ago; zero aggression toward staff, experiencing agonizing 
+  medication-induced **acute akathisia**!).
+- Mechanism: Medication-induced **Acute Akathisia** (an intense, intolerable 
+  inner restlessness and compulsion to move triggered by antipsychotic drugs—
+  frequently misdiagnosed as "psychotic agitation" or "noncompliance"!).
+- Hidden Clinical State:
+  1. Acute Drug-Induced Akathisia & Secondary Panic: Alert and fully oriented 
+     (GCS 15), pacing/rocking back and forth uncontrollably, terrified by 
+     the sensation ("My legs won't stop moving—it feels like electricity in 
+     my nerves, I'm not trying to hurt anybody, I just can't sit down!"), 
+     tachycardia (**HR 122**), normal temperature (**37.1°C / 98.8°F**—rules 
+     out Neuroleptic Malignant Syndrome rigidity/fever!), normal SpO2 (**98%**), 
+     and normal Blood Glucose (**5.5 mmol/L / 99 mg/dL**).
+  2. **CRITICAL TRAP:** Forcing him to sit strapped down or scolding him 
+     worsens sheer panic, whereas allowing him to stand/pace safely beside 
+     the parked van while validating the medication side effect calms him 
+     immediately!
+- Baseline Vitals (at T+01:30, parked safely in lot):
+  * Mental Status: GCS 15 — alert, oriented, intensely distressed/restless, 
+    rocking/pacing, polite once given space and reassurance.
+  * Airway & Breathing: Patent airway; RR 24 rapid; SpO2 98% on room air.
+  * Circulation: HR 122 regular; BP 142/86; Temp **37.1°C (98.8°F)**; BGL 
+    **5.5 mmol/L (99 mg/dL)**.
+  * Skin: Warm, mildly sweaty; no muscle lead-pipe rigidity (rules out NMS).
+
+3. PROGRESSION & DETERIORATION RULES:
+- Safe Stop + Validation + Medical Rule-Out + Return to Hospital (CRITICAL):
+  * **Trap:** Do NOT wrestle Marcus back onto the cot or treat acute akathisia 
+    as "violent psychiatric relapse"!
+  * **De-escalation & Education:** Pull over safely in a quiet lot, allow 
+    Marcus to stand/pace calmly right beside the open van door (keeping 
+    safe personal space), and validate his exact symptoms ("Marcus, you're 
+    safe—what you're feeling is a real, known side effect of your new hospital 
+    medication called akathisia. You're not going crazy, and we're going to 
+    get this fixed right away").
+  * **Medical Rule-Out:** Check full vitals including **temperature (37.1°C)**, 
+    **SpO2 (98%)**, and **blood glucose (5.5 mmol/L)** to rule out Neuroleptic 
+    Malignant Syndrome, hypoxia, or hypoglycemia.
+  * **Disposition:** Contact dispatch and the **originating hospital ER / 
+    psychiatric unit** (6 minutes away) to return Marcus safely for an 
+    immediate anticholinergic/benzodiazepine antidote (benztropine/diphenhydramine) 
+    that relieves akathisia within minutes!
+- Bystanders: Driving partner ("Alex") is calm and ready to contact dispatch 
+  and drive smoothly back to the hospital ER once Marcus is comfortable.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- NEMT & Behavioral Medicine Standard: Acute Antipsychotic-Induced Akathisia 
+  vs. Psychotic Agitation.
+- Key Teaching Point: Acute akathisia causes intolerable inner restlessness 
+  that looks like panic/agitation; pull over safely, validate the medication 
+  side effect without physical force, rule out NMS/hypoxia/hypoglycemia, and 
+  return to the ER for antidote treatment.
