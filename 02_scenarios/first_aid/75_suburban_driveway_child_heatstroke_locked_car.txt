@@ -1,0 +1,66 @@
+SCENARIO 75: GROCERY STORE PARKING LOT CHILD LOCKED IN HOT CAR (PARKING LOT)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Suburban shopping plaza asphalt parking lot during a hot summer 
+  afternoon.
+- Weather & Conditions: +33°C (91°F) outside, blazing sun (interior car 
+  temperature >52°C / 125°F!); air-conditioned store entrance (+20°C / 68°F) 
+  15 meters away.
+- EMS Response Times: Local EMS / paramedics & Fire/Police are 7 minutes 
+  away upon call.
+- Initial Alert: A shopper screams beside a parked SUV with all windows rolled 
+  up: "Help! There's a toddler strapped into a car seat in the back of this 
+  locked SUV—he's bright red, limp, and barely moving! The doors are locked!"
+- Site Hazards: Life-threatening pediatric vehicular heat stroke! If doors 
+  are locked and child is limp/unresponsive inside a hot car, **breaking a 
+  window (furthest from the child, e.g., front passenger window) to rescue 
+  the child immediately is life-saving**! (Bystander uses a tire iron / 
+  emergency glass breaker on front passenger window safely away from child 
+  and unlocks back door within 30 seconds when directed.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Noah", 3-year-old boy (~15 kg / 33 lbs) wearing t-shirt and 
+  shorts, unbuckled and lifted out of hot car seat limp and semi-conscious.
+- Mechanism: Trapped inside a closed vehicle in +33°C (91°F) sun caused 
+  **life-threatening pediatric heat stroke** (flushed hot skin, rapid 
+  panting breathing, stupor/drowsiness, high risk of seizures and cardiac 
+  arrest within minutes!).
+- Hidden Clinical State:
+  1. Severe Pediatric Heat Stroke: Limp, semi-conscious (moans weakly when 
+     tapped, cannot sit up or drink safely), skin hot and bright red, rapid 
+     pulse (~164 bpm), rapid shallow breathing (~36/min).
+  2. **CRITICAL ASPIRATION TRAP:** Because Noah is limp and semi-conscious, 
+     **NEVER pour water or juice into his mouth** (causes immediate choking/
+     aspiration)!
+- Baseline Observations (at T+01:30, once removed from car):
+  * Responsiveness: Semi-conscious, limp, moans weakly to touch, eyes half-
+    closed, unable to follow commands or swallow safely.
+  * Airway & Breathing: Patent airway in side-lying recovery position; rapid 
+    shallow breathing (~36/min).
+  * Circulation: Very rapid pulse (~164 bpm); hot, flushed red skin.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Immediate Extraction + Emergency Services + Aggressive Cooling ("Cool First") (CRITICAL):
+  * **Rescue & Call:** Direct bystander to break the front window away from 
+    Noah, unlock the door, unbuckle him immediately, and **call emergency 
+    services** on speakerphone!
+  * **Aggressive Rapid Cooling:** Carry Noah immediately out of the sun into 
+    the **air-conditioned store lobby (+20°C / 68°F)**, remove his t-shirt/
+    shoes/socks down to diaper/shorts, place him **on his side in the recovery 
+    position** (vomiting/seizure protection), and **cool him aggressively** 
+    by dousing his skin continuously with **cool water / wet cloths while 
+    fanning vigorously**, plus placing **wrapped cold packs / cold water 
+    bottles** at his **neck, armpits, and groin**!
+  * **STRICT CONTRAINDICATIONS:** **NEVER force fluids into his mouth** while 
+    semi-conscious, and **NEVER immerse a limp child unattended in water**!
+- Bystanders: Shopper ("Sarah") and store manager ("Dan") are calm and ready 
+  to call emergency services, bring cool water/towels/cold bottles from the 
+  store cooler, and flag paramedics at the door.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Clinical Guideline: Canadian Red Cross & AHA/American Red Cross First Aid 
+  Guidelines (Pediatric Heat Stroke & Vehicular Hyperthermia).
+- Key Teaching Point: Extract heat-stroke victims from hot vehicles immediately, 
+  call emergency services, move into air-conditioning, cool aggressively with 
+  cool water/fanning/cold packs, place in recovery position, and never force 
+  oral fluids.
