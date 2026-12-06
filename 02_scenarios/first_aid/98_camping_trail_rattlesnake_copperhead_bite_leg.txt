@@ -1,0 +1,70 @@
+SCENARIO 98: HIKING TRAIL VENOMOUS SNAKEBITE ON ANKLE / IMMOBILIZATION (PARK)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Rocky foothill park dirt hiking trail 200 meters from trailhead 
+  parking lot.
+- Weather & Conditions: +25°C (77°F), sunny afternoon, dry dirt trail; 
+  your daypack first-aid kit (nitrile gloves, sterile gauze, roller bandages, 
+  marker pen) on trail beside patient.
+- EMS Response Times: Local EMS / paramedics are 11 minutes away upon call.
+- Initial Alert: A hiker yells down the trail: "Help! My brother stepped over 
+  a warm rock and a rattlesnake bit him right on the lower leg! He's panicking 
+  and wants me to cut the bite and suck out the venom—should I?!"
+- Site Hazards: Confirm the snake has slithered completely away into the 
+  brush and move patient 15 meters away onto a safe flat patch of trail 
+  (NEVER try to catch or kill the snake!).
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Garrett", 29-year-old male hiker wearing t-shirt, hiking shorts, 
+  crew socks, and trail shoes.
+- Mechanism: Pit-viper (rattlesnake/copperhead) envenomation on right lateral 
+  lower leg just above ankle (two distinct fang puncture marks 1 cm apart 
+  with rapidly spreading local pain, redness, and swelling!).
+- Hidden Clinical State:
+  1. Acute Venomous Snakebite (Pit Viper): Alert and panicked (GCS 15), 
+     throbbing burning pain at right lower leg, progressive local swelling/
+     bruising spreading upward, rapid pulse (~124 bpm from panic/envenomation), 
+     nausea/lightheadedness.
+  2. **LETHAL FOLK-REMEDY TRAPS:**
+     - **NEVER cut the bite wound or try to suck out venom**!
+     - **NEVER apply a tourniquet or tight constricting band** (traps tissue-
+       destroying pit-viper venom locally and causes limb amputation!)!
+     - **NEVER apply ice, cold packs, or electric shock** to a snakebite!
+- Baseline Observations (at T+01:30):
+  * Responsiveness: Awake, frightened, sweating, sitting on trail clutching 
+    right leg (GCS 15).
+  * Airway & Breathing: Patent airway; rapid breathing (~26/min) from panic.
+  * Circulation: Rapid radial pulse (~124 bpm); warm sweaty skin; swelling 
+     spreading slowly up right lower leg.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Calm Stillness + Below-Heart Immobilization + Strict Folk-Remedy Ban (CRITICAL):
+  * **Stop Harmful Actions Immediately:** Firmly stop the brother from cutting, 
+    sucking, icing, or tying a tourniquet on the leg!
+  * **Call Emergency Services Immediately:** Have the brother **call emergency 
+    services** on speakerphone with the exact trailhead location (antivenom 
+    at the hospital ER is the ONLY definitive treatment!).
+  * **Correct Snakebite First Aid Sequence:**
+    1. Have Garrett **lie flat and stay completely calm and still** (walking 
+       or muscle pumping accelerates venom spread through the lymphatic system!).
+    2. Remove his **right shoe, sock, and any rings/anklets/tight clothing** 
+       on that leg immediately before severe swelling develops!
+    3. Wash the fang puncture marks gently with soap and water if available, 
+       cover loosely with a **clean, dry sterile gauze dressing**, and **immobilize 
+       the leg gently in a comfortable splint keeping the bitten limb AT OR 
+       SLIGHTLY BELOW HEART LEVEL**!
+    4. Optionally mark the leading edge of swelling/redness with a pen and 
+       note the exact time of bite to help ER physicians track progression, 
+       cover Garrett with a light blanket/jacket, and wait for paramedics/
+       rescue litter!
+- Bystanders: Brother ("Cole") is anxious—give him clear tasks (call emergency 
+  services, stay away from the brush, bring first-aid kit, and meet EMS at 
+  the trailhead).
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Clinical Guideline: Canadian Red Cross & AHA/American Red Cross First Aid 
+  Guidelines (Venomous Snakebites).
+- Key Teaching Point: Keep snakebite victims calm and still, call emergency 
+  services immediately, remove tight shoes/jewelry, keep the bitten limb 
+  immobilized at or slightly below heart level, and never cut, suck, ice, 
+  or apply a tourniquet.
