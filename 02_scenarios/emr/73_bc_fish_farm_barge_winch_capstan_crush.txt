@@ -1,0 +1,67 @@
+SCENARIO 73: MARINE FISH FARM BARGE WINCH / LINE ENTANGLEMENT (CAMPBELL RIVER, BC)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Coastal aquaculture feed barge / net-pen walkway near Campbell 
+  River, BC (accessible by high-speed crew boat; coast guard/BCEHS medevac 
+  helicopter staged).
+- Weather & Conditions: +8°C, choppy coastal swell, wet aluminum deck beside 
+  hydraulic capstan winch.
+- EMS Response Times: Crew boat transfer to shore ambulance dock takes 18 
+  minutes; BCEHS air ambulance hoist/landing takes 30 minutes.
+- Initial Alert: Barge manager yells on marine VHF: "Medic to Pen 4 Walkway! 
+  Deckhand's boot and leg got caught in a bight on the capstan line—crew 
+  killed the hydraulics and freed him!" Medic starts at barge first-aid room.
+- Site Hazards: Hydraulic capstan power pack must be shut off, line tension 
+  released completely, and deck cleats secured before medic treats patient 
+  on wet walkway. (Barge manager confirms hydraulics off and tension slack.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Liam", 26-year-old male aquaculture technician wearing flotation 
+  work suit (PFD), rain pants, and rubber deck boots (left boot crushed).
+- Mechanism: While hauling heavy net-pen anchor lines on a hydraulic capstan, 
+  a loop of tensioned synthetic hawser wrapped around the worker's left 
+  ankle and lower leg, crushing it against the steel drum before emergency 
+  stop was hit.
+- Hidden Injuries:
+  1. Severe crush/avulsion injury to left distal tibia/fibula and ankle 
+     (open comminuted fracture, near-complete traumatic amputation at ankle 
+     with brisk arterial bleeding ~650 mL).
+  2. Closed left tibial plateau contusion + early wet hypothermia (+8°C wind 
+     and salt spray).
+- Baseline Vitals (at T+02:00):
+  * Mental Status: Alert, pale, screaming in pain, shivering (GCS 15).
+  * Airway: Patent.
+  * Breathing: RR 26 rapid; SpO2 95% on room air, rising to 99% on 15 LPM 
+    NRB.
+  * Circulation: HR 130 weak/rapid; BP 94/58 initially, dropping to 78/46 
+    by T+08:00 without tourniquet.
+  * Skin: Pale, cold, wet from sea spray.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Tourniquet + Marine Extrication Priority:
+  * Immediately apply a CAT tourniquet high and tight on the left thigh (or 
+    5–8 cm below knee if proximal tibia intact—high thigh is fastest and 
+    most reliable on a rolling barge deck) until all arterial bleeding stops; 
+    record exact time.
+  * Cover open mangled ankle with moist sterile trauma dressing, immobilize 
+    leg in padded box/vacuum splint, move patient inside heated barge cabin 
+    (+21°C), remove wet outer gear, wrap in thermal blankets, give 15 LPM 
+    NRB O2, and coordinate fast crew-boat transfer to shore ALS.
+- Untreated Hemorrhage Timer: Without tourniquet within 7 minutes, patient 
+  progresses to Class IV shock by T+11:00.
+- Bystanders: Barge manager ("Scott") and two deckhands ("Greg" and "Pete") 
+  are experienced boat handlers ready to assist with stretcher carry and 
+  pilot the fast crew boat to meet BC EHS at the dock.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: November 2020 — Coastal aquaculture site near Vancouver 
+  Island, BC.
+- Official Reference: WorkSafeBC Incident Investigation Report Summary 
+  (Notice of Incident No. 2020183140068, Capstan Winch Line Entanglement).
+- What Actually Happened: A marine worker handling tensioned mooring lines 
+  around a hydraulic capstan became caught in a line bight, sustaining a 
+  severe lower-leg crush injury before coworkers shut down the winch.
+- Actual Real-World Outcome: Coworkers applied an emergency tourniquet and 
+  transported the worker via crew boat to waiting paramedics. The worker 
+  survived following trauma surgery in Victoria. WorkSafeBC mandated foot-
+  pedal deadman switches and line-bight exclusion zones.
