@@ -1,0 +1,68 @@
+SCENARIO 47: NURSING HOME TRANSFER / SUDDEN THUNDERCLAP HEADACHE & STROKE (VAN)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Suburban arterial road transfer moving a 78-year-old female 
+  from a memory-care lodge to an outpatient cardiology follow-up clinic 
+  (12 minutes away).
+- Weather & Conditions: +17°C (63°F), sunny; +21°C (70°F) inside NEMT 
+  ambulance cabin.
+- EMS Response Times: Acute-Care Stroke Center Hospital ER is 8 minutes 
+  away; municipal ALS is 7 minutes away upon emergency services call.
+- Initial Alert: Eight minutes into the drive, the patient suddenly grabs 
+  the right side of her head crying out: "Oh, my head—worst headache of my 
+  life!" Within 60 seconds, the left side of her face droops, her left arm 
+  goes limp, and she starts vomiting and becoming drowsy!
+- Site Hazards: Have driving partner pull safely out of traffic onto a 
+  curb / parking lot immediately before unbuckling to manage airway and 
+  suction!
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Evelyn", 78-year-old female wearing sweater and slacks (takes 
+  warfarin/apixaban blood thinner for atrial fibrillation; witnessed exact 
+  onset 1 minute ago!).
+- Mechanism: Acute **intracerebral hemorrhagic stroke** on blood thinners—
+  presenting with sudden severe headache, rapid left hemiplegia, vomiting, 
+  progressive drowsiness (**GCS 12 -> 10**), severe **Cushing-type reactive 
+  hypertension (BP 208/112)**, and **HR 62**!
+- Hidden Clinical State:
+  1. Acute Hemorrhagic Stroke (FAST Positive): Left facial droop, flaccid 
+     left arm/leg, slurred speech/drowsiness (GCS 12), severe headache, 
+     vomiting, **BP 208/112**, **HR 62**, **Blood Glucose 6.1 mmol/L (110 
+     mg/dL)** (rules out hypoglycemia!).
+  2. **LETHAL MEDICATION TRAP:** **NEVER give Aspirin (ASA)** to a stroke 
+     patient—giving Aspirin to a brain bleed causes fatal expansion!
+- Baseline Vitals (at T+01:30, once pulled onto curb):
+  * Mental Status: GCS 12 (E3 V4 M5) — drowsy, groaning, holding head, 
+    slurred speech, opening eyes to voice.
+  * Airway & Breathing: Patent currently in side-lying recovery position 
+    (high vomiting/aspiration risk—suction powered on!); RR 16; SpO2 95% 
+    on room air (give O2 if SpO2 <94% or airway/LOC declining).
+  * Circulation: **HR 62 regular**; **BP 208/112 (severe hypertension!)**; 
+    BGL **6.1 mmol/L (110 mg/dL)**.
+  * Skin: Warm, slightly flushed.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Stroke Alert + Recovery/Head-Elevated Positioning + Strict Contraindications (CRITICAL):
+  * **Airway & Positioning:** Because Evelyn is drowsy (GCS 12) and nauseous/
+    vomiting, position her in a **modified recovery position (on her side) 
+    with head slightly elevated 15–30 degrees** and keep **suction powered 
+    on right beside her mouth**!
+  * **Strict Contraindications:**
+    - **NEVER give Aspirin (ASA)**!
+    - **NEVER give water, juice, or oral pills**!
+    - **DO NOT attempt to lower her BP (208/112)** in the field!
+  * **Rapid Stroke Center Diversion:** Check capillary blood glucose (6.1 
+    mmol/L), note the **exact "Last Known Well" time** (1 minute ago) + her 
+    anticoagulant blood-thinner medication, cancel the outpatient clinic, and 
+    **call emergency services / divert emergently to the Acute Stroke Center ER / ALS 
+    intercept**!
+- Bystanders: Driving partner ("Sam") is calm and ready to call emergency services/dispatch 
+  with a "Stroke Alert" and divert emergent to the Hospital ER.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- NEMT & Neurology Standard: Acute Hemorrhagic Stroke & Anticoagulant 
+  Emergency Diversion.
+- Key Teaching Point: Sudden severe headache + unilateral paralysis + vomiting 
+  on blood thinners signals hemorrhagic stroke; protect airway with side-lying/
+  head-elevated positioning and suction, strictly withhold Aspirin and oral 
+  fluids, check glucose, and divert immediately to a Stroke Center ER.
