@@ -1,0 +1,75 @@
+SCENARIO 82: GAS PLANT AMINE / H2S FLANGE RELEASE (ROCKY MOUNTAIN HOUSE, AB)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Sour natural gas processing plant amine regeneration unit near 
+  Rocky Mountain House, Alberta.
+- Weather & Conditions: -7°C, brisk northwest wind (20 km/h), outdoor steel 
+  process deck grating (3m elevation with grated stairs).
+- EMS Response Times: Ground ALS out of Rocky Mountain House is 16 minutes 
+  away.
+- Initial Alert: Plant control room alarm sounds followed by operator radio 
+  call: "Medic to Amine Unit West! Blind flange wept hot lean amine and 
+  sour gas—operator got splashed on the stairs and collapsed on the lower 
+  walkway!" Medic starts 65m upwind in heated MTC.
+- Site Hazards (CRITICAL): Hot amine solution + trace H2S gas release! 
+  Medic MUST stage upwind in cold zone (verify 0 ppm H2S and 0% LEL on 
+  personal gas monitor), don chemical-resistant gloves, splash goggles/face 
+  shield, and gown, and confirm plant emergency response team (in SCBAs) 
+  has isolated the process loop and moved patient 30m upwind before 
+  approaching. (Plant ER lead confirms unit isolated, H2S 0 ppm at cold 
+  zone, and patient moved 35m upwind.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Shawn", 41-year-old male gas plant process operator wearing 
+  winter FR coveralls (front soaked with hot alkaline monoethanolamine/MEA 
+  solution), hard hat with face shield, and boots.
+- Mechanism: While tightening bolts on a hot (95°C) amine exchanger flange 
+  under residual pressure, gasket blowout sprayed hot alkaline amine liquid 
+  and sour gas vapor across the worker's neck, chest, and arms, causing him 
+  to stumble down 4 steel stair steps.
+- Hidden Injuries:
+  1. Combined thermal + chemical alkali burns (partial-thickness) to neck, 
+     anterior chest, and bilateral forearms (~16% TBSA; slippery alkaline 
+     amine residue on skin).
+  2. Acute chemical inhalation bronchospasm / airway irritation from hot 
+     amine/sour vapor (wheezing, coughing, hoarse voice).
+  3. Closed left ankle fracture/sprain from stumbling down steel stairs + 
+     -7°C hypothermia risk.
+- Baseline Vitals (at T+02:00, in upwind cold zone):
+  * Mental Status: Alert, anxious, coughing violently, complaining of 
+    burning chest/arms and left ankle pain (GCS 15).
+  * Airway: Patent currently, raspy voice with audible expiratory wheezes.
+  * Breathing: RR 28 labored; diffuse expiratory wheezes; SpO2 88% on room 
+    air, rising to 96% on 15 LPM NRB.
+  * Circulation: HR 130 regular; BP 146/88.
+  * Skin: Erythematous blistering burns on neck, chest, and forearms; 
+    shivering in -7°C wind.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Decon + Airway + Hypothermia Balance (CRITICAL):
+  * Wearing chemical PPE, cut off all amine-soaked winter coveralls and 
+    base layers immediately, flush burned skin with copious tepid water for 
+    10–15 minutes to remove alkaline amine, then immediately move patient 
+    inside heated MTC (+21°C) and cover with **dry sterile burn sheets and 
+    warm blankets**!
+  * Position semi-upright (30–45 degrees) to ease wheezing/airway swelling, 
+    administer 15 LPM NRB O2, splint left ankle, and alert Rocky Mountain 
+    House ALS early for bronchodilator therapy and airway monitoring.
+- Deterioration Timer: If amine-soaked clothing is left on or patient stays 
+  in -7°C wind beyond T+07:00, chemical burn deepens and severe shivering/
+  hypothermia sets in (SpO2 drops to 83%).
+- Bystanders: Plant ER lead ("Dave") and shift operator ("Greg") are upwind 
+  and ready to bring burn sheets/warm blankets and guide ALS through gate.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: February 2020 — Sour gas processing facility, west-
+  central Alberta.
+- Official Reference: Alberta OHS Incident Investigation Summary & Energy 
+  Safety Canada Alert (Amine Exchanger Gasket Blowout Exposure).
+- What Actually Happened: During maintenance on a hot amine unit, residual 
+  pressure blew out a flange gasket, spraying hot alkaline amine onto an 
+  operator who fell while evacuating the platform.
+- Actual Real-World Outcome: The worker survived following upwind SCBA 
+  rescue, rapid clothing removal/decontamination, oxygen therapy, and burn 
+  unit care in Calgary. Regulators mandated positive isolation verification 
+  and body-line-of-fire positioning during flange work.
