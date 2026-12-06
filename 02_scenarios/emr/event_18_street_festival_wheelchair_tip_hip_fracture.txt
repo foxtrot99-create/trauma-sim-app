@@ -1,0 +1,58 @@
+SCENARIO 18: STREET FESTIVAL CURB WHEELCHAIR TIP-OVER / HIP FRACTURE (PLAZA)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Crowded outdoor summer street market cobblestone/curb ramp.
+- Weather & Conditions: +25°C (77°F), sunny afternoon, brick sidewalk beside 
+  vendor tents; mobile first-aid station 40 meters away.
+- EMS Response Times: Municipal ground ALS is 9 minutes away upon call.
+- Initial Alert: Market vendor flags you down: "Medic! An older woman's 
+  wheelchair caught a crack in the curb ramp and tipped sideways onto the 
+  bricks—she's awake and talking, but she can't move her right leg!"
+- Site Hazards: Have event volunteers set up a privacy/crowd screen and clear 
+  pedestrian foot traffic around the curb ramp.
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Evelyn", 82-year-old female wearing light cardigan, slacks, and 
+  walking shoes, lying on her right side on the brick sidewalk beside her 
+  tipped manual wheelchair.
+- Mechanism: Sideways fall from wheelchair height (~0.6m / 2 feet) directly 
+  onto right hip/greater trochanter (took daily low-dose Aspirin 81 mg).
+- Hidden Injuries:
+  1. Closed right femoral neck / intertrochanteric hip fracture (classic 
+     shortened, externally rotated right leg; severe pain in right groin/hip 
+     on any movement; intact distal pedal pulse and foot sensation).
+  2. Minor right forearm skin tear (3 cm fragile geriatric skin flap with 
+     mild oozing due to daily Aspirin).
+  3. Mild frontal/temporal scalp bump (no loss of consciousness, denies 
+     neck pain, alert and oriented).
+- Baseline Vitals (at T+01:30):
+  * Mental Status: GCS 15 — alert, oriented, grimacing in sharp right hip 
+    pain, embarrassed by the crowd.
+  * Airway & Breathing: Patent airway; RR 20; SpO2 96% on room air.
+  * Circulation: HR 98 regular; BP 148/86; strong right pedal pulse and 
+    warm toes.
+  * Skin: Warm, dry, fragile skin on arms.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Geriatric Hip Fracture Immobilization + Scoop Extrication (CRITICAL):
+  * Do NOT try to lift Evelyn back into her wheelchair or straighten her 
+    shortened, externally rotated right leg!
+  * Maintain C-spine precautions (geriatric fall with minor head bump), 
+    check baseline distal pedal pulse/CMS on the right foot, and **immobilize 
+    the injured hip/leg in the exact position found** using rolled blankets/
+    pillows wedged gently between and around both legs, securing ankles/knees 
+    together softly with cravats.
+  * Dress the fragile forearm skin tear gently with non-adherent sterile gauze 
+    and light wrap (avoid strong adhesive tape directly on fragile elderly 
+    skin!), shield her from sun/heat with an umbrella/blanket, and use a 
+    **scoop stretcher** (clamshell lift—avoids painful log-rolling onto a 
+    hip fracture!) for municipal ALS transport.
+- Bystanders: Market volunteer ("Helen") and Evelyn's daughter ("Diane") are 
+  calm and ready to hold an umbrella for shade, bring blankets, and flag ALS.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Event Medicine & Geriatric Trauma Standard: Isolated Hip Fracture & Scoop 
+  Stretcher Use.
+- Key Teaching Point: Recognize classic shortened/externally rotated hip 
+  fractures, splint in the position found with pillows/blankets, check distal 
+  CMS, and use a scoop stretcher instead of log-rolling.
