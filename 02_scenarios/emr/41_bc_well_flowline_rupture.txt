@@ -1,0 +1,59 @@
+SCENARIO 41: HIGH-PRESSURE WELL FLOWLINE RUPTURE (FORT ST. JOHN, BC)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Remote natural gas wellsite lease near Fort St. John, BC.
+- Weather & Conditions: -12°C, brisk wind, packed snow and ice around wellhead.
+- EMS Response Times: BC EHS ground ambulance out of Fort St. John is 38 mins 
+  away; medevac helicopter transfer requires 50+ mins to landing zone.
+- Initial Alert: Site radio crackles: "Medic to the wellhead! Flowline blew—
+  operator is down near the manifold!" Medic starts inside heated MTC 50m away.
+- Site Hazards: Wellhead master valve must be shut in and line pressure bled 
+  to zero, plus LEL/H2S gas sweep confirmed clear before medic approaches. 
+  (Production operator confirms shut-in and zero gas readings when requested.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Marcus", 34-year-old male lease operator in winter FR coveralls, 
+  hard hat (knocked off on impact), safety glasses, and insulated boots.
+- Mechanism: Unrestrained high-pressure well flowline ruptured during well 
+  operations, whipping violently and striking worker across right torso, 
+  right arm, and head, throwing him 3 meters onto frozen ground.
+- Hidden Injuries:
+  1. Right-sided blunt chest trauma (ribs 4–7 fractured) with developing 
+     simple pneumothorax (diminished right breath sounds, subcutaneous 
+     emphysema over right lateral chest wall).
+  2. Open fracture of right mid-shaft humerus with moderate venous bleeding 
+     (~300 mL), controlled with direct pressure and sterile dressing.
+  3. Mild-to-moderate TBI (concussion, GCS 14: confused/repetitive questions, 
+     5 cm scalp laceration on right parietal area, no pupil asymmetry).
+- Baseline Vitals (at T+02:00):
+  * Mental Status: GCS 14 (E4 V4 M6) — disoriented, asking "What happened?" 
+    repeatedly, complaining of sharp right chest and arm pain.
+  * Airway: Patent; speaking in short 3–4 word phrases due to pleuritic pain.
+  * Breathing: RR 26 shallow/guarded; SpO2 89% on room air, rising to 96% 
+    on 15 LPM NRB; trachea midline initially.
+  * Circulation: HR 116 regular; BP 112/74; radial pulse present on left.
+  * Skin: Pale, cold, dry; shivering on frozen lease pad.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Hypoxia / Chest Progression: Without high-flow O2 (15 LPM NRB), SpO2 drops 
+  to 84% by T+08:00 with increasing tachypnea (RR 32) and agitation.
+- Spinal Motion Restriction: High-energy blast/whip mechanism + head strike 
+  + distracting open humerus fracture requires C-spine stabilization and 
+  careful scoop-stretcher extrication into the warm MTC (+21°C).
+- Splinting & Bleeding: Right open humerus fracture requires sterile moist/dry 
+  dressing over bone ends, gentle anatomical splinting/sling-and-swathe, and 
+  re-checking distal radial pulse and sensation before/after splinting.
+- Bystanders: Two site operators ("Kyle" and "Dan") are calm and ready to 
+  hold C-spine, fetch the scoop stretcher/blankets, or call BC EHS dispatch.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: November 2018 — Natural gas wellsite in northeastern BC.
+- Official Reference: WorkSafeBC Incident Investigation Report Summary 
+  (Notice of Incident No. 2018177910008, Oil and Gas Production Sector).
+- What Actually Happened: During oil and natural gas production operations, 
+  a well flowline ruptured under pressure, violently striking a worker who 
+  was in the immediate vicinity of the line.
+- Actual Real-World Outcome: The worker sustained serious traumatic injuries 
+  but survived following on-site emergency response and hospital transport. 
+  WorkSafeBC highlighted proper line restraint, pressure monitoring, and 
+  keeping workers out of high-pressure line-of-fire zones.
