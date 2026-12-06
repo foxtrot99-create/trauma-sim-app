@@ -1,0 +1,66 @@
+SCENARIO 75: TUGBOAT TOWING / MOORING LINE PARTING STRIKE (KITIMAT, BC)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Industrial marine terminal berth in Kitimat, BC.
+- Weather & Conditions: +6°C, steady coastal rain, wet steel dock apron 
+  beside mooring bollards and berthed harbor tug.
+- EMS Response Times: BC EHS ground ALS out of Kitimat is 10 minutes away.
+- Initial Alert: Marine terminal dispatcher yells on VHF/radio: "Medic to 
+  Berth 2! Spring line parted while warping the barge—line whipped across 
+  the linesman's legs!" Medic starts 60m away at terminal first-aid station.
+- Site Hazards: Tugboat engines must be placed in neutral/idle, remaining 
+  mooring lines slacked/secured, and deck crew cleared from snap-back zones 
+  before medic steps onto dock edge. (Terminal dockmaster confirms tug 
+  engines neutral and lines secured when requested.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Marcus", 38-year-old male marine linesman wearing high-vis rain 
+  gear, auto-inflate PFD, hard hat, and steel-toe rubber boots.
+- Mechanism: A tensioned high-modulus synthetic mooring line parted under 
+  heavy tidal strain and snapped back across the wet dock apron, striking 
+  both of the worker's lower legs and knocking him onto steel plating.
+- Hidden Injuries:
+  1. Open comminuted fracture of right mid-shaft tibia/fibula with moderate 
+     venous/arterial bleeding (~500 mL) and intact faint pedal pulse.
+  2. Closed displaced fracture of left mid-shaft femur with ~800 mL internal 
+     thigh hematoma (swollen, shortened, externally rotated left thigh).
+  3. Decompensating Class III hemorrhagic shock + wet hypothermia (+6°C rain).
+- Baseline Vitals (at T+02:00):
+  * Mental Status: Alert, pale, shivering, agonizing 10/10 bilateral leg 
+    pain (GCS 15); becomes dizzy and confused (GCS 12) by T+09:00 without 
+    bleeding control and splinting.
+  * Airway: Patent.
+  * Breathing: RR 26 rapid; SpO2 94% on room air, rising to 99% on 15 LPM 
+    NRB.
+  * Circulation: HR 132 weak/rapid; BP 90/56 initially, dropping to 74/44 
+    by T+09:00.
+  * Skin: Pale, wet, cold, diaphoretic.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Bilateral Lower Extremity Trauma Priorities:
+  1. Right open tibia/fibula: Control active bleeding immediately with 
+     sterile trauma dressings and firm direct pressure (apply CAT tourniquet 
+     on right thigh ONLY if direct pressure fails to stop arterial bleeding); 
+     splint right lower leg in padded box/vacuum splint and check distal CMS.
+  2. Left closed femur: Verify pelvis is stable, check distal left pedal 
+     pulse/CMS, and apply a traction splint (e.g., Sager/Hare) to realign 
+     the femur and tamponade internal thigh bleeding (re-checking pedal 
+     pulse after traction!).
+  3. Move patient via scoop stretcher out of rain into warm ambulance/station 
+     (+21°C), remove wet rain gear, apply warm blankets, and administer 
+     15 LPM NRB O2.
+- Bystanders: Dockmaster ("Paul") and two linesmen ("Sam" and "Dave") are 
+  ready to hold manual traction/splint support, carry scoop stretcher, and 
+  guide Kitimat ALS through security gate.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: October 2021 — Industrial marine terminal in northern BC.
+- Official Reference: WorkSafeBC & Transportation Safety Board (TSB) Marine 
+  Incident Summary (Synthetic Mooring Line Parting Snap-Back Injury).
+- What Actually Happened: During vessel berthing operations, a synthetic 
+  mooring line parted under excessive load and snapped back across the dock, 
+  striking a linesman in both lower extremities.
+- Actual Real-World Outcome: The worker survived following rapid hemorrhage 
+  control, bilateral leg splinting, hypothermia prevention, and trauma 
+  orthopedic surgery. Regulators enforced snap-back zone markings and line 
+  retirement inspections.
