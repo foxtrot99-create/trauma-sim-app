@@ -1,0 +1,55 @@
+SCENARIO 31: SEVERE DOG BITE / LOWER LEG HEMORRHAGE (COMMUNITY DOG PARK)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Fenced neighborhood off-leash dog park grassy field.
+- Weather & Conditions: +16°C (61°F), partly cloudy, dry grass 30 meters 
+  from parking lot.
+- EMS Response Times: Local EMS / paramedics are 8 minutes away upon call.
+- Initial Alert: A dog owner shouts across the park: "Help! Two dogs got 
+  into a fight and my friend got bitten badly on the leg trying to pull 
+  them apart—it's bleeding through his jeans!" You have a vehicle first-aid 
+  kit (gloves, gauze, bandages, CAT windlass tourniquet) 30 meters away.
+- Site Hazards: Both dogs MUST be leashed, separated, and secured outside 
+  the immediate area before responder kneels down to treat! (Owners confirm 
+  both dogs are leashed and locked inside parked vehicles within 45 seconds 
+  when directed.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Noah", 33-year-old adult wearing jeans (right calf torn and 
+  soaked with dark/bright red blood), t-shirt, and sneakers.
+- Mechanism: Deep tearing canine bite to posterior-lateral right calf, 
+  lacerating a major muscular branch of the posterior tibial/peroneal artery 
+  and saphenous vein.
+- Hidden Injuries:
+  1. Deep 9 cm ragged puncture/avulsion bite wound on right calf with brisk 
+     arterial/venous hemorrhage (>650 mL blood loss soaking pant leg).
+  2. Early hemorrhagic shock & presyncope (pale, cold sweat, dizziness).
+- Baseline Observations (at T+01:30):
+  * Responsiveness: Alert, pale, anxious, sitting on grass clutching right 
+    calf; becomes dizzy/lightheaded by T+06:30 if bleeding continues.
+  * Airway & Breathing: Patent airway; rapid breathing (~24/min).
+  * Circulation: Weak, rapid radial pulse (~124 bpm); bright-red blood 
+    oozing/pulsing steadily through torn jeans.
+  * Skin: Pale, cool, clammy/diaphoretic.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Scene Safety + Hemorrhage Control Priority (CRITICAL):
+  * Confirm dogs are restrained/removed first, don nitrile gloves, have 
+    bystander call emergency services and bring your first-aid kit, and 
+    expose the wound (cut/roll up torn jeans).
+  * Apply firm direct pressure with sterile trauma dressings; if brisk 
+    bleeding continues through saturated gauze after 60–90 seconds, escalate 
+    immediately to applying a **commercial windlass tourniquet (CAT)** 5–8 cm 
+    (2–3 inches) proximal to the wound on the right leg (or high and tight 
+    on the right thigh) until bleeding stops completely; note exact time!
+  * Lay Noah flat supine on grass/blanket, cover with a jacket/blanket to 
+    prevent shock/chill, and reassure until paramedics arrive.
+- Bystanders: Dog owner ("Tara") is shaken but able to secure the dogs, 
+  call emergency services on speakerphone, and fetch your kit.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Clinical Guideline: Canadian Red Cross & AHA/American Red Cross First Aid 
+  Guidelines (Animal Bites & Life-Threatening Bleeding).
+- Key Teaching Point: Secure aggressive/frightened animals before approaching, 
+  expose severe limb wounds, and apply direct pressure followed promptly by 
+  a windlass tourniquet if arterial bleeding persists.
