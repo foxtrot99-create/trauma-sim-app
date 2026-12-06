@@ -1,0 +1,70 @@
+SCENARIO 81: HIGH-PRESSURE TUNNEL GROUT LINE RUPTURE (REVELSTOKE, BC)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Hydroelectric dam penstock / rock tunnel grouting gallery near 
+  Revelstoke, BC.
+- Weather & Conditions: +11°C inside damp concrete access tunnel (300m from 
+  portal), puddle of grey cementitious grout on concrete floor.
+- EMS Response Times: Portal transport truck takes 3 minutes to surface; 
+  BC EHS ground ALS out of Revelstoke is 18 minutes away at portal.
+- Initial Alert: Tunnel shift boss yells on radio: "Medic to Gallery 3! 
+  Grouting hose coupling blew at 800 PSI—nozzleman took cement slurry in 
+  the face, eyes, and chest!" Medic starts at underground first-aid bay 60m 
+  away.
+- Site Hazards: Grout pump must be shut down, hydraulic accumulators bled 
+  to zero pressure, and electrical feed locked out before medic approaches 
+  manifold. (Shift boss confirms pump locked out and line depressurized.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Evan", 34-year-old male tunnel grouter wearing rain slicker, 
+  high-vis vest, hard hat with flipped-up visor, and rubber boots.
+- Mechanism: While pressure-grouting rock fractures at 800 PSI, a camlock 
+  coupling failed without whip restraints, blasting pressurized alkaline 
+  Portland cement slurry directly into the worker's face, eyes, and upper 
+  chest, knocking him backward onto concrete.
+- Hidden Injuries:
+  1. Severe bilateral ocular chemical alkali exposure (alkaline Portland 
+     cement slurry trapped under eyelids—rapid corneal saponification and 
+     permanent blindness risk if not flushed immediately!).
+  2. Partial-thickness chemical/abrasive burns to face, neck, and upper 
+     chest (~9% TBSA).
+  3. Mild concussion / occipital scalp contusion (4 cm laceration with minor 
+     oozing) from backward fall onto concrete.
+- Baseline Vitals (at T+02:00):
+  * Mental Status: Alert, panicked, screaming in severe eye pain, clutching 
+    eyes (GCS 15).
+  * Airway: Patent; spitting cement grit from mouth.
+  * Breathing: RR 26 rapid; SpO2 96% on room air, rising to 99% on 15 LPM 
+    NRB.
+  * Circulation: HR 128 regular; BP 146/88.
+  * Skin: Grey alkaline cement slurry coating face, eyelids, neck, and 
+    chest; cool/damp in tunnel air.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Immediate Continuous Ocular Irrigation (CRITICAL):
+  * Stop worker from rubbing eyes! Immediately begin continuous, copious 
+    sterile normal saline / clean water flushing of BOTH eyes (gently 
+    everting eyelids to sweep out solid cement particles while flushing 
+    from medial to lateral canthus) for at least **20–30 minutes** 
+    continuously through portal transport!
+  * Rinse cement grit out of mouth/oropharynx (have patient spit—do not let 
+    him swallow caustic slurry), cut off contaminated outer gear, cover 
+    facial/chest chemical burns with dry sterile dressings after rinsing 
+    skin, and apply C-spine precautions for the backward concrete fall.
+- Deterioration Timer: If continuous eye irrigation and particle sweep are 
+  delayed >4 minutes, alkaline cement causes irreversible corneal perforation.
+- Bystanders: Tunnel shift boss ("Carl") and miner ("Pete") are ready to 
+  hold saline bags during portal truck transport and flag Revelstoke ALS.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: August 2020 — Hydroelectric tunnel construction project, 
+  interior BC.
+- Official Reference: WorkSafeBC Incident Investigation Report Summary 
+  (Notice of Incident No. 2020183140049, High-Pressure Grout Hose Failure).
+- What Actually Happened: During rock-consolidation grouting, a pressurized 
+  grout hose coupling separated, spraying alkaline cement grout into a 
+  worker's face and eyes.
+- Actual Real-World Outcome: Immediate on-site eye irrigation and particle 
+  removal by first aid attendants saved the worker's eyesight prior to 
+  ophthalmic hospital transfer. WorkSafeBC mandated positive-locking 
+  couplings, whip checks, and full face shields.
