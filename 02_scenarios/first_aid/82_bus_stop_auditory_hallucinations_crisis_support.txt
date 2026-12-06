@@ -1,0 +1,70 @@
+SCENARIO 82: SUBURBAN TRANSIT BENCH AUDITORY HALLUCINATIONS / CRISIS SUPPORT
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Covered suburban bus stop shelter bench beside sidewalk.
+- Weather & Conditions: +14°C (57°F), dry afternoon; quiet sidewalk beside 
+  community pharmacy 20 meters away.
+- EMS Response Times: Local EMS / paramedics / mobile mental health crisis 
+  team are 9 minutes away upon call.
+- Initial Alert: A commuter waiting nearby whispers to you nervously: "Excuse 
+  me—that man sitting on the bench is covering his ears, rocking back and 
+  forth, and talking to voices nobody else can hear. He looks terrified and 
+  just muttered that the voices are telling him he's not safe!"
+- Site Hazards: Behavioral safety & sensory calm! Keep a respectful personal 
+  distance (>2 meters / 6 feet away), maintain a clear exit path behind you, 
+  verify no weapons in hands, and ask commuters to step back so he is not 
+  stared at or crowded.
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Nathan", 31-year-old male wearing hoodie, jeans, and sneakers 
+  (history of schizophrenia; ran out of his antipsychotic medication 5 days 
+  ago; frightened and overwhelmed by distressing auditory hallucinations, 
+  NOT violent, warm normal skin, no sweating/tremors/hypoglycemia).
+- Mechanism: Medication interruption triggered acute **psychotic relapse 
+  with distressing command/persecutory auditory hallucinations**—terrified, 
+  overstimulated by traffic noise, and responsive to calm, grounded 
+  psychological first aid!
+- Hidden Clinical State:
+  1. Acute Psychotic Episode (Auditory Hallucinations): Alert and oriented 
+     to his own name, covering ears, rocking, speaking quietly to unseen 
+     voices ("Stop yelling at me... leave me alone..."), frightened rather 
+     than angry.
+  2. Escalates into panic or bolting toward the street ONLY if approached 
+     suddenly from behind, touched without permission, shouted at, or told 
+     he is "crazy"!
+- Baseline Observations (at T+01:30):
+  * Responsiveness: Awake, frightened, distracted by voices, makes brief eye 
+    contact and calms noticeably when spoken to slowly and respectfully.
+  * Airway & Breathing: Patent airway; slightly rapid breathing (~22/min) 
+    from anxiety.
+  * Circulation: Rapid radial pulse (~106 bpm from fear); warm, dry skin.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Psychological First Aid + Grounding + Safe Crisis Activation (CRITICAL):
+  * **De-escalation & Grounding Rules (CRITICAL):**
+    1. Approach slowly from the front at eye level, keep >2 meters of open 
+       space, keep hands visible, and **never touch him without asking first**.
+    2. Introduce yourself calmly in a steady, gentle tone ("Hi Nathan, my 
+       name is [Name]—I'm here to help you stay safe. You're at the bus 
+       stop on Oak Street, and nobody here is going to hurt you").
+    3. **STRICT CONTRAINDICATIONS:** **NEVER pretend you hear the voices** 
+       (reinforces hallucinations) and **NEVER argue or belittle him** ("There 
+       is nobody talking to you, stop acting crazy!")—instead acknowledge his 
+       feelings honestly ("I don't hear the voices, Nathan, but I can see 
+       how scary and exhausting they feel to you right now").
+    4. Offer simple grounding ("Let's focus on my voice and take one slow 
+       breath together—can I sit on the far end of the bench with you while 
+       we call a crisis nurse/paramedic to help get your medication sorted?").
+  * **Crisis Activation & Supervision:** With Nathan's awareness, have a 
+    bystander **call emergency services / mobile mental health crisis team**, 
+    keep him seated safely away from the roadway curb, and stay calmly with 
+    him until help arrives!
+- Bystanders: Commuter ("Sarah") is cooperative—ask her to call emergency 
+  services / crisis response quietly and keep other passersby from crowding.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Clinical Guideline: Canadian Red Cross & AHA/American Red Cross Psychological 
+  First Aid / Behavioral Crisis Guidelines.
+- Key Teaching Point: Approach frightened hallucinating individuals calmly 
+  from the front, neither reinforce nor argue with hallucinations, validate 
+  emotional distress, ground to reality, and activate crisis/EMS support.
