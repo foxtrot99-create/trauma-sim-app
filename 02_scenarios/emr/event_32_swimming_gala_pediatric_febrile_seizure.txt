@@ -1,0 +1,63 @@
+SCENARIO 32: AQUATIC CENTER BLEACHERS PEDIATRIC FEBRILE SEIZURE (GALLERY)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Indoor municipal swimming pool spectator bleachers during youth 
+  swim meet.
+- Weather & Conditions: +26°C (79°F) warm humid pool gallery, hard plastic 
+  bleacher benches; aquatic center first-aid room and AED 25 meters away.
+- EMS Response Times: Municipal ground ALS is 8 minutes away upon call.
+- Initial Alert: A mother in the spectator stands screams: "Help! My 3-year-old 
+  daughter felt burning hot with an earache and she just started shaking all 
+  over and her eyes rolled back!"
+- Site Hazards: Narrow bleacher rows—clear backpacks/strollers away so the 
+  child cannot strike metal seat edges during convulsions.
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Lily", 3-year-old female toddler (~15 kg / 33 lbs) wearing t-shirt 
+  and shorts, actively having a generalized tonic-clonic seizure on her mom's 
+  lap.
+- Mechanism: Rapid spike in fever (~39.8°C / 103.6°F) from an acute ear/viral 
+  infection triggered a classic **simple febrile seizure** lasting ~2.5 
+  minutes, followed by a sleepy postictal phase.
+- Hidden Clinical State:
+  1. Active generalized tonic-clonic seizure at T+01:00 (stops spontaneously 
+     around T+03:00), followed by postictal drowsiness/crying (GCS 11 -> 14 
+     by T+06:00).
+  2. High skin temperature (hot flushed forehead/trunk, ~39.8°C / 103.6°F), 
+     no rash/petechiae, no head trauma, Blood Glucose **5.1 mmol/L (92 mg/dL)**.
+- Baseline Vitals (at T+01:30, during seizure):
+  * Mental Status: Unresponsive during active tonic-clonic convulsions; 
+    begins groaning/crying and waking up around T+03:30.
+  * Airway & Breathing: Clenched jaw with frothy saliva during seizure 
+    (do NOT force anything into mouth!); brief irregular breathing during 
+    seizure, normalizing to RR 26 once seizure stops.
+  * Circulation: HR 154 regular (fever + seizure tachycardia); hot, flushed 
+    skin.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Seizure Protection + Postictal Airway + Cooling Rules (CRITICAL):
+  * Move Lily gently onto a padded mat/blanket on the wide bleacher landing 
+    floor (away from sharp bench edges), protect her head with a folded jacket/
+    towel, and **time the seizure**!
+  * **STRICT CONTRAINDICATIONS (HARM RULES):**
+    - **NEVER restrain or hold down seizing limbs**!
+    - **NEVER put fingers, tongue blades, or objects into a seizing child's 
+      mouth**!
+    - **NEVER immerse a febrile child in ice water or rub with alcohol** 
+      (triggers shivering and spikes core temperature higher!).
+  * **Postictal Care:** As soon as convulsions stop at T+03:00, roll Lily into 
+    the **recovery position (on her side)** to drain saliva safely, apply 
+    **blow-by / pediatric NRB O2** if dusky, check capillary blood glucose 
+    (5.1 mmol/L), remove heavy outer sweatshirt to allow passive heat loss 
+    (wipe gently with lukewarm/tepid damp cloth if warm), and activate 
+    **municipal ALS / hospital evaluation** (first-time febrile seizures 
+    always require physician evaluation to rule out meningitis/infection!).
+- Bystanders: Mother ("Sarah") is terrified—reassure her calmly, ask her 
+  if Lily has ever had a seizure before (she says no, first time), and have 
+  an aquatic lifeguard ("Mark") call ALS and bring the pediatric trauma kit.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Event Medicine & Pediatric Standard: Pediatric Febrile Seizure Management.
+- Key Teaching Point: Protect the head during convulsions without restraining 
+  or inserting objects into the mouth, place in recovery position postictally, 
+  avoid ice-water cooling, and arrange medical evaluation.
