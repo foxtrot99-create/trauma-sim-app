@@ -1,0 +1,58 @@
+SCENARIO 32: ADULT SEVERE AIRWAY OBSTRUCTION / CHOKING (RESTAURANT DINING ROOM)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Busy casual family restaurant dining room during dinner rush.
+- Weather & Conditions: +21°C (70°F) indoors, carpeted floor beside wooden 
+  dining booth, wall-mounted AED near restrooms 12 meters away.
+- EMS Response Times: Local EMS / paramedics are 7 minutes away upon call.
+- Initial Alert: A diner at the next table jumps up yelling: "My husband is 
+  choking on a piece of steak! He can't breathe or talk!" You see a middle-
+  aged man standing up clutching his throat with both hands.
+- Site Hazards: Move chairs/table edge slightly back so there is clear space 
+  behind the patient and room to lower him safely if he loses consciousness.
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "frank", 54-year-old male wearing a button-down shirt and slacks.
+- Mechanism: Large piece of unchewed steak lodged tightly in the upper 
+  airway, causing complete (severe) airway obstruction.
+- Hidden Clinical State:
+  1. Complete airway obstruction: Patient is conscious initially, clutching 
+     neck (universal choking sign), wide-eyed, completely silent (unable to 
+     speak, cough forcefully, or draw air), face turning dusky/cyanotic.
+  2. Progression if untreated: Loses consciousness and collapses at T+02:30 
+     due to severe hypoxia, progressing to cardiac arrest if not relieved.
+- Baseline Observations (at T+01:00):
+  * Responsiveness: Awake, panicked, silent, nodding frantically when asked 
+    "Are you choking?"
+  * Airway: Completely obstructed (zero air movement).
+  * Breathing: Silent strained chest efforts; bluish tint around lips.
+  * Circulation: Rapid pulse (~130 bpm) initially, weakening rapidly.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Conscious Adult Choking Sequence (CRITICAL):
+  * Ask clearly: "Are you choking? Can I help you?" (gains consent) and 
+    immediately instruct a bystander/server to **call emergency services** 
+    and bring the restaurant AED just in case.
+  * Stand behind Frank (with one foot between his feet for stability) and 
+    deliver **abdominal thrusts (Heimlich maneuver)**—place fist thumb-side 
+    in just above the navel and well below the breastbone, grasp with other 
+    hand, and pull sharply inward and upward (or alternate 5 back blows + 
+    5 abdominal thrusts per Canadian Red Cross / American Red Cross guidelines).
+- Resolution vs. Unresponsive Branch:
+  * After **4–5 firm inward-and-upward abdominal thrusts**, the chunk of 
+    steak ejects onto the floor! Frank gasps loudly, coughs, and regains 
+    normal pink color within 30 seconds; encourage him to sit down and be 
+    evaluated by arriving EMS (abdominal thrusts can cause internal injury).
+  * If rescuer delays >2 minutes, Frank goes limp/unresponsive: lower him 
+    carefully to the floor, start **30:2 CPR** (looking in the mouth for 
+    the steak before giving rescue breaths—never blind finger sweep!).
+- Bystanders: Frank's wife ("Diane") and restaurant manager ("Chris") are 
+  present to call emergency services and fetch the wall AED.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Clinical Guideline: Canadian Red Cross & AHA/American Red Cross First Aid / 
+  CPR Guidelines (Adult Foreign-Body Airway Obstruction).
+- Key Teaching Point: Act immediately on a silent choking adult with firm 
+  abdominal thrusts (and/or back blows), activate emergency services early, 
+  and transition immediately to 30:2 CPR with visual mouth checks if the 
+  person becomes unresponsive.
