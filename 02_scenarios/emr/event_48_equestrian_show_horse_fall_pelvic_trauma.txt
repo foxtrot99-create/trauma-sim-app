@@ -1,0 +1,63 @@
+SCENARIO 48: EQUESTRIAN SHOW JUMPING FALL / UNSTABLE PELVIC FRACTURE (ARENA)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Outdoor equestrian show-jumping competition sand arena beside 
+  oxer jump fence.
+- Weather & Conditions: +19°C (66°F), partly cloudy, soft sand footing; 
+  dedicated on-site ALS ambulance staged at arena in-gate (2 minutes).
+- Initial Alert: Ring steward blows whistle and yells over event radio: 
+  "Event Medic to Main Jump Ring! Rider's horse refused Fence 6—she went 
+  over the horse's neck and landed hard flat on her hips and lower back 
+  in the sand!"
+- Site Hazards: Confirm ring steward has caught and removed the loose horse 
+  from the arena and halted competition before medic enters ring! (Ring 
+  steward confirms horse caught/removed and ring halted.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Claire", 31-year-old female equestrian rider wearing ASTM riding 
+  helmet (chinstrap intact), riding jacket, breeches, and tall riding boots.
+- Mechanism: High-energy vertical/axial fall (~2.5 meters / 8 feet) onto 
+  pelvis and sacrum in sand arena, causing an **unstable open-book pelvic 
+  fracture with occult retroperitoneal hemorrhage**!
+- Hidden Injuries:
+  1. Unstable pelvic ring fracture with severe occult internal bleeding 
+     (~1,000 mL retroperitoneal hemorrhage; severe pain in hips/groin/lower 
+     back, subtle rotational asymmetry of legs, intact bilateral pedal pulses).
+  2. Suspected lumbar/cervical spinal trauma from 2.5m fall (no loss of 
+     consciousness, intact distal motor/sensation in toes).
+  3. Decompensating Class II–III hemorrhagic shock.
+- Baseline Vitals (at T+01:30):
+  * Mental Status: GCS 15 — alert, pale, anxious, complaining of severe 
+    deep hip, groin, and lower back pain ("My hips feel like they're splitting 
+    apart").
+  * Airway & Breathing: Patent airway; RR 26 shallow; SpO2 95% on room air, 
+    rising to 99% on 15 LPM NRB.
+  * Circulation: HR 130 weak/rapid; BP 92/58 initially, dropping to 76/46 
+    by T+08:00 without pelvic binder!
+  * Skin: Pale, cool, clammy/diaphoretic.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Pelvic Binder + Zero Pelvic Rocking + Scoop Extrication (CRITICAL):
+  * Maintain **manual C-spine stabilization** (leave riding helmet on!), 
+    administer **15 LPM NRB O2**, and recognize classic unstable pelvic fracture 
+    + Class III shock (2.5m equestrian fall + severe groin/hip pain + HR 130 + 
+    BP 92/58)!
+  * **STRICT CONTRAINDICATION (HARM RULE):** **NEVER spring, push, or rock 
+    the pelvis** to test for instability (disrupts fragile retroperitoneal 
+    clots and triggers lethal hemorrhage!), and **NEVER log-roll** a pelvic 
+    fracture patient!
+  * **Correct Pelvic Stabilization:** Apply a commercial **pelvic binder (SAM 
+    Pelvic Sling)** centered directly over the **greater trochanters (hips, 
+    NOT high on the waist/iliac crests!)**, bind knees and ankles together 
+    gently with cravats, check bilateral pedal pulses/CMS, lift gently onto 
+    a **scoop stretcher** (clamshell lift with zero rolling!), cover with 
+    warm blankets, and hand off immediately to **on-site ALS**!
+- Bystanders: Ring steward ("Greg") and Claire's trainer ("Hannah") are calm 
+  and ready to hold C-spine, bring scoop stretcher/pelvic binder, and guide ALS.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- Event Medicine & Equestrian Trauma Standard: Unstable Pelvic Fracture 
+  Management.
+- Key Teaching Point: Never rock/spring a suspected pelvic fracture or log-roll 
+  the patient; apply a pelvic binder over the greater trochanters, bind the 
+  knees/ankles, use a scoop stretcher, and expedite ALS transport.
