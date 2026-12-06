@@ -1,0 +1,73 @@
+SCENARIO 39: NATURAL GAS COMPRESSOR ENCLOSURE CO2 FIRE SYSTEM DISCHARGE (PA)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Interstate natural gas transmission compressor station near 
+  Waynesburg, Pennsylvania.
+- Weather & Conditions: 39°F (4°C) outside; heavy white carbon dioxide (CO2) 
+  gas vapor billowing out of open turbine-compressor enclosure man-door.
+- EMS Response Times: Greene County ground ALS out of Waynesburg is 15 
+  minutes away upon calling emergency services.
+- Initial Alert: Station control operator yells over site radio: "Site Medic 
+  to Compressor Unit 2! Faulty flame detector tripped the CO2 total-flooding 
+  fire suppression system—instrumentation tech staggered out the side door 
+  and collapsed onto the concrete!" Medic starts 60 yards away in heated truck.
+- Site Hazards (LETHAL TRAP): High-concentration carbon dioxide (>10% CO2) 
+  spilling out of the open compressor building door is odorless and immediately 
+  asphyxiating! Medic MUST **NOT enter the building** and MUST have the 
+  operator drag/move the patient at least **30 yards upwind into clean air** 
+  (verify 20.9% O2 on personal multi-gas monitor) before kneeling to assess! 
+  (Operator drags patient 30 yards upwind onto clean pad within 60 seconds.)
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "Nathan", 49-year-old male instrumentation technician wearing FR 
+  coveralls, hearing protection, hard hat, and steel-toe boots.
+- Mechanism: Accidental discharge of high-pressure CO2 fire suppression bank 
+  inside compressor enclosure caused acute **hypercapnic narcosis & hypoxic 
+  brain depression** before the worker collapsed just outside the exit door.
+- Hidden Clinical State:
+  1. Severe Acute Hypercapnia (CO2 Narcosis) & Hypoxia: Unresponsive **GCS 7 
+     (E1 V2 M4)** on arrival in clean air, bradypneic/shallow respirations 
+     (**RR 8**), **SpO2 80%** on room air, bounding tachycardia (**HR 134**), 
+     and hypertensive surge (**BP 162/96**)—wakes up rapidly (GCS 13–14) 
+     within 4–5 minutes once ventilated effectively with 100% O2 to blow off 
+     trapped CO2!
+  2. Minor 2 cm forehead abrasion from collapsing onto concrete apron.
+- Baseline Vitals (at T+01:30, 30 yards upwind in clean air):
+  * Mental Status: GCS 7 (E1 V2 M4) — unresponsive to shout, groans weakly 
+    to trapezius pinch; wakes up confused/coughing around T+05:30 once 
+    ventilated with BVM 100% O2!
+  * Airway: Snoring tongue obstruction while unresponsive (requires manual 
+     C-spine stabilization, jaw thrust, suction, and OPA!).
+  * Breathing: **RR 8 slow/shallow**; **SpO2 80%** on room air, rising to 
+     **98%** with assisted BVM ventilations at 12–14 breaths/min on 15 LPM O2.
+  * Circulation: HR 134 bounding/regular; BP 162/96; Blood Glucose 102 mg/dL 
+    (5.7 mmol/L).
+  * Skin: Flushed/cyanotic initially, cold from 39°F concrete.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Upwind Relocation + Airway & Assisted BVM Ventilation Priority (CRITICAL):
+  * **Ventilation Rule:** Because CO2 toxicity depresses respiratory drive 
+    and causes severe respiratory acidosis, a passive NRB mask alone is 
+    insufficient while RR is 8 and GCS is 7! Open airway with **jaw thrust + 
+    OPA** and **actively assist ventilations via BVM at 12–14 breaths/min 
+    with 15 LPM O2** to blow off excess CO2 and restore oxygenation!
+  * Untreated Hypoxia Timer: Without BVM ventilation within 4 minutes, Nathan 
+    progresses to hypoxic/acidotic cardiac arrest at T+06:30.
+  * **Awakening & Warming:** When Nathan wakes up gagging/coughing on the OPA 
+    around T+05:30, remove OPA safely, switch to **15 LPM NRB O2**, move into 
+    your **heated medical truck (70°F / 21°C)**, wrap in warm blankets, and 
+    hand off to **emergency services / Waynesburg ALS**!
+- Bystanders: Station operator ("Paul") and mechanic ("Dan") are upwind and 
+  ready to carry scoop stretcher and guide Waynesburg ALS.
+
+4. REAL-WORLD HISTORICAL REFERENCE:
+- Date & Location: November 2020 — Natural gas compressor station, 
+  southwestern PA.
+- Official Reference: U.S. OSHA & PHMSA Compressor Station Accidental CO2 
+  Discharge Investigation Summary.
+- What Actually Happened: During routine maintenance inside a compressor 
+  enclosure, an inadvertent CO2 fire suppression discharge overcame a worker 
+  before he exited the door.
+- Actual Real-World Outcome: Coworkers moved the worker upwind and initiated 
+  airway/oxygen resuscitation, leading to full neurological recovery. OSHA 
+  mandated physical lockout pins on CO2 systems during occupied maintenance.
