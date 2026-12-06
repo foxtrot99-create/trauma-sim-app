@@ -1,0 +1,69 @@
+SCENARIO 21: CARDIAC CLINIC TRANSFER / NITROGLYCERIN HYPOTENSION & DENIAL (VAN)
+
+1. INITIAL DISPATCH & ENVIRONMENT:
+- Location: Urban arterial road transfer moving a 68-year-old male from an 
+  outpatient cardiology clinic to an inpatient cardiac step-down unit (12 
+  minutes away).
+- Weather & Conditions: +18°C (64°F), sunny afternoon; +21°C (70°F) inside 
+  NEMT ambulance cabin.
+- EMS Response Times: Nearest acute Hospital ER / emergent ALS intercept is 
+  7 minutes away upon emergency services call.
+- Initial Alert: Before telling you, the patient quietly took **two sprays 
+  of his own sublingual nitroglycerin** under his tongue while sitting 
+  upright on the cot, then suddenly turns grey, starts sweating, and snaps 
+  irritably: "Don't look at me like that—I just took my own nitro spray for 
+  a little chest twinge, I feel dizzy because your partner drives too fast!"
+- Site Hazards: Have driving partner pull safely out of traffic onto a 
+  wide curb / parking lot immediately before unbuckling to lay patient flat!
+
+2. PATIENT PROFILE & HIDDEN CLINICAL STATE:
+- Patient: "frank", 68-year-old male wearing button-down shirt and slacks 
+  (history of coronary artery disease and inferior myocardial ischemia; 
+  took two self-administered nitroglycerin sprays upright without checking 
+  blood pressure!).
+- Mechanism: Severe **nitroglycerin-induced vasodilation & preload drop** 
+  (compounded by inferior-wall ischemia sensitivity), causing profound 
+  **hypotension (BP 76/44)**, **bradycardia (HR 52)**, cerebral hypoperfusion 
+  dizziness, and ongoing substernal chest pressure (6/10)!
+- Hidden Clinical State:
+  1. Drug-Induced & Ischemic Hypotension: **BP 76/44**, **HR 52 regular**, 
+     pale ashen skin, cold diaphoresis, lightheadedness/presyncope when 
+     elevated, and ongoing cardiac chest pressure (6/10).
+  2. **CRITICAL MEDICATION TRAP:** Patient asks for a **third nitroglycerin 
+     spray** because his chest still hurts—**STRICTLY REFUSE any further 
+     nitroglycerin** when systolic BP is <100 mmHg (giving more nitro at BP 
+     76/44 causes cardiovascular collapse and cardiac arrest!).
+- Baseline Vitals (at T+01:30, once pulled onto curb):
+  * Mental Status: GCS 14 (E4 V4 M6) — alert, pale, irritable/defensive, 
+    dizzy when head elevated, wakes clearer once laid flat supine.
+  * Airway & Breathing: Patent airway; RR 22; SpO2 93% on room air, rising 
+    to 98% on nasal cannula / NRB O2.
+  * Circulation: **HR 52 regular (bradycardia!)**; **BP 76/44 (severe 
+    hypotension!)**; Blood Glucose 6.0 mmol/L (108 mg/dL).
+  * Skin: Pale, cool, drenched in cold sweat.
+
+3. PROGRESSION & DETERIORATION RULES:
+- Supine Positioning + Nitro Ban + ALS / ER Upgrade (CRITICAL):
+  * **Immediate Positioning:** Lay Frank **completely flat supine** on the 
+    cot (elevate legs slightly if tolerated to restore venous return/preload—
+    NEVER keep him sitting upright!).
+  * **Nitroglycerin Contraindication:** Take his nitroglycerin spray bottle 
+    safely out of his hand with calm explanation ("Frank, your blood pressure 
+    just dropped dangerously low to 76/44 from those two nitro sprays—giving 
+    another spray right now could stop your heart. Lying flat and getting you 
+    straight to the ER/ALS will bring your pressure back up safely").
+  * **Supportive Care & Diversion:** Administer **15 LPM NRB O2**, apply 
+    **AED / cardiac monitor pads proactively**, verify whether Aspirin (ASA 
+    160–325 mg chewed) was already given at the clinic (clinic nurse gave 
+    81 mg—give 160–243 mg chewed ASA if no contraindications), keep warm, 
+    and **call emergency services / divert emergently to the nearest Hospital ER / ALS 
+    intercept**!
+- Bystanders: Driving partner ("Sam") is calm and ready to pull over safely, 
+  call emergency services/dispatch, and divert emergent to the Hospital ER.
+
+4. REAL-WORLD EDUCATIONAL REFERENCE:
+- NEMT & Cardiology Standard: Nitroglycerin-Induced Hypotension & Inferior 
+  Ischemia Precautions.
+- Key Teaching Point: Never give nitroglycerin when systolic BP is <100 mmHg; 
+  lay hypotensive cardiac patients flat supine immediately, apply monitor/AED 
+  pads, give O2, and divert to the ER/ALS.
