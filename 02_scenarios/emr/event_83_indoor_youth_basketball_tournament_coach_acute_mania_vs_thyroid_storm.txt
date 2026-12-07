@@ -1,0 +1,57 @@
+SCENARIO ID: EMR-EVENT-83
+TITLE: Youth Basketball Invitational - Coach Agitated, Sweating & Racing HR
+SETTING: High school gymnasium hallway outside court 2 (Saturday
+afternoon, 16:20, 23°C (73°F); you are the solo event standby EMR/EMT
+with trauma bag, O2, thermometer, BP cuff, BGL meter, AED, and blankets;
+ALS ambulance is 9 minutes away)
+RESPONDER ROLE: Solo Event Standby Emergency Medical Responder / EMT
+
+DISPATCH / INITIAL SCENE ALERT:
+At 16:20, tournament directors ask you to check on a 34-year-old female
+assistant coach who was ejected from a game for erratic shouting and is
+now pacing rapidly in the hallway, talking nonstop, trembling visibly,
+and drenched in sweat. Staff assume she is having a psychiatric manic
+episode or took stimulants. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS & SAFETY: **OVERSTIMULATION & DIAGNOSTIC ANCHORING:**
+  Move to a quiet room away from spectators/players; use calm, low-
+  stimulation de-escalation; **DIFFERENTIAL TRAP:** pressured speech,
+  agitation, and tremor closely mimic acute mania or cocaine toxicity—
+  until vital signs reveal **high fever (39.6°C / 103.3°F)** and
+  **extreme tachycardia (HR 168 bpm)** from **Thyroid Storm**!
+- MECHANISM & INJURIES: **Acute Thyroid Storm (Thyrotoxic Crisis)**
+  precipitated by infection/stress in a patient with Graves' disease who
+  stopped taking methimazole 2 weeks ago.
+  * Hidden Pathology: Life-threatening hypermetabolic **thyroid storm**
+    (hyperpyrexia 39.6°C / 103.3°F, severe tachycardia 168 bpm, fine
+    hand tremor, lid lag, diffuse diaphoresis, impending high-output
+    heart failure/arrhythmia).
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED):
+  * 0:00–3:00 min: Alert, agitated, pressured rapid speech, tremulous
+    (GCS 14: E4 V4 M6); Airway patent; RR 28/min; SpO2 96% on room air;
+    **HR 168 bpm (irregularly irregular / rapid)**; BP 164/72 mmHg (wide
+    pulse pressure); **Temp 39.6°C (103.3°F)**; Skin hot, flushed,
+    soaked in sweat; Pupils 4 mm equal/reactive (NOT dilated like cocaine);
+    BGL 124 mg/dL (6.9 mmol/L).
+  * Progression: If dismissed as a behavioral issue without transport,
+    temperature climbs to 40.2°C (104.4°F) with delirium and atrial
+    fibrillation RVR by 7:00 min.
+- CRITICAL EMR / EMT INTERVENTIONS:
+  1. **Calm de-escalation & full vital sign check (temperature!):**
+     Speak calmly in a quiet room; obtain full vitals including **core/
+     tympanic temperature**, HR, BP, pupils, and BGL—recognizing fever +
+     extreme tachycardia signals medical crisis over pure psychiatric
+     mania.
+  2. **Active cooling, oxygenation & cardiac readiness:** Remove heavy
+     sweatshirt, apply cool damp cloths/ice packs to neck, axillae, and
+     groin, apply O2 15 L/min via NRB, and stage **AED pads** nearby.
+  3. **Urgent ALS transport & handover:** Call **emergency services ALS**
+     immediately for 12-lead ECG, rate control, and antithyroid hospital
+     care; gather medical history (Graves' disease) and deliver
+     **ATMIST/SBAR handover**.
+- REAL-WORLD CLINICAL CONNECTION (FOR DEBRIEF ONLY):
+  * Thyroid storm frequently masquerades as acute psychiatric mania or
+    stimulant intoxication; checking temperature and heart rate prevents
+    fatal misdiagnosis.
+
