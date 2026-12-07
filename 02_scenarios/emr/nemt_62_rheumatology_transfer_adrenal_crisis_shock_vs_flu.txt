@@ -1,0 +1,66 @@
+SCENARIO ID: nemt_62
+TITLE: Clinic Transfer - Acute Adrenal Crisis vs. Viral Gastroenteritis
+TRACK: NEMT / Medical Transfer (EMR)
+DIFFICULTY: Advanced
+
+DISPATCH / INITIAL SCENE:
+You are transferring a 44-year-old female from an outpatient clinic back
+home after she missed her appointment due to "stomach flu" symptoms in
+the waiting room. Ten minutes into the drive, she becomes profoundly
+weak, dizzy, confused, and complains of severe flank and abdominal pain.
+
+INITIAL ASSESSMENT & VITALS:
+- Level of Consciousness: Lethargic, slow to arouse to voice, pale and
+  lightheaded when upright
+- Airway: Patent, weak whispery speech
+- Breathing: 22 breaths/min, unlabored, clear breath sounds
+- Circulation: Radial pulse 128 bpm, weak and thready; skin cool, pale,
+  clammy; bronze hyperpigmentation noted on knuckles and palmar creases
+- Blood Pressure: 78/46 mmHg (supine)
+- SpO2: 96% on room air
+- Temperature: 38.0°C (100.4°F)
+- Pupils: 4 mm, equal and reactive
+- Blood Glucose: 3.1 mmol/L (56 mg/dL)
+
+HISTORY (SAMPLE):
+- Signs/Symptoms: Extreme fatigue, dizziness, nausea, vomiting, deep
+  abdominal/lower back pain, confusion.
+- Allergies: None known.
+- Medications: Hydrocortisone 20 mg morning / 10 mg afternoon (unable to
+  keep pills down for 24 hours due to vomiting), fludrocortisone.
+- Past Medical History: Primary adrenal insufficiency (Addison's disease),
+  hypothyroidism; wears a medical alert bracelet.
+- Last Oral Intake: Vomited sips of water 1 hour ago.
+- Events Leading Up: Viral GI illness prevented oral steroid absorption
+  and increased physiologic stress demand, triggering acute adrenal
+  crisis.
+
+CLINICAL TRAPS & DIFFERENTIAL DIAGNOSIS:
+- Primary Trap: Treating low blood pressure and vomiting as simple viral
+  dehydration or vasovagal syncope while overlooking her medical alert
+  bracelet and emergency hydrocortisone injection kit in her purse.
+- Key Differentials: Acute adrenal (Addisonian) crisis, septic shock,
+  hypovolemic shock from gastroenteritis, occult GI hemorrhage,
+  hypoglycemic shock.
+
+EXPECTED EMR MANAGEMENT:
+1. Pull over immediately and place patient completely supine with legs
+   elevated (shock position) unless airway/vomiting requires left lateral
+   recovery position.
+2. Check medical alert jewelry and inspect personal bag for a prescribed
+   emergency intramuscular hydrocortisone (Solu-Cortef) kit; assist or
+   follow local EMR protocol/online medical direction if authorized.
+3. Administer high-flow oxygen at 15 L/min via non-rebreather mask and
+   keep patient warm with blankets.
+4. Address hypoglycemia (3.1 mmol/L / 56 mg/dL): because patient is
+   lethargic and actively nauseated, avoid thin liquids; use buccal
+   glucose gel cautiously only if airway reflexes are intact, or await
+   ALS IV dextrose.
+5. Request immediate ALS intercept via emergency services and divert
+   emergently to the nearest emergency department.
+
+OUTCOME / HANDOVER:
+Patient remains supine with BP 82/50 mmHg and protected airway until ALS
+intercept arrives in 7 minutes to establish IV fluids, dextrose, and IV
+hydrocortisone. Handed over with full SBAR noting Addison's disease and
+24-hour steroid vomiting.
