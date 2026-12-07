@@ -1,0 +1,57 @@
+SCENARIO ID: EMR-EVENT-89
+TITLE: Regional Track & Field Meet - Pole Vaulter Misses Landing Mat
+SETTING: Outdoor stadium pole-vault runway and landing box (May
+afternoon, 15:45, 20°C (68°F), light wind; you are the solo event
+standby EMR/EMT stationed beside the infield with trauma bag, O2, BVM,
+suction, C-collar, scoop stretcher, splints, AED, and blankets; ALS
+ambulance is 9 minutes away)
+RESPONDER ROLE: Solo Event Standby Emergency Medical Responder / EMT
+
+DISPATCH / INITIAL SCENE ALERT:
+At 15:45 during a high-school track and field meet, a sudden gust of
+crosswind blows an 18-year-old male pole vaulter off-line at the top of
+his vault. He falls ~4 metres onto the hard metal/concrete edge of the
+vault planting box, striking his left chest and shoulder. He is lying
+on his back groaning and struggling to breathe. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS & SAFETY: **ONCOMING VAULTERS & HIGH-FALL SPINAL RISK:**
+  Confirm officials halt the pole-vault event immediately; maintain
+  **manual C-spine stabilization** given 4-metre fall height; expose
+  chest immediately to inspect breathing mechanics!
+- MECHANISM & INJURIES: High-energy 4-metre fall onto rigid vault box
+  edge causing blunt left thoracic trauma.
+  * Hidden Pathology: **Left Flail Chest (fractures of left ribs 4–7 in
+    two places) with underlying pulmonary contusion**—classic **paradoxical
+    chest wall movement** (flail segment pulls inward on inspiration and
+    bulges outward on expiration) + severe hypoxia!
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED):
+  * 0:00–3:00 min: Alert, terrified, speaking 1–2 words per breath (GCS
+    15); Airway patent; RR 34/min (shallow, agonizing); **SpO2 85% on
+    room air**; HR 136 bpm; BP 104/66 mmHg; Chest: obvious **paradoxical
+    inward movement of left anterior-lateral chest wall during
+    inhalation**, palpable rib crepitus, decreased left breath sounds,
+    trachea midline; C-spine mildly tender; Skin pale, diaphoretic.
+  * Progression: Over 5 minutes, intercostal muscle fatigue and
+    underlying lung bruising drop SpO2 to 79% unless high-flow O2 and
+    **gentle positive-pressure BVM ventilation assistance** are provided!
+- CRITICAL EMR / EMT INTERVENTIONS:
+  1. **Halt event, C-spine stabilization & immediate ALS:** Stop vault
+     competition; take **manual C-spine stabilization** (apply C-collar
+     once airway/neck checked); call **emergency services ALS**
+     immediately for trauma centre transport.
+  2. **High-flow O2 & assisted BVM ventilation ("internal splinting"):**
+     Expose chest, spot paradoxical flail segment, apply **15 L/min O2
+     via NRB**, and **assist shallow ventilations synchronously with a
+     BVM + 15 L/min O2** if SpO2 stays <90% or respiratory fatigue
+     worsens (**do NOT tape sandbags or wrap tightly around chest!**).
+  3. **Spinal motion restriction, warmth & handover:** Log-roll/scoop
+     carefully onto spine board/stretcher, keep warm with blankets,
+     monitor for tension pneumothorax, and deliver **ATMIST/SBAR
+     handover**.
+- REAL-WORLD CLINICAL CONNECTION (FOR DEBRIEF ONLY):
+  * Modern prehospital care for flail chest avoids external sandbags or
+    circumferential strapping (which worsen atelectasis); high-flow O2
+    and gentle positive-pressure ventilation internally stabilize the
+    chest wall.
+
