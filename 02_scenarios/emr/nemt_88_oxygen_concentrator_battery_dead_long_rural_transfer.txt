@@ -1,0 +1,68 @@
+SCENARIO ID: nemt_88
+TITLE: Rural Transfer - Portable Oxygen Concentrator Battery Depletion
+TRACK: NEMT / Medical Transfer (EMR)
+DIFFICULTY: Intermediate
+
+DISPATCH / INITIAL SCENE:
+You are transferring a 71-year-old female on continuous 3 L/min home
+oxygen from a regional specialty clinic back to her rural home 55 minutes
+away. Twenty minutes into the highway drive, her personal portable
+oxygen concentrator (POC) emits a continuous red-light alarm and shuts
+off with a depleted battery.
+
+INITIAL ASSESSMENT & VITALS:
+- Level of Consciousness: Alert, mildly anxious, worried about running
+  out of air
+- Airway: Patent, full sentences initially
+- Breathing: 22 breaths/min, slightly increased work of breathing,
+  scattered end-expiratory wheezes and diminished breath sounds at bases
+- Circulation: Radial pulse 98 bpm, regular; skin warm, pink
+- Blood Pressure: 142/84 mmHg
+- SpO2: Drops from 94% to 88% within 3 minutes off oxygen
+- Temperature: 36.6°C (97.9°F)
+- Pupils: 3 mm, equal and reactive
+- Blood Glucose: 5.9 mmol/L (106 mg/dL)
+
+HISTORY (SAMPLE):
+- Signs/Symptoms: Gradual shortness of breath, mild chest tightness,
+  anxiety; denies sharp pleuritic pain or fever.
+- Allergies: Penicillin.
+- Medications: Tiotropium, fluticasone/salmeterol, salbutamol rescue
+  inhaler (in her purse), home oxygen 3 L/min continuous.
+- Past Medical History: Severe COPD (GOLD stage III), chronic hypercapnic
+  respiratory insufficiency, hypertension.
+- Last Oral Intake: Lunch 2 hours ago.
+- Events Leading Up: Clinic staff unplugged her POC charger in the
+  waiting room, leaving insufficient battery charge for the return trip.
+
+CLINICAL TRAPS & DIFFERENTIAL DIAGNOSIS:
+- Primary Trap: Trying to push through the remaining 35 minutes of highway
+  driving without oxygen to avoid delay, plugging a medical POC into an
+  unrated dash cigarette lighter without checking inverter wattage, or
+  failing to calculate remaining onboard D/M cylinder oxygen duration
+  before deciding whether to divert.
+- Key Differentials: Equipment-failure hypoxemia in oxygen-dependent
+  COPD, acute COPD exacerbation, pulmonary embolism, panic hyperventilation.
+
+EXPECTED EMR MANAGEMENT:
+1. Pull over safely on the highway shoulder; immediately switch the
+   patient's nasal cannula onto the transfer vehicle's onboard oxygen
+   cylinder at her prescribed 3 L/min flow rate.
+2. Verify SpO2 recovery back to her baseline target (typically 88–92% or
+   her documented clinic target of 92–94%) and coach calm, pursed-lip
+   breathing.
+3. Check the onboard oxygen tank pressure gauge (PSI) and calculate exact
+   remaining minutes of oxygen: `(PSI - 200 safe residual) × Tank Factor
+   (0.16 for D-tank, 1.56 for M-tank) ÷ Flow Rate (3 L/min)`.
+4. If onboard cylinder supply exceeds remaining travel time plus a 20-
+   minute safety buffer AND home wall concentrator power is confirmed at
+   destination, resume non-emergent transfer; otherwise divert to the
+   nearest clinic/hospital to swap cylinders.
+5. Document the equipment battery failure and inform receiving family/
+   caregivers so her home stationary concentrator is running upon arrival.
+
+OUTCOME / HANDOVER:
+SpO2 rebounds smoothly to 93% on 3 L/min from the vehicle's M-cylinder
+(1,600 PSI = >700 minutes available); patient remains comfortable and
+conversational. Safely handed over at home onto her plugged-in stationary
+concentrator.
