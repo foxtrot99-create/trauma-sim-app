@@ -1,0 +1,61 @@
+SCENARIO ID: nemt_52
+TITLE: LTC Transfer - Acute-on-Chronic Lithium Toxicity vs. Anxiety
+TRACK: NEMT / Medical Transfer (EMR)
+DIFFICULTY: Advanced
+
+DISPATCH / INITIAL SCENE:
+You are transporting a 58-year-old male from a residential care home to
+a dental clinic. Facility staff report he has had a "stomach flu" for
+three days. During loading, you notice coarse hand tremors, slurred
+speech, and unsteady gait requiring two-person support.
+
+INITIAL ASSESSMENT & VITALS:
+- Level of Consciousness: Alert but lethargic, slow to answer questions,
+  mildly confused to date
+- Airway: Patent, mild dysarthria (slurred words)
+- Breathing: 18 breaths/min, regular, clear bilaterally
+- Circulation: Radial pulse 54 bpm, regular; skin dry, warm, poor
+  turgor; dry mucous membranes
+- Blood Pressure: 102/64 mmHg
+- SpO2: 96% on room air
+- Temperature: 37.3°C (99.1°F)
+- Pupils: 3 mm, equal and reactive to light
+- Blood Glucose: 5.2 mmol/L (94 mg/dL)
+
+HISTORY (SAMPLE):
+- Signs/Symptoms: Shaking hands, dizziness on standing, nausea, watery
+  diarrhea over the past 72 hours, muscle twitches in forearms.
+- Allergies: None known.
+- Medications: Lithium carbonate 600 mg BID, hydrochlorothiazide,
+  quetiapine.
+- Past Medical History: Bipolar I disorder, hypertension.
+- Last Oral Intake: A few sips of water 2 hours ago; minimal food/fluid
+  for 3 days due to GI illness.
+- Events Leading Up: Dehydration from viral gastroenteritis combined
+  with thiazide diuretic use precipitated toxic lithium accumulation.
+
+CLINICAL TRAPS & DIFFERENTIAL DIAGNOSIS:
+- Primary Trap: Dismissing slurred speech and tremors as baseline
+  psychiatric medication side effects or nervousness about the dental
+  visit and proceeding to the dental office.
+- Key Differentials: Lithium toxicity (precipitated by dehydration and
+  hydrochlorothiazide), ischemic stroke, hypoglycemia, alcohol or
+  sedative withdrawal, sepsis.
+
+EXPECTED EMR MANAGEMENT:
+1. Cancel the non-emergent dental transfer immediately and keep the
+   patient supine or semi-Fowler's on the stretcher to prevent falls.
+2. Perform full neurological screen (FAST/stroke scale, coordination,
+   reflexes/clonus check) and monitor for hyperreflexia or seizures.
+3. Obtain complete set of vitals including orthostatic assessment if
+   safe, ECG monitoring if equipped (watch for bradycardia/T-wave
+   changes), and blood glucose check.
+4. Collect the medication administration record (MAR) from care staff
+   to confirm lithium and diuretic dosages.
+5. Upgrade to emergent transport to the emergency department and relay
+   suspected lithium toxicity with dehydration to emergency services.
+
+OUTCOME / HANDOVER:
+Patient remains hemodynamically stable during emergent ED transport
+without seizure activity. Handed over to ED team with MAR documentation
+highlighting lithium carbonate, hydrochlorothiazide, and 3-day fluid loss.
