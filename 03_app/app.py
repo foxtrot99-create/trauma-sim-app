@@ -143,7 +143,9 @@ else:
             st.session_state.msgs.pop()
             st.session_state.retry = ui
 
-    for m in st.session_state.msgs:
+    for i, m in enumerate(st.session_state.msgs):
+        if st.session_state.get("debriefed") and i == len(st.session_state.msgs) - 1:
+            st.markdown('<div id="debrief-top"></div>', unsafe_allow_html=True)
         st.chat_message(m["role"], avatar="🩺" if m["role"] == "assistant" else "🧑‍⚕️").markdown(m["content"])
 
     if st.session_state.get("debriefed"):
@@ -167,7 +169,13 @@ else:
                 st.session_state.queued, st.session_state.retry = st.session_state.retry, None
                 st.rerun()
 
-    st.components.v1.html(
-        f"<script>setTimeout(()=>{{const m=window.parent.document.querySelector('section.main');if(m)m.scrollTo({{top:m.scrollHeight,behavior:'smooth'}});}},150);</script><!--{len(st.session_state.msgs)}-->",
-        height=0,
-    )
+    if st.session_state.get("debriefed"):
+        st.components.v1.html(
+            f"<script>const go=()=>{{const el=window.parent.document.getElementById('debrief-top');if(el)el.scrollIntoView({{behavior:'smooth',block:'start'}});}};setTimeout(go,150);setTimeout(go,500);</script><!--debrief-{len(st.session_state.msgs)}-->",
+            height=0,
+        )
+    else:
+        st.components.v1.html(
+            f"<script>setTimeout(()=>{{const m=window.parent.document.querySelector('section.main')||window.parent.document.querySelector('[data-testid="stAppViewContainer"]');if(m)m.scrollTo({{top:m.scrollHeight,behavior:'smooth'}});}},150);</script><!--{len(st.session_state.msgs)}-->",
+            height=0,
+        )
