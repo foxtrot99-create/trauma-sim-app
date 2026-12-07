@@ -1,0 +1,58 @@
+SCENARIO ID: EMR-EVENT-95
+TITLE: Craft Beer & Cheese Festival - Patron Severe Headache & Nosebleed
+SETTING: Historic courtyard tasting tents (September afternoon, 16:30,
+18°C (64°F), moderate crowd; you are the solo event standby EMR/EMT at
+the courtyard medical booth with trauma bag, O2, suction, BP cuff, BGL
+meter, aspirin, AED, and blankets; ALS ambulance is 10 minutes away)
+RESPONDER ROLE: Solo Event Standby Emergency Medical Responder / EMT
+
+DISPATCH / INITIAL SCENE ALERT:
+At 16:30, tasting-tent volunteers bring a 49-year-old female to your
+medical booth holding a tissue to a brisk nosebleed and gripping the
+back of her head. She says 20 minutes after sampling aged artisanal
+cheddar and unpasteurized tap ale, she developed a sudden "thunderclap"
+occipital headache, pounding heartbeat, neck stiffness, and nausea.
+What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS & SAFETY: **HYPERTENSIVE EMERGENCY & STROKE RISK:**
+  Seat patient upright at 30–45° (reduces intracranial pressure and aids
+  epistaxis drainage); keep calm and quiet; **CRITICAL MEDICATION TRAP:**
+  Do NOT give aspirin for this headache—she is experiencing an **acute
+  Tyramine-MAOI Hypertensive Crisis** with extreme blood pressure
+  (228/134 mmHg) and high risk of hemorrhagic stroke!
+- MECHANISM & INJURIES: **Acute Tyramine-Induced Hypertensive Emergency**
+  (patient takes phenelzine—an older MAOI antidepressant—and ingested
+  high-tyramine aged cheese and tap beer).
+  * Hidden Pathology: Severe catecholamine surge producing **malignant
+    hypertension (BP 228/134 mmHg)**, pounding occipital headache, mild
+    anterior epistaxis (acting as a pressure relief valve), diaphoresis,
+    and chest tightness without focal motor paralysis yet.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED):
+  * 0:00–3:00 min: Alert, anxious, severe 9/10 occipital headache,
+    photophobic (GCS 15); Airway patent; RR 22/min; SpO2 97% on room air;
+    HR 118 bpm (bounding); **BP 228/134 mmHg**; Nose: mild-to-moderate
+    anterior epistaxis; Neuro: FAST exam currently intact (pupils 4 mm
+    equal/reactive, no facial droop or arm drift); Skin flushed,
+    diaphoretic; Temp 37.1°C (98.8°F); BGL 104 mg/dL (5.8 mmol/L).
+  * Progression: Without rapid ALS IV antihypertensive transport, extreme
+    blood pressure risks acute intracranial hemorrhage or hypertensive
+    encephalopathy.
+- CRITICAL EMR / EMT INTERVENTIONS:
+  1. **Head-elevated positioning, epistaxis care & immediate ALS:** Seat
+     upright leaning slightly forward with head elevated 30°, pinch soft
+     nostrils gently for nosebleed, keep environment dim/quiet, and call
+     **emergency services ALS** immediately for hypertensive emergency.
+  2. **Focused SAMPLE history & FAST neuro check (NO aspirin!):**
+     Discover daily **MAOI medication (phenelzine)** + aged cheese/tap
+     beer trigger; perform **FAST stroke screen** and BGL check; **do
+     NOT give ASA** (risk of worsening hemorrhagic stroke!).
+  3. **Continuous neuro/BP monitoring & handover:** Recheck BP and FAST
+     neuro status every 3 minutes (watching for sudden stroke deficits
+     or decreased LOC), give O2 only if SpO2 <94%, and deliver
+     **ATMIST/SBAR handover**.
+- REAL-WORLD CLINICAL CONNECTION (FOR DEBRIEF ONLY):
+  * Aged cheeses, cured meats, and draft beers contain high levels of
+    tyramine, which triggers life-threatening hypertensive crises in
+    patients taking MAOI medications.
+
