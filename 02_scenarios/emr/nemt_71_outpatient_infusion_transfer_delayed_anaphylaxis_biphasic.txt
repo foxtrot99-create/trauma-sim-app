@@ -1,0 +1,65 @@
+SCENARIO ID: nemt_71
+TITLE: Infusion Transfer - Delayed Anaphylaxis vs. Post-Chemo Flushing
+TRACK: NEMT / Medical Transfer (EMR)
+DIFFICULTY: Intermediate
+
+DISPATCH / INITIAL SCENE:
+You are transferring a 53-year-old female home from an outpatient infusion
+center 35 minutes after she finished an intravenous iron/monoclonal
+antibody infusion. Fifteen minutes into the drive, she develops a
+scratchy throat, hoarse voice, diffuse hives, and sudden dizziness.
+
+INITIAL ASSESSMENT & VITALS:
+- Level of Consciousness: Alert, anxious, becoming lightheaded and pale
+- Airway: Compromised; hoarse voice, audible inspiratory stridor,
+  lip and tongue swelling
+- Breathing: 28 breaths/min, wheezing throughout all lung fields,
+  intercostal retractions
+- Circulation: Radial pulse 134 bpm, weak; diffuse raised erythematous
+  wheals (urticaria) on neck and arms; delayed capillary refill
+- Blood Pressure: 82/48 mmHg
+- SpO2: 88% on room air
+- Temperature: 36.8°C (98.2°F)
+- Pupils: 4 mm, equal and reactive
+- Blood Glucose: 5.7 mmol/L (103 mg/dL)
+
+HISTORY (SAMPLE):
+- Signs/Symptoms: Throat tightness, wheezing, generalized itching/hives,
+  abdominal cramping, feeling faint.
+- Allergies: Shellfish, mild rash to previous IV iron formulation.
+- Medications: Levothyroxine, loratadine; carries an unexpired 0.3 mg
+  epinephrine auto-injector in her handbag.
+- Past Medical History: Iron-deficiency anemia, Crohn's disease, mild
+  asthma.
+- Last Oral Intake: Crackers and water during infusion 1 hour ago.
+- Events Leading Up: Delayed systemic hypersensitivity reaction after
+  leaving the infusion clinic observation area.
+
+CLINICAL TRAPS & DIFFERENTIAL DIAGNOSIS:
+- Primary Trap: Assuming flushing and mild throat scratchiness are normal
+  post-infusion steroid/antihistamine side effects, or sitting the
+  hypotensive patient upright instead of supine with legs elevated.
+- Key Differentials: Acute anaphylactic shock, isolated angioedema,
+  vasovagal syncope, acute asthma exacerbation, panic attack.
+
+EXPECTED EMR MANAGEMENT:
+1. Pull over immediately; place patient supine with lower extremities
+   elevated (unless severe respiratory distress requires brief
+   semi-Fowler's—never stand or sit bolt upright due to empty-ventricle
+   syndrome).
+2. Administer 0.3 mg intramuscular epinephrine immediately into the
+   anterolateral thigh (mid-outer thigh) via patient's auto-injector or
+   EMR anaphylaxis kit per protocol; record exact time.
+3. Apply high-flow oxygen at 15 L/min via non-rebreather mask and
+   prepare BVM and suction in case of rapid airway closure.
+4. Reassess airway, breathing, and blood pressure every 3–5 minutes;
+   prepare a second epinephrine dose at 5–10 minutes if hypotension or
+   stridor persists.
+5. Upgrade to emergent red-lights transport to the nearest emergency
+   department and request ALS intercept via emergency services.
+
+OUTCOME / HANDOVER:
+Within 4 minutes of 0.3 mg IM epinephrine, stridor subsides, BP rises to
+104/64 mmHg, and SpO2 reaches 96% on 15 L/min oxygen. Handed over to ED
+resuscitation bay with SBAR noting infusion trigger, IM epinephrine time,
+and biphasic rebound risk.
