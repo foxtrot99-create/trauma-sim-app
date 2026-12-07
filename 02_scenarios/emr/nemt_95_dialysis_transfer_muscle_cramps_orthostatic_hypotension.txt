@@ -1,0 +1,69 @@
+SCENARIO ID: nemt_95
+TITLE: Post-Dialysis Transfer - Severe Calf Cramps & Orthostatic Syncope
+TRACK: NEMT / Medical Transfer (EMR)
+DIFFICULTY: Basic
+
+DISPATCH / INITIAL SCENE:
+You are transferring a 65-year-old female from an outpatient dialysis
+clinic to her ground-floor apartment after aggressive fluid removal
+(4.2 L ultrafiltration). Upon arriving at her driveway, she stands up
+rapidly from the stretcher, develops agonizing bilateral calf cramps,
+turns pale, and nearly faints onto your arm.
+
+INITIAL ASSESSMENT & VITALS:
+- Level of Consciousness: Briefly presyncopal/greyed out on standing,
+  immediately alert and oriented x4 once laid back down
+- Airway: Patent, clear speech
+- Breathing: 20 breaths/min, unlabored, clear breath sounds
+- Circulation: Radial pulse 112 bpm initially, slowing to 86 bpm when
+  supine; skin cool, pale, mildly clammy; left upper arm AV fistula
+  thrill intact
+- Blood Pressure: 86/52 mmHg sitting/standing -> 108/66 mmHg supine
+  (measured on RIGHT arm)
+- SpO2: 97% on room air
+- Temperature: 36.4°C (97.5°F)
+- Pupils: 3 mm, equal and reactive
+- Blood Glucose: 5.1 mmol/L (92 mg/dL)
+
+HISTORY (SAMPLE):
+- Signs/Symptoms: Sudden severe painful cramping in both calves,
+  lightheadedness, tunnel vision, yawning upon standing; denies chest
+  pain, headache, or focal weakness.
+- Allergies: None known.
+- Medications: Metoprolol (took morning dose right before dialysis),
+  amlodipine, sevelamer.
+- Past Medical History: End-stage renal disease, hypertension, type 2
+  diabetes.
+- Last Oral Intake: Small cup of ice chips 2 hours ago.
+- Events Leading Up: Large-volume fluid removal (4.2 L) combined with
+  pre-dialysis antihypertensives left intravascular volume depleted
+  prior to vascular refilling.
+
+CLINICAL TRAPS & DIFFERENTIAL DIAGNOSIS:
+- Primary Trap: Trying to force her to "walk off" the leg cramps inside
+  her apartment (causing a full syncopal fall and head strike), or
+  giving large bottles of water/salty broth without checking fluid
+  restriction limits.
+- Key Differentials: Post-dialysis hypovolemia / intradialytic
+  orthostatic hypotension with skeletal muscle cramping, acute
+  hypoglycemia, cardiac arrhythmia, acute myocardial ischemia.
+
+EXPECTED EMR MANAGEMENT:
+1. Lower the patient immediately back onto the stretcher supine with
+   legs elevated slightly to restore cerebral venous return.
+2. Check blood pressure strictly on the RIGHT (non-fistula) arm and
+   verify capillary blood glucose to rule out post-dialysis
+   hypoglycemia.
+3. Gently dorsiflex the patient's ankles/feet (stretch calf muscles) to
+   relieve the painful muscle spasms without massaging aggressively.
+4. Keep patient warm with a blanket and wait 10–15 minutes for
+   intravascular refilling before rechecking sitting and standing vitals.
+5. Transfer inside her apartment strictly via wheelchair/stretcher to
+   her bed or recliner (no ambulation), ensure a family member/caregiver
+   is present, and notify the dialysis unit if hypotension persists.
+
+OUTCOME / HANDOVER:
+After 12 minutes supine with gentle calf stretching, cramps resolve, BP
+stabilizes at 114/68 mmHg on the right arm, and blood glucose is 5.1
+mmol/L (92 mg/dL). Wheeled safely inside to her recliner with daughter
+present and instructed on gradual position changes.
