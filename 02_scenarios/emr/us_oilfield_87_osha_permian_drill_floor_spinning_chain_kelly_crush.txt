@@ -1,0 +1,24 @@
+SCENARIO ID: US-IND-87
+TITLE: Permian Drilling Rig - Spinning Chain & Make-Up Tongs Entanglement
+SETTING: Land drilling rig near Andrews, Texas (March afternoon, 72°F / 22°C, gusty wind; you are an industrial standby EMT-Basic stationed in a medic trailer 50 yards upwind; county ALS ambulance is 24 minutes out; Air Medical helicopter dispatch available)
+RESPONDER ROLE: Industrial Standby EMT-Basic (NREMT Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 11:35 while making up a drill-pipe connection on a mechanical rotary rig, a 25-year-old floorhand's gloved right hand and forearm are caught in the spinning chain as the driller engages the cathead, wrapping his right arm violently around the drill pipe and slamming his chest against the rotary table before the driller kills the clutch. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: Energized rotary table/cathead drawworks + suspended traveling block/kelly + slippery oil-based drilling mud on rig floor (must confirm Driller locks out rotary/cathead clutches and sets drawworks brake before stepping onto rig floor).
+- MECHANISM & INJURIES: High-torque rotational chain avulsion/crush of right upper extremity + blunt thoracic impact against steel rotary housing.
+  * Hidden Pathology: **Near-amputation / mangled right forearm and hand with severe radial/ulnar arterial hemorrhage**, **closed right-sided rib fractures (ribs 4–7) with pulmonary contusion**, and **right clavicular fracture**.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Alert, pale, screaming in severe arm and chest pain (GCS 14 — E4 V4 M6); RR 28/min, shallow; SpO2 89% on room air; HR 142 bpm (weak left radial); BP 80/46 mmHg; Right forearm/hand: mangled open crush laceration with **bright red pulsatile arterial bleeding** soaking FR shirt; Lung sounds: diminished with crackles on right; Skin pale, cold, clammy.
+  * Progression: Rapid **exsanguinating arterial hemorrhage**—if **windlass tourniquet high and tight on right upper arm** is not applied within 3–4 minutes, BP crashes below 52/28 mmHg and patient arrests from hemorrhagic shock at 7:00 min.
+- CRITICAL EMT-BASIC INTERVENTIONS:
+  1. **Scene safety & Air Medical FIRST:** Confirm rotary/cathead lockout with Driller/Toolpusher before entering rig floor; immediately call emergency services for **Air Medical helicopter + ALS** (needs trauma/microvascular hand surgery center).
+  2. **Immediate X (Exsanguinating Hemorrhage):** Cut away FR sleeve over right upper arm and apply a **windlass tourniquet high and tight on the right humerus** until bright red bleeding stops completely; write exact application time on patient's forehead/strap.
+  3. **Airway, Breathing & Immobilization:** Position semi-Fowler's (or spinal precautions if neck/back pain present), apply **15 LPM O2 via non-rebreather mask** immediately, wrap mangled forearm/hand gently in sterile moistened-to-damp/dry sterile dressings, and immobilize right arm against torso with padded splint and sling/swathe.
+  4. **Shock Control & Handover:** Move inside heated medic trailer, wrap in warm blankets to prevent lethal-triad hypothermia, monitor vitals every 3 minutes, and deliver concise **MIST/SBAR** to arriving flight paramedic crew.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: OSHA Oil & Gas Well Drilling Investigation — Spinning Chain Entanglement & Amputation Fatality (Permian Basin, Texas; aligned with OSHA Well Drilling eTool — Rotary Table & Spinning Chain Hazards).
+  * What Happened: A floorhand throwing a spinning chain around a drill-pipe joint became entangled when the cathead engaged prematurely, pulling his arm and torso into the rotating pipe.
+  * Actual Outcome: The floorhand suffered catastrophic upper-extremity avulsion/amputation and fatal blunt chest trauma. OSHA urged replacing manual spinning chains with hydraulic iron roughnecks and power tongs.
