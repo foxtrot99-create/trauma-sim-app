@@ -1,0 +1,24 @@
+SCENARIO ID: US-IND-63
+TITLE: Mississippi Refinery - Crude Vacuum Tower Sulfidic Corrosion Fire
+SETTING: Coastal oil refinery in Pascagoula, Mississippi (August afternoon, 91°F / 33°C, 80% humidity; you are an industrial standby EMT-Basic assigned to the refinery emergency response team; county ALS ambulance is 8 minutes out; regional burn center is 20 minutes by air)
+RESPONDER ROLE: Industrial Standby EMT-Basic (NREMT Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 14:35 in the Crude Unit, a heavily corroded overhead piping elbow on the vacuum distillation column ruptures, spraying 650°F (343°C) heavy vacuum gas oil into the air where it auto-ignites into a roaring column of black smoke and flame. A 43-year-old maintenance inspector working on scaffolding 25 feet away scrambles down the ladder with smoking clothing and severe burns to his back, neck, and arms. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: Auto-igniting hot hydrocarbon spray + toxic hydrogen sulfide / sulfur dioxide combustion smoke + 91°F (33°C) high-humidity heat stress (must stage upwind at cold zone triage area, confirm Fire Brigade firewater isolation and H2S/SO2 perimeter monitoring before approaching).
+- MECHANISM & INJURIES: High-temperature hydrocarbon auto-ignition flash fire + rapid emergency ladder descent.
+  * Hidden Pathology: **Full-thickness and deep partial-thickness thermal burns (~35% TBSA)** across posterior trunk, neck, and both upper arms, **chemical/thermal inhalation irritation** from sulfur dioxide/smoke, and **closed left ankle fracture** from jumping off the bottom 6 feet of the ladder.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Alert, anxious, coughing harshly (GCS 14 — E4 V4 M6); voice mildly raspy without stridor; RR 26/min, wheezing; SpO2 90% on room air; HR 134 bpm; BP 108/68 mmHg; Skin: blistered/charred burns on back, posterior neck, and arms; Left ankle: swollen, tender over lateral malleolus with intact dorsalis pedis pulse; Temp 37.8°C (100.0°F).
+  * Progression: Acute bronchospasm/airway swelling + fluid-shift burn shock—if **15 LPM O2 (NRB)**, removal of hot oil-soaked clothing, **dry sterile burn sheets**, and urgent **ALS / Burn Center** activation are delayed past 6 minutes, SpO2 drops to 82% with worsening airway edema by 9:00 min.
+- CRITICAL EMT-BASIC INTERVENTIONS:
+  1. **Scene safety & upwind staging FIRST:** Stage strictly upwind out of black SO2/hydrocarbon smoke plume; confirm Fire Brigade isolation and request immediate **ALS + Air Medical / Burn Center** transport.
+  2. **Airway & Breathing:** Position upright (semi-Fowler's) or lateral/supported to avoid pressure on burned back, and apply **15 LPM O2 via non-rebreather mask** immediately; monitor voice and breath sounds every 3 minutes for progressive stridor.
+  3. **Stop Burning & Dress Wounds:** Carefully cut away hot hydrocarbon-soaked FR shirt (do NOT peel off fabric melted/adhered to skin), remove watches/rings, cover burns with **clean, dry sterile burn sheets** (NEVER apply ice, ointments, or wet sheets over 35% TBSA), and wrap lightly in a clean dry sheet/blanket to prevent hypothermia.
+  4. **Splinting & Handover:** Immobilize left ankle with padded splint, verify distal pedal pulse, obtain baseline vitals/BGL, and give structured **MIST/SBAR** to arriving ALS/Burn crew.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: CSB Investigation — Chevron Pascagoula Refinery Fire (Pascagoula, Mississippi; August 14, 2013).
+  * What Happened: High-temperature sulfidic corrosion thinned a low-silicon carbon-steel piping elbow on a crude vacuum unit until it ruptured, releasing hot gas oil that auto-ignited into a major fire.
+  * Actual Outcome: One contract worker suffered severe burns and injuries while escaping, and the unit sustained heavy fire damage. The CSB emphasized 100% component inspection for sulfidic corrosion in low-silicon carbon steel piping.
