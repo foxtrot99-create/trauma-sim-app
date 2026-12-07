@@ -1,0 +1,57 @@
+SCENARIO ID: EMR-EVENT-81
+TITLE: Outdoor Amphitheatre - Shattered Glass Bottle Neck Laceration
+SETTING: Outdoor music venue VIP deck stairwell (July night, 22:30,
+19°C (66°F), dim ambient lighting; you are the solo event standby
+EMR/EMT stationed 40 m away with trauma bag, O2, suction, hemostatic
+gauze, occlusive dressings, pressure bandages, AED, and blankets; ALS
+ambulance is 10 minutes away)
+RESPONDER ROLE: Solo Event Standby Emergency Medical Responder / EMT
+
+DISPATCH / INITIAL SCENE ALERT:
+At 22:30, venue security radios for an urgent medical emergency at the
+VIP stairwell. You arrive to find a 26-year-old male sitting on the top
+landing holding a blood-soaked cocktail napkin against the right side
+of his neck after tripping and falling onto a shattered glass bottle.
+Dark red blood is oozing steadily past his fingers. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS & SAFETY: **BROKEN GLASS & AIR EMBOLISM HAZARD:**
+  Watch kneeling knees/hands for shattered glass shards on the stairs;
+  don full splash PPE (gloves, mask, eye shield); **CRITICAL NECK TRAP:**
+  Never apply circumferential pressure around the neck, and cover open
+  neck veins with an **occlusive dressing** to prevent fatal **venous
+  air embolism**!
+- MECHANISM & INJURIES: Penetrating glass laceration to Zone II of the
+  right lateral neck.
+  * Hidden Pathology: Partial laceration of the **right external jugular
+    vein** with steady non-pulsatile dark venous hemorrhage (~400 mL lost
+    so far) + high risk of sucking air into the open neck vein during
+    deep inspiration if left uncovered!
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED):
+  * 0:00–3:00 min: Alert, frightened, pale (GCS 15); Airway patent (no
+    expanding hematoma compressing trachea, normal voice, no subcutaneous
+    emphysema); RR 24/min; SpO2 96% on room air; HR 126 bpm; BP 102/64
+    mmHg; Right lateral neck: 3.5 cm clean glass laceration with steady
+    dark venous flow, trachea midline; Skin cool, pale, clammy; Temp
+    36.8°C (98.2°F).
+  * Progression: If dressed only with dry porous gauze while sitting bolt
+    upright, negative venous pressure sucks air into the jugular vein at
+    5:00 min, causing sudden dyspnea, coughing, and SpO2 drop to 84%!
+- CRITICAL EMR / EMT INTERVENTIONS:
+  1. **Scene safety, splash PPE & immediate ALS:** Clear broken glass
+     around work area, don full splash PPE, and call **emergency services
+     ALS** immediately.
+  2. **Focused direct pressure + occlusive dressing (NO neck wrap!):**
+     Lay patient semi-recumbent/supine (reduces negative neck vein air-
+     sucking gradient), apply **firm focal digital/gauze pressure**
+     directly over the right neck wound (NEVER compress both sides of
+     neck or wrap circumferentially!), and seal with an **occlusive
+     dressing taped on all 4 sides** once bleeding slows.
+  3. **Airway watch, shock care & handover:** Continuously monitor for
+     expanding neck hematoma/stridor, apply O2 15 L/min via NRB, cover
+     with blanket, and deliver **ATMIST/SBAR handover**.
+- REAL-WORLD CLINICAL CONNECTION (FOR DEBRIEF ONLY):
+  * Open lacerations of large neck veins can entrain air into the right
+    heart during inspiration; sealing the wound with a 4-sided occlusive
+    dressing and keeping the patient supine prevents venous air embolism.
+
