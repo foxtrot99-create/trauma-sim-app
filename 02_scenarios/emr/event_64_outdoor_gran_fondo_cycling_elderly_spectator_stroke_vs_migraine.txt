@@ -1,0 +1,57 @@
+SCENARIO ID: EMR-EVENT-64
+TITLE: Gran Fondo Charity Bike Ride - Spectator Visual Loss & Weakness
+SETTING: Highway rest-stop aid station & spectator viewing area, Bragg
+Creek, AB (July morning, 10:25, 22°C (72°F), bright sun; you are the
+solo standby EMR at the aid station medical tent with trauma bag, O2,
+suction, BGL meter, BP cuff, thermometer, and AED; ALS ambulance is 16
+minutes away)
+RESPONDER ROLE: Solo Event Standby Emergency Medical Responder (Alberta EMR Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 10:25, a 64-year-old female spectator cheering at the rest-stop barrier
+tells her husband she suddenly lost vision in her right eye and can't
+lift her right coffee cup. Her husband helps her into your shade tent,
+saying, "She gets bad migraines sometimes, maybe the bright sun on the
+bike helmets triggered one." What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS & SAFETY: **CYCLIST PELOTON & DIAGNOSTIC ANCHORING:**
+  Keep tent entrance clear of passing cyclists; resist the husband's
+  "just a migraine" framing—sudden painless monocular vision loss
+  (amaurosis fugax) + unilateral arm weakness is a classic **acute
+  ischemic stroke**!
+- MECHANISM & INJURIES: **Acute left middle cerebral artery / carotid
+  ischemic stroke (CVA)** in a patient with atrial fibrillation who ran
+  out of apixaban (Eliquis) 4 days ago.
+  * Hidden Pathology: Acute **ischemic CVA** (expressive word-finding
+    difficulty, right lower facial droop, right pronator drift, right
+    eye visual loss; exact Last Known Well: **10:20 — 5 minutes ago**).
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED):
+  * 0:00–3:00 min: Alert, frustrated trying to find words (expressive
+    aphasia, GCS 14: E4 V4 M6); Airway patent; RR 18/min; SpO2 97% on
+    room air; HR 96 bpm (irregularly irregular); **BP 184/102 mmHg**
+    (permissive hypertension—do NOT try to lower!); Skin warm, dry;
+    Temp 36.9°C (98.4°F); **BGL 106 mg/dL (5.9 mmol/L)** (rules out
+    hypoglycemia stroke mimic!).
+  * Progression: Over 6 minutes, expressive aphasia worsens and right
+    arm weakness progresses to complete inability to lift right arm;
+    time-critical thrombolysis/EVT window!
+- CRITICAL ALBERTA EMR INTERVENTIONS:
+  1. **Immediate FAST stroke exam & Last Known Well time:** Perform
+     **FAST / Cincinnati Prehospital Stroke Scale** (Face droop, Arm
+     drift, Speech slurred/aphasic, Time = **10:20**).
+  2. **Rule out stroke mimics (BGL!) & airway protection:** Check **BGL
+     immediately** (5.9 mmol/L rules out hypoglycemia), place in semi-
+     Fowler's (head elevated 15–30°) to reduce aspiration risk, keep NPO
+     (no water or aspirin—must rule out hemorrhagic stroke via CT first!),
+     and give O2 only if SpO2 <94%.
+  3. **High-priority ALS Stroke Alert & handover:** Call **emergency
+     services ALS** immediately flagging **Code Stroke with LKW 10:20**,
+     gather medication/anticoagulant history from husband, and deliver
+     **ATMIST/SBAR handover**.
+- REAL-WORLD CLINICAL CONNECTION (FOR DEBRIEF ONLY):
+  * Family members frequently attribute sudden neurological symptoms to
+    "migraines" or "being tired"; documenting exact Last Known Well time,
+    checking BGL, and withholding aspirin until CT scan are vital EMR
+    priorities.
+
