@@ -1,0 +1,69 @@
+SCENARIO ID: nemt_92
+TITLE: Post-Dialysis Transfer - AV Fistula Cannulation Site Re-Bleed
+TRACK: NEMT / Medical Transfer (EMR)
+DIFFICULTY: Intermediate
+
+DISPATCH / INITIAL SCENE:
+You are transferring a 67-year-old male home from an outpatient hemodialysis
+unit 20 minutes after his needles were pulled. While reaching across his
+body to adjust his seatbelt, the adhesive dressing on his left forearm
+arteriovenous (AV) fistula pops loose, and bright red blood begins
+spurting steadily onto his lap.
+
+INITIAL ASSESSMENT & VITALS:
+- Level of Consciousness: Alert, startled, mildly anxious
+- Airway: Patent, clear speech
+- Breathing: 20 breaths/min, unlabored, clear breath sounds
+- Circulation: Radial pulse 104 bpm, regular; brisk high-pressure pulsatile
+  bleeding from a single needle puncture site over left forearm AV
+  fistula (~150 mL blood loss so far); distal hand warm
+- Blood Pressure: 138/82 mmHg (measured on RIGHT arm)
+- SpO2: 97% on room air
+- Temperature: 36.5°C (97.7°F)
+- Pupils: 3 mm, equal and reactive
+- Blood Glucose: 5.8 mmol/L (104 mg/dL)
+
+HISTORY (SAMPLE):
+- Signs/Symptoms: Brisk bleeding from dialysis needle site, mild
+  lightheadedness; denies chest pain or dyspnea.
+- Allergies: None known.
+- Medications: Amlodipine, sevelamer, erythropoietin, low-dose aspirin;
+  received systemic heparin during dialysis session 45 minutes ago.
+- Past Medical History: End-stage renal disease on hemodialysis (left
+  radiocephalic AV fistula), hypertension, type 2 diabetes.
+- Last Oral Intake: Crackers and juice at dialysis clinic 30 minutes ago.
+- Events Leading Up: Post-dialysis heparin effect combined with high-flow
+  arterialized venous pressure caused puncture site clot dislodgement.
+
+CLINICAL TRAPS & DIFFERENTIAL DIAGNOSIS:
+- Primary Trap: Wrapping a tight circumferential pressure bandage or
+  tourniquet around the fistula arm (which completely thromboses and
+  destroys the patient's surgical lifeline), or taking a blood pressure on
+  the left fistula arm.
+- Key Differentials: Post-hemodialysis AV fistula puncture site re-bleed,
+  pseudoaneurysm rupture (life-threatening hemorrhage requiring surgical
+  repair).
+
+EXPECTED EMR MANAGEMENT:
+1. Pull over immediately and don medical gloves; apply firm, targeted
+   two-finger direct pressure with sterile gauze directly over the
+   specific bleeding pinhole—using enough pressure to stop bleeding
+   while still feeling the fistula's vibration ("thrill") underneath.
+2. Elevate the left arm gently above heart level while maintaining
+   continuous direct finger pressure for a full 10–15 minutes without
+   releasing early.
+3. NEVER apply a tourniquet or tight circumferential wrap unless there is
+   uncontrolled, life-threatening arterial hemorrhage from a ruptured
+   pseudoaneurysm that cannot be controlled with direct finger pressure.
+4. Measure blood pressure strictly on the RIGHT (non-fistula) arm and
+   verify the fistula thrill/bruit remains palpable once hemostasis is
+   achieved.
+5. Return to the dialysis unit or nearest emergency department for
+   hemostatic observation and protamine/clotting assessment given recent
+   dialysis heparinization.
+
+OUTCOME / HANDOVER:
+Bleeding stops completely after 12 minutes of targeted two-finger
+pressure and elevation, with a strong palpable thrill preserved in the
+left fistula and BP 132/78 mmHg on the right arm. Handed over safely to
+the dialysis charge nurse / ED triage with full SBAR report.
