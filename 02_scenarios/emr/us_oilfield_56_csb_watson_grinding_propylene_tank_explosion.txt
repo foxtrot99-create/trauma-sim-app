@@ -1,0 +1,24 @@
+SCENARIO ID: US-IND-56
+TITLE: Houston Industrial Manufacturing Plant - Propylene Tank Explosion
+SETTING: Thermal spray coating and manufacturing facility in Northwest Houston, Texas (January pre-dawn, 46°F / 8°C, calm wind; you are an industrial standby EMT-Basic contracted for overnight plant turnaround coverage; Houston Fire Department ALS/Heavy Rescue is 7 minutes out; Level 1 trauma center is 14 minutes away)
+RESPONDER ROLE: Industrial Standby EMT-Basic (NREMT Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 04:24 while stationed in your standby medic vehicle at the west gate, a deafening vapor cloud explosion levels the coating building, blowing out windows for blocks and collapsing steel wall panels onto the yard. A 40-year-old machinist crawls out from beneath a crumpled sheet-metal bay door with a crushed, bleeding left lower leg and soot-blackened face. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: Secondary flammable **propylene** gas leak from a corroded 2,000-gallon bulk tank + unstable collapsing structural steel + downed energized 480V plant power lines + broken asbestos/fiberglass insulation dust (must stage upwind at safe perimeter, confirm utility/gas shutoff and structural safety with arriving Fire Command, and extract patient cleanly to cold zone before prolonged treatment).
+- MECHANISM & INJURIES: Overnight leak from an uninspected corroded propylene tank accumulated inside an unventilated building and ignited, generating a massive blast wave and structural collapse.
+  * Hidden Pathology: **Near-amputation / mangled left lower leg** with severe arterial/venous hemorrhage, **primary blast tympanic membrane rupture** (bilateral hearing loss/ear bleeding), **acute inhalation airway irritation**, and closed right clavicle fracture.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Alert, terrified, shouting loudly because he cannot hear (GCS 14 — E4 V4 M6); hoarse cough, soot around nostrils, no stridor yet; RR 28/min, shallow; SpO2 89% on room air; HR 138 bpm (weak radial); BP 82/46 mmHg; Left lower leg: mangled open tibia/fibula with heavy bright red bleeding soaking work pants; Ears: blood oozing from both ear canals; Skin pale, cold, clammy.
+  * Progression: Exsanguinating extremity hemorrhage + 46°F (8°C) hypothermia—if **high-and-tight windlass tourniquet** on left thigh, **high-flow O2 (15 LPM NRB)**, and thermal wrapping are delayed past 5 minutes, BP drops to 56/32 mmHg and patient loses consciousness from hemorrhagic shock by 8:30 min.
+- CRITICAL EMT-BASIC INTERVENTIONS:
+  1. **Scene safety & rapid extraction FIRST:** Confirm upwind perimeter safe from downed live wires and secondary gas leak; don PPE/gloves/N95 mask, rapidly drag/scoop patient out from structural collapse zone to safe upwind treatment area, and confirm HFD ALS response.
+  2. **Immediate X (Exsanguinating Hemorrhage):** Expose left leg immediately and apply a **windlass tourniquet high and tight on the left thigh** until bright red bleeding stops completely; record exact tourniquet application time on forehead/tape.
+  3. **Airway, Breathing & Blast Ear Care:** Position semi-Fowler's (or spinal precautions if neck/back pain present), apply **15 LPM O2 via non-rebreather mask**, and cover bleeding ear canals loosely with sterile gauze (do NOT pack inside the ear canal).
+  4. **Splinting, Warmth & Handover:** Immobilize right shoulder with sling/swathe, wrap patient aggressively in thermal blankets inside heated medic rig, communicate face-to-face clearly (due to blast deafness), and deliver structured **MIST/SBAR** to arriving HFD ALS crew.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: CSB Investigation — Watson Grinding and Manufacturing Explosion and Fire (Houston, Texas; January 24, 2020).
+  * What Happened: An uninspected, severely corroded 2,000-gallon propylene storage tank leaked flammable gas overnight inside a manufacturing building, igniting at 04:24 AM in a catastrophic vapor cloud explosion that destroyed the building and damaged hundreds of nearby homes.
+  * Actual Outcome: Two workers inside the facility and one nearby resident were killed, and 18 others were injured. The CSB cited lack of mechanical integrity inspections, absence of flammable gas detection alarms, and poor emergency shutdown systems.
