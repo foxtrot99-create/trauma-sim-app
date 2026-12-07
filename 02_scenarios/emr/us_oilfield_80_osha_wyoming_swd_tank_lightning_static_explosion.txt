@@ -1,0 +1,24 @@
+SCENARIO ID: US-IND-80
+TITLE: Wyoming Saltwater Disposal Facility - Static Spark Tank Explosion
+SETTING: Produced-water / saltwater disposal (SWD) battery near Gillette, Wyoming (July late afternoon, 78°F / 26°C, approaching thunderstorm squall line with gusty winds; you are an industrial standby EMT-Basic stationed in a medic truck 80 yards upwind; county ALS ambulance is 29 minutes out; Air Medical helicopter grounded by nearby lightning—ground ALS intercept en route)
+RESPONDER ROLE: Industrial Standby EMT-Basic (NREMT Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 16:50 as a dry summer thunderstorm approaches, static discharge / lightning ignites flammable hydrocarbon vapors floating atop an unbonded fiberglass saltwater disposal tank. A deafening blast blows the tank apart, hurling a 36-year-old lease operator 15 feet onto the gravel containment dike with severe burns and blast injuries. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: Active hydrocarbon skim-oil fire in containment dike + toxic combustion smoke + active lightning/thunderstorm squall (air medical grounded; must stage upwind outside dike, confirm facility Emergency Shutdown, and move casualty quickly inside grounded enclosed medic truck/ambulance cab away from lightning strikes).
+- MECHANISM & INJURIES: Tank vapor explosion causing radiant flash burns, blast overpressure, and 15-foot blunt impact onto gravel dike.
+  * Hidden Pathology: **Full-thickness and deep partial-thickness thermal burns (~32% TBSA)** over face, chest, and both arms, **acute inhalation airway burn** (hoarse voice, singed eyebrows/nasal hairs, early stridor), and **closed left humeral fracture**.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Alert, agitated, coughing carbonaceous sputum (GCS 14 — E4 V4 M6); **raspy hoarse voice with early inspiratory stridor**; RR 30/min, labored; SpO2 87% on room air; HR 138 bpm; BP 100/62 mmHg; Left upper arm: swollen, deformed, intact left radial pulse; Skin: blistered/charred burns on upper torso and arms; Temp 36.4°C (97.5°F).
+  * Progression: Rapid **supraglottic laryngeal edema** + burn fluid-shift shock—because **Air Medical is grounded by lightning**, early recognition of imminent airway swelling and rapid ground rendezvous with **county ALS (for RSI intubation)** plus **15 LPM O2 (NRB)** are critical before complete airway obstruction occurs at 8:30 min.
+- CRITICAL EMT-BASIC INTERVENTIONS:
+  1. **Scene safety & Ground ALS Intercept FIRST:** Stage upwind outside containment dike; confirm facility ESD and lightning safety; call emergency services immediately for **ground ALS intercept** (noting Air Medical weather hold) emphasizing **imminent thermal airway obstruction**.
+  2. **Airway Priority:** Move patient rapidly inside enclosed medic truck, keep sitting upright (semi-Fowler's), apply **15 LPM O2 via non-rebreather mask** immediately, and keep suction ready.
+  3. **Stop Burning, Splint & Dress Wounds:** Cut away smoldering FR clothing and remove watch/rings; cover burns with **clean, dry sterile burn sheets** (NEVER apply wet dressings or ice over 32% TBSA); immobilize fractured left humerus gently with padded splint + sling/swathe and verify left radial pulse.
+  4. **Transport Rendezvous & Handover:** Layer dry blanket over burn sheets to prevent hypothermia, initiate emergent ground transport toward county ALS intercept point, and transmit concise **MIST/SBAR** via radio.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: OSHA & CSB Saltwater Disposal / Produced-Water Tank Explosion Investigation (Powder River Basin, Wyoming; aligned with CSB Safety Bulletin on Fire and Explosion Hazards at Saltwater Disposal Facilities).
+  * What Happened: Residual crude oil and flammable vapors accumulated inside an ungrounded fiberglass produced-water tank; static electricity/lightning ignited the vapor space, blowing the tank off its foundation.
+  * Actual Outcome: The operator suffered fatal/critical thermal and blast trauma. The CSB urged conductive bonding/grounding, vapor recovery systems, and lightning protection at saltwater disposal sites.
