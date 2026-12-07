@@ -1,0 +1,64 @@
+SCENARIO ID: nemt_65
+TITLE: ENT Transfer - Uncontrolled Posterior Epistaxis on Anticoagulants
+TRACK: NEMT / Medical Transfer (EMR)
+DIFFICULTY: Intermediate
+
+DISPATCH / INITIAL SCENE:
+You are transferring a 74-year-old male home from an ear, nose, and throat
+clinic after nasal cautery for a nosebleed. Fifteen minutes into the
+drive, bright red blood begins pouring from both nostrils and running
+down the back of his throat, causing repeated coughing and gagging.
+
+INITIAL ASSESSMENT & VITALS:
+- Level of Consciousness: Alert, anxious, spitting mouthfuls of bright
+  red blood into a basin
+- Airway: Threatened by brisk posterior pharyngeal bleeding and clots
+- Breathing: 24 breaths/min, coughing intermittently to clear throat
+- Circulation: Radial pulse 118 bpm, regular; skin pale and cool
+- Blood Pressure: 186/102 mmHg
+- SpO2: 94% on room air
+- Temperature: 36.6°C (97.9°F)
+- Pupils: 3 mm, equal and reactive
+- Blood Glucose: 6.2 mmol/L (112 mg/dL)
+
+HISTORY (SAMPLE):
+- Signs/Symptoms: Brisk bilateral nasal bleeding despite pinching
+  nostrils, metallic taste, swallowing/coughing blood, lightheadedness.
+- Allergies: Sulfa.
+- Medications: Apixaban (Eliquis) 5 mg BID, clopidogrel, metoprolol,
+  atorvastatin.
+- Past Medical History: Atrial fibrillation, coronary artery stent
+  placed 4 months ago, hypertension.
+- Last Oral Intake: Coffee and muffin 3 hours ago.
+- Events Leading Up: Post-cautery re-bleed from a posterior nasal artery
+  branch compounded by dual antithrombotic therapy and hypertension.
+
+CLINICAL TRAPS & DIFFERENTIAL DIAGNOSIS:
+- Primary Trap: Tilting the patient's head backward (causing airway
+  obstruction and blood ingestion/vomiting) or continuing home assuming
+  simple anterior nostril pinching will stop a posterior bleed on
+  apixaban plus clopidogrel.
+- Key Differentials: Acute posterior epistaxis, upper gastrointestinal
+  hemorrhage, hemoptysis, hypertensive emergency.
+
+EXPECTED EMR MANAGEMENT:
+1. Pull over safely; seat patient bolt upright and leaning forward
+   ("sniffing/leaning forward position") so blood drains out the nose
+   and mouth rather than down the airway.
+2. Apply firm, continuous direct pressure by pinching the soft cartilaginous
+   part of the nose below the nasal bridge for a full 10–15 minutes
+   without releasing early to peek; apply cold pack to bridge of nose.
+3. Instruct patient to spit blood into an emesis basin rather than
+   swallowing it, and keep rigid suction ready if gagging worsens.
+4. Provide supplemental oxygen via blow-by or non-rebreather over mouth
+   if SpO2 falls below 94%; monitor vitals every 5 minutes for
+   hemorrhagic shock.
+5. Divert immediately to the emergency department for nasal balloon
+   tamponade / ENT intervention and notify emergency services of
+   anticoagulated posterior epistaxis.
+
+OUTCOME / HANDOVER:
+Bleeding slows slightly with continuous compression and leaning forward
+but persists posteriorly; patient maintains SpO2 96% and BP 168/94 mmHg.
+Handed over to ED triage with SBAR noting apixaban + clopidogrel use
+and brisk posterior bleed.
