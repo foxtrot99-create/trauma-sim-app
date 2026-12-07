@@ -1,0 +1,52 @@
+SCENARIO ID: EMR-EVENT-59
+TITLE: Sprint Triathlon - Post-Bike Leg Pleuritic Chest Pain & Dyspnea
+SETTING: Lakeside park triathlon transition zone, Chestermere, AB (June
+morning, 11:15, 21°C (70°F), sunny; you are the solo standby EMR at the
+transition medical tent with trauma bag, O2, suction, SpO2, BP cuff,
+aspirin, and AED; ALS ambulance is 12 minutes away)
+RESPONDER ROLE: Solo Event Standby Emergency Medical Responder (Alberta EMR Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 11:15, a 37-year-old female competitor racks her bicycle in the
+transition area, collapses onto a bench gasping for air, and tells race
+volunteers, "I can't catch my breath and my right chest feels like a
+knife stabbing me." Volunteers help her into your medical tent. What do
+you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS & SAFETY: **TRANSITION CORRIDOR TRAFFIC:** Active
+  cyclists and runners passing outside tent flaps; ensure tent entrance
+  stays clear and assign a volunteer to flag incoming EMS past the
+  closed race course barriers.
+- MECHANISM & INJURIES: **Acute Pulmonary Embolism (PE)** presenting
+  during exertion—**DIFFERENTIAL TRAP:** athlete recently flew 11 hours
+  from Europe 3 days ago, takes oral contraceptives, and has mild left
+  calf tenderness/swelling (DVT source), mimicking exercise-induced
+  asthma or a pulled intercostal muscle!
+  * Hidden Pathology: Saddle/lobar **pulmonary embolism** causing acute
+    V/Q mismatch hypoxia, pleuritic right chest pain, sinus tachycardia,
+    and right ventricular strain.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED):
+  * 0:00–3:00 min: Alert, anxious, air-hungry (GCS 15); Airway patent;
+    RR 32/min; **SpO2 86% on room air** (jumps only to 92% on 15 L/min
+    NRB—classic shunt/PE clue!); Lung sounds clear bilaterally; HR 142
+    bpm (regular); BP 106/70 mmHg; Left calf slightly swollen, warm,
+    tender on palpation; Temp 37.3°C (99.1°F).
+  * Progression: If she stands up to walk or is treated only with coach
+    breathing exercises, BP drops to 84/52 mmHg with near-syncope at
+    6:00 min due to acute right-heart strain.
+- CRITICAL ALBERTA EMR INTERVENTIONS:
+  1. **Immediate oxygenation & position of comfort:** Seat in semi-
+     Fowler's position (do NOT let her walk or exert herself), apply
+     **high-flow O2 15 L/min via NRB**, and check SpO2.
+  2. **Focused SAMPLE & physical exam:** Uncover key PE risk factors
+     (recent long-haul flight, oral contraceptives, unilateral left calf
+     swelling/pain) alongside clear lung sounds + refractory hypoxia.
+  3. **Urgent ALS transport & handover:** Call **emergency services ALS**
+     immediately for 12-lead ECG and hospital CT-PE workup; monitor
+     vitals q3min and deliver **ATMIST/SBAR patch**.
+- REAL-WORLD CLINICAL CONNECTION (FOR DEBRIEF ONLY):
+  * Endurance athletes who travel internationally for races carry an
+    underrecognized risk of DVT/PE, which frequently masquerades as
+    exercise-induced bronchospasm with clear lungs and persistent hypoxia.
+
