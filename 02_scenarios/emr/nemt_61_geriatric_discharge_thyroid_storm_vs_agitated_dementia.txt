@@ -1,0 +1,64 @@
+SCENARIO ID: nemt_61
+TITLE: Hospital Discharge - Thyroid Storm vs. Agitated Dementia
+TRACK: NEMT / Medical Transfer (EMR)
+DIFFICULTY: Advanced
+
+DISPATCH / INITIAL SCENE:
+You are transferring an 81-year-old female from an inpatient medical ward
+to a long-term care home following treatment for a mild urinary tract
+infection. Fifteen minutes into the trip, she becomes wildly agitated,
+tremulous, hot to the touch, and violently pulls at her lap belt.
+
+INITIAL ASSESSMENT & VITALS:
+- Level of Consciousness: Severely agitated, delirious, disoriented to
+  person and place, yelling intermittently
+- Airway: Patent, rapid pressurized speech
+- Breathing: 28 breaths/min, unlabored, scattered bibasilar crackles
+- Circulation: Radial pulse 158 bpm, irregularly irregular (new rapid
+  atrial fibrillation); skin flushed, hot, and soaked in sweat
+- Blood Pressure: 164/78 mmHg (wide pulse pressure)
+- SpO2: 94% on room air
+- Temperature: 39.2°C (102.6°F)
+- Pupils: 4 mm, equal and briskly reactive; mild lid lag noted
+- Blood Glucose: 6.3 mmol/L (113 mg/dL)
+
+HISTORY (SAMPLE):
+- Signs/Symptoms: Extreme restlessness, fine hand tremor, profuse
+  sweating, palpitations, diarrhea earlier this morning.
+- Allergies: Iodine contrast.
+- Medications: Methimazole (held accidentally during hospital stay),
+  metoprolol, cephalexin, donepezil.
+- Past Medical History: Graves' disease (hyperthyroidism), mild vascular
+  dementia, hypertension.
+- Last Oral Intake: Hospital breakfast and juice 2 hours ago.
+- Events Leading Up: Recent infection combined with missed antithyroid
+  medications precipitated acute decompensated thyrotoxicosis.
+
+CLINICAL TRAPS & DIFFERENTIAL DIAGNOSIS:
+- Primary Trap: Attributing severe agitation, fever, and tachycardia to
+  dementia delirium or recurrent UTI and completing the nursing home
+  drop-off, missing life-threatening thyroid storm and high-output heart
+  failure.
+- Key Differentials: Thyroid storm (thyrotoxic crisis), urosepsis,
+  sympathomimetic/serotonin toxicity, heat stroke, alcohol withdrawal.
+
+EXPECTED EMR MANAGEMENT:
+1. Safely pull over and keep patient upright (semi-Fowler's) to ease
+   respiratory effort; use calm verbal reassurance without restraining
+   prone.
+2. Initiate passive/active cooling: lower cabin temperature, remove heavy
+   blankets/outer layers, and apply cool damp cloths to forehead and neck
+   (avoid cold water immersion that triggers shivering).
+3. Administer supplemental oxygen via nasal cannula or mask to maintain
+   SpO2 >= 94% given high myocardial oxygen demand.
+4. Check discharge medication reconciliation sheet to confirm held
+   methimazole/beta-blocker doses.
+5. Upgrade immediately to emergent transport and notify emergency
+   services / receiving ED of suspected thyroid storm with HR 158 and
+   temp 39.2°C (102.6°F).
+
+OUTCOME / HANDOVER:
+Patient arrives at ED resuscitation bay with SpO2 97% on 4 L/min oxygen,
+persistent irregular tachycardia at 152 bpm, and delirium. Handed over
+with SBAR noting Graves' disease, missed methimazole, fever, and wide
+pulse pressure.
