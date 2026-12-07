@@ -1,0 +1,66 @@
+SCENARIO ID: nemt_89
+TITLE: Pharmacy/Hospital Discharge - Wrong Patient Medication Bag Mix-Up
+TRACK: NEMT / Medical Transfer (EMR)
+DIFFICULTY: Basic
+
+DISPATCH / INITIAL SCENE:
+You are transferring a 74-year-old female from a hospital surgical ward
+to her assisted living facility. Upon arrival at the facility, as you
+hand her discharge envelope and pharmacy bag to the nursing aide, you
+notice the prescription bottles inside have another patient's name and
+high-dose insulin/warfarin on the labels.
+
+INITIAL ASSESSMENT & VITALS:
+- Level of Consciousness: Alert, oriented x4, pleasant, completely
+  asymptomatic
+- Airway: Patent, clear speech
+- Breathing: 16 breaths/min, unlabored, clear breath sounds
+- Circulation: Radial pulse 74 bpm, regular; skin warm and dry
+- Blood Pressure: 132/76 mmHg
+- SpO2: 98% on room air
+- Temperature: 36.7°C (98.1°F)
+- Pupils: 3 mm, equal and reactive
+- Blood Glucose: 5.5 mmol/L (99 mg/dL)
+
+HISTORY (SAMPLE):
+- Signs/Symptoms: None; has not taken any pills from the discharge bag
+  yet.
+- Allergies: Sulfa drugs (the mislabeled bag contains
+  trimethoprim-sulfamethoxazole, which she is severely allergic to).
+- Medications: Atorvastatin, vitamin D, acetaminophen (none of her actual
+  discharge analgesics or antibiotics are in the bag).
+- Past Medical History: Elective cataract/minor orthopedic outpatient
+  procedure today, sulfa anaphylaxis history.
+- Last Oral Intake: Toast and juice at hospital 1 hour ago.
+- Events Leading Up: Busy ward clerk placed another discharged patient's
+  pharmacy bag onto the foot of her stretcher during transport prep.
+
+CLINICAL TRAPS & DIFFERENTIAL DIAGNOSIS:
+- Primary Trap: Leaving the mislabeled bag at the assisted living desk
+  assuming "the facility will sort it out later," or handing the bag to
+  the patient—exposing both patients to potentially fatal medication
+  errors (sulfa anaphylaxis, inadvertent warfarin/insulin dosing, or
+  missed post-op meds).
+- Key Differentials: Near-miss medication dispensing/transfer error
+  (operational patient safety hazard; verify patient has not already
+  ingested any doses).
+
+EXPECTED EMR MANAGEMENT:
+1. Immediately secure the mislabeled pharmacy bag so neither the patient
+   nor facility staff can accidentally administer any medication from it.
+2. Confirm verbally with the patient and check discharge timestamps to
+   verify she has NOT swallowed any pills from the bag during transit.
+3. Verify the patient's identity (two identifiers: full name and date of
+   birth) against her discharge summary sheet to ensure her clinical
+   paperwork matches her identity.
+4. Contact the discharging hospital ward / pharmacy and your dispatch
+   immediately to report the medication swap and arrange secure retrieval
+   of the wrong bag and delivery of the patient's correct medications.
+5. Complete a formal safety/incident report and document the exact handoff
+   and notification details with the assisted living nurse.
+
+OUTCOME / HANDOVER:
+Patient remains completely stable with zero doses taken from the wrong
+bag; hospital pharmacy dispatches a courier within 30 minutes to exchange
+the bags. Safe handoff completed with assisted living RN and full safety
+report filed.
