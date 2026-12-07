@@ -1,0 +1,24 @@
+SCENARIO ID: US-IND-85
+TITLE: Permian Drilling Pad - Unchocked Pipe Rack Roll & Forklift Crush
+SETTING: Oilfield drilling pad pipe yard near Jal, New Mexico (September afternoon, 94°F / 34°C, light wind; you are an industrial standby EMT-Basic stationed in a medic truck 60 yards away; county ALS ambulance is 25 minutes out; Air Medical helicopter dispatch available)
+RESPONDER ROLE: Industrial Standby EMT-Basic (NREMT Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 16:05 while offloading 9-5/8-inch heavy steel casing joints from a flatbed onto temporary pipe racks using a rough-terrain telehandler, the front rack chocks fail. Four 1,400-pound casing joints roll violently off the rack, pinning a 31-year-old roustabout's pelvis and right leg against the telehandler tire before coworkers lift the pipes clear with the forks. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: Remaining unchocked casing joints poised to roll off racks + running rough-terrain telehandler + 94°F (34°C) heat (must confirm Telehandler Operator sets brake, lowers load safely, and rig crew installs heavy steel pipe stops/chocks before entering pipe-rack alley).
+- MECHANISM & INJURIES: High-mass rolling steel casing crush pinning pelvis and right lower extremity against heavy equipment tire.
+  * Hidden Pathology: **Unstable open-book pelvic fracture with severe retroperitoneal hemorrhage**, **closed comminuted right tibial-fibular fracture with compartment swelling**, and **internal urethral/bladder contusion** (blood at urethral meatus).
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Alert, pale, anxious, groaning in severe pelvic and leg pain (GCS 14 — E4 V4 M6); RR 30/min, shallow; SpO2 90% on room air; HR 142 bpm (weak thready radial); BP 80/46 mmHg; Pelvis: widened/asymmetric with severe tenderness (do NOT rock pelvis!); Right lower leg: swollen, deformed, tense, cool pale foot with weak dorsalis pedis pulse; Skin pale, cold, clammy.
+  * Progression: Class III/IV hemorrhagic shock from pelvic venous plexus disruption (~2,500+ mL internal blood loss)—if **commercial pelvic binder**, **15 LPM O2 (NRB)**, lower-extremity splinting, and immediate **Air Medical helicopter** launch are delayed past 6 minutes, BP drops to 56/32 mmHg and patient arrests at 9:00 min.
+- CRITICAL EMT-BASIC INTERVENTIONS:
+  1. **Scene safety & Air Medical FIRST:** Confirm pipe racks are chocked and telehandler is secured before entering pipe yard; immediately call emergency services for **Air Medical helicopter + ALS** (needs emergent trauma center blood products and pelvic angioembolization/orthopedics).
+  2. **Immediate XABCDE & Pelvic Stabilization:** Apply **15 LPM O2 via non-rebreather mask** immediately; center a **commercial pelvic binder** directly over the greater trochanters, tighten firmly, and bind knees and ankles together to close pelvic volume and tamponade venous bleeding.
+  3. **Limb & Spinal Immobilization:** Log-roll/scoop cleanly onto a padded long spine board / vacuum mattress; immobilize the fractured right lower leg with a **padded rigid/board splint** (do NOT elevate leg high above heart due to compartment pressure risk) and document pedal pulse before and after splinting.
+  4. **Shock Control & Handover:** Move inside air-conditioned medic unit, cover with warm blanket to prevent lethal-triad hypothermia, keep strictly NPO, monitor vitals every 3 minutes, and deliver structured **MIST/SBAR** to arriving flight paramedic team.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: OSHA Oil & Gas Well Drilling Investigation — Unchocked Casing Pipe Roll Crush Fatality (Permian Basin, New Mexico; aligned with OSHA Well Drilling eTool — Material Handling & Pipe Rack Safety).
+  * What Happened: Heavy steel casing joints rolled off an inadequately chocked pipe rack during telehandler offloading, crushing a roustabout who was standing in the pinch zone between the rack and the forklift.
+  * Actual Outcome: The roustabout suffered fatal pelvic and lower-extremity crush trauma. OSHA cited failure to install positive mechanical pipe stops/pins and standing inside the roll/pinch zone during pipe handling.
