@@ -1,0 +1,64 @@
+SCENARIO ID: nemt_84
+TITLE: Language Barrier Transfer - Silent ACS Masked by Stoicism
+TRACK: NEMT / Medical Transfer (EMR)
+DIFFICULTY: Intermediate
+
+DISPATCH / INITIAL SCENE:
+You are transferring a 66-year-old Punjabi-speaking female home from an
+outpatient dental extraction. She speaks no English and shakes her head
+"no" whenever asked "pain?" in English, yet you notice she is sitting
+rigidly, rubbing her mid-chest/jaw, and sweating lightly above her lip.
+
+INITIAL ASSESSMENT & VITALS:
+- Level of Consciousness: Alert, quiet, visibly uncomfortable, looking
+  downward and avoiding eye contact
+- Airway: Patent, quiet shallow breathing
+- Breathing: 22 breaths/min, unlabored, clear breath sounds bilaterally
+- Circulation: Radial pulse 106 bpm, regular; skin cool, pale, slightly
+  diaphoretic on forehead and upper lip
+- Blood Pressure: 162/94 mmHg
+- SpO2: 95% on room air
+- Temperature: 36.5°C (97.7°F)
+- Pupils: 3 mm, equal and reactive
+- Blood Glucose: 7.2 mmol/L (130 mg/dL)
+
+HISTORY (SAMPLE):
+- Signs/Symptoms: Via telephone Punjabi medical interpreter, she admits
+  to heavy squeezing pressure in the center of her chest radiating to
+  her left shoulder and jaw, plus mild nausea—she thought it was normal
+  after dental freezing and did not want to "bother the driver."
+- Allergies: None known.
+- Medications: Metformin, ramipril, rosuvastatin; received local dental
+  anesthetic with epinephrine 45 minutes ago.
+- Past Medical History: Type 2 diabetes, hypertension, hyperlipidemia.
+- Last Oral Intake: Tea 4 hours ago.
+- Events Leading Up: Dental local anesthetic containing epinephrine plus
+  procedure stress triggered myocardial ischemia in a diabetic female.
+
+CLINICAL TRAPS & DIFFERENTIAL DIAGNOSIS:
+- Primary Trap: Accepting a polite head-shake "no" in English as proof
+  she is fine, or assuming jaw discomfort is purely from the dental
+  extraction and dropping her at an empty house.
+- Key Differentials: Acute coronary syndrome (NSTEMI/STEMI), unstable
+  angina, post-dental local anesthetic reaction, esophageal spasm,
+  anxiety.
+
+EXPECTED EMR MANAGEMENT:
+1. Pull over safely immediately upon recognizing nonverbal distress cues
+   (diaphoresis, chest rubbing, guarded posture).
+2. Dial a certified telephone/video medical interpreter in Punjabi right
+   away rather than relying on hand gestures or family guesswork.
+3. Obtain full vital signs, blood glucose, and 12-lead ECG (if within
+   local EMR scope/equipment) while keeping patient in a comfortable
+   semi-Fowler's position.
+4. Administer chewable aspirin 160–325 mg (verified allergy-free and
+   dental site hemostatic via interpreter/medical direction) and oxygen
+   only if SpO2 < 94%.
+5. Upgrade to emergent transport to a PCI-capable emergency department
+   and notify emergency services of suspected acute coronary syndrome.
+
+OUTCOME / HANDOVER:
+Patient receives 162 mg chewed aspirin after interpreter verification
+and maintains SpO2 96% and BP 154/88 mmHg en route. Handed over directly
+to ED cardiac triage with SBAR noting diabetic female, nonverbal cues,
+Punjabi interpreter confirmation of chest/jaw pressure, and diaphoresis.
