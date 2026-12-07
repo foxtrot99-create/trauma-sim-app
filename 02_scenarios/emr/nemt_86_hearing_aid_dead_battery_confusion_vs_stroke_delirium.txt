@@ -1,0 +1,65 @@
+SCENARIO ID: nemt_86
+TITLE: Clinic Transfer - Dead Hearing Aid Batteries vs. Acute Delirium
+TRACK: NEMT / Medical Transfer (EMR)
+DIFFICULTY: Basic
+
+DISPATCH / INITIAL SCENE:
+You are transferring an 86-year-old female from an outpatient audiology
+and memory clinic back to her retirement residence. At pickup, she gives
+bizarre, unrelated answers to your questions, stares blankly, and grows
+increasingly agitated when you raise your voice.
+
+INITIAL ASSESSMENT & VITALS:
+- Level of Consciousness: Alert, awake, cooperative when given written
+  notes, frustrated when spoken to quickly
+- Airway: Patent, clear fluent speech without word-finding errors
+- Breathing: 16 breaths/min, unlabored, clear breath sounds
+- Circulation: Radial pulse 76 bpm, regular; skin warm, dry, normal
+  color
+- Blood Pressure: 138/78 mmHg
+- SpO2: 98% on room air
+- Temperature: 36.6°C (97.9°F)
+- Pupils: 3 mm, equal and reactive
+- Blood Glucose: 5.7 mmol/L (103 mg/dL)
+
+HISTORY (SAMPLE):
+- Signs/Symptoms: Inappropriate verbal responses to spoken questions,
+  anxiety, leaning forward and squinting at speaker's lips; denies
+  headache, dizziness, chest pain, or weakness.
+- Allergies: None known.
+- Medications: Amlodipine, atorvastatin, artificial tears.
+- Past Medical History: Severe bilateral sensorineural hearing loss,
+  hypertension, normal cognition per clinic chart.
+- Last Oral Intake: Tea and muffin 90 minutes ago.
+- Events Leading Up: Both behind-the-ear hearing aids ran out of battery
+  during her appointment, and yelling caused acoustic distortion rather
+  than clarity.
+
+CLINICAL TRAPS & DIFFERENTIAL DIAGNOSIS:
+- Primary Trap: Assuming nonsensical answers mean acute stroke aphasia,
+  hypoglycemia, or worsening dementia—or yelling loudly at her (which
+  distorts high-frequency consonants and triggers defensive agitation)—
+  instead of verifying sensory aids and using written communication.
+- Key Differentials: Severe sensory deprivation (dead hearing aids),
+  receptive (Wernicke) aphasia, acute hypoactive/hyperactive delirium,
+  hypoglycemia, urinary tract infection.
+
+EXPECTED EMR MANAGEMENT:
+1. Perform a full baseline vital signs check, capillary blood glucose,
+   and FAST neurological screen (facial symmetry, arm drift, hand grip,
+   visual tracking) to objectively rule out stroke or metabolic causes.
+2. Face the patient directly in good cabin lighting, lower background
+   radio/fan noise, and speak clearly at a normal volume and slower pace
+   without shouting.
+3. Offer a notepad and pen (or large-font tablet text) to confirm
+   orientation, comfort, and medical history.
+4. Check with the patient or clinic bag for spare hearing aid batteries
+   and assist only if she requests help.
+5. Complete the transfer safely to her retirement residence and update
+   front-desk/care staff so her hearing aid batteries are replaced.
+
+OUTCOME / HANDOVER:
+Once communicated with via large written notes, the patient laughs,
+answers all orientation questions accurately, and finds spare batteries
+in her purse. Handed over safely to retirement residence staff with full
+baseline vitals documented.
