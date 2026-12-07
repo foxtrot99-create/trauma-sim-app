@@ -1,0 +1,67 @@
+SCENARIO ID: nemt_85
+TITLE: Routine Transfer - Snagged Foley Catheter Traction & Bleeding
+TRACK: NEMT / Medical Transfer (EMR)
+DIFFICULTY: Basic
+
+DISPATCH / INITIAL SCENE:
+You are transferring an 84-year-old male from a surgical clinic back to
+his long-term care facility. While lowering the stretcher height during
+unloading at the facility entrance, the urinary catheter drainage bag
+hooked onto the undercarriage frame, yanking the inflated Foley balloon
+sharply against the bladder neck.
+
+INITIAL ASSESSMENT & VITALS:
+- Level of Consciousness: Alert, cries out in sudden 8/10 groin/penile
+  pain, anxious
+- Airway: Patent, clear speech
+- Breathing: 22 breaths/min, unlabored, clear breath sounds
+- Circulation: Radial pulse 108 bpm, regular; bright red blood suddenly
+  appears in the clear catheter tubing and collection bag; skin warm,
+  mildly diaphoretic
+- Blood Pressure: 158/90 mmHg
+- SpO2: 97% on room air
+- Temperature: 36.7°C (98.1°F)
+- Pupils: 3 mm, equal and reactive
+- Blood Glucose: 5.9 mmol/L (106 mg/dL)
+
+HISTORY (SAMPLE):
+- Signs/Symptoms: Sudden sharp urethral/suprapubic pain, frank hematuria
+  in tubing, urge to void, mild suprapubic tenderness.
+- Allergies: None known.
+- Medications: Tamsulosin, finasteride, aspirin 81 mg, atorvastatin.
+- Past Medical History: Recent transurethral resection of the prostate
+  (TURP) 6 days ago with indwelling 3-way/2-way Foley catheter, BPH.
+- Last Oral Intake: Water and crackers 1 hour ago.
+- Events Leading Up: Accidental mechanical traction on an indwelling
+  catheter with an inflated 10–30 mL retention balloon in a recent
+  post-TURP patient.
+
+CLINICAL TRAPS & DIFFERENTIAL DIAGNOSIS:
+- Primary Trap: Deflating or pulling out the catheter yourself, clamping
+  the tubing (causes clot retention and bladder spasm), or quietly
+  leaving him with care aides without reporting the mechanical traction
+  and fresh post-TURP bleeding.
+- Key Differentials: Traumatic urethral / bladder neck injury with
+  post-TURP hemorrhage, catheter balloon malposition, clot retention.
+
+EXPECTED EMR MANAGEMENT:
+1. Stop lowering the stretcher immediately; unhook the drainage bag from
+   the undercarriage, relieve all tension on the tubing, and secure the
+   catheter slack properly to the patient's thigh with a stabilization
+   strap.
+2. Do NOT pull, advance, deflate, or remove the catheter, and do NOT
+   clamp the drainage tubing—keep the bag below bladder level to allow
+   free drainage.
+3. Inspect the urethral meatus gently for active external bleeding or
+   visible balloon extrusion without manipulating the tube.
+4. Obtain full baseline vitals and monitor for ongoing frank hematuria,
+   clot obstruction, or hypotensive bleeding.
+5. Complete an honest incident report, notify dispatch/supervisor, and
+   transport back to the urology clinic / emergency department for
+   catheter position and post-TURP hemostasis check.
+
+OUTCOME / HANDOVER:
+Bleeding slows to pink-tinged urine once tension is relieved and tubing
+is secured; vitals remain stable at BP 144/82 mmHg and HR 92 bpm. Handed
+over to ED/urology triage with full SBAR detailing recent TURP, accidental
+stretcher traction, and transient frank hematuria.
