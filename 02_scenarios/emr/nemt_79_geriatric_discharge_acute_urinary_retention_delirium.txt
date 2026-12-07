@@ -1,0 +1,69 @@
+SCENARIO ID: nemt_79
+TITLE: Geriatric Discharge - Acute Urinary Retention Delirium vs. Dementia
+TRACK: NEMT / Medical Transfer (EMR)
+DIFFICULTY: Intermediate
+
+DISPATCH / INITIAL SCENE:
+You are transferring an 83-year-old male home from an outpatient clinic
+after he was given cold medication and a prostate exam. Fifteen minutes
+into the drive, he becomes suddenly combative, confused, sweating
+heavily, and frantically trying to climb off the stretcher.
+
+INITIAL ASSESSMENT & VITALS:
+- Level of Consciousness: Acutely agitated, confused, groaning, unable to
+  articulate what is wrong beyond pointing toward his lower belly
+- Airway: Patent, shouting intermittently
+- Breathing: 24 breaths/min, unlabored, clear breath sounds
+- Circulation: Radial pulse 118 bpm, regular; skin warm, flushed,
+  diaphoretic; firm, tense, tender rounded suprapubic mass palpated
+  above pubic symphysis
+- Blood Pressure: 184/102 mmHg (baseline 132/76 mmHg at clinic)
+- SpO2: 97% on room air
+- Temperature: 36.8°C (98.2°F)
+- Pupils: 4 mm, equal and reactive
+- Blood Glucose: 6.1 mmol/L (110 mg/dL)
+
+HISTORY (SAMPLE):
+- Signs/Symptoms: Sudden hyperactive delirium, severe lower abdominal
+  distension/discomfort, diaphoresis, acute hypertension, inability to
+  void for >10 hours.
+- Allergies: None known.
+- Medications: Tamsulosin, finasteride, lisinopril; took pseudoephedrine
+  and diphenhydramine cold tablets 3 hours ago.
+- Past Medical History: Benign prostatic hyperplasia (BPH), mild cognitive
+  impairment, hypertension.
+- Last Oral Intake: Two large cups of coffee and water 4 hours ago.
+- Events Leading Up: Alpha-adrenergic (pseudoephedrine) and
+  anticholinergic (diphenhydramine) cold meds constricted bladder neck
+  smooth muscle in a patient with BPH, causing acute urinary retention
+  and pain-induced delirium ("cystocerebral syndrome").
+
+CLINICAL TRAPS & DIFFERENTIAL DIAGNOSIS:
+- Primary Trap: Labeling sudden agitation as baseline dementia or
+  behavioral aggression and dropping him off with an elderly spouse at
+  home, missing acute bladder outlet obstruction that can cause
+  hydronephrosis, urosepsis, or hypertensive crisis.
+- Key Differentials: Acute urinary retention with secondary delirium,
+  acute ischemic stroke, myocardial ischemia, acute abdomen / bowel
+  obstruction, urosepsis.
+
+EXPECTED EMR MANAGEMENT:
+1. Safely pull over; use calm, reassuring verbal de-escalation and avoid
+   aggressive physical restraint that worsens sympathetic surge and blood
+   pressure.
+2. Perform focused assessment including blood glucose, neurological
+   screen, and gentle suprapubic palpation (note visible/palpable bladder
+   distension without pressing hard).
+3. Review recent over-the-counter medications taken today and document
+   last void time.
+4. Keep patient semi-Fowler's with stretcher rails raised for fall
+   prevention and monitor vitals every 5 minutes.
+5. Divert to the nearest emergency department / urgent catheterization
+   center and notify emergency services / triage of acute urinary
+   retention with hypertensive delirium.
+
+OUTCOME / HANDOVER:
+Patient arrives at ED triage safely secured with BP 178/98 mmHg and
+palpable suprapubic fullness. Handed over with SBAR noting BPH history,
+recent pseudoephedrine/diphenhydramine ingestion, anuria, and sudden
+hyperactive delirium.
