@@ -1,0 +1,53 @@
+SCENARIO ID: EMR-EVENT-66
+TITLE: Las Vegas Convention Center - Exhibitor Collapses in Booth 412
+SETTING: Las Vegas Convention Center main exhibit hall, Las Vegas, NV
+(October afternoon, 14:30, 21°C (70°F) indoors, 31°C (88°F) outside;
+you are the solo standby EMT/EMR at the North Hall first aid station
+with trauma bag, O2, suction, BGL meter, BP cuff, AED, and blankets;
+municipal ALS ambulance is 9 minutes away through convention traffic)
+RESPONDER ROLE: Solo Event Standby Emergency Medical Responder
+
+DISPATCH / INITIAL SCENE ALERT:
+At 14:30 during a massive tech trade show at the Las Vegas Convention
+Center, hall security calls you to Booth 412 where a 58-year-old male
+exhibitor collapsed on the carpet after standing all morning. Security
+says, "He's been drinking energy drinks and skipping meals—probably just
+locked his knees." He is pale, groaning, and holding his upper belly.
+What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS & SAFETY: **CROWDED EXHIBIT AISLES & DIAGNOSTIC BIAS:**
+  Assign convention security to clear a stretcher lane through crowded
+  booths; do NOT fall for the "locked knees / dehydration" anchor—he is
+  in **hemorrhagic shock from an acute upper GI bleed**!
+- MECHANISM & INJURIES: Acute **upper gastrointestinal hemorrhage**
+  (bleeding peptic ulcer triggered by heavy daily ibuprofen use for knee
+  pain + stress/caffeine).
+  * Hidden Pathology: High-volume **upper GI bleed** with melena (black
+    tarry stool reported earlier in restroom), epigastric tenderness,
+    orthostatic collapse, and impending hematemesis (coffee-ground/dark
+    blood emesis).
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED):
+  * 0:00–3:00 min: Drowsy, pale, diaphoretic (GCS 14: E3 V5 M6); Airway
+    patent initially but nauseous; RR 24/min; SpO2 94% on room air; HR
+    134 bpm (weak, thready radial); BP 88/54 mmHg; Abdomen soft with
+    epigastric tenderness; Skin cool, pale, clammy; Temp 36.5°C (97.7°F);
+    BGL 118 mg/dL (6.6 mmol/L).
+  * Progression: At 4:30 min, he retches and vomits ~350 mL of dark
+    coffee-ground/maroon blood—requiring immediate lateral recovery
+    positioning and suction to prevent fatal aspiration!
+- CRITICAL ALBERTA/GLOBAL EMR INTERVENTIONS:
+  1. **Airway readiness & keep supine:** Keep patient flat/supine (or
+     left lateral recovery if nauseous), prep **portable suction** at
+     head immediately, and call **emergency services ALS**.
+  2. **Oxygenation, shock care & NPO:** Apply high-flow O2 15 L/min via
+     NRB, keep NPO (NO water or oral meds!), cover with blankets to
+     prevent hypothermia, and uncover NSAID/melena history via SAMPLE.
+  3. **Manage hematemesis & ALS handover:** Roll onto left side and
+     suction mouth/oropharynx when vomiting starts; monitor vitals q3min
+     and deliver **ATMIST/SBAR handover**.
+- REAL-WORLD CLINICAL CONNECTION (FOR DEBRIEF ONLY):
+  * Trade-show exhibitors routinely rely on NSAIDs and caffeine during
+    multi-day conventions; syncope with pallor and tachycardia signals
+    occult GI bleeding rather than simple fatigue.
+
