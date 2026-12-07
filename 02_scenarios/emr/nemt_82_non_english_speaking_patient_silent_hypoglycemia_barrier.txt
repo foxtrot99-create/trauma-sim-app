@@ -1,0 +1,70 @@
+SCENARIO ID: nemt_82
+TITLE: Language Barrier Transfer - Silent Hypoglycemia vs. Confusion
+TRACK: NEMT / Medical Transfer (EMR)
+DIFFICULTY: Intermediate
+
+DISPATCH / INITIAL SCENE:
+You are transferring a 72-year-old Mandarin-speaking male who speaks no
+English from a fasting outpatient lab appointment back to his daughter's
+home. Ten minutes into the drive, he stops nodding, stares blankly,
+sweats lightly, and repeatedly gestures toward his stomach while speaking
+rapidly in Mandarin.
+
+INITIAL ASSESSMENT & VITALS:
+- Level of Consciousness: Awake but drowsy, diaphoretic, mildly irritable
+  when touched, unable to follow English commands
+- Airway: Patent, intact gag and swallow reflex
+- Breathing: 20 breaths/min, unlabored, clear breath sounds
+- Circulation: Radial pulse 112 bpm, regular; skin cool, pale, and
+  clammy on forehead and palms
+- Blood Pressure: 152/88 mmHg
+- SpO2: 97% on room air
+- Temperature: 36.2°C (97.2°F)
+- Pupils: 4 mm, equal and reactive
+- Blood Glucose: 2.3 mmol/L (41 mg/dL)
+
+HISTORY (SAMPLE):
+- Signs/Symptoms: Diaphoresis, drowsiness, irritability, gesturing to
+  epigastrium, trembling hands.
+- Allergies: Unknown until interpreter/family contacted (none listed on
+  transfer form).
+- Medications: Insulin glargine and pre-meal insulin lispro (found on
+  clinic discharge summary translated via medical interpreter line).
+- Past Medical History: Type 2 diabetes, hypertension.
+- Last Oral Intake: Fasted since 22:00 last night for morning bloodwork;
+  took his usual morning insulin dose at home before leaving without
+  eating afterward.
+- Events Leading Up: Took morning rapid-acting insulin while fasting for
+  lab work and was discharged without a post-draw meal.
+
+CLINICAL TRAPS & DIFFERENTIAL DIAGNOSIS:
+- Primary Trap: Assuming blank staring, irritability, and lack of verbal
+  response are simply due to the language barrier or stubbornness, and
+  failing to check a point-of-care blood glucose before continuing the
+  drive.
+- Key Differentials: Severe acute hypoglycemia, acute ischemic stroke,
+  post-venipuncture vasovagal presyncope, dementia/delirium, acute
+  coronary syndrome.
+
+EXPECTED EMR MANAGEMENT:
+1. Pull over safely; perform a full primary survey and check capillary
+   blood glucose immediately whenever any patient shows altered behavior
+   or diaphoresis—regardless of language barrier.
+2. Connect via approved telephone/video medical interpreter service (or
+   call daughter on speakerphone) to explain care calmly in Mandarin and
+   confirm swallowing ability and allergies.
+3. Because the patient is conscious with an intact gag/swallow reflex,
+   administer 15–20 g of fast-acting oral glucose (glucose gel or juice
+   with straw) while seated upright.
+4. Recheck blood glucose and mental status in 15 minutes; once glucose
+   rises above 4.0 mmol/L (72 mg/dL), provide a complex carbohydrate/
+   protein snack if available.
+5. Contact medical control / receiving family (or transport to ED if
+   glucose fails to normalize or long-acting insulin overdose is
+   suspected) and relay full SBAR through interpreter.
+
+OUTCOME / HANDOVER:
+Fifteen minutes after 15 g oral glucose gel explained via Mandarin
+interpreter, blood glucose rises to 4.9 mmol/L (88 mg/dL), diaphoresis
+resolves, and patient smiles and speaks clearly. Safely handed over to
+daughter with translated discharge instructions and strict monitoring plan.
