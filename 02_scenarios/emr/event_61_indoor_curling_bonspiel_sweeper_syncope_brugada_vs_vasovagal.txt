@@ -1,0 +1,56 @@
+SCENARIO ID: EMR-EVENT-61
+TITLE: Community Curling Bonspiel - Sweeper Collapses on Sheet 3
+SETTING: Small-town curling club ice rink, Didsbury, AB (January
+afternoon, 14:20, 4°C (39°F) ice shed, 21°C (70°F) warm lobby; you are
+the solo standby EMR stationed at the rink lobby with trauma bag, O2,
+suction, BGL meter, BP cuff, ice cleats, AED, and blankets; ALS ambulance
+is 11 minutes away)
+RESPONDER ROLE: Solo Event Standby Emergency Medical Responder (Alberta EMR Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 14:20 during a weekend curling bonspiel, players bang on the viewing
+glass and shout for help on Sheet 3. A 33-year-old male lead sweeper
+finished hard sweeping a stone, looked dizzy, and collapsed flat onto
+the ice for ~15 seconds before waking up. When you walk out in ice
+cleats, he is sitting up on the ice sheet saying, "I'm fine, just got
+lightheaded, help me stand up." What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS & SAFETY: **SLICK ICE SURFACE & SECONDARY FALL RISK:**
+  Wear ice cleats/grippers before stepping onto the sheet; bring blankets
+  underneath patient immediately to stop conductive cold loss; NEVER let
+  a post-syncopal patient stand up prematurely!
+- MECHANISM & INJURIES: **Exertional cardiac syncope (suspected
+  arrhythmogenic / Brugada / HCM syncope)**—**DIFFERENTIAL TRAP:** looks
+  like simple benign vasovagal dehydration after strenuous sweeping,
+  until SAMPLE history reveals his older brother died suddenly at age
+  36 while playing hockey and the patient had brief palpitations prior
+  to blacking out!
+  * Hidden Pathology: High-risk **cardiac syncope** with transient
+    ventricular arrhythmia; minor occipital scalp bump from falling
+    backward onto ice (C-spine nontender, no midline pain).
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED):
+  * 0:00–3:00 min: Alert, oriented x4 (GCS 15), slightly pale; Airway
+    patent; RR 18/min; SpO2 97% on room air; HR 104 bpm (occasional
+    skipped beat/PVC on radial palpation); BP 102/64 mmHg supine; Skin
+    cool, mildly diaphoretic; Temp 36.4°C (97.5°F); BGL 98 mg/dL (5.4
+    mmol/L).
+  * Progression: If stood upright, BP drops to 78/46 mmHg with recurrent
+    presyncope; if kept supine/semi-reclined with AED pads nearby and
+    transported via ALS for 12-lead ECG, he remains stable.
+- CRITICAL ALBERTA EMR INTERVENTIONS:
+  1. **Ice safety, thermal barrier & keep supine:** Don ice cleats,
+     place blanket barrier under patient on ice (or slide carefully on
+     scoop/blanket to warm lobby—do NOT walk him), and keep supine.
+  2. **Uncover cardiac syncope red flags:** Perform XABCDE, check C-spine
+     and occiput, check BGL, and ask targeted SAMPLE questions (exertional
+     onset, palpitations, family history of sudden cardiac death).
+  3. **AED readiness & ALS 12-lead transport:** Have AED staged beside
+     patient, apply O2 only if SpO2 <94%, call **emergency services ALS**
+     for 12-lead ECG and hospital workup (strongly advise against
+     refusal), and give **ATMIST/SBAR handover**.
+- REAL-WORLD CLINICAL CONNECTION (FOR DEBRIEF ONLY):
+  * Syncope *during* peak physical exertion paired with a family history
+    of sudden unexplained death is a classic red flag for inherited
+    arrhythmias or hypertrophic cardiomyopathy, never simple dehydration.
+
