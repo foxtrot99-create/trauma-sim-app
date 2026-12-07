@@ -1,0 +1,66 @@
+SCENARIO ID: nemt_73
+TITLE: Clinic Transfer - Acute Mesenteric Ischemia vs. Indigestion
+TRACK: NEMT / Medical Transfer (EMR)
+DIFFICULTY: Advanced
+
+DISPATCH / INITIAL SCENE:
+You are transferring a 77-year-old female from a cardiology follow-up
+visit back to her assisted living apartment. Twenty minutes into the
+drive, she develops sudden, agonizing central abdominal pain and an
+urgent urge to have a bowel movement, writhing uncontrollably on the
+stretcher.
+
+INITIAL ASSESSMENT & VITALS:
+- Level of Consciousness: Alert, in extreme 10/10 distress, restless,
+  unable to find any comfortable position
+- Airway: Patent, moaning between sentences
+- Breathing: 26 breaths/min, rapid, clear lung sounds
+- Circulation: Radial pulse 136 bpm, irregularly irregular (untreated
+  atrial fibrillation); skin pale, cold, and clammy; abdomen is soft and
+  non-tender to light palpation despite severe subjective pain
+- Blood Pressure: 148/88 mmHg initially, trending down to 104/62 mmHg
+- SpO2: 95% on room air
+- Temperature: 36.7°C (98.1°F)
+- Pupils: 4 mm, equal and reactive
+- Blood Glucose: 6.9 mmol/L (124 mg/dL)
+
+HISTORY (SAMPLE):
+- Signs/Symptoms: Sudden, severe periumbilical abdominal pain "out of
+  proportion to physical exam," nausea, forceful bowel urgency.
+- Allergies: Penicillin.
+- Medications: Diltiazem, aspirin 81 mg (stopped blood thinners 2 weeks
+  ago prior to dental extraction and never restarted), simvastatin.
+- Past Medical History: Chronic atrial fibrillation, peripheral vascular
+  disease, hypertension.
+- Last Oral Intake: Tea and soup 2 hours ago.
+- Events Leading Up: Arterial embolus from left atrium occluded the
+  superior mesenteric artery (SMA), causing acute bowel ischemia.
+
+CLINICAL TRAPS & DIFFERENTIAL DIAGNOSIS:
+- Primary Trap: Being falsely reassured by a soft, non-rigid abdomen on
+  palpation and assuming severe pain is trapped gas or constipation—
+  missing "pain out of proportion to physical exam," the classic hallmark
+  of acute mesenteric ischemia before bowel necrosis sets in.
+- Key Differentials: Acute mesenteric ischemia (SMA embolism), ruptured
+  abdominal aortic aneurysm (AAA), acute pancreatitis, bowel obstruction,
+  inferior myocardial infarction.
+
+EXPECTED EMR MANAGEMENT:
+1. Pull over safely; keep patient strictly NPO (nothing by mouth—do not
+   offer water, antacids, or food) and allow position of comfort.
+2. Administer high-flow oxygen via non-rebreather mask to optimize tissue
+   oxygenation and monitor vitals every 3–5 minutes for rapid shock
+   progression.
+3. Palpate abdomen gently (do not press deeply, especially if AAA is on
+   the differential) and document the stark discrepancy between 10/10
+   pain and a soft abdomen.
+4. Note irregular pulse and recently discontinued anticoagulation in
+   medication history.
+5. Upgrade immediately to emergent red-lights transport to a surgical/ED
+   center and request ALS intercept via emergency services.
+
+OUTCOME / HANDOVER:
+Patient remains conscious in severe pain with BP falling to 98/58 mmHg
+and irregular HR 140 bpm upon arrival at ED triage. Handed over directly
+to acute surgical/ED team with SBAR highlighting atrial fibrillation,
+stopped anticoagulation, and severe pain with a soft abdomen.
