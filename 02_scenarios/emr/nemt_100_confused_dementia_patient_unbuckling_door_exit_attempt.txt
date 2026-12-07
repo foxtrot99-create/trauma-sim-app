@@ -1,0 +1,67 @@
+SCENARIO ID: nemt_100
+TITLE: Memory Care Transfer - Seatbelt Unbuckling & Moving Door Exit Attempt
+TRACK: NEMT / Medical Transfer (EMR)
+DIFFICULTY: Intermediate
+
+DISPATCH / INITIAL SCENE:
+You are transferring a 79-year-old male with advanced vascular dementia
+from a dental clinic back to his secured memory care facility. While
+stopped at a busy multi-lane intersection red light, you hear his seatbelt
+click open and see him lunging toward the side sliding door handle,
+shouting, "I have to get to work right now!"
+
+INITIAL ASSESSMENT & VITALS:
+- Level of Consciousness: Alert, acutely disoriented to time and place,
+  agitated, goal-directed toward exiting ("exit-seeking" behavior)
+- Airway: Patent, clear loud speech
+- Breathing: 22 breaths/min, unlabored, clear breath sounds
+- Circulation: Radial pulse 102 bpm, regular; skin warm and dry; no
+  physical injury
+- Blood Pressure: 146/86 mmHg
+- SpO2: 97% on room air
+- Temperature: 36.7°C (98.1°F)
+- Pupils: 3 mm, equal and reactive
+- Blood Glucose: 5.8 mmol/L (104 mg/dL)
+
+HISTORY (SAMPLE):
+- Signs/Symptoms: Restlessness, time-shifting confusion (believing he is
+  late for his old factory job), attempting to exit into active traffic;
+  denies pain, dyspnea, or dizziness.
+- Allergies: None known.
+- Medications: Donepezil, memantine, aspirin 81 mg, amlodipine.
+- Past Medical History: Vascular dementia with exit-seeking wandering
+  tendency, hypertension.
+- Last Oral Intake: Lunch 2 hours ago.
+- Events Leading Up: Unfamiliar dental clinic stimulation plus traffic
+  noise triggered afternoon exit-seeking agitation during transit.
+
+CLINICAL TRAPS & DIFFERENTIAL DIAGNOSIS:
+- Primary Trap: Leaving the vehicle in Drive while reaching back to
+  wrestle with the seatbelt, yelling "You're retired, sit down!" (triggers
+  defensive combativeness), or failing to verify child-safety door locks
+  and seat positioning before departure.
+- Key Differentials: Dementia-related exit-seeking agitation, acute
+  hypoglycemia, acute urinary retention/pain discomfort, hypoxia,
+  post-dental anesthetic delirium.
+
+EXPECTED EMR MANAGEMENT:
+1. Keep your foot firmly on the brake, verify child-safety door locks are
+   engaged, and pull safely out of the intersection into the nearest
+   quiet parking lot or safe curb before leaving the driver's seat.
+2. Put the vehicle in Park with parking brake set; approach calmly from
+   the front-side in full view with open, non-threatening posture.
+3. Use validation and redirection rather than confrontation ("I know
+   you're a hard worker—let's get buckled in safely first so we don't get
+   a ticket, and I'll take care of the schedule").
+4. Check basic comfort triggers (bladder urgency, thirst, seatbelt pinch,
+   temperature) and screen vitals/glucose if agitation is sudden or out of
+   character.
+5. Notify dispatch if a second attendant or seatbelt buckle guard is
+   needed for safe completion, and deliver the patient directly into the
+   hands of secured memory care staff.
+
+OUTCOME / HANDOVER:
+In a quiet parking lot, calm validation de-escalates the patient within
+3 minutes; he willingly re-buckles his seatbelt and chats about his old
+job for the final 6 minutes. Handed over safely inside the locked memory
+care unit with incident documented for future transport planning.
