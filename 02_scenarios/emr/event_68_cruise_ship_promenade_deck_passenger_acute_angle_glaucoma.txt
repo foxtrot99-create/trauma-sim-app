@@ -1,0 +1,58 @@
+SCENARIO ID: EMR-EVENT-68
+TITLE: Cruise Ship Promenade Deck - Sudden Severe Eye Pain & Vomiting
+SETTING: Ocean cruise ship Deck 7 promenade & ship medical clinic corridor,
+at sea off Pacific coast (Evening, 20:15, 18°C (64°F), calm seas; you
+are the solo standby EMR/medical responder paged to Deck 7 with jump kit,
+O2, suction, emesis bags, BP cuff, BGL meter, and penlight; ship's
+physician/nurse team is 7 minutes away from forward crew deck)
+RESPONDER ROLE: Solo Event Standby Emergency Medical Responder
+
+DISPATCH / INITIAL SCENE ALERT:
+At 20:15, bridge security pages you to Deck 7 outside the ship's dark
+theatre where a 66-year-old female passenger is kneeling against the
+railing, vomiting into a bag and clutching the right side of her head.
+Her husband says she watched a movie in the dark theatre, came out
+complaining of rainbow halos around the deck lights, and suddenly got a
+blinding right eye headache. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS & SAFETY: **OPEN SHIP RAILING & EMESIS SLIP HAZARD:**
+  Immediately move patient away from the open promenade railing into a
+  sheltered seating alcove; provide emesis bag and don gloves.
+- MECHANISM & INJURIES: **Acute Angle-Closure Glaucoma** triggered by
+  pupillary dilation in a dark theatre—**DIFFERENTIAL TRAP:** severe
+  headache, nausea/vomiting, and elevated BP closely mimic an **acute
+  subarachnoid hemorrhage / hypertensive stroke** or seasickness!
+  * Hidden Pathology: Sight-threatening **acute angle-closure glaucoma**
+    of the right eye (steamy/cloudy cornea, mid-dilated 6 mm non-reactive
+    right pupil, intense conjunctival redness, rock-hard globe tenderness,
+    halos around lights).
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED):
+  * 0:00–3:00 min: Alert, in agonizing 10/10 right eye/frontal pain,
+    retching (GCS 15); Airway patent; RR 20/min; SpO2 98% on room air;
+    HR 112 bpm; **BP 176/98 mmHg** (pain-driven); Right eye: **diffuse
+    red sclera, hazy cornea, mid-dilated (6 mm) fixed pupil**; Left
+    pupil 3 mm reactive; Neuro: no facial droop, normal limb strength;
+    Temp 36.8°C (98.2°F); BGL 104 mg/dL (5.8 mmol/L).
+  * Progression: Permanent optic nerve blindness occurs within hours if
+    missed as "seasickness" or given anticholinergic motion-sickness
+    meds (which dilate pupils further and worsen the crisis!).
+- CRITICAL EMR INTERVENTIONS:
+  1. **Scene safety & red-flag recognition:** Move away from deck rail;
+     recognize classic triad of **acute eye pain + halos + fixed mid-
+     dilated pupil**; alert ship's medical team / **emergency services**
+     for urgent ophthalmologic pressure-lowering care.
+  2. **Positioning & neuro/BGL screen:** Keep head elevated 30° (reduces
+     intraocular pressure slightly—do NOT lay flat!), provide emesis
+     bags, perform FAST neuro exam and BGL check to rule out stroke/
+     hypoglycemia, and **do NOT press on the eye or give motion-sickness
+     patches/pills**.
+  3. **Calm reassurance & handover:** Dim bright overhead lights to ease
+     photophobia, monitor vitals, and deliver structured **ATMIST/SBAR
+     handover** to arriving medical staff.
+- REAL-WORLD CLINICAL CONNECTION (FOR DEBRIEF ONLY):
+  * Darkened theatres and cruise ship cinemas are classic triggers for
+    acute angle-closure glaucoma; mistaking it for seasickness and
+    giving scopolamine/dimenhydrinate dilates the pupil and accelerates
+    irreversible blindness.
+
