@@ -176,6 +176,6 @@ else:
         )
     else:
         st.components.v1.html(
-            f"<script>setTimeout(()=>{{const m=window.parent.document.querySelector('section.main')||window.parent.document.querySelector('[data-testid="stAppViewContainer"]');if(m)m.scrollTo({{top:m.scrollHeight,behavior:'smooth'}});}},150);</script><!--{len(st.session_state.msgs)}-->",
+            f"<script>setTimeout(()=>{{const m=window.parent.document.querySelector('section.main')||window.parent.document.querySelector("[data-testid='stAppViewContainer']");if(m)m.scrollTo({{top:m.scrollHeight,behavior:'smooth'}});}},150);</script><!--{len(st.session_state.msgs)}-->",
             height=0,
         )
