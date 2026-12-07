@@ -1,0 +1,52 @@
+SCENARIO ID: EMR-EVENT-58
+TITLE: Food Truck Alley - Deep Fryer & Propane Flash Fire Burn
+SETTING: Outdoor summer food truck festival grounds, Red Deer, AB (July
+evening, 18:45, 24°C (75°F), sunny; you are the solo standby EMR at the
+central medical tent 80 m away with trauma bag, O2, suction, sterile burn
+sheets, saline, SpO2, BP cuff, and AED; ALS ambulance is 10 minutes away)
+RESPONDER ROLE: Solo Event Standby Emergency Medical Responder (Alberta EMR Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 18:45, a loud *whump* and plume of black smoke erupt from a food
+truck's service window. Seconds later, a 28-year-old female line cook
+runs out of the truck screaming, holding her blistered forearms and
+coughing hoarsely with singed eyebrows and soot around her nostrils.
+What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS & SAFETY: **ACTIVE PROPANE & HOT OIL HAZARD:**
+  Direct bystanders back 50 m and alert event fire safety to shut off
+  the food truck's propane tank and power; never approach an unvented
+  or burning propane cylinder.
+- MECHANISM & INJURIES: Enclosed-space propane/grease flash explosion.
+  * Hidden Pathology: **Acute thermal airway inhalation injury** (singed
+    nasal hairs, facial soot, hoarse voice, early inspiratory stridor—
+    airway swelling will rapidly occlude the glottis!) PLUS partial-
+    thickness (2nd-degree) burns to face, neck, and bilateral forearms
+    (~14% TBSA).
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED):
+  * 0:00–3:00 min: Alert, agitated, in severe pain (GCS 15); Airway:
+    soot in nares/oropharynx, singed eyebrows, **raspy/hoarse voice**,
+    audible expiratory wheeze; RR 28/min; SpO2 94% on room air; HR 134
+    bpm; BP 138/86 mmHg; Burns: blistering erythema on both forearms,
+    neck, and lower face; Temp 37.2°C (99.0°F).
+  * Progression: By 6:00 min, progressive laryngeal edema causes high-
+    pitched **inspiratory stridor**, inability to swallow saliva, and
+    SpO2 drops to 88%—requiring immediate ALS rapid-sequence intubation!
+- CRITICAL ALBERTA EMR INTERVENTIONS:
+  1. **Scene safety & immediate ALS activation:** Keep clear of food
+     truck propane tank; call **emergency services ALS** immediately
+     explicitly flagging **airway inhalation burn** for early intubation.
+  2. **Airway priority & high-flow O2:** Seat upright in position of
+     comfort, administer **high-flow humidified/dry O2 15 L/min via NRB**,
+     have suction ready for secretions, and remove watches/rings from
+     burned wrists/fingers before swelling traps them.
+  3. **Burn dressing & hypothermia prevention:** Briefly cool minor
+     active heat (<1–2 min cool clean water, never ice!), cover burns
+     loosely with **dry sterile burn sheets**, keep patient warm, and
+     deliver **ATMIST/SBAR patch** to arriving ALS.
+- REAL-WORLD CLINICAL CONNECTION (FOR DEBRIEF ONLY):
+  * In enclosed food-truck flash fires, external burns often look
+    moderate while occult supraglottic edema silently closes the airway
+    within 10–15 minutes.
+
