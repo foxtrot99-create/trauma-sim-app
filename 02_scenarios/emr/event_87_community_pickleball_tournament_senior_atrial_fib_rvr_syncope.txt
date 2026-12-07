@@ -1,0 +1,55 @@
+SCENARIO ID: EMR-EVENT-87
+TITLE: Senior Pickleball Classic - Player Dizzy With Racing Fluttering Pulse
+SETTING: Municipal recreation centre indoor pickleball courts (October
+morning, 10:45, 21°C (70°F); you are the solo event standby EMR/EMT at
+the courtside first aid table with trauma bag, O2, suction, BP cuff,
+BGL meter, aspirin, AED, and blankets; ALS ambulance is 8 minutes away)
+RESPONDER ROLE: Solo Event Standby Emergency Medical Responder / EMT
+
+DISPATCH / INITIAL SCENE ALERT:
+At 10:45 during a doubles match at a senior pickleball tournament, a
+69-year-old female stops mid-rally, grabs the net post, and says her
+heart is "flopping around like a fish in my chest" and the room is
+spinning. Volunteers seat her on a bench courtside as you arrive with
+your jump kit. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS & SAFETY: **COURT FALL RISK & HEMODYNAMIC INSTABILITY:**
+  Keep other courts paused nearby so stray balls don't strike the patient;
+  lay her semi-recumbent/supine immediately so she does not faint off
+  the bench and suffer a head injury; stage **AED pads** beside her.
+- MECHANISM & INJURIES: **Acute-Onset Atrial Fibrillation with Rapid
+  Ventricular Response (AFib RVR)** causing reduced cardiac output,
+  presyncope, and mild chest pressure.
+  * Hidden Pathology: Uncontrolled **tachyarrhythmia (HR ~176 bpm,
+    irregularly irregular)** with borderline hypotension (BP 92/58 mmHg)—
+    requiring urgent ALS 12-lead ECG and rate/rhythm control!
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED):
+  * 0:00–3:00 min: Alert, lightheaded, anxious (GCS 15), reporting chest
+    fluttering (3/10 pressure) and dizziness; Airway patent; RR 24/min;
+    SpO2 94% on room air; **HR 176 bpm (rapid, irregularly irregular
+    radial pulse—apical rate even faster)**; **BP 92/58 mmHg**; Skin
+    pale, cool, mildly diaphoretic; Temp 36.8°C (98.2°F); BGL 108 mg/dL
+    (6.0 mmol/L).
+  * Progression: If allowed to stand up or walk to the lobby, BP plunges
+    to 74/44 mmHg with syncope; keeping her supine/semi-reclined with
+    O2 stabilizes perfusion until ALS arrives.
+- CRITICAL EMR / EMT INTERVENTIONS:
+  1. **Prevent syncopal fall & immediate ALS activation:** Assist patient
+     from narrow bench onto flat mat/cot in semi-recumbent or supine
+     position; stage **AED pads** nearby; call **emergency services ALS**
+     immediately for 12-lead ECG and arrhythmia management.
+  2. **Focused cardiac assessment & oxygenation:** Check radial/carotid
+     pulse rate and rhythm (noting irregularly irregular tachycardia),
+     check bilateral BP, check BGL, and apply **O2 via NRB/nasal cannula**
+     to maintain SpO2 ≥94–96% (avoiding Valsalva/carotid massage without
+     ALS ECG monitoring!).
+  3. **SAMPLE history & ALS handover:** Gather cardiac/anticoagulant
+     history (she takes metoprolol and missed her morning dose), monitor
+     vitals q3min, and deliver **ATMIST/SBAR handover**.
+- REAL-WORLD CLINICAL CONNECTION (FOR DEBRIEF ONLY):
+  * Sudden-onset atrial fibrillation with rapid ventricular response
+    commonly presents during recreational sports in older adults; rapid
+    ventricular rates shorten filling time and cause hypotension and
+    syncope.
+
