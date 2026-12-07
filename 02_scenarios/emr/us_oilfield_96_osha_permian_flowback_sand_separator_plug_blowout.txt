@@ -1,0 +1,24 @@
+SCENARIO ID: US-IND-96
+TITLE: Permian Flowback Spread - Plugged Sand Separator Choke Manifold Rupture
+SETTING: Multi-well hydraulic fracturing flowback pad near Big Spring, Texas (August afternoon, 100°F / 38°C, gusty wind; you are an industrial standby EMT-Basic stationed in a medic truck 70 yards upwind; county ALS ambulance is 24 minutes out; Air Medical helicopter dispatch available)
+RESPONDER ROLE: Industrial Standby EMT-Basic (NREMT Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 15:40 during initial post-frac well flowback at 4,800 PSI, heavy proppant sand erodes and ruptures a 2-inch choke manifold elbow on the sand separator skid. A high-velocity jet of frac sand, well fluid, and steel shrapnel blasts across the flowback catwalk, striking a 28-year-old flowback hand in the neck, right shoulder, and chest. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: Uncontrolled high-pressure wellhead flowback + flammable natural gas / H2S vapor plume + abrasive sandblasting jet + 100°F (38°C) extreme heat (must confirm Flowback Supervisor closes hydraulic master/wing valves on the Christmas tree and verifies zero H2S/LEL before approaching skid).
+- MECHANISM & INJURIES: High-pressure abrasive sand-jet and shrapnel impact to right lateral neck, clavicle, and upper thorax.
+  * Hidden Pathology: **Penetrating right-sided neck laceration with brisk venous/arterial bleeding and air-embolism risk**, **right-sided sucking/open chest wound**, and **blast tympanic membrane rupture**.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Alert, terrified, gasping for air (GCS 14 — E4 V4 M6); **bright/dark blood bubbling from a 3 cm right neck laceration** plus sucking air from a 3 cm wound below right clavicle; RR 32/min, shallow; SpO2 83% on room air; HR 144 bpm (weak thready radial); BP 78/44 mmHg; Lung sounds: **absent on right side**, clear on left; Skin cold, pale, diaphoretic.
+  * Progression: Rapid **exsanguination + venous air embolism + tension pneumothorax**—if **occlusive dressing + direct pressure on neck wound (NEVER circumferential neck wrap!)**, **vented chest seal on right thorax**, **15 LPM O2 (NRB)**, and **Air Medical helicopter** launch are delayed past 5 minutes, BP drops to 52/28 mmHg and patient arrests at 8:00 min.
+- CRITICAL EMT-BASIC INTERVENTIONS:
+  1. **Scene safety & Air Medical FIRST:** Confirm wellhead master valve shut-in and zero H2S/LEL with Flowback Supervisor; immediately call emergency services for **Air Medical helicopter + ALS** (needs emergent trauma surgery).
+  2. **Immediate X (Neck & Chest Wound Control):** Place patient supine/left-lateral tilt (reduces venous air embolism risk from open neck vein); cover right neck laceration immediately with an **occlusive dressing + firm, targeted one-sided direct pressure** (NEVER wrap tape or bandages circumferentially around the neck!); apply a **commercial vented chest seal** over the right subclavicular sucking chest wound during exhalation.
+  3. **Airway & Breathing:** Apply **15 LPM O2 via non-rebreather mask** immediately; monitor airway closely for expanding neck hematoma compressing the trachea and watch breath sounds/JVD for tension pneumothorax (burp chest seal if needed).
+  4. **Shock Control & Handover:** Move inside air-conditioned medic truck, wrap in warm blanket to prevent lethal-triad hypothermia, monitor vitals every 3 minutes, and deliver concise **MIST/SBAR** to arriving flight paramedic crew.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: OSHA & NIOSH Oil & Gas Well Servicing Investigation — Flowback Sand Erosion Manifold Rupture (Permian Basin, Texas; aligned with OSHA/NIOSH Hydraulic Fracturing Flowback Safety Advisories).
+  * What Happened: High-velocity flowback sand eroded a standard-wall steel elbow on a choke manifold downstream of the wellhead, causing a sudden rupture that sprayed high-pressure sand, fluid, and metal fragments onto the flowback operator.
+  * Actual Outcome: The operator suffered fatal/critical cervical and thoracic penetrating trauma. OSHA mandated ultrasonic wall-thickness monitoring during sand flowback, sacrificial target tees instead of sharp elbows, and remote choke operation.
