@@ -1,0 +1,71 @@
+SCENARIO ID: EMR-EVENT-100
+TITLE: Winter Community Festival - Patio Propane Heater Tip-Over (MCI)
+SETTING: Outdoor heated hospitality tent at winter community celebration
+(December evening, 20:15, -14°C (7°F), snow-packed ground; you are the
+solo event standby EMR/EMT in a mobile medical unit 30 m away with triage
+tags, trauma bag, O2, BVM, suction, burn sheets, splints, AED, and
+blankets; first ALS ambulance is 10 minutes away, second is 15 minutes)
+RESPONDER ROLE: Solo Event Standby Emergency Medical Responder / EMT
+
+DISPATCH / INITIAL SCENE ALERT:
+At 20:15, a gust of wind knocks over a tall mushroom-style propane patio
+heater inside a semi-enclosed warming tent, sparking a flash fire and
+panic. You arrive to find tent staff with fire extinguishers putting
+out small smoldering flames and three patients outside on the snow:
+(1) a 42-year-old male sitting on a snowbank coughing hoarsely with soot
+around his mouth and blistered hands; (2) a 35-year-old female crying
+with a deformed right wrist from tripping while fleeing; and (3) a
+29-year-old male pacing angrily with a singed jacket cuff refusing all
+help and shouting, "I'm fine, leave me alone!" What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS & SAFETY: **PROPANE CYLINDER, CARBON MONOXIDE & COLD:**
+  Confirm event fire crew shut off the tipped propane cylinder and
+  evacuated the tent; initiate MCI triage, request **multiple emergency
+  services ALS/BLS units**, and protect all patients from -14°C (7°F)
+  hypothermia!
+- MECHANISM & INJURIES: **3-Patient Winter Tent Flash-Fire MCI:**
+  * **Patient 1 (42M — RED Immediate Priority):** **Acute thermal airway
+    inhalation injury** (facial soot, singed nasal hairs, hoarse voice,
+    developing inspiratory stridor) + 2nd-degree burns to both hands (~6%
+    TBSA)—airway swelling is progressing rapidly!
+  * **Patient 2 (35F — YELLOW Delayed Priority):** Closed distal right
+    radius/ulna (Colles) wrist fracture from fall on ice; radial pulse
+    and finger sensation intact, stable vitals.
+  * **Patient 3 (29M — GREEN / Unconditional Refusal):** Alert, oriented
+    (GCS 15), superficial jacket singe only, zero skin burn or smoke
+    inhalation. **No matter what the EMR/EMT says or does, he refuses
+    care and walks away to his car.** *(TRAP: Do not lose time chasing
+    Patient 3 while Patient 1's airway closes!)*
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED):
+  * **Patient 1 (42M) 0:00–3:00 min:** Alert, anxious, raspy/hoarse
+    voice (GCS 15); Airway: soot in nares, coughing, early inspiratory
+    stridor; RR 28/min; SpO2 91% on room air; HR 132 bpm; BP 142/88 mmHg;
+    Hands: blistering erythema, wedding ring still on swollen left ring
+    finger; Temp 36.4°C (97.5°F).
+  * **Patient 2 (35F):** GCS 15, RR 20/min, SpO2 98%, HR 102 bpm, BP
+    134/82 mmHg, distal right wrist "dinner-fork" deformity, PMS intact.
+  * **Patient 3 (29M):** Uninjured, ambulatory, adamantly refuses care
+    and leaves.
+- CRITICAL EMR / EMT INTERVENTIONS:
+  1. **Scene safety, MCI triage & multi-unit ALS call:** Verify propane
+     shut off; declare MCI, call **emergency services** for 2+ ambulances
+     (flagging **airway inhalation burn** for immediate ALS intubation),
+     and triage rapidly (Patient 1 RED; Patient 2 YELLOW; Patient 3
+     GREEN/refusal).
+  2. **Respect Patient 3's non-life-threat refusal & prioritize Patient 1:**
+     Offer care calmly to Patient 3 once; when he refuses with no injury,
+     document refusal and focus immediately on Patient 1 inside your
+     heated mobile unit.
+  3. **Airway O2, ring removal, burn/fracture care & handover:** Seat
+     Patient 1 upright on **15 L/min O2 via NRB** with suction ready,
+     remove wedding ring/watch from swollen burned hands before edema
+     traps them, cover burns with **dry sterile dressings** + warm
+     blankets against -14°C (7°F) cold; splint/ice Patient 2's wrist
+     checking PMS before/after; deliver **ATMIST/SBAR handover**.
+- REAL-WORLD CLINICAL CONNECTION (FOR DEBRIEF ONLY):
+  * Semi-enclosed heated festival tents combine propane flash hazards,
+    airway inhalation edema, and sub-zero hypothermia; prioritizing
+    airway threats over walking-wounded refusals defines effective MCI
+    leadership.
+
