@@ -1,0 +1,62 @@
+SCENARIO ID: nemt_53
+TITLE: Orthopedic Discharge - Fat Embolism Syndrome vs. Post-Op Panic
+TRACK: NEMT / Medical Transfer (EMR)
+DIFFICULTY: Advanced
+
+DISPATCH / INITIAL SCENE:
+You are transferring a 29-year-old male from a surgical ward to a rehab
+center 36 hours after intramedullary nailing of a closed right femur
+fracture sustained in a motorcycle crash. Halfway through the 45-minute
+transfer, he becomes abruptly restless, confused, and short of breath.
+
+INITIAL ASSESSMENT & VITALS:
+- Level of Consciousness: Agitated, disoriented to place, pulling at
+  his seatbelt and nasal cannula
+- Airway: Patent, rapid tachypneic speech
+- Breathing: 30 breaths/min, labored, fine crackles at lung bases
+- Circulation: Radial pulse 132 bpm, regular; pinpoint non-blanching
+  red/purple petechial rash noted across upper chest, neck, and
+  axillae
+- Blood Pressure: 118/72 mmHg
+- SpO2: 86% on room air (drops from 95% at pickup)
+- Temperature: 38.4°C (101.1°F)
+- Pupils: 4 mm, equal and reactive
+- Blood Glucose: 6.1 mmol/L (110 mg/dL)
+
+HISTORY (SAMPLE):
+- Signs/Symptoms: Sudden air hunger, racing heart, confusion, mild
+  right thigh surgical pain.
+- Allergies: No known drug allergies.
+- Medications: Enoxaparin (started post-op), acetaminophen, hydromorphone
+  (last dose 4 hours ago).
+- Past Medical History: Healthy prior to traumatic right femur shaft
+  fracture 2 days ago.
+- Last Oral Intake: Hospital lunch 2 hours ago.
+- Events Leading Up: Long-bone fracture repair 36 hours prior; acute
+  onset of neuro, respiratory, and dermatologic triad during transit.
+
+CLINICAL TRAPS & DIFFERENTIAL DIAGNOSIS:
+- Primary Trap: Attributing acute restlessness and tachypnea to pain,
+  opioid side effects, or anxiety, and missing the classic fat embolism
+  syndrome triad (hypoxia, neurological confusion, petechial rash).
+- Key Differentials: Fat embolism syndrome (FES), acute pulmonary
+  embolism (PE), opioid overdose/withdrawal, postoperative sepsis,
+  pneumonia.
+
+EXPECTED EMR MANAGEMENT:
+1. Pull over safely and immediately administer high-flow oxygen via
+   non-rebreather mask at 15 L/min to target SpO2 >= 94%.
+2. Position patient upright (high Fowler's) to ease work of breathing
+   while protecting the surgical right femur.
+3. Inspect upper torso, conjunctivae, and axillae to document the
+   characteristic petechial rash.
+4. Avoid excessive movement of the injured extremity; monitor closely
+   for worsening respiratory failure or decreased level of consciousness.
+5. Request emergent ALS intercept via emergency services and divert
+   immediately to the nearest acute care emergency department.
+
+OUTCOME / HANDOVER:
+SpO2 improves to 93% on 15 L/min non-rebreather oxygen; patient remains
+confused but follows simple commands. Handed over to trauma/ED team
+with SBAR report noting 36-hour post-femur repair, sudden hypoxia,
+confusion, and anterior chest petechiae.
