@@ -1,0 +1,24 @@
+SCENARIO ID: US-IND-71
+TITLE: Florida Industrial Gas Plant - Nitrous Oxide Pump Runaway Explosion
+SETTING: Specialty industrial gas manufacturing facility in Cantonment, Florida (August afternoon, 92°F / 33°C, high humidity; you are an industrial standby EMT-Basic contracted for plant turnaround coverage; Escambia County ALS ambulance and Air Medical dispatch are 10 minutes out; Pensacola trauma center is 22 minutes away)
+RESPONDER ROLE: Industrial Standby EMT-Basic (NREMT Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 16:15, a catastrophic explosion levels the nitrous oxide filling building, launching heavy steel pump fragments hundreds of yards across the plant yard and igniting secondary fires. A 34-year-old filling technician staggers out from behind a concrete blast wall with severe blast injuries, bleeding from a deep right thigh wound, and acute respiratory distress. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: Secondary pressurized gas cylinder projectiles + oxidizer-accelerated fires + collapsing steel roof trusses + 92°F (33°C) extreme heat stress (must stage upwind at designated cold zone triage rally point, confirm plant Emergency Shutdown and Fire/HazMat perimeter control before approaching casualty).
+- MECHANISM & INJURIES: High-pressure exothermic decomposition of nitrous oxide inside a dry-running transfer pump causing massive blast overpressure and shrapnel.
+  * Hidden Pathology: **Deep right thigh shrapnel laceration with brisk arterial hemorrhage**, **primary blast lung injury** with bilateral pulmonary contusions, and **blast tympanic membrane rupture**.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Alert, terrified, shouting loudly due to blast deafness (GCS 14 — E4 V4 M6); coughing blood-tinged sputum; RR 32/min, labored; SpO2 84% on room air; HR 142 bpm (weak thready radial); BP 78/44 mmHg; Lung sounds: diffuse coarse crackles bilaterally; Right thigh: bright red pulsatile bleeding soaking FR pants; Skin pale, cold, diaphoretic.
+  * Progression: Class III/IV hemorrhagic shock + acute blast lung hypoxia—if **high-and-tight windlass tourniquet** on right thigh, **15 LPM O2 (NRB)**, and rapid **ALS / Air Medical** transfer are delayed past 5 minutes, BP drops to 54/30 mmHg and patient arrests from exsanguination at 8:00 min.
+- CRITICAL EMT-BASIC INTERVENTIONS:
+  1. **Scene safety & upwind staging FIRST:** Hold at cold zone perimeter until Fire/HazMat confirms cylinder explosion hazard is contained; don PPE/double gloves/eye protection and call emergency services for **ALS + Air Medical helicopter**.
+  2. **Immediate X (Exsanguinating Hemorrhage):** Cut away FR coveralls over right thigh and apply a **windlass tourniquet high and tight** proximal to the shrapnel wound until all bleeding ceases; record exact application time.
+  3. **Airway, Breathing & Blast Ear Care:** Position semi-Fowler's (or spinal precautions if neck/back pain present), apply **15 LPM O2 via non-rebreather mask** immediately, keep suction ready for bloody sputum, and cover bleeding ear canals loosely with sterile gauze (do NOT pack inside ear canals).
+  4. **Shock Control & Handover:** Cover patient with clean sheet/blanket to prevent hypothermia despite 92°F ambient temperature, communicate face-to-face clearly, and deliver structured **MIST/SBAR** to arriving ALS/flight crew.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: CSB Investigation — Airgas Nitrous Oxide Explosion (Cantonment, Florida; August 28, 2016).
+  * What Happened: Gas bubbles entered a liquid nitrous oxide transfer pump, causing it to run dry, overheat, and trigger an explosive exothermic decomposition of nitrous oxide that destroyed the facility.
+  * Actual Outcome: One operator was killed and the filling building was leveled. The CSB issued safety recommendations on pump run-dry interlocks, conductivity monitoring, and explosion-resistant barrier walls.
