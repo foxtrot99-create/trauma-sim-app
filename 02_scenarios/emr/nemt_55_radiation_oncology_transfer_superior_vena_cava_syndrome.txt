@@ -1,0 +1,63 @@
+SCENARIO ID: nemt_55
+TITLE: Oncology Transfer - Superior Vena Cava Syndrome vs. Allergic Reaction
+TRACK: NEMT / Medical Transfer (EMR)
+DIFFICULTY: Intermediate
+
+DISPATCH / INITIAL SCENE:
+You are picking up a 62-year-old female from a radiation therapy clinic
+for return transfer to her home. You notice her face, neck, and right
+arm appear noticeably swollen and dusky red compared to her morning
+pickup, and she is visibly short of breath when lying back.
+
+INITIAL ASSESSMENT & VITALS:
+- Level of Consciousness: Alert, anxious, prefers sitting bolt upright
+- Airway: Patent, voice sounds slightly hoarse; no stridor
+- Breathing: 24 breaths/min, dyspneic when reclined, clear lung bases
+- Circulation: Radial pulse 112 bpm, regular; distended neck veins
+  (JVD) and prominent superficial veins across upper chest; non-pitting
+  facial and periorbital edema
+- Blood Pressure: 138/84 mmHg (measured on left arm)
+- SpO2: 91% on room air
+- Temperature: 36.7°C (98.1°F)
+- Pupils: 3 mm, equal and reactive
+- Blood Glucose: 6.4 mmol/L (115 mg/dL)
+
+HISTORY (SAMPLE):
+- Signs/Symptoms: Feeling of "fullness in the head," tightness around
+  her collar, shortness of breath, mild headache worsening when leaning
+  forward or lying flat.
+- Allergies: Iodinated contrast dye (rash only).
+- Medications: Dexamethasone, pantoprazole, acetaminophen.
+- Past Medical History: Right upper lobe small-cell lung cancer, newly
+  diagnosed 1 week ago.
+- Last Oral Intake: Crackers and apple juice 1 hour ago.
+- Events Leading Up: Completed second radiation treatment; progressive
+  tumor compression of the superior vena cava exacerbated by supine
+  positioning during treatment.
+
+CLINICAL TRAPS & DIFFERENTIAL DIAGNOSIS:
+- Primary Trap: Mistaking upper-body facial/neck swelling for acute
+  anaphylaxis and administering intramuscular epinephrine, which causes
+  dangerous tachycardia/hypertension without relieving mechanical SVC
+  obstruction—or laying the patient flat for transfer.
+- Key Differentials: Superior vena cava (SVC) syndrome, anaphylaxis /
+  angioedema, acute decompensated heart failure, pericardial tamponade.
+
+EXPECTED EMR MANAGEMENT:
+1. Keep patient strictly upright (high Fowler's 60–90 degrees) at all
+   times; NEVER place supine, which acutely worsens venous return and
+   airway/cerebral edema.
+2. Administer supplemental oxygen to maintain SpO2 >= 94% and monitor
+   closely for laryngeal edema or stridor.
+3. Obtain blood pressure on the less-swollen arm (left) and avoid tight
+   clothing, collars, or seatbelts compressing the neck/upper chest.
+4. Do NOT administer epinephrine in the absence of urticaria,
+   bronchospasm, or hypotension.
+5. Divert immediately to the emergency department / oncology acute care
+   and notify emergency services of suspected SVC obstruction.
+
+OUTCOME / HANDOVER:
+SpO2 improves to 95% on 4 L/min nasal cannula in high Fowler's position;
+airway remains patent without stridor. Handed over to ED resuscitation
+bay with SBAR detailing lung cancer history, acute facial/neck plethora,
+JVD, and positional dyspnea.
