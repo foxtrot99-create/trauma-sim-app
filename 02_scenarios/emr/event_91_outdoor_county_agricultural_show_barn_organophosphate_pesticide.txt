@@ -1,0 +1,56 @@
+SCENARIO ID: EMR-EVENT-91
+TITLE: County Agricultural Exhibition - Grounds Worker Sprayer Spill Crisis
+SETTING: Fairgrounds livestock maintenance shed & wash rack (August
+morning, 09:30, 22°C (72°F), sunny; you are the solo event standby
+EMR/EMT stationed 60 m away with trauma bag, O2, BVM, suction, water
+washdown hose nearby, BP cuff, AED, and blankets; ALS ambulance & hazmat
+are 12 minutes away)
+RESPONDER ROLE: Solo Event Standby Emergency Medical Responder / EMT
+
+DISPATCH / INITIAL SCENE ALERT:
+At 09:30, fairgrounds staff radio for help behind the livestock barn
+where a 44-year-old male maintenance worker was mixing insecticide to
+spray stall flies when a pressurized tank hose burst, drenching his
+shirt and chest. You find him kneeling by the wash rack drooling
+heavily, wheezing, tearing up, and vomiting. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS & SAFETY: **SECONDARY CONTAMINATION HAZMAT HAZARD:**
+  Do NOT touch the soaked clothing or skin with bare hands or standard
+  porous exam gloves alone—organophosphate pesticides absorb through
+  skin and can poison the responder! Stay upwind, don double nitrile
+  gloves/eye protection/gown, and initiate **immediate gross water
+  decontamination** before close contact!
+- MECHANISM & INJURIES: **Acute Organophosphate Cholinergic Toxicity**
+  (SLUDGEM / DUMBBELLS toxidrome) via dermal and inhalation absorption.
+  * Hidden Pathology: Severe cholinergic crisis—pinpoint pupils (miosis),
+    profuse bronchorrhea (copious watery airway secretions), bronchospasm,
+    bradycardia, salivation, lacrimation, vomiting, and muscle fasciculations.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED):
+  * 0:00–3:00 min: Alert, agitated, confused (GCS 14: E4 V4 M6); Airway
+    flooded with profuse frothy saliva/bronchial secretions; RR 28/min
+    (wet wheezes/rhonchi); **SpO2 87% on room air**; **HR 50 bpm
+    (bradycardic)**; BP 94/58 mmHg; Pupils **1 mm pinpoint**; Skin
+    drenched in sweat and oily chemical residue, visible muscle twitching
+    in shoulders; Temp 36.7°C (98.1°F).
+  * Progression: Without immediate clothing removal + copious water wash
+    and aggressive suctioning/oxygenation, bronchorrhea drowns the
+    airway and SpO2 plunges to 74% by 5:00 min!
+- CRITICAL EMR / EMT INTERVENTIONS:
+  1. **Upwind approach, PPE & immediate gross decontamination:** Stay
+     upwind; don full splash PPE/double nitrile gloves; have patient
+     strip off all contaminated clothes (bagging them) and flush skin
+     copiously with low-pressure water from the nearby wash hose for
+     5–10 minutes; call **emergency services ALS + HazMat** immediately.
+  2. **Aggressive airway suctioning & high-flow O2:** Suction copious
+     oral/airway secretions frequently, place in semi-Fowler's/lateral
+     position to drain secretions, and apply **15 L/min O2 via NRB**
+     (prepare BVM if respiratory fatigue develops).
+  3. **ALS atropine/pralidoxime alert & handover:** Flag cholinergic
+     toxidrome to arriving ALS (needs high-dose atropine), keep patient
+     warm after washdown, and deliver **ATMIST/SBAR handover**.
+- REAL-WORLD CLINICAL CONNECTION (FOR DEBRIEF ONLY):
+  * Agricultural fairs and groundskeeping crews use concentrated
+    organophosphate insecticides; immediate decontamination and suctioning
+    keep both the patient and responder alive until ALS atropine arrives.
+
