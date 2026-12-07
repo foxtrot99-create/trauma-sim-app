@@ -1,0 +1,24 @@
+SCENARIO ID: US-IND-55
+TITLE: Deepwater Drillship - Hydraulic Torque Wrench Riser Crush
+SETTING: Ultra-deepwater drillship operating in Garden Banks Block 1003, 174 miles offshore Louisiana in the Gulf of Mexico (August afternoon, 88°F / 31°C; you are the offshore medic/EMT-Basic stationed in the drillship hospital; long-range offshore SAR/Medevac helicopter with flight medical crew is 75 minutes outbound)
+RESPONDER ROLE: Offshore Industrial EMT-Basic (NREMT Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 13:40 on the drill floor, a 31-year-old roughneck is using a heavy hydraulic torque wrench to break out bolts on a marine riser telescopic joint flange when the tool binds and violently rotates/pins his pelvis and right thigh against the rotary table housing before the driller bleeds hydraulic pressure. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: Energized hydraulic power pack + suspended overhead tubulars/tongs + slippery drilling mud on rig floor (must confirm Driller has locked out hydraulic power unit and secured overhead gear before stepping onto drill floor).
+- MECHANISM & INJURIES: High-torque rotational crush pinning pelvis and right proximal femur against heavy steel riser housing.
+  * Hidden Pathology: **Unstable open-book pelvic fracture** with severe internal retroperitoneal hemorrhage, **closed right mid-shaft femur fracture**, and internal scrotal/perineal hematoma.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Alert, pale, anxious, screaming in severe pelvic/thigh pain (GCS 14 — E4 V4 M6); RR 28/min, shallow; SpO2 92% on room air; HR 138 bpm (weak thready radial); BP 82/48 mmHg; Pelvis: visibly asymmetric/widened with severe tenderness (do NOT rock pelvis!); Right thigh: swollen, deformed, shortened, externally rotated, weak right dorsalis pedis pulse; Skin pale, cool, clammy.
+  * Progression: Class III hemorrhagic shock from pelvic venous plexus + femoral shaft bleeding (~2,500 mL internal blood loss)—if **pelvic binder**, **traction splint** (only after pelvic binder stabilizes pelvis, or vacuum mattress/long board immobilization), **high-flow O2 (15 LPM NRB)**, and **long-range Medevac** launch are delayed past 6 minutes, BP drops to 60/34 mmHg and patient loses consciousness by 9:30 min.
+- CRITICAL EMT-BASIC INTERVENTIONS:
+  1. **Scene safety & Medevac launch FIRST:** Confirm hydraulic power isolation with Driller/Toolpusher before entering rig floor; instruct Offshore Installation Manager (OIM) to immediately launch **long-range offshore Medevac helicopter** and establish telemedicine patch with onshore medical control.
+  2. **Immediate XABCDE & Pelvic Stabilization:** Apply **15 LPM O2 via non-rebreather mask**; place a **commercial pelvic binder** centered directly over the greater trochanters and bind ankles/knees together to reduce pelvic volume and tamponade bleeding.
+  3. **Femur Immobilization & Neurovascular Checks:** Because a proximal/pelvic fracture contraindicates standard ischial-bearing traction splints, immobilize the deformed right femur cleanly using a **full-body vacuum mattress or padded rigid splints** after pelvic binding; document right pedal pulse before and after splinting.
+  4. **Shock & Hypothermia Control:** Keep supine in the air-conditioned ship hospital, wrap in warm blankets (preventing lethal triad hypothermia), monitor vitals every 3 minutes, and deliver full **MIST/SBAR** to arriving flight medical team.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: BSEE Panel Investigation Report 2023-002 — Pacific Khamsin Drillship Fatality (Garden Banks Block 1003, Gulf of Mexico; August 23, 2020).
+  * What Happened: While extracting bolts from a riser telescopic joint flange with a hydraulic torque wrench, the wrench unexpectedly rotated and pinned a rig-floor crewmember against rig equipment due to inadequate JSA hazard recognition, lack of formal wrench training, and failure to initiate Stop Work Authority.
+  * Actual Outcome: The crewmember suffered fatal pelvic and blunt crush trauma. BSEE issued a Safety Alert requiring load indicators, formal hydraulic torque wrench certification, and expanded Drill Floor Observer oversight.
