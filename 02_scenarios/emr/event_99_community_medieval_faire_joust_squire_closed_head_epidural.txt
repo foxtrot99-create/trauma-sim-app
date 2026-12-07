@@ -1,0 +1,60 @@
+SCENARIO ID: EMR-EVENT-99
+TITLE: Renaissance Faire Tournament - Performer Hit by Wooden Lance
+SETTING: Outdoor fairground tournament arena dirt list (July afternoon,
+15:40, 26°C (79°F), sunny; you are the solo event standby EMR/EMT at
+the arena gate with trauma bag, O2, suction, C-collars, scoop stretcher,
+BGL meter, AED, and blankets; ALS ambulance is 11 minutes away)
+RESPONDER ROLE: Solo Event Standby Emergency Medical Responder / EMT
+
+DISPATCH / INITIAL SCENE ALERT:
+At 15:40 during a scripted jousting demonstration, a 30-year-old male
+performer wearing a thin steel open-face helmet takes an accidental
+blunt blow from a wooden lance tip to his right temple and falls onto
+the dirt. He is knocked unconscious for ~20 seconds, then wakes up alert,
+walks to your gate tent joking with castmates, and says he just has a
+mild headache. Ten minutes later, his castmate runs back saying he is
+now vomiting and "acting super sleepy." What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS & SAFETY: **LUCID INTERVAL TRAP (EPIDURAL HEMATOMA):**
+  Classic **talk-and-die Epidural Hematoma**! A brief loss of consciousness
+  followed by a "lucid interval" of normal alertness and then rapid
+  deterioration with headache, vomiting, unilateral dilated pupil, and
+  falling GCS is a surgical neurosurgical emergency!
+- MECHANISM & INJURIES: Blunt temporal bone impact lacerating the
+  **right middle meningeal artery**, causing rapid high-pressure
+  arterial blood accumulation between the skull and dura mater.
+  * Hidden Pathology: Expanding **right acute epidural hematoma** with
+    rising intracranial pressure (ICP), **ipsilateral (right) blown/sluggish
+    6 mm pupil** (uncus herniation pressing CN III), Cushing triad trend
+    (rising BP 174/98 mmHg, slowing HR 54 bpm), and dropping GCS!
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED):
+  * 0:00–3:00 min (re-presentation): Lethargic, groaning, opens eyes only
+    to voice/pain, confused words (GCS 11: E3 V3 M5 — dropping fast!);
+    Airway threatened by recurrent vomiting; RR 14/min (irregular); SpO2
+    94% on room air; **HR 54 bpm (bradycardic)**; **BP 174/98 mmHg**;
+    Pupils: **Right pupil 6 mm dilated and sluggish, Left pupil 3 mm
+    reactive**; Temp 36.9°C (98.4°F); BGL 102 mg/dL (5.7 mmol/L).
+  * Progression: By 6:00 min, GCS falls to 7 (E1 V2 M4) with snoring
+    respirations—requiring immediate jaw-thrust airway control, suction,
+    high-flow O2, and urgent ALS neurosurgical transport!
+- CRITICAL EMR / EMT INTERVENTIONS:
+  1. **Immediate ALS trauma/neuro alert & C-spine protection:** Call
+     **emergency services ALS** immediately flagging **rapidly declining
+     GCS + unequal pupils (suspected epidural hematoma)**; apply manual
+     C-spine stabilization / C-collar (avoid tight neck constriction that
+     impedes cerebral venous drainage).
+  2. **Aggressive airway protection, suction & oxygenation:** Have
+     **suction powered on at head**, be ready to log-roll onto side if
+     vomiting recurs, insert NPA/OPA as GCS drops, and apply **15 L/min
+     O2 via NRB** (keep SpO2 ≥95%—avoid hypoxia and hypercapnia, which
+     spike ICP!).
+  3. **Head-elevated positioning (if spine-secured) & handover:** Elevate
+     head of spine board/cot 15–30° once secured to aid venous outflow,
+     reassess pupils and GCS q2–3min, and deliver **ATMIST/SBAR handover**.
+- REAL-WORLD CLINICAL CONNECTION (FOR DEBRIEF ONLY):
+  * Temporal skull impacts can tear the middle meningeal artery; the
+    deceptive "lucid interval" where the patient initially feels fine is
+    why witnessed loss of consciousness at events always warrants close
+    observation and medical evaluation.
+
