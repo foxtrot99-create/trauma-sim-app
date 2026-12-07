@@ -1,0 +1,24 @@
+SCENARIO ID: US-IND-67
+TITLE: Houston Chemical Processing Facility - Polyethylene Wax Tank Explosion
+SETTING: Chemical manufacturing facility in Houston, Texas (December afternoon, 61°F / 16°C, light wind; you are an industrial standby EMT-Basic on contract turnaround coverage; Houston Fire Department ALS/HazMat is 6 minutes out; Level 1 trauma/burn center is 14 minutes away)
+RESPONDER ROLE: Industrial Standby EMT-Basic (NREMT Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 16:40, a welder repairs a crack on the outside of a 50,000-pound horizontal steel tank containing molten polyethylene wax and residual flammable hexane solvent. Vapor inside the unvented tank ignites, blowing the heavy circular steel end-cap off the vessel like a cannonball across the yard and striking a 35-year-old helper standing near the access ladder. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: Active molten wax/solvent fire + toxic hydrocarbon combustion smoke + pressurized adjacent storage tanks + sharp flying steel debris (must stage upwind at cold zone gate, confirm HFD Fire/HazMat perimeter control before approaching casualty).
+- MECHANISM & INJURIES: High-energy flying steel tank end-cap impact hurling worker 15 feet onto concrete pad, plus radiant thermal flash.
+  * Hidden Pathology: **Severe blunt chest trauma with multiple left rib fractures and hemopneumothorax**, **closed unstable pelvic fracture**, and **18% TBSA partial/full-thickness thermal burns** to face, neck, and right arm.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Responsive to voice, groaning in severe chest and pelvic pain (GCS 13 — E3 V4 M6); raspy cough without stridor; RR 30/min, shallow; SpO2 85% on room air; HR 140 bpm (weak radial); BP 82/48 mmHg; Lung sounds: **diminished/dull at left base and absent at left apex**; Pelvis: asymmetric/tender on single gentle visual/palpation check; Skin pale, cool, diaphoretic.
+  * Progression: Combined hemorrhagic shock (pelvis + left hemothorax) and hypoxia—if **15 LPM O2 (NRB)**, **pelvic binder**, dry sterile burn dressings, and rapid **HFD ALS / Level 1 Trauma** transfer are delayed past 6 minutes, BP drops to 58/34 mmHg and patient loses consciousness by 9:00 min.
+- CRITICAL EMT-BASIC INTERVENTIONS:
+  1. **Scene safety & upwind staging FIRST:** Stage strictly upwind out of molten-wax/hexane smoke; don PPE/gloves, confirm HFD ALS/HazMat response, and move patient via scoop stretcher to cold zone treatment area.
+  2. **Immediate XABCDE & Pelvic Stabilization:** Hold manual C-spine stabilization, apply **15 LPM O2 via non-rebreather mask** immediately, and apply a **commercial pelvic binder** centered over the greater trochanters + bind knees/ankles together (do NOT rock pelvis repeatedly).
+  3. **Burn & Thermal Management:** Remove smoldering clothing/jewelry, cover facial/arm burns with **clean, dry sterile burn sheets** (no wet dressings or ointments), and wrap patient in warm blankets to prevent hypothermia.
+  4. **Monitoring & Handover:** Obtain baseline vitals/BGL every 3 minutes, keep suction ready, and deliver structured **MIST/SBAR** to arriving HFD ALS crew.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: CSB Investigation — Marcus Oil and Chemical Tank Explosion (Houston, Texas; December 3, 2004).
+  * What Happened: Flammable hexane vapors accumulated inside a large horizontal polyethylene wax tank after a modified vent system failed to relieve pressure; hot-work welding on the tank exterior ignited the vapors, blowing off the 12-foot steel end-cap.
+  * Actual Outcome: Three workers were injured (one critically) and heavy blast damage occurred across the surrounding neighborhood. The CSB cited improper pressure vessel modifications and failure to purge/test tanks prior to hot work.
