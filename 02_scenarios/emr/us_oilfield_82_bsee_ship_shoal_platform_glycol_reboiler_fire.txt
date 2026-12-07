@@ -1,0 +1,24 @@
+SCENARIO ID: US-IND-82
+TITLE: Gulf of Mexico Platform - Glycol Dehydrator Reboiler Flash Fire
+SETTING: Fixed offshore gas production platform, Ship Shoal Block 189, 30 miles off the Louisiana coast (October afternoon, 78°F / 26°C, 12-knot wind; you are the offshore medic/EMT-Basic stationed on the platform; USCG/commercial Medevac helicopter with flight paramedic is 34 minutes inbound)
+RESPONDER ROLE: Offshore Industrial EMT-Basic (NREMT Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 15:10 on the gas-processing deck, liquid hydrocarbon carryover floods the triethylene glycol (TEG) regenerator and overflows into the natural-gas-fired reboiler burner box, triggering a violent flash fire that engulfs a 44-year-old production operator inspecting the sight glass. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: Active glycol/condensate pool fire + toxic acrolein/carbon monoxide combustion smoke + pressurized wet-gas separator vessels nearby (must confirm Platform Person-in-Charge activates Emergency Shutdown, shuts off fuel gas to reboiler, and extinguishes flames before entering processing deck).
+- MECHANISM & INJURIES: Burning glycol and hydrocarbon liquid splash/flash fire engulfing upper body and arms.
+  * Hidden Pathology: **Full-thickness and deep partial-thickness thermal burns (~36% TBSA)** across face, neck, anterior chest, and both upper extremities, **severe supraglottic inhalation airway burn** (hoarse voice, singed eyebrows/nasal hairs, stridor), and **circumferential burns on both forearms**.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Alert, agitated, coughing carbonaceous sputum (GCS 14 — E4 V4 M6); **audible inspiratory stridor**, hoarse raspy voice; RR 30/min, labored; SpO2 87% on room air; HR 140 bpm; BP 102/64 mmHg; Hands/wrists: tight leathery burns with weakening bilateral radial pulses; Temp 36.3°C (97.3°F).
+  * Progression: Rapid **laryngeal edema occlusion** + burn shock + hypothermia—if **15 LPM O2 (NRB)**, upright airway positioning, removal of smoldering clothing/watches/rings, and immediate **Medevac helicopter** launch are delayed past 5 minutes, stridor progresses to complete airway closure by 8:00 min.
+- CRITICAL EMT-BASIC INTERVENTIONS:
+  1. **Scene safety & Medevac Launch FIRST:** Verify reboiler fuel shutoff, ESD activation, and fire knockdown with Platform PIC; instruct OIM to immediately launch **USCG/Medevac helicopter** emphasizing **imminent thermal airway obstruction**.
+  2. **Airway Priority:** Keep patient sitting upright (semi-Fowler's), apply **15 LPM O2 via non-rebreather mask** immediately, keep rigid suction powered on for carbonaceous secretions, and prepare BVM for potential airway closure.
+  3. **Stop Burning & Peripheral Circulation:** Cut away smoldering non-adherent FR coveralls (do NOT peel melted fabric) and immediately remove watch and rings from both swollen hands/wrists; cover burns with **clean, dry sterile burn sheets** (NEVER apply wet dressings or ice over 36% TBSA).
+  4. **Sickbay Transfer & Handover:** Move carefully to ship sickbay, layer dry blankets over burn sheets to prevent hypothermia, monitor radial pulses and airway every 3 minutes, and transmit structured **MIST/SBAR** to flight paramedic.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: BSEE Panel Investigation & Safety Alert — Glycol Dehydrator Reboiler Flash Fire (Ship Shoal / Gulf of Mexico Offshore Operations; aligned with BSEE Safety Alerts on Glycol Reboiler Hydrocarbon Carryover).
+  * What Happened: A level-control malfunction in an upstream gas separator allowed liquid hydrocarbons to carry over into the glycol regenerator and overflow near the fired reboiler burner, igniting a severe flash fire.
+  * Actual Outcome: The operator suffered critical facial, airway, and upper-body burns requiring emergent USCG Medevac. BSEE mandated high-level liquid shutdown switches, flame arrestors, and relocation of fired reboilers away from hydrocarbon separators.
