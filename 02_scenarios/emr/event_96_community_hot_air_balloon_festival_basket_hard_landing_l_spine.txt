@@ -1,0 +1,60 @@
+SCENARIO ID: EMR-EVENT-96
+TITLE: Dawn Hot Air Balloon Fiesta - Hard Basket Landing in Pasture
+SETTING: Rural hayfield recovery zone 1 km from launch field (August
+morning, 07:45, 14°C (57°F), gusty ground winds; you are the solo event
+standby EMR/EMT in a 4x4 response vehicle with trauma bag, O2, suction,
+C-collars, scoop stretcher, backboard, AED, and blankets; ALS ambulance
+is 13 minutes away)
+RESPONDER ROLE: Solo Event Standby Emergency Medical Responder / EMT
+
+DISPATCH / INITIAL SCENE ALERT:
+At 07:45, balloon chase crews radio that a passenger balloon caught a
+sudden surface wind gust during landing, dragging its wicker basket 30
+metres on its side across a bumpy pasture. You drive up to find the
+pilot venting the deflated envelope while a 57-year-old female passenger
+lies inside the tipped wicker basket crying out with severe mid-to-lower
+back pain and tingling in both feet. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS & SAFETY: **HOT PROPANE BURNERS & BALLOON ENVELOPE:**
+  Confirm pilot has shut off all liquid propane tank valves and pilot
+  lights before approaching; keep chase crew clear of deflation lines;
+  plan careful extrication from the narrow wicker basket without twisting
+  the spine!
+- MECHANISM & INJURIES: High-energy vertical axial impact + lateral drag
+  causing an **unstable L1–L2 thoracolumbar burst fracture with incomplete
+  conus/cauda equina spinal cord compression**.
+  * Hidden Pathology: Unstable **thoracolumbar spine fracture** with
+    severe midline point tenderness at L1, bilateral lower-extremity
+    paresthesia ("pins and needles"), weak ankle dorsiflexion, and
+    early neurogenic/pain stress response.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED):
+  * 0:00–3:00 min: Alert, in 9/10 lumbar back pain (GCS 15); Airway
+    patent; RR 22/min; SpO2 97% on room air; HR 116 bpm; BP 146/90 mmHg;
+    Spine/Neuro: severe midline spinous process tenderness at L1–L2,
+    bilateral foot numbness/tingling, weak toe movement, pedal pulses 2+;
+    Skin cool, mildly diaphoretic; Temp 36.4°C (97.5°F).
+  * Progression: Attempting to pull her out of the wicker basket by her
+    underarms or letting her sit up causes severe axial loading and loss
+    of lower-limb motor function!
+- CRITICAL EMR / EMT INTERVENTIONS:
+  1. **Propane/envelope safety & immediate spinal stabilization:** Verify
+     propane valves closed; stabilize head/neck and torso in neutral
+     alignment inside the basket; call **emergency services ALS** (and
+     additional lift manpower) immediately.
+  2. **Baseline neuro exam & controlled basket extrication:** Document
+     distal motor/sensory status in both legs *before* moving; apply
+     C-collar; recruit 4 trained chase-crew members to lower/cut the
+     upper wicker basket side (if permitted) or perform a **coordinated
+     in-line slide onto a scoop stretcher / long spine board** without
+     twisting.
+  3. **Spinal motion restriction, warmth & handover:** Secure on padded
+     scoop/spine board, cover with blankets against morning chill,
+     recheck lower-limb neuro status *after* extrication, and deliver
+     **ATMIST/SBAR handover**.
+- REAL-WORLD CLINICAL CONNECTION (FOR DEBRIEF ONLY):
+  * Hard hot-air balloon landings transfer axial impact directly up the
+    spine while passengers stand in the basket; careful in-line basket
+    extrication prevents turning an incomplete cord injury into permanent
+    paralysis.
+
