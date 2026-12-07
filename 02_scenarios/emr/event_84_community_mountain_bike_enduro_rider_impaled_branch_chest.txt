@@ -1,0 +1,56 @@
+SCENARIO ID: EMR-EVENT-84
+TITLE: Mountain Bike Enduro Race - Rider Impaled by Tree Branch on Trail
+SETTING: Forested singletrack trail aid station 300 m from staging area
+(June afternoon, 15:35, 20°C (68°F), shaded trail; you are the solo
+event standby EMR/EMT with trauma pack, O2, suction, bulky trauma
+dressings, chest seals, tape, AED, and blankets; ALS ambulance is 14
+minutes away at trailhead)
+RESPONDER ROLE: Solo Event Standby Emergency Medical Responder / EMT
+
+DISPATCH / INITIAL SCENE ALERT:
+At 15:35, race marshals radio that a 31-year-old male rider washed out
+on a rocky berm 300 m up the trail and slid chest-first onto a broken
+pine branch. You hike up with your trauma pack and find him sitting up
+against a dirt bank, pale and gasping, with a 4 cm thick wooden branch
+protruding 25 cm out of his right anterior chest wall. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS & SAFETY: **ONCOMING RACE RIDERS & TRAIL EXTRACTION:**
+  Have race marshals halt riders uphill immediately; **CRITICAL IMPALEMENT
+  RULE:** NEVER pull out or shorten/saw an impaled object in the chest
+  (the branch is tamponading a lacerated intercostal/pulmonary vessel—
+  removing it triggers catastrophic hemorrhage and open pneumothorax!).
+- MECHANISM & INJURIES: Penetrating thoracic impalement to the right
+  4th intercostal space, mid-clavicular line.
+  * Hidden Pathology: Impaled wooden branch tamponading lung parenchyma
+    with an associated **closed/developing right pneumothorax** (absent
+    right apical breath sounds, subcutaneous emphysema around entry
+    site, hypoxia).
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED):
+  * 0:00–3:00 min: Alert, anxious, splinting right chest (GCS 15);
+    Airway patent; RR 28/min (shallow); **SpO2 89% on room air**; HR 130
+    bpm; BP 106/68 mmHg; Chest: wooden branch firmly embedded in right
+    anterior chest with minor venous oozing around base, **diminished
+    breath sounds on right side**, trachea midline; Skin pale, cool,
+    sweaty.
+  * Progression: If a responder pulls the branch out, massive arterial/
+    venous chest hemorrhage and sucking pneumothorax cause BP to crash to
+    70/40 mmHg within 2 minutes! Stabilizing in place preserves tamponade.
+- CRITICAL EMR / EMT INTERVENTIONS:
+  1. **Halt trail traffic & immediate ALS/rescue activation:** Have
+     marshals stop race riders; call **emergency services ALS** +
+     request trail stokes-basket carry team immediately.
+  2. **Stabilize impaled object IN PLACE (do NOT remove!):** Leave the
+     branch untouched; pack **bulky sterile trauma dressings / rolled
+     gauze donuts** carefully around the base of the branch and tape
+     securely to prevent any movement or leverage during transport.
+  3. **High-flow O2, tension watch & handover:** Apply **15 L/min O2 via
+     NRB**, keep patient supported upright/semi-Fowler's, watch closely
+     for developing **tension pneumothorax** (worsening dyspnea, JVD,
+     tracheal shift, falling BP), keep warm, and deliver **ATMIST/SBAR
+     handover**.
+- REAL-WORLD CLINICAL CONNECTION (FOR DEBRIEF ONLY):
+  * Impaled thoracic objects act as a mechanical plug against damaged
+    blood vessels; prehospital removal can unleash fatal internal
+    hemorrhage that only an operating room can control.
+
