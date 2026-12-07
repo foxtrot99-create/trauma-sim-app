@@ -1,0 +1,55 @@
+SCENARIO ID: EMR-EVENT-56
+TITLE: Agricultural Fairgrounds - Lethargic Toddler Near Petting Zoo
+SETTING: Rural agricultural society fairgrounds family pavilion, Olds,
+AB (August afternoon, 16:10, 27°C (81°F), sunny; you are the solo
+standby EMR at the family rest tent with pediatric & adult trauma kit,
+O2, suction, BGL meter, thermometer, BP cuffs, AED, and blankets; ALS
+ambulance is 11 minutes away)
+RESPONDER ROLE: Solo Event Standby Emergency Medical Responder (Alberta EMR Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 16:10, a mother carries her 3-year-old son into your family rest tent
+from the livestock barn area. She says he has had bloody diarrhea since
+yesterday after visiting a petting farm earlier in the week, refused
+water all afternoon in the heat, and is now "super sleepy and floppy."
+What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS & SAFETY: **ENTERIC BIOHAZARD & PEDIATRIC DECOMPENSATION:**
+  Strict enteric PPE (gloves, gown/apron, mask, hand hygiene) due to
+  probable Shiga-toxin E. coli (STEC); keep clear of other families in
+  the pavilion; recognize pediatric compensated-to-decompensated shock.
+- MECHANISM & INJURIES: Severe hypovolemic dehydration + early **hemolytic
+  uremic syndrome (HUS)** / **hypoglycemia** secondary to bloody enteric
+  illness and heat exposure.
+  * Hidden Pathology: Pediatric hypovolemic shock with **concurrent
+    pediatric hypoglycemia (BGL 47 mg/dL / 2.6 mmol/L)**—children have
+    small glycogen stores and rapidly drop blood sugar during GI
+    illness!
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED):
+  * 0:00–3:00 min: Lethargic, responds sluggishly to voice (AVPU: V,
+    pediatric GCS 12), sunken eyes, dry mucous membranes, crying without
+    tears; Airway patent; RR 36/min; SpO2 96% on room air; HR 164 bpm
+    (weak brachial pulse); BP 76/48 mmHg; Capillary refill 4 seconds;
+    Skin mottled, cool extremities; Temp 38.4°C (101.1°F); **BGL 47
+    mg/dL (2.6 mmol/L)**.
+  * Progression: Over 5 minutes without intervention, mentation drops to
+    Pain-only (P) as BGL falls to 38 mg/dL (2.1 mmol/L) and BP drops to
+    68/40 mmHg.
+- CRITICAL ALBERTA EMR INTERVENTIONS:
+  1. **Enteric PPE & immediate pediatric triangle assessment:** Don
+     gloves/PPE; recognize abnormal appearance, work of breathing, and
+     poor skin circulation; call **emergency services ALS** immediately.
+  2. **Airway, O2, thermal & BGL check:** Maintain airway positioning,
+     administer blow-by / pediatric NRB O2, keep warm (avoid cold shock),
+     and **check BGL immediately**.
+  3. **Safe glucose & ALS handover:** Because child is lethargic with
+     impaired swallow, **do NOT force oral fluids/gel if unable to
+     protect airway** (or apply cautious buccal glucose paste only if
+     alert/gag intact per protocol); monitor vitals q3min and give
+     **ATMIST/SBAR patch** to arriving ALS.
+- REAL-WORLD CLINICAL CONNECTION (FOR DEBRIEF ONLY):
+  * Petting zoos and livestock exhibits are classic sources of STEC
+    outbreaks in toddlers; pediatric shock often presents with normal
+    BP until late, making capillary refill, HR, and BGL checks vital.
+
