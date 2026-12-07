@@ -1,0 +1,24 @@
+SCENARIO ID: US-IND-61
+TITLE: Washington Refinery - Naphtha Hydrotreater Heat Exchanger Rupture
+SETTING: Petroleum refinery near Anacortes, Washington (April night, 48°F / 9°C, light mist; you are an industrial standby EMT-Basic assigned to the refinery emergency response squad; municipal ALS ambulance is 11 minutes out; Seattle regional trauma/burn center is 25 minutes by air)
+RESPONDER ROLE: Industrial Standby EMT-Basic (NREMT Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 00:30 during startup of a heat exchanger bank in the Naphtha Hydrotreater unit, a violently overstressed carbon-steel shell ruptures catastrophically, unleashing a blinding fireball of 500°F (260°C) hydrogen and naphtha across seven operators standing on the unit platform. Two operators stumble out of the steaming perimeter gate with severe thermal burns and blast injuries. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: Active hydrogen/naphtha jet fire + invisible high-temperature hydrogen flames + toxic smoke plume + secondary vessel rupture risk (must stage upwind at cold zone triage point, confirm Fire Brigade firewater deluge and unit isolation before approaching casualties, and launch Air Medical immediately).
+- MECHANISM & INJURIES: High-temperature hydrogen attack (HTHA) shell failure releasing superheated hydrogen/naphtha flash fire and blast overpressure.
+  * Focus Patient (39-year-old unit operator): **Full-thickness and deep partial-thickness thermal burns (~42% TBSA)** across face, neck, chest, and both arms, **acute inhalation airway burn** (hoarse voice, singed eyebrows/nasal hairs, carbonaceous sputum), and **primary blast lung contusion**.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Alert, agitated, coughing up black-speckled sputum (GCS 14 — E4 V4 M6); **raspy hoarse voice with audible inspiratory stridor**; RR 32/min, labored; SpO2 85% on room air; HR 142 bpm; BP 98/60 mmHg; Skin: charred/blistered burns over upper torso and both upper extremities; Temp 36.0°C (96.8°F).
+  * Progression: Rapid **laryngeal edema occlusion** + burn shock + 48°F (9°C) hypothermia—if **15 LPM O2 (NRB)**, upright airway positioning, removal of smoldering clothing/rings, and urgent **Air Medical / ALS rapid-sequence intubation (RSI)** activation are delayed past 5 minutes, stridor progresses to complete airway closure by 7:30 min.
+- CRITICAL EMT-BASIC INTERVENTIONS:
+  1. **Scene safety & Air Medical FIRST:** Hold strictly upwind at cold zone perimeter until Fire Brigade confirms LEL/flame safety; immediately request **Air Medical helicopter + ALS** emphasizing **imminent thermal airway obstruction**.
+  2. **Airway Priority:** Keep patient sitting upright (semi-Fowler's), apply **15 LPM O2 via non-rebreather mask** immediately, keep rigid suction powered on for carbonaceous secretions, and prepare BVM for assisted ventilation if airway narrows.
+  3. **Stop Burning & Prevent Hypothermia:** Remove smoldering non-adherent FR clothing, watches, and rings; cover burns with **clean, dry sterile burn sheets** (NEVER apply wet dressings or ice over 42% TBSA burns) and layer dry warm blankets on top.
+  4. **Monitoring & Handover:** Obtain serial vitals every 3 minutes, protect burned extremities from friction, and deliver concise **MIST/SBAR** to arriving flight/ALS crew.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: CSB Investigation — Tesoro Anacortes Refinery Fatal Explosion and Fire (Anacortes, Washington; April 2, 2010).
+  * What Happened: During routine startup of a heat exchanger bank, High-Temperature Hydrogen Attack (HTHA) had severely weakened the carbon-steel shell, causing it to rupture catastrophically and release superheated hydrogen and naphtha that ignited instantaneously.
+  * Actual Outcome: Seven refinery workers were fatally burned. The CSB issued urgent industry-wide recommendations on non-destructive testing for HTHA and minimizing personnel near heat exchangers during startup.
