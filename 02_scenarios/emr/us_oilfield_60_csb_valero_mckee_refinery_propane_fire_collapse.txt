@@ -1,0 +1,24 @@
+SCENARIO ID: US-IND-60
+TITLE: Texas Panhandle Refinery - Pressurized Liquid Propane Fire & Pipe Rack Collapse
+SETTING: Petroleum refinery near Sunray/Dumas, Texas (February afternoon, 34°F / 1°C, 25-knot wind; you are an industrial standby EMT-Basic assigned to the refinery emergency response team; regional ALS/Air Medical dispatch is 18 minutes out; Amarillo trauma/burn center is 45 minutes by air)
+RESPONDER ROLE: Industrial Standby EMT-Basic (NREMT Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 14:05 in the Propane Deasphalting Unit, a frozen dead-leg pipe splits and releases pressurized liquid propane that ignites into a roaring jet fire, buckling steel pipe-rack columns above the unit roadway. Three operators fleeing the unit are caught by falling pipe insulation and a collapsing steel walkway; one 44-year-old operator is pulled out by coworkers with severe burns and a crushed left arm. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: Active pressurized propane jet fire + imminent BLEVE hazard of nearby pressurized spheres + falling structural steel + 34°F (1°C) windchill causing rapid hypothermia (must stage far upwind at designated cold zone triage point outside blast radius, confirm Fire Brigade water-deluge cooling, and initiate Air Medical launch immediately).
+- MECHANISM & INJURIES: High-pressure liquefied petroleum gas (LPG) radiant heat flash + falling structural steel walkway impact.
+  * Hidden Pathology: **Partial- and full-thickness thermal burns (~30% TBSA)** over back, neck, and both hands, **closed comminuted left humeral and forearm fractures with neurovascular compromise**, and mild-to-moderate **hypothermia (35.2°C / 95.4°F)** accelerated by 34°F windchill and firewater spray.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Alert, shivering uncontrollably, in severe pain (GCS 14 — E4 V4 M6); normal voice, no stridor or soot in mouth; RR 26/min; SpO2 94% on room air; HR 132 bpm; BP 102/64 mmHg; Left arm: visibly angulated mid-humerus and forearm, pale cold hand with **absent left radial pulse**; Temp 35.2°C (95.4°F); wet FR coveralls soaked from unit fire monitors.
+  * Progression: Burn shock + worsening hypothermia (lethal triad) + left upper-extremity ischemia—if **wet clothing removal**, **dry sterile burn sheets**, **active rewarming**, **gentle anatomical realignment/splinting** of pulseless left arm, and **Air Medical** launch are delayed past 7 minutes, core temp drops below 34.0°C (93.2°F) with worsening shock by 10:00 min.
+- CRITICAL EMT-BASIC INTERVENTIONS:
+  1. **Scene safety & Air Medical FIRST:** Stage strictly upwind outside BLEVE perimeter; request immediate **Air Medical helicopter + ALS** for combined major trauma and 30% TBSA burns.
+  2. **Stop Burning & Reverse Hypothermia:** Move patient immediately inside heated medic unit out of 34°F wind; cut away wet, cold FR clothing and remove rings/watches; cover burns with **clean, dry sterile burn sheets** (NEVER wet dressings!) and layer warm blankets over top.
+  3. **Neurovascular Limb Salvage:** Document absent left radial pulse; apply **gentle inline traction/realignment** once to restore distal circulation if severely angulated, immobilize with padded rigid/vacuum splint + sling and swathe, and recheck distal pulse/capillary refill.
+  4. **Oxygenation & Handover:** Administer **15 LPM O2 via non-rebreather mask**, monitor vitals/temp every 5 minutes, and give structured **MIST/SBAR** to arriving flight paramedic team.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: CSB Investigation — Valero McKee Refinery Propane Fire (Sunray, Texas; February 16, 2007).
+  * What Happened: Water trapped inside a non-isolated "dead-leg" pipe section froze during cold weather, cracking the pipe and releasing high-pressure liquid propane that ignited, collapsing pipe racks and rapidly engulfing the unit.
+  * Actual Outcome: Three workers were critically burned/injured (including one worker with >50% TBSA burns and severe fractures) and 13 others suffered minor injuries. The CSB issued landmark safety recommendations on freeze protection and elimination of stagnant dead-leg piping.
