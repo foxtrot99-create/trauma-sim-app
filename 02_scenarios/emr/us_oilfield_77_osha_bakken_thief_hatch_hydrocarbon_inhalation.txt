@@ -1,0 +1,24 @@
+SCENARIO ID: US-IND-77
+TITLE: Bakken Production Battery - Thief Hatch Hydrocarbon Vapor Asphyxia
+SETTING: Remote crude oil tank battery near Alexander, North Dakota (July afternoon, 86°F / 30°C, light variable wind; you are an industrial standby EMT-Basic stationed in a medic truck 75 yards upwind; county ALS ambulance is 34 minutes out; Air Medical helicopter dispatch available)
+RESPONDER ROLE: Industrial Standby EMT-Basic (NREMT Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 15:30, a crude oil hauler calls over the lease radio that his 39-year-old partner climbed onto the catwalk of a 400-barrel crude tank to manually gauge fluid levels through an open thief hatch and suddenly slumped unconscious over the open hatchway. Your multi-gas monitor reads 0 ppm H2S upwind, but LEL/VOC vapors are venting heavily from the open hatch. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: High-concentration **volatile hydrocarbon vapors (pentane, butane, propane, benzene)** displacing oxygen (<10% O2 inside vapor plume) + acute **cardiac arrhythmia ("sudden sniffing death" catecholamine sensitization)** + explosive LEL atmosphere (must NEVER approach open thief hatch without SCBA/supplied air; must wait for SCBA-equipped rescue/operator to pull worker down to clean upwind ground; avoid any spark/static).
+- MECHANISM & INJURIES: Acute inhalation of concentrated volatile hydrocarbon vapors causing oxygen displacement asphyxia, CNS narcosis, and myocardial sensitization to epinephrine/adrenaline.
+  * Hidden Pathology: **Acute hypoxic respiratory arrest / severe CNS depression (GCS 4)** with **ventricular ectopy / imminent ventricular fibrillation** triggered by hydrocarbon myocardial sensitization.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Unresponsive to voice, withdraws weakly to central pain (GCS 5 — E1 V1 M3) once lowered to upwind ground; **shallow agonal respirations at 6/min** with snoring airway; Carotid pulse **present at 136 bpm, irregular with frequent skipped beats**; SpO2 74% on room air; BP 88/52 mmHg; Pupils 6 mm, dilated, sluggish; strong sweet petroleum/gasoline odor on breath and FR shirt.
+  * Progression: **Hypoxic ventricular fibrillation cardiac arrest** within 4 minutes if **immediate OPA + BVM ventilation with 100% O2 (15 LPM)** is not started—conversely, aggressive epinephrine administration (if patient arrests) carries high risk of refractory VF due to hydrocarbon cardiac sensitization, making **early oxygenation and rapid AED pad placement** critical!
+- CRITICAL EMT-BASIC INTERVENTIONS:
+  1. **Scene safety FIRST (No Unmasked Entry into Vapor Plume):** Hold strictly upwind at >=100 feet until SCBA-trained personnel retrieve the worker from the tank catwalk to clean air; call emergency services immediately for **Air Medical helicopter + ALS**.
+  2. **Immediate Airway & Assisted Ventilation:** Open airway with jaw-thrust, insert an **oropharyngeal airway (OPA)**, and begin **BVM ventilations at 10–12 breaths/min with 15 LPM 100% O2** (using HEPA/one-way valve).
+  3. **Decontamination & Cardiac Readiness:** Cut off hydrocarbon-soaked FR shirt/coveralls in fresh air to stop ongoing vapor inhalation; immediately apply **AED pads** to bare chest (high risk of sudden hydrocarbon-induced ventricular fibrillation—keep calm, avoid unnecessary physical jostling).
+  4. **Reassessment & Handover:** Monitor pulse and SpO2 every 2 minutes; as SpO2 rises >94% and spontaneous breathing strengthens, transition to 15 LPM NRB oxygen and transmit structured **MIST/SBAR** to flight crew.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: NIOSH & OSHA Fatal Facts Investigation — Oil & Gas Tank Gauger Hydrocarbon Vapor Asphyxiation (Williston Basin, North Dakota; aligned with NIOSH-OSHA Hazard Alert on Manual Tank Gauging).
+  * What Happened: An oilfield worker opened a crude tank thief hatch to manually gauge oil levels and inhaled a concentrated plume of oxygen-displacing hydrocarbon vapors, losing consciousness and collapsing over the hatch.
+  * Actual Outcome: Nine oilfield tank gaugers died across US basins between 2010 and 2015 from acute hydrocarbon vapor inhalation and oxygen deficiency during manual gauging, prompting federal mandates for remote tank-level telemetry and respiratory protection.
