@@ -1,0 +1,54 @@
+SCENARIO ID: EMR-EVENT-85
+TITLE: Winter Ice Sculpture Festival - Child's Hand Frozen to Metal Rail
+SETTING: Outdoor downtown winter festival plaza (January afternoon,
+14:25, -22°C (-8°F), windchill -31°C (-24°F); you are the solo event
+standby EMR/EMT inside a heated mobile command unit 30 m away with
+trauma bag, warm water, sterile gauze, splints, thermometer, AED, and
+blankets; ALS ambulance is 8 minutes away)
+RESPONDER ROLE: Solo Event Standby Emergency Medical Responder / EMT
+
+DISPATCH / INITIAL SCENE ALERT:
+At 14:25, a frantic parent shouts for help beside an ice-carving display
+where her 7-year-old daughter licked and grabbed a sub-zero painted steel
+barricade rail with bare wet mittens—now her bare right palm and fingers
+are frozen fast to the cold metal, and she is screaming and trying to
+yank her hand free. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS & SAFETY: **TISSUE AVULSION & REFREEZING HAZARD:**
+  STOP the parent and child from yanking her hand off the metal (tears
+  full-thickness skin off the palm!); once freed, **never rewarm frostbite
+  if there is any chance of refreezing** before hospital arrival!
+- MECHANISM & INJURIES: **Superficial-to-deep contact frostbite** of the
+  right palm and fingers from -22°C (-8°F) steel conduction.
+  * Hidden Pathology: Frozen epidermal/dermal tissue adhesion to metal;
+    once safely released with lukewarm water, skin appears waxy, white/
+    pale, cold, and numb with early clear blistering.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED):
+  * 0:00–3:00 min: Alert, crying in pain/fear (GCS 15); Airway patent;
+    RR 26/min; SpO2 98% (measured on uninjured left hand); HR 128 bpm;
+    BP 108/68 mmHg; Right hand: skin frozen solidly to steel bar; Temp
+    36.7°C (98.1°F).
+  * Progression: Yanking the hand free causes deep bleeding avulsion
+    lacerations; pouring lukewarm water (37–39°C / 99–102°F) slowly
+    over the metal-skin junction releases the skin intact within 60–90
+    seconds without tissue tearing!
+- CRITICAL EMR / EMT INTERVENTIONS:
+  1. **Prevent tissue tearing & free safely with lukewarm water:** Hold
+     child's arm steady so she cannot yank backward; pour **lukewarm
+     (NOT hot!) water (37–39°C / 99–102°F)** gently over the metal rail
+     and frozen skin until released intact.
+  2. **Move to heated shelter & protect frostbitten tissue:** Bring child
+     inside heated mobile unit immediately; **do NOT rub, massage, or
+     apply dry heat/hand warmers directly to frostbitten skin**; separate
+     fingers gently with **dry sterile non-adherent gauze** and wrap
+     hand loosely in bulky sterile dressing + splint.
+  3. **Warmth, transport & handover:** Wrap child in warm blankets,
+     arrange hospital transport via **emergency services** (or warm
+     secure transport per local pediatric protocol) to prevent refreezing
+     and manage rewarming pain, and deliver **ATMIST/SBAR handover**.
+- REAL-WORLD CLINICAL CONNECTION (FOR DEBRIEF ONLY):
+  * Pulling skin frozen to sub-zero metal causes severe avulsion trauma,
+    while rubbing frostbitten tissue fractures intracellular ice crystals
+    and worsens tissue necrosis.
+
