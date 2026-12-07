@@ -1,0 +1,24 @@
+SCENARIO ID: US-IND-58
+TITLE: Offshore Shallow-Water Platform - Oil Storage Tank Hot-Work Explosion
+SETTING: Fixed production platform, West Delta Block 54, 12 miles off the Louisiana coast in the Gulf of Mexico (November morning, 62°F / 17°C, 15-knot wind; you are the offshore medic/EMT-Basic stationed on the quarters platform; USCG Medevac helicopter with flight paramedic is 28 minutes inbound)
+RESPONDER ROLE: Offshore Industrial EMT-Basic (NREMT Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 09:50 during hot-work welding on top of an out-of-service oil storage tank, an explosion blasts open the tank roof, hurling a 48-year-old contract welder 18 feet onto the steel grating below while igniting residual crude oil sludge inside the tank. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: Active residual oil fire inside open-top tank + toxic hydrocarbon/welding fume smoke + potential secondary tank ignition + unguarded deck grating edges (must confirm Platform Person-in-Charge triggers Emergency Shutdown, activates firewater deluge, and verifies LEL/H2S clearance before approaching casualty).
+- MECHANISM & INJURIES: Hydrocarbon vapor ignition during unpurged tank welding, throwing worker 18 feet onto steel deck grating.
+  * Hidden Pathology: **Unstable cervical/thoracic spinal injury** with lower-extremity neuro deficit, **right-sided open/sucking chest wound** from steel grating/shrapnel impalement, and **bilateral calcaneal/ankle fractures** from landing upright before collapsing.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Alert, groaning in severe back and chest pain (GCS 14 — E4 V4 M6); audible **sucking/bubbling sound from a 3 cm penetrating wound** in right anterior chest; RR 32/min, shallow; SpO2 85% on room air; HR 132 bpm (weak radial); BP 88/54 mmHg; Lung sounds: diminished on right, clear on left; Neuro: unable to move toes or feel below umbilicus (T10 sensory level); Skin pale, cool, clammy.
+  * Progression: Rapid **tension pneumothorax** if chest wound is not sealed properly or if vented seal clogs—if **vented chest seal**, **15 LPM O2 (NRB)**, full **spinal motion restriction**, and **Medevac** launch are delayed past 6 minutes, SpO2 falls below 74% and BP drops to 62/38 mmHg by 9:00 min.
+- CRITICAL EMT-BASIC INTERVENTIONS:
+  1. **Scene safety & Medevac launch FIRST:** Confirm fire suppression/ESD and gas clearance with Platform PIC; instruct OIM to immediately launch **USCG/Medevac helicopter**.
+  2. **Immediate XABCDE & Open Chest Wound:** Hold manual **cervical spine stabilization** immediately; expose chest and apply a **commercial vented chest seal** (or 3-sided occlusive dressing) over the right chest wound during exhalation; apply **15 LPM O2 via non-rebreather mask**.
+  3. **Tension Pneumothorax Surveillance:** Monitor breath sounds, SpO2, JVD, and blood pressure every 3 minutes—if acute worsening dyspnea/hypotension develops after applying the chest seal, **burp/vent the seal briefly** to release trapped pleural air.
+  4. **Spinal Immobilization & Handover:** Log-roll/scoop patient cleanly onto a padded long spine board / vacuum mattress with C-collar, splint deformed ankles in position found, keep warm in sickbay, and transmit full **MIST/SBAR** to flight paramedic.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: BSEE Panel Investigation Report — Black Elk Energy West Delta Block 32 / West Delta 54 Hot-Work Tank Explosion (Offshore Louisiana; November 16, 2012 / Gulf of Mexico Hot-Work Safety Cases).
+  * What Happened: Contract welders performed hot work on piping connected to a wet-oil storage tank that had not been properly isolated, purged, or gas-tested, igniting flammable hydrocarbon vapors inside the tank and blowing off the tank roof.
+  * Actual Outcome: Three contract workers were killed and four others suffered severe blast, burn, and fall injuries. BSEE overhauled offshore hot-work permitting, gas-testing, and contractor safety oversight rules.
