@@ -1,0 +1,68 @@
+SCENARIO ID: nemt_70
+TITLE: Vascular Transfer - Acute Limb Ischemia vs. Muscle Cramp
+TRACK: NEMT / Medical Transfer (EMR)
+DIFFICULTY: Intermediate
+
+DISPATCH / INITIAL SCENE:
+You are transferring a 73-year-old male home from a vascular ultrasound
+clinic. Fifteen minutes into the drive, he cries out with sudden, severe
+pain in his right lower leg, stating his foot feels "ice cold, heavy,
+and completely numb."
+
+INITIAL ASSESSMENT & VITALS:
+- Level of Consciousness: Alert, grimacing in 9/10 leg pain, anxious
+- Airway: Patent, clear speech
+- Breathing: 22 breaths/min, unlabored, clear breath sounds
+- Circulation: Radial pulse 108 bpm, irregularly irregular (known AF);
+  right lower leg below the knee is stark white/mottled, ice-cold to
+  touch, with absent dorsalis pedis and posterior tibial pulses; left
+  foot is warm with strong 2+ pulses
+- Blood Pressure: 158/92 mmHg
+- SpO2: 97% on room air
+- Temperature: 36.6°C (97.9°F)
+- Pupils: 3 mm, equal and reactive
+- Blood Glucose: 6.4 mmol/L (115 mg/dL)
+
+HISTORY (SAMPLE):
+- Signs/Symptoms: Sudden-onset severe right calf/foot pain, pallor,
+  pulselessness, paresthesia (numbness/tingling), poikilothermia
+  (coldness), and early toe paralysis (the "6 Ps").
+- Allergies: Aspirin (GI bleed).
+- Medications: Warfarin (admits he missed 4 doses this week while out of
+  town), digoxin, lisinopril.
+- Past Medical History: Chronic atrial fibrillation, peripheral arterial
+  disease, hypertension.
+- Last Oral Intake: Breakfast 4 hours ago.
+- Events Leading Up: Subtherapeutic anticoagulation in atrial fibrillation
+  resulted in an acute arterial thromboembolism lodging in the right
+  popliteal/femoral artery.
+
+CLINICAL TRAPS & DIFFERENTIAL DIAGNOSIS:
+- Primary Trap: Applying a heating pad/hot pack to the cold foot (causes
+  severe thermal burns to ischemic insensate tissue), elevating the leg
+  above heart level (worsens arterial perfusion), or assuming it is a
+  benign charley-horse cramp and dropping him at home past the 6-hour
+  limb-salvage window.
+- Key Differentials: Acute arterial limb ischemia (embolism/thrombosis),
+  deep vein thrombosis (phlegmasia), acute lumbar radiculopathy/sciatica,
+  arterial dissection.
+
+EXPECTED EMR MANAGEMENT:
+1. Pull over safely; position the patient semi-Fowler's with the right
+   leg kept level or slightly dependent (below heart level) to maximize
+   gravity-assisted arterial blood flow—NEVER elevate the ischemic limb.
+2. Protect the cold, insensate foot from pressure and trauma; NEVER apply
+   heat packs, warm water bottles, or massage to the affected leg.
+3. Mark the distal pulse locations and sensory/color demarcation line on
+   the skin with a pen and note the exact time of symptom onset.
+4. Obtain full baseline vitals and check medication history for missed
+   anticoagulants.
+5. Upgrade immediately to emergent transport to a hospital with vascular
+   surgery capability and notify emergency services of acute limb
+   ischemia ("6 Ps").
+
+OUTCOME / HANDOVER:
+Patient arrives at ED triage within 22 minutes of symptom onset with
+documented neurovascular status and demarcation line. Handed over to
+vascular/ED team with SBAR noting atrial fibrillation, missed warfarin
+doses, and acute right lower-extremity "6 Ps."
