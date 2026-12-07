@@ -1,0 +1,56 @@
+SCENARIO ID: EMR-EVENT-57
+TITLE: Ice Fishing Derby - Angler Pulled From Pressure Ridge Crack
+SETTING: Frozen lake ice-fishing tournament headquarters, Sylvan Lake,
+AB (February morning, 10:35, -18°C (0°F), windchill -27°C (-17°F);
+you are the solo standby EMR inside a heated command trailer 150 m from
+shore with trauma bag, O2, low-reading thermometer, insulated blankets,
+heat packs, suction, and AED; ALS ambulance is 14 minutes away)
+RESPONDER ROLE: Solo Event Standby Emergency Medical Responder (Alberta EMR Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 10:35, two tournament volunteers haul a 54-year-old male angler onto
+the back of a utility sled and bring him to your heated command trailer.
+They report his boot broke through a thin pressure ridge 200 m offshore,
+immersing him to his chest in -1°C (30°F) water for roughly 6 minutes
+before they pulled him out. He is shivering violently and slurring his
+words. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS & SAFETY: **THIN ICE & AFTERDROP / RESCUE COLLAPSE:**
+  Ensure bystanders stay off the unstable pressure ridge; move patient
+  gently into the warm trailer horizontally—rough handling or standing
+  him upright triggers **circum-rescue collapse / ventricular
+  fibrillation**!
+- MECHANISM & INJURIES: Cold-water immersion causing **moderate
+  hypothermia** + early **afterdrop risk** as cold peripheral blood
+  returns to the core.
+  * Hidden Pathology: Core temperature **31.8°C (89.2°F)** with slurred
+    speech, ataxia, and atrial irritability; wet insulating clothing
+    continuing conductive heat loss.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED):
+  * 0:00–3:00 min: Drowsy, slurred speech, confused (GCS 13), vigorous
+    shivering initially (which stops as temp approaches 31°C / 88°F);
+    Airway patent; RR 14/min; SpO2 90% (poor peripheral perfusion on
+    cold finger); HR 52 bpm (slow, irregular); BP 96/60 mmHg; Skin
+    ice-cold, pale; Core Temp **31.8°C (89.2°F)**; BGL 94 mg/dL (5.2
+    mmol/L).
+  * Progression: If stood upright or moved roughly, patient develops
+    sudden hypotension (BP 70/40 mmHg) and ventricular ectopy. Gentle
+    horizontal handling, cutting off wet clothes, and active external
+    rewarming to trunk prevent core afterdrop.
+- CRITICAL ALBERTA EMR INTERVENTIONS:
+  1. **Gentle horizontal handling & shelter:** Keep patient flat (supine)
+     inside warm trailer; avoid rough jostling or walking; call
+     **emergency services ALS** immediately.
+  2. **Hypothermia wrap & trunk-only rewarming:** Cut off wet clothing
+     gently, pat dry, wrap in dry insulated blankets + vapor barrier,
+     and apply wrapped chemical heat packs to **chest, neck, and axillae
+     only** (never extremities, which worsens afterdrop).
+  3. **O2, prolonged pulse check & AED readiness:** Administer high-flow
+     O2, check carotid pulse for full **30–45 seconds** if unresponsive,
+     keep AED pads ready, and deliver **ATMIST/SBAR handover**.
+- REAL-WORLD CLINICAL CONNECTION (FOR DEBRIEF ONLY):
+  * Cold-water immersion victims frequently suffer fatal "circum-rescue
+    collapse" right after extraction if allowed to stand or if limbs are
+    rewarmed prematurely.
+
