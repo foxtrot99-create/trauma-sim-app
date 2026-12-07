@@ -1,0 +1,67 @@
+SCENARIO ID: nemt_93
+TITLE: Pre-Dialysis Transfer - Missed Sessions & Hyperkalemic Weakness
+TRACK: NEMT / Medical Transfer (EMR)
+DIFFICULTY: Advanced
+
+DISPATCH / INITIAL SCENE:
+You arrive at a 59-year-old male's apartment for a routine morning transfer
+to his outpatient dialysis clinic. He missed both his Wednesday and Friday
+runs due to bad weather and now states he feels "too heavy and weak to
+stand up" from his armchair, complaining of palpitations and nausea.
+
+INITIAL ASSESSMENT & VITALS:
+- Level of Consciousness: Alert, fatigued, anxious, oriented x4
+- Airway: Patent, clear speech
+- Breathing: 24 breaths/min, mildly dyspneic when supine, fine crackles
+  at extreme lung bases
+- Circulation: Radial pulse 48 bpm, irregular with dropped beats; skin
+  pale, cool, clammy; 2+ pitting ankle edema; right upper arm AV graft
+  thrill intact
+- Blood Pressure: 168/94 mmHg (left arm)
+- SpO2: 93% on room air
+- Temperature: 36.4°C (97.5°F)
+- Pupils: 4 mm, equal and reactive
+- Blood Glucose: 6.1 mmol/L (110 mg/dL)
+
+HISTORY (SAMPLE):
+- Signs/Symptoms: Ascending generalized muscle weakness ("heavy legs"),
+  skipped heartbeats, nausea, mild shortness of breath, no urine output
+  (anuric at baseline).
+- Allergies: Penicillin.
+- Medications: Lisinopril (ACE inhibitor—worsens potassium retention),
+  carvedilol, calcium acetate, insulin glargine.
+- Past Medical History: End-stage renal disease (5 days since last
+  dialysis), hypertension, type 2 diabetes.
+- Last Oral Intake: Banana and orange juice 1 hour ago (high potassium!).
+- Events Leading Up: Five days without hemodialysis plus high-potassium
+  breakfast foods and ACE inhibitor therapy triggered severe acute
+  hyperkalemia.
+
+CLINICAL TRAPS & DIFFERENTIAL DIAGNOSIS:
+- Primary Trap: Driving past the emergency department to drop an
+  unstable, bradycardic, rhythm-disturbed patient at a freestanding
+  outpatient dialysis clinic that lacks resuscitation/IV calcium
+  capability—or giving him orange juice/bananas for "weakness."
+- Key Differentials: Severe hyperkalemia with conduction block /
+  impending sine-wave arrest, acute fluid overload / pulmonary edema,
+  acute myocardial infarction, hypoglycemia.
+
+EXPECTED EMR MANAGEMENT:
+1. Assist patient onto stretcher in semi-Fowler's position (45 degrees)
+   to ease basal fluid congestion; avoid prolonged flat positioning.
+2. Administer supplemental oxygen to maintain SpO2 >= 94% and attach
+   cardiac monitor / place defibrillator pads nearby due to high risk of
+   sudden ventricular fibrillation or asystole.
+3. Obtain blood pressure on the LEFT (non-graft) arm every 3–5 minutes
+   and check capillary blood glucose.
+4. Keep patient strictly NPO (no juice, water, or snacks).
+5. Divert directly to an acute hospital emergency department with
+   inpatient emergent dialysis capability—NOT the freestanding outpatient
+   clinic—and request ALS intercept via emergency services for IV
+   calcium/cardioprotection.
+
+OUTCOME / HANDOVER:
+Patient remains conscious on 4 L/min nasal cannula with SpO2 97%, HR 46
+bpm irregular, and BP 164/90 mmHg during rapid ED transport. Handed over
+directly to resuscitation bay with SBAR noting 5 days missed dialysis,
+high-potassium breakfast, ascending weakness, and bradyarrhythmia.
