@@ -1,0 +1,71 @@
+SCENARIO ID: nemt_81
+TITLE: Routine Discharge - Stretcher Doorway Strike on Anticoagulants
+TRACK: NEMT / Medical Transfer (EMR)
+DIFFICULTY: Intermediate
+
+DISPATCH / INITIAL SCENE:
+You are transferring a 78-year-old female from a hospital ward to her
+assisted living suite. While maneuvering the stretcher through a narrow
+vestibule doorway, her left elbow strikes the steel doorframe because
+her arm slipped outside the side rail, causing a skin tear and rapid
+swelling.
+
+INITIAL ASSESSMENT & VITALS:
+- Level of Consciousness: Alert, oriented x4, wincing in 7/10 left
+  elbow pain, apologetic ("It's my fault, I reached for my purse")
+- Airway: Patent, clear speech
+- Breathing: 18 breaths/min, unlabored, clear breath sounds
+- Circulation: Radial pulse 92 bpm, regular; 4 cm skin flap laceration
+  over left olecranon with brisk dark venous oozing and a rapidly
+  expanding, tense 8 cm hematoma; distal radial pulse present, fingers
+  warm
+- Blood Pressure: 146/84 mmHg
+- SpO2: 97% on room air
+- Temperature: 36.6°C (97.9°F)
+- Pupils: 3 mm, equal and reactive
+- Blood Glucose: 5.8 mmol/L (104 mg/dL)
+
+HISTORY (SAMPLE):
+- Signs/Symptoms: Sharp left elbow pain, steady bleeding through
+  gauze, expanding swelling around elbow joint, mild tingling in ring
+  and little fingers (ulnar nerve compression).
+- Allergies: Adhesive tape (causes skin blisters).
+- Medications: Warfarin (INR was 3.4 at discharge this morning),
+  metoprolol, lisinopril.
+- Past Medical History: Mechanical mitral valve, atrial fibrillation,
+  fragile steroid-thinned skin.
+- Last Oral Intake: Lunch 90 minutes ago.
+- Events Leading Up: Accidental lateral impact against metal doorframe
+  during stretcher exit; patient has a mechanical heart valve on high-
+  target warfarin.
+
+CLINICAL TRAPS & DIFFERENTIAL DIAGNOSIS:
+- Primary Trap: Slapping a simple adhesive bandage on the scrape and
+  completing drop-off at assisted living because the patient downplays
+  it—ignoring supratherapeutic warfarin (INR 3.4), expanding elbow
+  hematoma compressing the ulnar nerve, and tape-induced skin shearing.
+- Key Differentials: Anticoagulated expanding hematoma with early ulnar
+  nerve entrapment, olecranon fracture, deep skin avulsion, compartment
+  compression of forearm.
+
+EXPECTED EMR MANAGEMENT:
+1. Stop the transfer immediately; apply firm, sustained direct pressure
+   over the bleeding site with sterile bulky gauze pads for at least
+   10–15 minutes without peeking.
+2. Secure dressings with gentle conforming rolled gauze (self-adherent
+   wrap) rather than adhesive tape on fragile geriatric skin; elevate
+   the arm gently on a pillow at heart level.
+3. Perform and document distal CMS (circulation, motor, sensation) checks
+   every 5 minutes, specifically testing ulnar nerve sensation (4th/5th
+   digits) and finger abduction.
+4. Complete an honest, objective incident report and notify dispatch/
+   supervisor immediately without blaming the patient.
+5. Return to the hospital emergency department / urgent wound clinic for
+   suture/hemostatic evaluation and INR check given mechanical valve
+   anticoagulation and ulnar paresthesia.
+
+OUTCOME / HANDOVER:
+Bleeding slows significantly after 15 minutes of continuous direct
+pressure and bulky wrap, with intact radial pulse and mild 5th-finger
+tingling. Returned to ED triage with SBAR noting doorway impact,
+mechanical valve on warfarin (INR 3.4), and expanding olecranon hematoma.
