@@ -1,0 +1,60 @@
+SCENARIO ID: EMR-EVENT-88
+TITLE: Park Food & Wine Tasting - Patron Silent & Clutching Throat
+SETTING: Municipal park pavilion tasting tent (September evening, 18:30,
+19°C (66°F), busy social crowd; you are the solo event standby EMR/EMT
+stationed 35 m away with trauma bag, O2, BVM, manual/portable suction,
+Magill forceps (if within scope/ALS kit), OPA/NPA, and AED; ALS
+ambulance is 10 minutes away)
+RESPONDER ROLE: Solo Event Standby Emergency Medical Responder / EMT
+
+DISPATCH / INITIAL SCENE ALERT:
+At 18:30, festival patrons wave frantically near the grilled steak
+tasting booth. You rush over to find a 55-year-old male standing beside
+a high-top table, wide-eyed, face turning dusky purple, clutching his
+neck with both hands, unable to speak, cough, or make any sound. Friends
+say he was laughing while eating a piece of steak. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS & SAFETY: **CROWDED PAVILION & IMPENDING HYPOXIC ARREST:**
+  Clear tables/chairs behind patient so he doesn't strike his head if
+  he collapses; call **emergency services ALS** immediately; **CRITICAL
+  CHOKING RULE:** Do NOT perform blind finger sweeps (pushes bolus
+  deeper into glottis!).
+- MECHANISM & INJURIES: **Complete Foreign Body Airway Obstruction
+  (FBAO)** from a solid meat bolus lodged at the laryngeal inlet.
+  * Hidden Pathology: Complete upper airway obstruction progressing from
+    conscious silent choking to **unconscious FBAO** within 45 seconds
+    unless cleared, requiring immediate transition to **CPR chest
+    compressions + direct airway inspection before ventilations**!
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED):
+  * 0:00–0:45 min: Conscious, panicked, universal choking sign, zero air
+    movement, silent (GCS 15 -> dropping rapidly); **Airway completely
+    obstructed**; RR 0/min effective airflow; SpO2 76% and falling; HR
+    138 bpm; Skin cyanotic around lips/ears.
+  * Progression: After 5 abdominal thrusts, patient loses consciousness
+    and slumps to the floor (0:50 min); lowering him safely and starting
+    **30 chest compressions**, then opening mouth to inspect before
+    2 rescue breaths expels the steak bolus on the 2nd cycle so it can
+    be removed with gloved fingers/suction!
+- CRITICAL EMR / EMT INTERVENTIONS:
+  1. **Confirm severe FBAO & begin abdominal thrusts immediately:** Ask
+     "Are you choking?"—seeing silent nod/zero airflow, activate
+     **emergency services ALS** and deliver firm **subdiaphragmatic
+     abdominal thrusts (Heimlich)** until object expels or patient goes
+     unresponsive.
+  2. **Transition to Unresponsive FBAO CPR protocol:** When he loses
+     consciousness, lower carefully to floor, **begin 30 chest
+     compressions immediately**, then open mouth and **look inside
+     before giving 2 breaths** (remove visible bolus with hooked finger
+     or suction—NEVER blind sweep!).
+  3. **Post-clearance airway/O2 & ALS handover:** Once bolus is removed
+     and spontaneous breathing/pulse confirmed, place in **recovery
+     position**, suction residual secretions, apply **15 L/min O2 via
+     NRB**, monitor for laryngospasm/pulmonary edema, and deliver
+     **ATMIST/SBAR handover**.
+- REAL-WORLD CLINICAL CONNECTION (FOR DEBRIEF ONLY):
+  * Food and wine festivals carry a classic risk of "café coronary"
+    (complete steak/meat airway obstruction); chest compressions generate
+    higher intrathoracic pressure than abdominal thrusts once the
+    choking victim becomes unconscious.
+
