@@ -1,0 +1,55 @@
+SCENARIO ID: EMR-EVENT-92
+TITLE: Community Theatre Matinee - Patron Near-Fainting at Intermission
+SETTING: Municipal performing arts centre carpeted lobby (Sunday
+afternoon, 15:15, 21°C (70°F); you are the solo event standby EMR/EMT
+at the lobby coat-check aid station with trauma bag, O2, suction, BP
+cuff, BGL meter, AED, and blankets; ALS ambulance is 8 minutes away)
+RESPONDER ROLE: Solo Event Standby Emergency Medical Responder / EMT
+
+DISPATCH / INITIAL SCENE ALERT:
+At 15:15 during intermission of a Sunday matinee, theatre ushers wave
+you to a lobby sofa where an 83-year-old female is slumped back, pale,
+lightheaded, and short of breath. Her daughter says she felt dizzy
+standing up when the house lights came on and almost blacked out.
+What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS & SAFETY: **CROWDED INTERMISSION LOBBY & ARREST RISK:**
+  Have ushers clear intermission patrons back and hold an elevator/door
+  for EMS; keep patient flat/semi-recumbent (do NOT stand her up!) and
+  stage **AED pads** beside her immediately.
+- MECHANISM & INJURIES: **Symptomatic High-Grade AV Block / Pacemaker
+  Battery Depletion (Failure to Capture)** causing profound bradycardia
+  and cerebral/coronary hypoperfusion.
+  * Hidden Pathology: Severe **symptomatic bradycardia (HR 34 bpm)** in a
+    patient with a palpable left subclavicular pacemaker generator who
+    missed her cardiology device-check appointments!
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED):
+  * 0:00–3:00 min: Drowsy, lightheaded, slow to answer (GCS 14: E3 V5 M6);
+    Airway patent; RR 22/min; SpO2 92% on room air; **HR 34 bpm (slow,
+    weak, regular carotid/radial pulse)**; **BP 78/46 mmHg**; Chest:
+    healed scar and palpable pacemaker generator under left clavicle;
+    Skin pale, cold, clammy; Temp 36.4°C (97.5°F); BGL 114 mg/dL (6.3
+    mmol/L).
+  * Progression: If sat upright or walked, BP drops to 60/30 mmHg with
+    syncopal loss of consciousness; lying supine with legs slightly
+    elevated and high-flow O2 maintains perfusion until ALS external
+    transcutaneous pacing arrives.
+- CRITICAL EMR / EMT INTERVENTIONS:
+  1. **Supine positioning & immediate ALS pacing alert:** Lay patient
+     flat/supine (elevate legs slightly if breathing allows); stage
+     **AED pads** immediately; call **emergency services ALS** flagging
+     **unstable symptomatic bradycardia (HR 34, BP 78/46)** for urgent
+     transcutaneous pacing.
+  2. **Oxygenation, thermal care & focused cardiac check:** Apply **high-
+     flow O2 15 L/min via NRB**, check BGL and bilateral pulses, inspect
+     upper chest (noting implanted pacemaker site), and cover with warm
+     blanket.
+  3. **Continuous LOC/pulse monitoring & handover:** Reassess level of
+     consciousness and carotid pulse every 2 minutes (ready for CPR if
+     pulse drops/arrests) and deliver **ATMIST/SBAR handover**.
+- REAL-WORLD CLINICAL CONNECTION (FOR DEBRIEF ONLY):
+  * When an implanted pacemaker reaches end-of-life or fails to capture,
+    patients rely on a slow ventricular escape rhythm (30–40 bpm) that
+    requires supine positioning and urgent ALS external pacing.
+
