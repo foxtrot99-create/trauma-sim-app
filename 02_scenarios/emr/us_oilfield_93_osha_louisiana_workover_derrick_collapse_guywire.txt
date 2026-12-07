@@ -1,0 +1,24 @@
+SCENARIO ID: US-IND-93
+TITLE: Louisiana Workover Pad - Guywire Anchor Failure & Derrick Collapse
+SETTING: Oil well workover pad near Houma, Louisiana (September morning, 84°F / 29°C, 85% humidity, soft marshy pad soil after heavy rain; you are an industrial standby EMT-Basic stationed in a medic truck 70 yards away; parish ALS ambulance is 18 minutes out; Air Medical helicopter dispatch available)
+RESPONDER ROLE: Industrial Standby EMT-Basic (NREMT Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 09:40 while pulling stuck production tubing at 65,000 pounds of tension, a windward guywire deadman anchor pulls out of the rain-softened soil. The 96-foot workover derrick buckles and topples sideways across the pipe rack, pinning a 38-year-old rig operator beneath fallen steel derrick bracing while the derrickman rides the structure down. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: Unstable collapsed steel derrick + snapping tensioned guywires + open pressurized wellhead + potential overhead powerline contact near lease edge (must confirm Toolpusher shuts down rig carrier engine, verifies no downed live powerlines, and uses hydraulic jacks/cribbing to stabilize fallen steel before lifting off casualty).
+- MECHANISM & INJURIES: High-mass falling steel derrick beam crushing pelvis and abdomen, plus 15-minute compressive entrapment before crew jacks steel clear.
+  * Hidden Pathology: **Unstable open-book pelvic fracture with severe internal hemorrhage**, **blunt abdominal trauma**, and **crush syndrome / reperfusion hyperkalemia** upon lifting steel beam off pelvis/thighs.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Alert, pale, groaning in severe pelvic/abdominal pain (GCS 14 — E4 V4 M6); RR 30/min, shallow; SpO2 89% on room air; HR 142 bpm (weak thready radial); BP 80/46 mmHg (drops to 68/40 mmHg right after steel beam is lifted off!); Pelvis: widened/asymmetric with severe tenderness (do NOT rock pelvis!); Skin cold, pale, clammy.
+  * Progression: Combined **hemorrhagic shock + post-extrication crush reperfusion hypotension/hyperkalemia**—if **commercial pelvic binder**, **15 LPM O2 (NRB)**, **AED pad placement**, and immediate **Air Medical helicopter** launch are delayed past 6 minutes, patient arrests from hemorrhagic/reperfusion shock by 9:00 min.
+- CRITICAL EMT-BASIC INTERVENTIONS:
+  1. **Scene safety & Air Medical FIRST:** Confirm powerline/wellhead safety and cribbed steel stabilization before approaching pinned worker; immediately call emergency services for **Air Medical helicopter + ALS**.
+  2. **Immediate XABCDE & Pre-Release Prep:** Apply **15 LPM O2 via non-rebreather mask** immediately while crew prepares cribbed jacks; attach **AED pads** proactively before lifting the heavy steel beam off his pelvis/legs (high risk of reperfusion arrhythmia).
+  3. **Pelvic & Spinal Stabilization:** Immediately upon freeing the patient, log-roll/scoop cleanly onto a padded long spine board / vacuum mattress and apply a **commercial pelvic binder** centered directly over the greater trochanters + bind knees/ankles together to tamponade pelvic bleeding.
+  4. **Shock Control & Handover:** Move into air-conditioned medic truck, wrap in warm blankets to prevent lethal-triad hypothermia, keep strictly NPO, monitor vitals every 3 minutes, and deliver structured **MIST/SBAR** to arriving flight paramedic crew.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: OSHA Oil & Gas Well Servicing Investigation — Guywire Anchor Pull-Out & Workover Derrick Collapse (South Louisiana; aligned with OSHA Well Servicing eTool — Guying & Anchor Verification).
+  * What Happened: Rain-saturated soil reduced the holding capacity of temporary guywire anchors during a heavy tubing pull, causing an anchor to pull free and the workover derrick to collapse onto the rig crew.
+  * Actual Outcome: One worker was killed and two others suffered critical crush injuries. OSHA mandated pull-testing of guywire anchors prior to rig-up, especially after heavy rain or thaw conditions.
