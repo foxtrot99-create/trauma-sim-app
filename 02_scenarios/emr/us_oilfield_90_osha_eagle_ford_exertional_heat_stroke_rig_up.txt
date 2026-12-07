@@ -1,0 +1,24 @@
+SCENARIO ID: US-IND-90
+TITLE: Eagle Ford Well Pad - Roustabout Exertional Heat Stroke & Seizure
+SETTING: Remote oilfield pad construction site near Carrizo Springs, Texas (July afternoon, 108°F / 42°C, heat index 116°F / 47°C, direct sun; you are an industrial standby EMT-Basic stationed in an air-conditioned medic trailer 50 yards away; county ALS ambulance is 28 minutes out; Air Medical helicopter dispatch available)
+RESPONDER ROLE: Industrial Standby EMT-Basic (NREMT Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 16:10 after four hours of heavy manual cribbing and pipe-rack setup in full FR coveralls and hard hat, a 24-year-old newly hired roustabout begins staggering, slurring his words, and yelling incoherently at coworkers before collapsing on the caliche pad in a generalized tonic-clonic seizure. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: Extreme 108°F (42°C) radiant heat + full FR clothing trapping body heat + nearby heavy equipment traffic (must stop nearby equipment, move casualty immediately out of direct sun into shaded/air-conditioned medic trailer, and initiate **rapid aggressive cooling FIRST**—"Cool First, Transport Second" principle for exertional heat stroke!).
+- MECHANISM & INJURIES: Unacclimatized heavy physical exertion in extreme South Texas heat causing thermoregulatory failure, CNS dysfunction, and hyperthermic encephalopathy.
+  * Hidden Pathology: **Life-threatening Exertional Heat Stroke (core temp 41.4°C / 106.5°F)** with active post-ictal/ongoing CNS delirium, **severe rhabdomyolysis**, and **hypovolemic shock**.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Post-ictal/delirious, combative, unresponsive to commands (GCS 8 — E2 V2 M4); snoring airway after 45-second seizure stops; RR 32/min, deep and rapid; SpO2 91% on room air; HR 154 bpm (weak thready radial); BP 84/48 mmHg; Skin: **burning hot (41.4°C / 106.5°F), flushed, and drenched in sweat** (TRAP: exertional heat stroke victims often still sweat profusely!); Blood Glucose: 4.9 mmol/L (88 mg/dL).
+  * Progression: **Irreversible brain damage, DIC coagulopathy, and hyperthermic cardiac arrest** within 10–15 minutes if core temperature is not rapidly lowered below 39.0°C (102.2°F) immediately on site before prolonged transport!
+- CRITICAL EMT-BASIC INTERVENTIONS:
+  1. **Scene safety & Air Medical FIRST:** Halt nearby pad traffic; immediately call emergency services for **Air Medical helicopter + ALS**; move patient rapidly out of 108°F sun into **air-conditioned medic trailer**.
+  2. **Immediate Airway & Blood Glucose Check:** Place patient in **left lateral recovery position** to protect airway from post-ictal aspiration, suction oral secretions, apply **15 LPM O2 via non-rebreather mask**, and verify **blood glucose (4.9 mmol/L / 88 mg/dL)** to rule out hypoglycemia.
+  3. **Aggressive Rapid Cooling ("Cool First, Transport Second"):** Immediately strip off heavy FR coveralls, boots, and undershirt; initiate **cold-water immersion / tarp-assisted ice-water cooling (TACO method)** or continuous dousing with ice water + ice packs packed around neck, axillae, groin, and torso with high-speed fans until core temperature drops below **39.0°C (102.2°F)** (stop active ice-water immersion at ~38.8°C / 101.8°F to prevent overshoot hypothermia).
+  4. **Monitoring & Handover:** Monitor vitals, airway, and serial temperatures every 3 minutes; attach AED pads proactively and deliver structured **MIST/SBAR** to arriving flight paramedic crew.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: OSHA Oil & Gas Well Servicing & Construction Heat Investigation — Exertional Heat Stroke Fatality (Eagle Ford Shale, Texas; aligned with OSHA Heat Illness Prevention & NIOSH Oilfield Heat Advisories).
+  * What Happened: A newly hired, unacclimatized oilfield worker collapsed with CNS delirium and seizures after performing heavy manual rig-up labor in >105°F temperatures without structured acclimatization or rapid cold-water cooling on site.
+  * Actual Outcome: The worker died from hyperthermic multi-organ failure. OSHA cited failure to implement gradual heat acclimatization for new hires, mandatory shaded rest/hydration cycles, and rapid on-site cold-water cooling protocols.
