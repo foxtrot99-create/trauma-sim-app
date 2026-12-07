@@ -1,0 +1,62 @@
+SCENARIO ID: nemt_59
+TITLE: Postpartum Transfer - Delayed Postpartum Preeclampsia vs. Fatigue
+TRACK: NEMT / Medical Transfer (EMR)
+DIFFICULTY: Advanced
+
+DISPATCH / INITIAL SCENE:
+You are transferring a 31-year-old female (3 days postpartum after an
+uncomplicated vaginal delivery) from a rural clinic to a regional
+hospital for infant jaundice follow-up. En route, she reports a worsening
+frontal headache, visual "sparkling lights," and right upper quadrant
+pain.
+
+INITIAL ASSESSMENT & VITALS:
+- Level of Consciousness: Alert, irritable, squinting against sunlight,
+  hyper-alert
+- Airway: Patent, clear speech
+- Breathing: 20 breaths/min, unlabored, clear breath sounds
+- Circulation: Radial pulse 92 bpm, regular; noticeable facial and
+  hand pitting edema
+- Blood Pressure: 178/112 mmHg (confirmed on repeat cuff check)
+- SpO2: 97% on room air
+- Temperature: 36.9°C (98.4°F)
+- Pupils: 3 mm, equal and reactive; brisk patellar reflexes noted
+- Blood Glucose: 5.1 mmol/L (92 mg/dL)
+
+HISTORY (SAMPLE):
+- Signs/Symptoms: Severe frontal headache unresponsive to acetaminophen,
+  scotomata (flashing visual spots), nausea, right upper quadrant
+  abdominal tenderness (liver capsule stretch).
+- Allergies: No known drug allergies.
+- Medications: Prenatal vitamins, ibuprofen, acetaminophen.
+- Past Medical History: Gravida 2 Para 2, delivered 72 hours ago;
+  normotensive throughout pregnancy until today.
+- Last Oral Intake: Toast and tea 2 hours ago.
+- Events Leading Up: Postpartum preeclampsia can develop up to 6 weeks
+  after delivery even without antenatal hypertension.
+
+CLINICAL TRAPS & DIFFERENTIAL DIAGNOSIS:
+- Primary Trap: Assuming severe headache and swelling are normal new-mom
+  sleep deprivation because she already delivered the baby 3 days ago,
+  missing imminent eclamptic seizures or HELLP syndrome.
+- Key Differentials: Severe postpartum preeclampsia / impending eclampsia,
+  HELLP syndrome, postpartum cerebral venous thrombosis, migraine,
+  post-dural puncture headache.
+
+EXPECTED EMR MANAGEMENT:
+1. Pull over safely; position patient in left lateral recumbent or
+   semi-Fowler's position in a quiet, dimly lit cabin to minimize
+   seizure triggers.
+2. Pad stretcher rails and prepare suction, airway adjuncts, and oxygen
+   immediately in anticipation of a generalized tonic-clonic seizure.
+3. Monitor vital signs every 3–5 minutes and assess neurological status
+   and visual symptoms continuously.
+4. Upgrade immediately to emergent transport to an obstetric-capable
+   emergency department and notify emergency services / receiving triage
+   of severe postpartum preeclampsia with CNS/RUQ features.
+
+OUTCOME / HANDOVER:
+Patient remains seizure-free during rapid emergent transport with BP
+180/114 mmHg. Handed over directly to obstetric/ED resuscitation team
+with full SBAR noting 3 days postpartum, severe hypertension, visual
+scotomata, and right upper quadrant pain.
