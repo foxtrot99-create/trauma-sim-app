@@ -1,0 +1,62 @@
+SCENARIO ID: EMR-EVENT-80
+TITLE: Nordic Ski Invitational - Junior Racer High-Pitched Throat Gasping
+SETTING: Nordic ski stadium finish corral (February morning, 11:15,
+-11°C (12°F), crisp dry air; you are the solo event standby EMR/EMT in
+a heated warming hut beside the finish line with trauma bag, O2,
+salbutamol MDI/spacer, epinephrine auto-injectors, SpO2, BP cuff, AED,
+and blankets; ALS ambulance is 13 minutes away)
+RESPONDER ROLE: Solo Event Standby Emergency Medical Responder / EMT
+
+DISPATCH / INITIAL SCENE ALERT:
+At 11:15, a 16-year-old female cross-country skier collapses onto the
+snow right past the finish banner, clutching her throat and making a
+loud, high-pitched whistling noise every time she breathes *in*. Her
+coach rushes her into your heated warming hut shouting, "She has
+asthma—give her puffer right away!" What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS & SAFETY: **COLD AIR TRIGGER & DIAGNOSTIC TRAP:**
+  Keep warming hut calm and quiet; do NOT panic or aggressively coach
+    her to "take huge deep breaths" (which worsens paradoxical vocal
+    fold closure!)—this is **Exercise-Induced Laryngeal Obstruction
+    (EILO / Vocal Cord Dysfunction)**, NOT severe lower-airway asthma!
+- MECHANISM & INJURIES: **Acute Exercise-Induced Laryngeal Obstruction
+  (Vocal Cord Dysfunction)** triggered by intense cold-air sprint finish
+  and race anxiety.
+  * Hidden Pathology: Paradoxical adduction (closing) of the vocal cords
+    during **inspiration**, producing loud **inspiratory stridor**
+    localized to the neck/larynx, tightness in the throat (not lower
+    chest), **clear lung bases**, and **normal SpO2 (98%)**—refractory
+    to bronchodilators!
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED):
+  * 0:00–3:00 min: Alert, visibly panicked, pointing to anterior neck
+    (GCS 15); Airway: loud high-pitched **inspiratory stridor** over
+    larynx, **clear vesicular breath sounds bilaterally in lungs** (no
+    expiratory wheezing, no hives, no lip swelling); RR 28/min; **SpO2
+    98% on room air**; HR 136 bpm; BP 132/80 mmHg; Skin flushed from
+    racing, no urticaria; Temp 36.8°C (98.2°F).
+  * Progression: When coach shouts at her to inhale deeply, stridor
+    worsens; when guided through calm "sniff-in through nose, pursed-lip
+    blow-out" breathing in warm humid air, vocal cords relax within 4–5
+    minutes and stridor resolves!
+- CRITICAL EMR / EMT INTERVENTIONS:
+  1. **Calm environment & careful airway/lung auscultation:** Clear
+     crowding teammates/coach back to lower anxiety; auscultate neck vs
+     lung fields (identifying inspiratory laryngeal stridor with clear
+     lungs and 98% SpO2—ruling out anaphylaxis/foreign body).
+  2. **Targeted breathing coaching & warm air:** Guide patient through
+     calm **biphasic/pursed-lip breathing** (quick sniff through nose,
+     slow blow out through pursed lips, relaxing shoulders); administer
+     low-flow O2 if distressed; may assist prescribed salbutamol per
+     protocol if concurrent asthma suspected, though coaching resolves
+     EILO.
+  3. **Medical evaluation & handover:** Recommend physician/ENT follow-up
+     (or transport via **emergency services** if symptoms persist/recur
+     or any airway uncertainty exists) and deliver **ATMIST/SBAR
+     handover**.
+- REAL-WORLD CLINICAL CONNECTION (FOR DEBRIEF ONLY):
+  * Exercise-induced vocal cord dysfunction is common in teenage winter
+    endurance athletes and is frequently misdiagnosed as refractory
+    asthma; inspiratory throat noise with clear lungs and normal SpO2
+    is the classic bedside clue.
+
