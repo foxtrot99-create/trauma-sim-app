@@ -1,0 +1,53 @@
+SCENARIO ID: EMR-EVENT-67
+TITLE: Piccadilly Circus NYE Countdown - Unresponsive Teen Near Fountain
+SETTING: Piccadilly Circus pedestrian plaza, London, UK (December 31
+night, 23:20, 4°C (39°F), damp drizzle, dense New Year's Eve crowd;
+you are the solo standby medic at a forward foot-patrol aid point with
+jump bag, O2, suction, naloxone nasal spray, BGL meter, foil blankets,
+and AED; ambulance response to perimeter is 12 minutes)
+RESPONDER ROLE: Solo Event Standby Emergency Medical Responder
+
+DISPATCH / INITIAL SCENE ALERT:
+At 23:20, event stewards bring a limp 19-year-old female out of the
+packed Piccadilly Circus crowd to your sheltered aid alcove behind the
+barriers. Her friends say she was drinking vodka earlier and took "half
+a pill" someone handed her, then slumped down on the wet pavement 10
+minutes ago. She does not wake up when you shout her name. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS & SAFETY: **CROWD SURGE & DAMP COLD PAVEMENT:**
+  Keep aid alcove shielded behind metal crowd barriers; place thermal
+  barrier underneath patient immediately off cold wet stone; watch for
+  mixed polydrug toxicity (opioid + alcohol).
+- MECHANISM & INJURIES: **Mixed opioid + alcohol respiratory depression**
+  compounded by **mild environmental hypothermia** on wet winter pavement.
+  * Hidden Pathology: Severe **opioid toxidrome** (pinpoint 1 mm pupils,
+    bradypnea RR 5/min, central cyanosis, profound hypoxia) masked by
+    her friends claiming she was "just drunk."
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED):
+  * 0:00–3:00 min: Unresponsive to voice, withdraws weakly to trapezius
+    pinch (AVPU: P, GCS 7: E1 V2 M4); Airway snoring/partially obstructed
+    by tongue; **RR 5/min (slow, shallow)**; **SpO2 79% on room air**;
+    HR 64 bpm; BP 96/58 mmHg; Pupils **1 mm pinpoint, sluggish**; Skin
+    cold, pale, clammy; Temp 35.1°C (95.2°F); BGL 86 mg/dL (4.8 mmol/L).
+  * Progression: Without immediate airway opening, BVM ventilation, and
+    **intranasal naloxone**, SpO2 drops to 68% by 4:00 min with hypoxic
+    bradycardia; after BVM oxygenation + naloxone 4 mg IN, RR rises to
+    14/min and SpO2 climbs to 96%.
+- CRITICAL EMR INTERVENTIONS:
+  1. **Airway & BVM ventilation FIRST (before naloxone!):** Open airway
+     with jaw-thrust/head-tilt, insert **OPA or NPA**, suction secretions,
+     and start **BVM ventilations with 15 L/min O2** (1 breath every 5–6
+     sec) while calling **emergency services ALS**.
+  2. **Naloxone administration & BGL/thermal check:** Administer **4 mg
+     intranasal naloxone** (prepared for sudden agitation/vomiting on
+     waking), check BGL to rule out alcohol hypoglycemia, and wrap in
+     dry/foil blankets off wet pavement.
+  3. **Post-naloxone monitoring & handover:** Monitor for re-sedation
+     (naloxone wears off faster than long-acting opioids!) and deliver
+     **ATMIST/SBAR handover** to arriving ambulance crew.
+- REAL-WORLD CLINICAL CONNECTION (FOR DEBRIEF ONLY):
+  * Illicit party tablets frequently contain synthetic opioids; always
+    pre-oxygenate with a BVM *before* giving naloxone so the patient
+    wakes up oxygenated rather than hypoxic and combative.
+
