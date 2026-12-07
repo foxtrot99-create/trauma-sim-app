@@ -1,0 +1,55 @@
+SCENARIO ID: EMR-EVENT-73
+TITLE: Saturday Farmers' Market - Vendor Nausea & Headache in Food Trailer
+SETTING: Outdoor municipal farmers' market parking plaza (August morning,
+09:45, 22°C (72°F), calm breeze; you are the solo event standby EMR/EMT
+at the market info booth with trauma bag, O2, suction, BGL meter, BP
+cuff, SpO2, AED, and blankets; ALS ambulance is 9 minutes away)
+RESPONDER ROLE: Solo Event Standby Emergency Medical Responder / EMT
+
+DISPATCH / INITIAL SCENE ALERT:
+At 09:45, a neighboring vendor waves you over to a mobile bakery trailer
+saying the 52-year-old female baker inside feels dizzy, nauseous, and
+has a throbbing headache. When you step up to the trailer door, you smell
+faint exhaust fumes and see a portable gasoline generator running just
+outside the rear open service hatch. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS & SAFETY: **TOXIC CARBON MONOXIDE (CO) ENVIRONMENT:**
+  Do NOT stay inside the enclosed trailer! Immediately remove the patient
+  into fresh outdoor air and shut down/move the portable generator away
+  from trailer vents; check if any co-workers are inside.
+- MECHANISM & INJURIES: **Acute Carbon Monoxide (CO) Poisoning** from
+  generator exhaust drawn into the trailer—**DIFFERENTIAL TRAP:** standard
+  pulse oximeter reads **99% SpO2** because standard sensors cannot tell
+  carboxyhemoglobin (COHb) apart from oxygenated hemoglobin!
+  * Hidden Pathology: Moderate-to-severe **CO toxicity** causing frontal
+    headache, dizziness, nausea, confusion, and myocardial oxygen
+    starvation despite a falsely reassuring SpO2 reading.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED):
+  * 0:00–3:00 min: Alert, dizzy, mild confusion (GCS 14: E4 V4 M6),
+    complaining of band-like headache and nausea; Airway patent; RR
+    22/min; **SpO2 99% on room air (FALSE NORMAL TRAP!)**; HR 126 bpm;
+    BP 142/88 mmHg; Skin flushed, warm (classic "cherry-red" skin is a
+    rare late/post-mortem sign—do not wait for it!); Temp 37.0°C (98.6°F);
+    BGL 102 mg/dL (5.7 mmol/L).
+  * Progression: If left in the trailer or given low-flow nasal cannula
+    O2, she develops syncope and chest tightness by 6:00 min; immediate
+    removal to fresh air + **15 L/min NRB O2** rapidly accelerates CO
+    washout.
+- CRITICAL EMR / EMT INTERVENTIONS:
+  1. **Immediate evacuation to fresh air & generator shutdown:** Assist
+     patient out into open fresh air immediately, shut off generator,
+     check for additional victims, and call **emergency services ALS**.
+  2. **High-flow 100% O2 regardless of SpO2 reading:** Apply **15 L/min
+     O2 via tight-fitting non-rebreather mask (NRB)** immediately—even
+     though SpO2 reads 99%—to displace CO from hemoglobin!
+  3. **Focused neuro/cardiac check & ALS handover:** Place in position
+     of comfort (have emesis bag ready), check BGL and baseline vitals,
+     monitor for chest pain/arrhythmias, and deliver **ATMIST/SBAR
+     handover** (flagging CO exposure for CO-oximetry/hyperbaric eval).
+- REAL-WORLD CLINICAL CONNECTION (FOR DEBRIEF ONLY):
+  * Portable generators near food trucks and market trailers are a top
+    source of event CO poisonings; standard pulse oximeters read falsely
+    normal in CO toxicity, making 15 L/min NRB O2 mandatory whenever
+    suspected.
+
