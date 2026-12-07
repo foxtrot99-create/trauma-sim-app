@@ -1,0 +1,58 @@
+SCENARIO ID: EMR-EVENT-97
+TITLE: Model Railroading Expo - Exhibitor Glues Eyelids Shut With CA Glue
+SETTING: Community exhibition hall hobby tables (November afternoon,
+13:20, 21°C (70°F); you are the solo event standby EMR/EMT stationed at
+the lobby aid post with trauma bag, O2, sterile 0.9% saline irrigation
+bottles, gauze pads, eye shields, BP cuff, and AED; ALS/hospital transport
+is 9 minutes away)
+RESPONDER ROLE: Solo Event Standby Emergency Medical Responder / EMT
+
+DISPATCH / INITIAL SCENE ALERT:
+At 13:20, hobby show organizers bring a 61-year-old male exhibitor to
+your aid post holding both hands over his right eye in severe pain. He
+explains he was squeezing a clogged nozzle on a bottle of thin liquid
+cyanoacrylate ("super glue") model adhesive when it popped, squirting a
+stream directly into his right eye and gluing his upper and lower
+eyelids tightly shut. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS & SAFETY: **CORNEAL AVULSION TRAP:** **NEVER attempt to
+  pry, peel, or force glued eyelids apart, and NEVER use acetone/nail-
+  polish remover near the eye!** Cyanoacrylate polymerizes instantly on
+  contact with moist tears, forming hard plastic shards that scratch the
+  cornea if forced open!
+- MECHANISM & INJURIES: **Ocular Cyanoacrylate Chemical/Mechanical
+  Adhesion & Corneal Abrasion** to the right eye.
+  * Hidden Pathology: Eyelashes and lid margins bonded together by
+    polymerized cyanoacrylate with hardened glue plaques resting against
+    the right cornea causing painful mechanical abrasion and reflex
+    blepharospasm (uninjured left eye has normal vision).
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED):
+  * 0:00–3:00 min: Alert, anxious, in 8/10 sharp burning right eye pain
+    (GCS 15); Airway patent; RR 20/min; SpO2 98% on room air; HR 104 bpm;
+    BP 144/88 mmHg; Right eye: upper and lower eyelashes cemented together
+    with clear crystalline adhesive, mild periorbital redness; Left eye:
+    20/20 baseline vision, 3 mm reactive pupil; Temp 36.8°C (98.2°F).
+  * Progression: Forcing the lids open tears eyelid skin and rips off
+    corneal epithelium; copious warm/room-temp **sterile saline flushing
+    and moist saline gauze compresses** soothe pain and help soften
+    surface protein bonds safely for ophthalmology separation.
+- CRITICAL EMR / EMT INTERVENTIONS:
+  1. **Prevent forced lid opening & chemical solvent use:** Reassure the
+     patient immediately and instruct him **NOT to rub or pull his
+     eyelids apart** (and never apply acetone/solvents).
+  2. **Copious sterile saline irrigation & moist dressing:** Irrigate
+     gently across the closed lid margins and medial canthus with **sterile
+     normal saline** for 10–15 minutes to dilute any unpolymerized monomer,
+     then place a **sterile saline-moistened gauze pad + loose protective
+     eye shield** (with zero pressure on globe!).
+  3. **Pain/anxiety support, transport & handover:** Keep head elevated
+     30°, arrange prompt hospital/ophthalmology transport via **emergency
+     services**, bring the adhesive bottle/SDS label if available, and
+     deliver **ATMIST/SBAR handover**.
+- REAL-WORLD CLINICAL CONNECTION (FOR DEBRIEF ONLY):
+  * Instant adhesives bond rapidly to moist eyelashes and conjunctiva;
+    patience, copious saline irrigation, and specialist ophthalmic
+    separation allow natural protein turnover to release the glue safely
+    within 24–48 hours without corneal tearing.
+
