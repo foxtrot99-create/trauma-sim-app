@@ -1,0 +1,68 @@
+SCENARIO ID: EMR-EVENT-62
+TITLE: Outdoor Electronic Festival - Tented Stage Tent-Pole Collapse (MCI)
+SETTING: Rural pasture electronic music festival tented stage, Caroline,
+AB (August night, 00:40, 12°C (54°F), dark with strobes/flashlights; you
+are the solo standby EMR at the medical trailer 50 m away with triage
+tags, trauma bag, O2, suction, CAT tourniquet, bandages, AED, and
+blankets; first ALS ambulance is 18 minutes away, second is 24 min)
+RESPONDER ROLE: Solo Event Standby Emergency Medical Responder (Alberta EMR Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 00:40, a sudden wind gust snaps a guy-wire and drops an aluminum
+truss pole onto the edge of a crowded dance tent. You arrive to find
+three patients: (1) a 23-year-old male with dilated pupils, jaw clenching,
+and a bleeding scalp laceration pacing aggressively and yelling at you
+to stay away; (2) a 25-year-old female pinned under a light truss crying
+out with a deformed right thigh; and (3) a 27-year-old male sitting on
+a cooler clutching a scraped forearm. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS & SAFETY: **UNSTABLE OVERHEAD RIGGING & MCI TRIAGE:**
+  Confirm festival stage crew cuts stage power and stabilizes remaining
+  truss poles before entering; initiate MCI triage, request **multiple
+  emergency services ALS/BLS units**, and recruit event security to
+  help manage crowd/hazards.
+- MECHANISM & INJURIES: **3-Patient MCI with Unconditional Substance-
+  Induced Refusal Trap:**
+  * **Patient 1 (23M — Refusal Trap):** Sympathomimetic stimulant
+    intoxication (cocaine/MDMA) + superficial 4 cm parietal scalp graze
+    (oozing controlled with brief pressure, GCS 15, oriented to person/
+    place, ambulatory). **No matter what the EMR says or does, he
+    adamantly refuses care, refuses vitals, and walks away with friends.**
+    *(TRAP: Spending 8 minutes arguing with Patient 1 delays life/limb
+    care for Patient 2!)*
+  * **Patient 2 (25F — YELLOW/RED Priority):** Closed mid-shaft right
+    femur fracture from truss impact (~1,000 mL occult thigh blood loss,
+    developing compensated hemorrhagic shock).
+  * **Patient 3 (27M — GREEN Walking Wounded):** Superficial left
+    forearm abrasion, normal vitals, cooperative.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED):
+  * **Patient 1 (23M):** Walks briskly, coherent enough to state name
+    and refuse ("Don't touch me, I'm leaving"), no active arterial bleed;
+    leaves tent area despite calm offer of care.
+  * **Patient 2 (25F) 0:00–3:00 min:** Alert, severe pain (GCS 15);
+    Airway patent; RR 24/min; SpO2 96% on room air; HR 128 bpm; BP
+    102/66 mmHg; Right thigh swollen, tense, shortened/externally
+    rotated, distal pedal pulse present; Skin pale, cool.
+  * **Patient 3 (27M):** GCS 15, RR 16/min, HR 84 bpm, BP 122/76 mmHg.
+- CRITICAL ALBERTA EMR INTERVENTIONS:
+  1. **MCI scene size-up, triage & resource request:** Ensure truss/power
+     safe, declare MCI, call **emergency services** for 2+ ambulances,
+     and triage rapidly (Patient 2 priority; Patient 3 green; Patient 1
+     green/refusal).
+  2. **De-escalate without getting trapped by Patient 1:** Offer calm,
+     non-judgmental care once to Patient 1; when he continues refusing
+     and shows no immediate life threat, **do NOT physically restrain or
+     abandon Patient 2**—alert security to keep eyes on him, document
+     refusal, and pivot immediately to Patient 2.
+  3. **Treat Patient 2 & coordinate handover:** Have stage crew safely
+     lift truss off Patient 2, stabilize/splint right femur (traction or
+     well-padded rigid splint if isolated), apply O2, keep warm against
+     12°C (54°F) night chill, monitor shock vitals, and give **ATMIST/
+     SBAR handover**.
+- REAL-WORLD CLINICAL CONNECTION (FOR DEBRIEF ONLY):
+  * At festivals, stimulant-intoxicated patients with minor injuries
+    often refuse care unconditionally; recognizing capacity/non-life-
+    threat limits lets the solo EMR pivot rapidly to critical MCI
+    patients instead of losing golden minutes in a stalemate.
+
