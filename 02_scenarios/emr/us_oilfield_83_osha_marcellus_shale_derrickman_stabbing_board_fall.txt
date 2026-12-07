@@ -1,0 +1,24 @@
+SCENARIO ID: US-IND-83
+TITLE: Marcellus Shale Drilling Rig - Derrickman Fall & Self-Retracting Lifeline Arrest
+SETTING: Deep horizontal gas drilling rig pad near Washington, Pennsylvania (November morning, 36°F / 2°C, brisk wind; you are an industrial standby EMT-Basic stationed in a heated medic trailer 50 yards upwind; county ALS ambulance is 18 minutes out; Air Medical helicopter dispatch available)
+RESPONDER ROLE: Industrial Standby EMT-Basic (NREMT Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 09:15 while running 9-5/8-inch surface casing, the air-hoist cable supporting the hydraulic stabbing board 45 feet up in the derrick parts. A 29-year-old derrickman is caught mid-air by his full-body harness and self-retracting lifeline (SRL) after swinging violently against the steel derrick girts, hanging suspended 35 feet above the rig floor for 12 minutes before rig rescue lowers him down. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: Hanging broken air-hoist cable + suspended heavy casing joint in derrick + 36°F (2°C) cold exposure (must confirm Driller locks out rotary/drawworks and secures suspended tubulars before stepping onto rig floor; anticipate **suspension trauma / harness hang syndrome** upon lowering!).
+- MECHANISM & INJURIES: High-velocity pendulum swing impact into steel derrick beam + 12-minute vertical harness suspension causing venous pooling in lower extremities.
+  * Hidden Pathology: **Closed left femur fracture and left pelvic/hip contusion** from derrick impact, **suspected lumbar/thoracic spinal trauma**, and **acute orthostatic suspension trauma ("rescue death" risk if laid completely flat immediately upon release!)**.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Alert, pale, dizzy, complaining of severe left thigh/back pain and numb, mottled legs (GCS 14 — E4 V4 M6); RR 24/min; SpO2 94% on room air; HR 132 bpm (weak radial); BP 86/52 mmHg; Lower extremities: markedly swollen, cyanotic/mottled below tight leg straps, weak pedal pulses; Temp 35.5°C (95.9°F).
+  * Progression: Sudden **reperfusion arrhythmia / preload overload ("rescue death")** if tight leg straps are unbuckled and patient is slammed flat supine immediately—conversely, gradual repositioning (sitting/knees-bent 30–40 degrees for 15–20 minutes before full supine, balanced with spinal precautions) + **15 LPM O2** + **Air Medical** transport prevents cardiac arrest!
+- CRITICAL EMT-BASIC INTERVENTIONS:
+  1. **Scene safety & Air Medical FIRST:** Confirm overhead hoist/casing secured by Driller; immediately call emergency services for **Air Medical helicopter + ALS**.
+  2. **Immediate XABCDE & Suspension Trauma Positioning:** Hold manual **C-spine stabilization**; loosen tight chest/leg harness buckles gradually ONLY after supporting the patient in a **semi-recumbent / knees-bent position (30–40 degrees)** rather than abrupt flat supine to prevent sudden rush of acidotic, hyperkalemic pooled venous blood into the right heart.
+  3. **Oxygenation & Immobilization:** Apply **15 LPM O2 via non-rebreather mask** immediately; attach **AED pads** proactively; immobilize fractured left femur and spine carefully onto a **vacuum mattress** (maintaining slight torso/knee flexion initially per suspension trauma protocol) and verify distal pedal pulses.
+  4. **Hypothermia Control & Handover:** Move inside **heated medic trailer** out of 36°F wind, wrap aggressively in warm blankets, monitor vitals/ECG every 3 minutes, and deliver structured **MIST/SBAR** to arriving flight crew.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: OSHA Oil & Gas Well Drilling Investigation — Derrick Stabbing Board Cable Failure & Harness Suspension (Marcellus Shale, Pennsylvania; aligned with OSHA Safety Bulletin on Suspension Trauma / Orthostatic Intolerance).
+  * What Happened: A corroded wire rope supporting a derrick stabbing board failed during casing operations; the worker's fall-arrest harness prevented a fatal fall to the rig floor, but he struck derrick steel and remained suspended while a rescue basket was rigged.
+  * Actual Outcome: The derrickman survived severe orthopedic and suspension trauma following prompt rescue and medical stabilization. OSHA mandated secondary safety cables on stabbing boards and documented vertical-rescue plans to prevent suspension trauma.
