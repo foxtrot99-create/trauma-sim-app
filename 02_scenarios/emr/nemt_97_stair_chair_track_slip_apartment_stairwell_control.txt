@@ -1,0 +1,64 @@
+SCENARIO ID: nemt_97
+TITLE: Walk-Up Apartment Pickup - Stair Chair Track Slip & Crew Safety
+TRACK: NEMT / Medical Transfer (EMR)
+DIFFICULTY: Basic
+
+DISPATCH / INITIAL SCENE:
+You and your partner are evacuating a 70-year-old non-ambulatory male
+down two flights of narrow carpeted apartment stairs using a tracked
+stair chair for a routine cardiology appointment. Halfway down the first
+flight, the stair-chair track hits a loose carpet runner, causing the
+chair to jerk downward 15 cm before the tracks catch cleanly.
+
+INITIAL ASSESSMENT & VITALS:
+- Level of Consciousness: Alert, oriented x4, startled ("Whoa, that gave
+  me a fright!"), gripping the armrests tightly
+- Airway: Patent, clear fluent speech
+- Breathing: 20 breaths/min, slightly fast from startle, clear lungs
+- Circulation: Radial pulse 92 bpm, regular; skin warm and dry; all three
+  seat/chest straps intact and snug; no impact with stairs or wall
+- Blood Pressure: 142/84 mmHg
+- SpO2: 98% on room air
+- Temperature: 36.6°C (97.9°F)
+- Pupils: 3 mm, equal and reactive
+- Blood Glucose: 5.9 mmol/L (106 mg/dL)
+
+HISTORY (SAMPLE):
+- Signs/Symptoms: Brief adrenaline startle only; denies head strike,
+  neck pain, back pain, chest pain, or extremity injury.
+- Allergies: None known.
+- Medications: Atorvastatin, metoprolol, aspirin 81 mg.
+- Past Medical History: Severe osteoarthritis, bilateral knee replacements,
+  hypertension.
+- Last Oral Intake: Breakfast 1 hour ago.
+- Events Leading Up: Loose unsecured stair carpet runner shifted under
+  stair-chair treads; safety straps prevented patient ejection and crew
+  maintained control without dropping the chair.
+
+CLINICAL TRAPS & DIFFERENTIAL DIAGNOSIS:
+- Primary Trap: Rushing down the rest of the stairs over the same loose
+  carpet runner without pausing to clear the hazard and assess both the
+  patient and your partner—or failing to document a near-miss equipment/
+  environmental hazard.
+- Key Differentials: Acute anxiety/startle response, occult whiplash/
+  lumbar strain, angina triggered by adrenaline surge (screen carefully
+  given cardiology patient).
+
+EXPECTED EMR MANAGEMENT:
+1. Hold the stair chair steady in a locked/braked position on the landing
+   or step; immediately check with your partner to confirm neither crew
+   member sustained a back/shoulder strain.
+2. Reassure the patient calmly, check that chest, lap, and ankle straps
+   are secure, and screen for any pain, dizziness, or chest discomfort.
+3. Have the spotter/lead crew member fold back or secure the loose
+   carpet runner before resuming the descent at a slow, controlled pace.
+4. Once safely inside the transfer vehicle, obtain a full set of vital
+   signs to ensure baseline stability before departing for the clinic.
+5. Document the carpet hazard and near-miss objectively in an operational
+   safety report and alert dispatch/building management so future crews
+   are warned.
+
+OUTCOME / HANDOVER:
+Descent is completed smoothly after securing the runner; patient remains
+completely asymptomatic with BP 136/80 mmHg and HR 78 bpm. Safely
+delivered to cardiology clinic and building hazard logged with dispatch.
