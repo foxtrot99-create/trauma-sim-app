@@ -1,0 +1,24 @@
+SCENARIO ID: US-IND-76
+TITLE: Permian Workover Rig - Unlatched Tubing Elevator Drop & Crush
+SETTING: Oil well servicing / workover pad near Kermit, Texas (May afternoon, 95°F / 35°C, dusty southwest wind; you are an industrial standby EMT-Basic stationed in a medic truck 60 yards upwind from the workover rig; county ALS ambulance is 26 minutes out; Air Medical helicopter dispatch available)
+RESPONDER ROLE: Industrial Standby EMT-Basic (NREMT Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 14:10 while pulling 2-7/8-inch production tubing out of the hole on a double-drum workover rig, the tubing elevator latch fails to engage fully. A 30-foot joint of steel tubing drops 35 feet down the derrick, striking a 27-year-old floorhand across the right shoulder and upper chest before pinning his left thigh against the wellhead flange. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: Suspended tubing stand in derrick + pressurized wellhead with open annular/BOP + potential sour gas (H2S) escape from open wellbore + 95°F (35°C) heat (must confirm Toolpusher/Operator secures derrick load, closes blind/pipe rams on wellhead, and verifies zero H2S/LEL at rig floor before stepping onto platform).
+- MECHANISM & INJURIES: High-velocity falling 30-foot steel tubing impact to right upper thorax/shoulder followed by heavy steel pin against wellhead.
+  * Hidden Pathology: **Severe right-sided hemopneumothorax with open/sucking chest wound** near right clavicle, **closed comminuted left mid-shaft femur fracture**, and **suspected cervical/thoracic spinal trauma**.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Responsive to voice, groaning in severe chest and thigh pain (GCS 13 — E3 V4 M6); bubbling blood from a 4 cm laceration just below right clavicle; RR 32/min, shallow; SpO2 83% on room air; HR 142 bpm (weak radial); BP 80/46 mmHg; Lung sounds: **absent/dull on right side**, clear on left; Left thigh: markedly swollen, deformed, shortened with weak left dorsalis pedis pulse; Skin pale, cool, clammy.
+  * Progression: Combined hemorrhagic + obstructive shock—if **vented chest seal**, **15 LPM O2 (NRB -> BVM assist)**, **femur traction/rigid splinting**, and urgent **Air Medical helicopter** launch are delayed past 6 minutes, BP drops to 56/32 mmHg and patient arrests at 9:00 min.
+- CRITICAL EMT-BASIC INTERVENTIONS:
+  1. **Scene safety & Air Medical FIRST:** Confirm wellhead shut-in, derrick load secured, and zero H2S/LEL with Toolpusher before approaching rig floor; call emergency services immediately for **Air Medical helicopter + ALS**.
+  2. **Immediate XABCDE & Open Chest Wound:** Hold manual **cervical spine stabilization**; expose right upper chest and apply a **commercial vented chest seal** over the subclavicular sucking wound during exhalation; apply **15 LPM O2 via non-rebreather mask** immediately.
+  3. **Femur & Spinal Immobilization:** Apply a **traction splint** to the isolated mid-shaft left femur fracture (verifying intact pelvis first and checking left dorsalis pedis pulse before and after traction); log-roll/scoop cleanly onto long spine board / vacuum mattress with C-collar.
+  4. **Shock Control & Handover:** Move into air-conditioned medic unit, cover with warm blanket (preventing lethal triad hypothermia), monitor breath sounds for tension physiology (burp chest seal if needed), and transmit structured **MIST/SBAR** to flight paramedic.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: OSHA Oil & Gas Well Servicing Investigation — Dropped Tubing Elevator Fatality (Permian Basin, Texas; aligned with OSHA Well Servicing Safety Advisories on Tubing Elevator Latching).
+  * What Happened: During tripping-out operations on a workover rig, a worn tubing elevator latch did not fully lock around the tubing collar, allowing a joint of tubing to slip free and fall onto the rig floor crew.
+  * Actual Outcome: The floorhand suffered fatal thoracic and blunt impact trauma. OSHA cited failure to inspect elevator latch springs/wear limits and standing directly under suspended tubular loads.
