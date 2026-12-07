@@ -1,0 +1,24 @@
+SCENARIO ID: US-IND-89
+TITLE: Permian Drilling Pad - Blowout Preventer (BOP) Stump Test Flange Failure
+SETTING: Land drilling rig pad near Hobbs, New Mexico (May afternoon, 93°F / 34°C, light wind; you are an industrial standby EMT-Basic stationed in a medic truck 65 yards upwind; county ALS ambulance is 22 minutes out; Air Medical helicopter dispatch available)
+RESPONDER ROLE: Industrial Standby EMT-Basic (NREMT Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 14:15 during a 5,000 PSI hydrostatic/nitrogen pressure test of a Blowout Preventer (BOP) stack on a test stump, a technician notices a weeping bonnet flange and attempts to tighten a stud bolt under pressure with a hammer wrench. The pressurized gasket and stud shear violently, blasting high-pressure fluid and steel shrapnel into his right abdomen and groin. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: Residual pressurized BOP test manifold + high-pressure hydraulic accumulator lines + 93°F (34°C) heat (must confirm Toolpusher/BOP Tester bleeds test pump pressure to 0 PSI and isolates hydraulic accumulator before entering test bay).
+- MECHANISM & INJURIES: High-pressure 5,000 PSI fluid/shrapnel blast into right lower abdomen and inguinal groin.
+  * Hidden Pathology: **Junctional right inguinal/iliac laceration with severe arterial hemorrhage** (too proximal for standard thigh tourniquet placement!), **penetrating right lower quadrant abdominal trauma**, and **pelvic ring contusion**.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Alert, pale, terrified, screaming in severe groin/abdominal pain (GCS 14 — E4 V4 M6); RR 30/min, shallow; SpO2 90% on room air; HR 144 bpm (weak thready radial, absent right pedal pulse); BP 76/42 mmHg; Right groin: **bright red pulsatile arterial bleeding** pouring from deep inguinal crease laceration; Skin cold, grey, clammy.
+  * Progression: Rapid **junctional exsanguination** within 4–5 minutes—standard mid-thigh tourniquets cannot reach above an inguinal crease wound, so **immediate deep wound packing with hemostatic gauze + continuous two-handed direct pressure** (or junctional tourniquet if carried) + **Air Medical helicopter** launch is life-saving!
+- CRITICAL EMT-BASIC INTERVENTIONS:
+  1. **Scene safety & Air Medical FIRST:** Confirm zero BOP test pressure with Toolpusher before approaching; immediately call emergency services for **Air Medical helicopter + ALS** (needs emergent trauma surgery and blood transfusion).
+  2. **Immediate X (Junctional Inguinal Hemorrhage Control):** Cut away FR pants over right groin; immediately pack the deep inguinal laceration tightly with **hemostatic gauze** (or sterile rolled gauze) right down to the bleeding vessel and hold **continuous, unrelenting two-handed direct body-weight pressure** (do NOT peek or release pressure!).
+  3. **Airway, Breathing & Shock Positioning:** Keep patient supine on stretcher, apply **15 LPM O2 via non-rebreather mask** immediately, cover with warm blanket to prevent lethal-triad hypothermia, and keep strictly NPO.
+  4. **Monitoring & Handover:** Have a trained coworker/assistant maintain continuous direct pressure over the packed groin dressing during stretcher transfer into the medic truck, monitor vitals every 3 minutes, and deliver concise **MIST/SBAR** to arriving flight paramedic team.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: OSHA & BSEE Oil & Gas Well Control Investigation — Pressurized BOP Flange Bolt Tightening Blowout (Permian Basin, New Mexico; aligned with IADC/OSHA Safety Alerts on Hammering/Tightening Under Pressure).
+  * What Happened: A technician attempted to tighten a leaking flange bolt on a Blowout Preventer stack while pressurized at several thousand PSI; the bolt sheared and high-pressure fluid/shrapnel struck the worker at point-blank range.
+  * Actual Outcome: The technician suffered fatal junctional hemorrhage and internal blast trauma. OSHA and BSEE strictly prohibited tightening, hammering, or servicing any pressurized flange or fitting until bled to zero pressure.
