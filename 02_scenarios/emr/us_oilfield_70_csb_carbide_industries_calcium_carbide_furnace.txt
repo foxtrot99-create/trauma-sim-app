@@ -1,0 +1,24 @@
+SCENARIO ID: US-IND-70
+TITLE: Kentucky Industrial Plant - Electric Arc Furnace Acetylene/Dust Explosion
+SETTING: Calcium carbide manufacturing facility in Louisville, Kentucky (March night, 44°F / 7°C, clear; you are an industrial standby EMT-Basic contracted for furnace campaign coverage; Louisville Metro EMS ALS/Heavy Rescue is 6 minutes out; University of Louisville Level 1 trauma/burn center is 10 minutes away)
+RESPONDER ROLE: Industrial Standby EMT-Basic (NREMT Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 22:07, a roof leak allows rainwater to drip into an open electric arc furnace containing 3,600°F (1,980°C) molten calcium carbide, generating explosive acetylene and carbon monoxide gas that detonates inside the furnace hood. White-hot molten slag and burning dust shower the tapping platform, critically burning two furnace operators. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: Active molten carbide/water reaction hazard (DO NOT use water near unreacted calcium carbide—generates explosive acetylene gas!) + toxic carbon monoxide/lime dust plume + extreme radiant heat + 44°F (7°C) outdoor chill (must stage upwind at cold zone triage area, confirm furnace power shutoff and dry-chemical/sand suppression, and wear N95/eye/thermal PPE).
+- MECHANISM & INJURIES: Molten slag ejection and acetylene gas flash explosion engulfing workers in aluminized/FR furnace gear.
+  * Focus Patient (47-year-old furnace tapper): **Full-thickness and deep partial-thickness thermal/slag burns (~40% TBSA)** across face, neck, chest, and both arms, **severe inhalation airway burn** (hoarse voice, stridor, soot in mouth/nose), and **alkaline lime dust ocular chemical irritation**.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Alert, agitated, in severe pain (GCS 14 — E4 V4 M6); **audible inspiratory stridor**, raspy voice, coughing carbonaceous sputum; RR 30/min, labored; SpO2 87% on room air; HR 140 bpm; BP 100/62 mmHg; Eyes: tearing, blepharospasm with white calcium oxide/hydroxide dust on eyelids; Skin: charred/blistered burns over upper body; Temp 36.1°C (97.0°F).
+  * Progression: Rapid **supraglottic airway closure** + burn shock + hypothermia—if **15 LPM O2 (NRB)**, upright airway positioning, dry sterile burn sheets, and urgent **Louisville EMS ALS rapid-sequence intubation (RSI)** request are delayed past 5 minutes, stridor progresses to complete airway occlusion by 7:30 min.
+- CRITICAL EMT-BASIC INTERVENTIONS:
+  1. **Scene safety & ALS/Burn Center FIRST:** Stage strictly upwind out of toxic dust/CO plume; verify furnace de-energization and confirm **ALS + Level 1 Burn Center** response emphasizing **imminent thermal airway occlusion**.
+  2. **Airway Priority:** Keep patient sitting upright (semi-Fowler's), apply **15 LPM O2 via non-rebreather mask** immediately, keep rigid suction ready for secretions, and prepare BVM for assisted ventilation.
+  3. **Stop Burning, Eye Care & Hypothermia Prevention:** Brush dry white lime dust gently off face/hair before irrigating eyes gently with sterile normal saline (Morgan lens/nasal cannula irrigation if time permits without delaying airway); remove smoldering clothing/rings; cover body burns with **clean, dry sterile burn sheets** (NEVER apply wet dressings or ice over 40% TBSA) and wrap in warm blankets.
+  4. **Monitoring & Handover:** Obtain serial vitals every 3 minutes and deliver structured **MIST/SBAR** to arriving Metro EMS ALS crew.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: CSB Investigation — Carbide Industries Furnace Explosion and Fire (Louisville, Kentucky; March 21, 2011).
+  * What Happened: Rainwater leaked through a corroded building roof into an operating electric arc furnace containing molten calcium carbide, reacting violently to produce explosive acetylene and carbon monoxide gas that detonated and ejected molten material onto workers.
+  * Actual Outcome: Two furnace operators were killed and two others were injured. The CSB cited water-intrusion hazards near molten carbide furnaces and inadequate personal protective equipment and roof maintenance.
