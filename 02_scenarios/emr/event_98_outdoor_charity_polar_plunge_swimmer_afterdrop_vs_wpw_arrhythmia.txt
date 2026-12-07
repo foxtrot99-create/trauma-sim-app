@@ -1,0 +1,58 @@
+SCENARIO ID: EMR-EVENT-98
+TITLE: Winter Charity Polar Plunge - Participant Racing Heart After Exit
+SETTING: Lakefront beach heated changing tent & rescue dock (January
+afternoon, 13:15, -4°C (25°F) air, 1°C (34°F) water; you are the solo
+event standby EMR/EMT inside the heated medical tent with trauma bag, O2,
+thermometer, BP cuff, BGL meter, AED, and warm blankets; ALS ambulance is
+8 minutes away)
+RESPONDER ROLE: Solo Event Standby Emergency Medical Responder / EMT
+
+DISPATCH / INITIAL SCENE ALERT:
+At 13:15 during an annual charity polar plunge, a 25-year-old male exits
+the icy water after a 30-second immersion, walks into the heated tent,
+and suddenly feels dizzy, lightheaded, and complains his heart is
+pounding "like a machine gun" in his throat. He is pale, breathless, and
+kneels on a rubber mat beside your cot. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS & SAFETY: **COLD-SHOCK AUTONOMIC CONFLICT & FALL RISK:**
+  Assist him gently onto a flat cot/mat so he does not faint; **CRITICAL
+  CARDIAC TRAP:** Rapid cold-water immersion triggers simultaneous
+  sympathetic cold shock + vagal dive reflex ("autonomic conflict"),
+  provoking **Supraventricular Tachycardia (SVT / WPW re-entrant
+  tachycardia at HR ~210 bpm)**—do NOT put ice water on his face or
+  attempt carotid massage!
+- MECHANISM & INJURIES: **Cold-Water Autonomic Conflict-Induced SVT**
+  (HR 210 bpm, narrow regular rhythm) + mild surface cold exposure
+  (core temp 36.1°C / 97.0°F—brief 30-second plunge did not cause deep
+  hypothermia yet).
+  * Hidden Pathology: Sustained **SVT (HR 210 bpm)** reducing diastolic
+    ventricular filling and causing borderline hypotension (BP 94/60
+    mmHg), presyncope, and chest fluttering.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED):
+  * 0:00–3:00 min: Alert, anxious, dizzy (GCS 15); Airway patent; RR
+    24/min; SpO2 96% on room air; **HR ~210 bpm (rapid, regular, thready
+    radial pulse)**; **BP 94/60 mmHg**; Skin wet, cold, pale; Temp
+    36.1°C (97.0°F); BGL 96 mg/dL (5.3 mmol/L).
+  * Progression: If stood upright or plunged back into cold water, BP
+    drops to 76/44 mmHg with syncope; drying him, warming gently, laying
+    supine/semi-reclined with O2, and calling ALS for 12-lead ECG/
+    adenosine or cardioversion keeps him safe.
+- CRITICAL EMR / EMT INTERVENTIONS:
+  1. **Supine positioning, AED readiness & immediate ALS:** Lay patient
+     supine on cot immediately; stage **AED pads** beside him; call
+     **emergency services ALS** immediately for 12-lead ECG and
+     tachyarrhythmia management.
+  2. **Dry/warm gently & oxygenate:** Pat wet skin dry, remove wet
+     swimwear under warm dry blankets (avoid hot showers or vigorous
+     rubbing), and apply **O2 via NRB/nasal cannula** to support myocardial
+     oxygenation.
+  3. **Avoid unsafe vagal maneuvers & deliver handover:** Do NOT use ice-
+     water immersion or carotid sinus pressure; monitor LOC, pulse, and
+     BP every 2–3 minutes and deliver **ATMIST/SBAR handover**.
+- REAL-WORLD CLINICAL CONNECTION (FOR DEBRIEF ONLY):
+  * Sudden cold-water immersion activates both the sympathetic "cold
+    shock" response and the parasympathetic "diving reflex" at the same
+    time, creating an autonomic conflict that frequently triggers SVT in
+    young healthy adults.
+
