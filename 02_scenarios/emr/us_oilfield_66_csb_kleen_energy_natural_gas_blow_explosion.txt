@@ -1,0 +1,24 @@
+SCENARIO ID: US-IND-66
+TITLE: Connecticut Power Plant - High-Pressure Natural Gas Pipe Blow Explosion
+SETTING: Combined-cycle natural gas power plant construction site in Middletown, Connecticut (February morning, 32°F / 0°C, gusty wind; you are an industrial standby EMT-Basic contracted for commissioning phase coverage; municipal ALS ambulance and Air Medical dispatch are 9 minutes out; Hartford Level 1 trauma center is 18 minutes away)
+RESPONDER ROLE: Industrial Standby EMT-Basic (NREMT Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 11:17 during high-pressure natural gas cleaning ("gas blow") of fuel supply piping leading to a combustion turbine, vented natural gas accumulates around outdoor structural steel and detonates in a massive blast heard 15 miles away. A 46-year-old pipefitter is hurled 20 feet across concrete decking into steel scaffolding with severe blast and crush injuries. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: Secondary pressurized natural gas line leaks + collapsing scaffolding/structural steel + downed energized temporary power cables + 32°F (0°C) rapid hypothermia (must stage upwind at cold zone perimeter, confirm emergency gas main shutoff and electrical isolation with Site Safety/Fire Command before approaching).
+- MECHANISM & INJURIES: High-pressure flammable natural gas vapor cloud detonation during outdoor pipe-cleaning blowdown.
+  * Hidden Pathology: **Severe right-sided tension pneumothorax**, **open comminuted left distal femur fracture with brisk hemorrhage**, and **primary blast lung / tympanic membrane rupture**.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Responsive to voice/pain, agitated, gasping for air (GCS 13 — E3 V4 M6); RR 34/min, shallow and labored; SpO2 81% on room air; HR 144 bpm (weak thready radial); BP 80/46 mmHg; Lung sounds: **absent on right side**, hyperresonant to percussion, distended neck veins (JVD); Left distal thigh: bleeding open fracture with cool pale foot; Temp 35.8°C (96.4°F).
+  * Progression: Obstructive shock from tension pneumothorax + hemorrhagic shock + hypothermia—if **high-flow O2 (15 LPM NRB -> BVM assist)**, hemorrhage control/splinting, thermal wrapping, and urgent **ALS / Air Medical** activation (needs immediate needle thoracostomy beyond EMT-B scope) are delayed past 5 minutes, BP drops to 54/30 mmHg and patient arrests at 8:00 min.
+- CRITICAL EMT-BASIC INTERVENTIONS:
+  1. **Scene safety & ALS/Air Medical FIRST:** Verify gas main shutoff and structural/electrical clearance with Fire Command; call emergency services immediately for **ALS + Air Medical helicopter** flagging **absent right breath sounds / tension pneumothorax**.
+  2. **Immediate XABCDE:** Control left thigh bleeding with firm direct pressure/hemostatic gauze (or high-and-tight windlass tourniquet if arterial/uncontrolled); hold manual C-spine stabilization; apply **15 LPM O2 via non-rebreather mask** immediately.
+  3. **Breathing & Splinting:** Monitor closely for worsening respiratory arrest (prepare BVM for gentle assisted ventilations if needed, avoiding excessive airway pressure); immobilize left femur using **padded rigid/board splints** (do NOT apply traction over an open distal femur fracture) and verify pedal pulse.
+  4. **Hypothermia Control & Handover:** Move into heated medic unit, wrap aggressively in warm blankets, communicate face-to-face clearly (blast deafness), and transmit structured **MIST/SBAR** to arriving ALS/flight crew.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: CSB Investigation — Kleen Energy Systems Natural Gas Explosion (Middletown, Connecticut; February 7, 2010).
+  * What Happened: Workers vented large quantities of high-pressure natural gas through open-ended piping to clean debris prior to turbine startup; the gas accumulated in a congested outdoor area and ignited, causing a catastrophic explosion.
+  * Actual Outcome: Six workers were killed and at least 50 others were injured. The CSB urged federal/state bans on using flammable natural gas for pipe-cleaning blows, recommending inherently safer air, nitrogen, or steam cleaning instead.
