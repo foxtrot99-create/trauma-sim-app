@@ -1,0 +1,66 @@
+SCENARIO ID: nemt_67
+TITLE: Neurology Transfer - Myasthenic Crisis vs. Anxiety Fatigue
+TRACK: NEMT / Medical Transfer (EMR)
+DIFFICULTY: Advanced
+
+DISPATCH / INITIAL SCENE:
+You are transferring a 52-year-old female from an outpatient neurology
+clinic to a pharmacy and then home. During the drive, she develops
+drooping eyelids, nasal slurred speech, difficulty holding her head up,
+and weak, shallow breathing without wheezing or chest pain.
+
+INITIAL ASSESSMENT & VITALS:
+- Level of Consciousness: Alert, visibly frightened, nodding instead of
+  speaking, using neck accessory muscles weakly
+- Airway: Threatened by weak cough, pooling saliva, and bulbar muscle
+  fatigue
+- Breathing: 30 breaths/min, very shallow tidal volume, diminished air
+  entry at bases without wheezes or crackles; unable to count past 8 on
+  one breath
+- Circulation: Radial pulse 116 bpm, regular; skin warm, slightly clammy
+- Blood Pressure: 146/88 mmHg
+- SpO2: 92% on room air (late sign in neuromuscular respiratory failure)
+- Temperature: 37.8°C (100.0°F)
+- Pupils: 3 mm, equal and reactive; bilateral ptosis present
+- Blood Glucose: 5.6 mmol/L (101 mg/dL)
+
+HISTORY (SAMPLE):
+- Signs/Symptoms: Double vision, drooping eyelids, weak voice, inability
+  to swallow saliva, progressive shortness of breath.
+- Allergies: Fluoroquinolones (ciprofloxacin—triggers severe flare).
+- Medications: Pyridostigmine (Mestinon), prednisone; started an
+  antibiotic yesterday for mild bronchitis.
+- Past Medical History: Generalized myasthenia gravis.
+- Last Oral Intake: Sip of water 2 hours ago (coughed/choked slightly).
+- Events Leading Up: Respiratory infection combined with antibiotic
+  exposure precipitated acute neuromuscular junction failure.
+
+CLINICAL TRAPS & DIFFERENTIAL DIAGNOSIS:
+- Primary Trap: Being falsely reassured by clear lung sounds and a 92%
+  SpO2 reading (which drops late in diaphragmatic fatigue) or giving
+  oral fluids/medications to a patient with bulbar dysphagia.
+- Key Differentials: Myasthenic crisis, cholinergic crisis (excess
+  pyridostigmine), Guillain-Barre syndrome, acute brainstem stroke,
+  panic attack.
+
+EXPECTED EMR MANAGEMENT:
+1. Pull over immediately; sit patient upright (high Fowler's) to use
+   gravity to assist diaphragmatic excursion and prevent secretion
+   aspiration.
+2. Keep strictly NPO—do NOT give water or oral pyridostigmine tablets
+   due to imminent aspiration risk from bulbar weakness.
+3. Have rigid Yankauer suction turned on and ready to clear pooled
+   oropharyngeal secretions; prepare BVM (bag-valve-mask) for assisted
+   ventilations if respiratory rate or effort decompensates.
+4. Administer supplemental oxygen via non-rebreather mask to maintain
+   SpO2 >= 94%, while recognizing oxygen alone does not fix hypercapnia
+   from hypoventilation.
+5. Upgrade to emergent transport to the nearest ICU-capable emergency
+   department and request ALS intercept via emergency services for
+   potential airway/ventilatory support.
+
+OUTCOME / HANDOVER:
+Patient requires gentle oral suctioning en route and arrives at ED
+triage tired with shallow respirations at 32/min and single-breath count
+of 5. Handed over immediately to resuscitation team with SBAR noting
+myasthenia gravis, new antibiotic, and bulbar/diaphragmatic failure.
