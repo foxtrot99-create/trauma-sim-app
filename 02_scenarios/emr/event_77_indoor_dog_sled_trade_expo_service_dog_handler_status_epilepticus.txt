@@ -1,0 +1,57 @@
+SCENARIO ID: EMR-EVENT-77
+TITLE: Outdoor Adventure Expo - Exhibitor Prolonged Seizure in Aisle B
+SETTING: Municipal exhibition hall booth aisle (March afternoon, 14:10,
+20°C (68°F) indoors, -5°C (23°F) outside; you are the solo event standby
+EMR/EMT stationed at the hall first aid room with trauma bag, O2, BVM,
+suction, OPA/NPA, BGL meter, AED, and blankets; ALS ambulance is 8
+minutes away)
+RESPONDER ROLE: Solo Event Standby Emergency Medical Responder / EMT
+
+DISPATCH / INITIAL SCENE ALERT:
+At 14:10, expo security radios that a 32-year-old male vendor has been
+having a convulsive seizure on the concrete floor in Aisle B for over 4
+minutes without stopping. When you arrive, bystanders are trying to hold
+his thrashing arms down while one person tries to pry his jaw open with
+a plastic spoon. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS & SAFETY: **HARMFUL BYSTANDER INTERVENTION & HEAD TRAUMA:**
+  Immediately stop bystanders from restraining his limbs or putting
+  objects in his mouth (high risk of broken teeth, jaw injury, and
+  aspiration!); move metal display racks away from his head; don PPE.
+- MECHANISM & INJURIES: **Status Epilepticus** (>5 minutes continuous
+  generalized tonic-clonic seizure) precipitated by sleep deprivation and
+  missed anticonvulsant medication (levetiracetam).
+  * Hidden Pathology: Ongoing **status epilepticus** causing worsening
+    hypoxia, airway obstruction from pooled saliva/blood-tinged foam,
+    and exhaustion; BGL is normal-high (98 mg/dL / 5.4 mmol/L), ruling
+    out hypoglycemic seizure.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED):
+  * 0:00–3:00 min: Unresponsive (AVPU: U, GCS 4), active generalized
+    tonic-clonic convulsions lasting >5 min total; Airway compromised by
+    clenched jaw and frothy saliva; RR 10/min (irregular/gasping);
+    **SpO2 83% on room air**; HR 148 bpm; BP 158/94 mmHg; Pupils 6 mm
+    equal; Skin flushed, hot, sweaty; Temp 38.1°C (100.6°F); **BGL 98
+    mg/dL (5.4 mmol/L)**.
+  * Progression: At 5:30 min, convulsions cease into deep postictal
+    unresponsiveness with snoring respirations and SpO2 80% until placed
+    in left lateral recovery position, suctioned, and ventilated/
+    oxygenated.
+- CRITICAL EMR / EMT INTERVENTIONS:
+  1. **Protect from injury & clear harmful bystanders:** Stop limb
+     restraint and remove objects from mouth immediately; pad head from
+     concrete floor, note exact seizure duration, and call **emergency
+     services ALS** immediately for benzodiazepine rescue.
+  2. **Airway management, suction & high-flow O2:** As soon as clonic
+     phase pauses (or via NPA during clonic phase if airway obstructed),
+     roll into **left lateral recovery position**, suction oral foam/
+     secretions, and apply **15 L/min O2 via NRB** (or assist with BVM if
+     RR <10/min or SpO2 remains <90%).
+  3. **BGL check, cooling & ALS handover:** Check **BGL** to rule out
+     hypoglycemia, loosen tight collar to cool exertion heat, monitor
+     for recurrent seizures, and deliver **ATMIST/SBAR handover**.
+- REAL-WORLD CLINICAL CONNECTION (FOR DEBRIEF ONLY):
+  * Any seizure lasting longer than 5 minutes—or repeat seizures without
+    regaining consciousness—is medical status epilepticus requiring
+    urgent ALS anticonvulsants and aggressive airway/oxygenation care.
+
