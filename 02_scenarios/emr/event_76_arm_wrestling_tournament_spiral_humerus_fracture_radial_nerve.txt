@@ -1,0 +1,56 @@
+SCENARIO ID: EMR-EVENT-76
+TITLE: Regional Arm Wrestling Championship - Loud Snap & Arm Deformity
+SETTING: Community hall stage & spectator floor (Saturday evening,
+20:15, 22°C (72°F), loud cheering crowd; you are the solo event standby
+EMR/EMT stationed beside the stage with trauma bag, O2, splints, slings,
+cold packs, BP cuff, AED, and blankets; ALS ambulance is 10 minutes away)
+RESPONDER ROLE: Solo Event Standby Emergency Medical Responder / EMT
+
+DISPATCH / INITIAL SCENE ALERT:
+At 20:15 during the heavyweight semifinal match at an indoor arm
+wrestling tournament, a sharp *crack* echoes over the stage microphone.
+A 29-year-old male competitor collapses to his knees beside the table,
+screaming in agony and cradling a visibly angled, swollen right upper
+arm with his left hand. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS & SAFETY: **CROWDED STAGE & SYNCOPE RISK:** Have event
+  emcee pause the match and clear spectators/competitors back from the
+  stage edge; watch for vasovagal fainting from severe orthopedic pain;
+  don gloves.
+- MECHANISM & INJURIES: High-torque rotational **spiral fracture of the
+  mid-to-distal right humerus shaft** ("arm wrestler's fracture").
+  * Hidden Pathology: Closed **spiral humeral shaft fracture** causing
+    **acute radial nerve neuropraxia / entrapment** in the spiral groove—
+    manifesting as **inability to extend the wrist or fingers ("wrist
+    drop")** and numbness over the dorsal thumb/first web space!
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED):
+  * 0:00–3:00 min: Alert, diaphoretic, in 9/10 pain (GCS 15); Airway
+    patent; RR 24/min; SpO2 98% on room air; HR 122 bpm; BP 144/88 mmHg;
+    Right arm: obvious mid-shaft angular deformity and rapid swelling,
+    no open skin break; Neurovascular: radial pulse present (2+),
+    capillary refill <2 sec, **unable to extend right wrist/fingers
+    (wrist drop) + dorsal web-space numbness**; Temp 36.9°C (98.4°F).
+  * Progression: Attempting forceful traction or straightening the arm
+    without ALS analgesia risks severing the radial nerve or lacerating
+    the brachial artery!
+- CRITICAL EMR / EMT INTERVENTIONS:
+  1. **Scene control, comfort position & neurovascular baseline:** Have
+     patient sit/semi-recline safely to prevent pain syncope; check and
+     document **PMS (Pulse, Motor, Sensation)** *before* splinting—
+     specifically testing wrist/finger extension and radial pulse!
+  2. **Gentle splinting in position found & cold therapy:** Do NOT
+     forcibly pull traction on a humeral shaft fracture; immobilize
+     gently in position found using padded rigid/SAM splint + sling and
+     swathe (coaptation/U-splint configuration), apply wrapped cold pack
+     over fracture site, and recheck distal PMS *after* splinting.
+  3. **ALS pain management/transport & handover:** Call **emergency
+     services ALS** for parenteral analgesia and orthopedic reduction;
+     monitor for neurovascular compromise and deliver **ATMIST/SBAR
+     handover** (highlighting documented radial nerve deficit).
+- REAL-WORLD CLINICAL CONNECTION (FOR DEBRIEF ONLY):
+  * Violent torsional forces during arm wrestling frequently cause a
+    spiral fracture of the distal third of the humerus; because the
+    radial nerve wraps directly around the bone here, documenting wrist
+    drop before and after splinting is essential.
+
