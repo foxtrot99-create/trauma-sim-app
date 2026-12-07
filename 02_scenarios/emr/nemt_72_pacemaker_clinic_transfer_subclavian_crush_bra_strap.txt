@@ -1,0 +1,69 @@
+SCENARIO ID: nemt_72
+TITLE: Device Clinic Transfer - Pacemaker Failure vs. Vasovagal Spell
+TRACK: NEMT / Medical Transfer (EMR)
+DIFFICULTY: Intermediate
+
+DISPATCH / INITIAL SCENE:
+You are transferring a 79-year-old male home from a pacemaker interrogation
+clinic. Ten minutes into the drive, after shifting his heavy winter
+coat and tightening the shoulder harness across his upper left chest, he
+suddenly slumps sideways, goes pale, and loses consciousness for 10
+seconds.
+
+INITIAL ASSESSMENT & VITALS:
+- Level of Consciousness: Drowsy immediately post-event, waking up
+  confused and weak, then having a second brief presyncopal episode
+- Airway: Patent, weak speech
+- Breathing: 18 breaths/min, unlabored, clear breath sounds
+- Circulation: Radial pulse 34 bpm, regular, slow and bounding; left
+  infraclavicular pacemaker generator pocket visible under skin; cool,
+  pale, diaphoretic skin
+- Blood Pressure: 76/42 mmHg
+- SpO2: 93% on room air
+- Temperature: 36.4°C (97.5°F)
+- Pupils: 4 mm, equal and sluggishly reactive
+- Blood Glucose: 6.0 mmol/L (108 mg/dL)
+
+HISTORY (SAMPLE):
+- Signs/Symptoms: Sudden dizziness without chest pain, brief syncope,
+  profound weakness, muscle twitching near left collarbone.
+- Allergies: None known.
+- Medications: Metoprolol 50 mg BID, apixaban, atorvastatin.
+- Past Medical History: Complete heart block (pacemaker-dependent,
+  dual-chamber pacemaker implanted 6 years ago), hypertension.
+- Last Oral Intake: Lunch 2 hours ago.
+- Events Leading Up: Mechanical pressure from tight shoulder harness
+  and left arm movement caused intermittent lead fracture / failure to
+  capture in a pacemaker-dependent patient.
+
+CLINICAL TRAPS & DIFFERENTIAL DIAGNOSIS:
+- Primary Trap: Leaving the tight shoulder harness pressing directly over
+  the left infraclavicular pacemaker site, or assuming a brief fainting
+  spell was harmless dehydration in a pacemaker-dependent patient on
+  beta-blockers.
+- Key Differentials: Pacemaker lead fracture / failure to capture
+  (Stokes-Adams attack), complete heart block escape rhythm, medication-
+  induced bradycardia (metoprolol), transient ischemic attack, vasovagal
+  syncope.
+
+EXPECTED EMR MANAGEMENT:
+1. Pull over immediately; unbuckle or reposition the tight chest/shoulder
+   belt away from the left upper chest generator pocket and place the
+   patient completely supine with legs elevated.
+2. Administer high-flow oxygen at 15 L/min via non-rebreather mask and
+   apply defibrillator/AED pads immediately (anteroposterior or standard
+   pad placement kept at least 8–10 cm / 3–4 inches away from the
+   pacemaker generator).
+3. Obtain continuous vital signs every 2–3 minutes and attach cardiac
+   monitoring if equipped to document paced vs. intrinsic escape beats.
+4. Keep patient flat and avoid left arm elevation or pressure over the
+   clavicle.
+5. Upgrade to emergent red-lights transport to a cardiac-capable ED and
+   request ALS intercept via emergency services for transcutaneous pacing.
+
+OUTCOME / HANDOVER:
+With supine positioning and pressure removed from the left chest, heart
+rate intermittently captures at 60 bpm then drops back to 36 bpm; patient
+remains conscious with BP 86/50 mmHg on 15 L/min oxygen. Handed over to
+ED resuscitation bay with SBAR noting pacemaker dependency and harness
+compression trigger.
