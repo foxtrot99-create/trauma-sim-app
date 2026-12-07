@@ -1,0 +1,62 @@
+SCENARIO ID: nemt_60
+TITLE: Rural Highway Transfer - Cabin Exhaust CO Poisoning vs. Flu
+TRACK: NEMT / Medical Transfer (EMR)
+DIFFICULTY: Intermediate
+
+DISPATCH / INITIAL SCENE:
+You are driving a high-mileage transfer van on a rural highway with a
+67-year-old male passenger returning from a specialty appointment. After
+45 minutes at highway speed with the heater running, both you and the
+patient develop dull throbbing headaches, nausea, and sudden drowsiness.
+
+INITIAL ASSESSMENT & VITALS:
+- Level of Consciousness: Patient is drowsy, slow to respond, yawning
+  repeatedly, mildly confused; you notice your own concentration lagging
+- Airway: Patent, sluggish speech
+- Breathing: 22 breaths/min, regular, clear breath sounds
+- Circulation: Radial pulse 114 bpm, regular; skin warm, pale (note:
+  cherry-red skin is rare and late)
+- Blood Pressure: 134/82 mmHg
+- SpO2: 99% on standard pulse oximeter (falsely reassuring)
+- Temperature: 36.6°C (97.9°F)
+- Pupils: 4 mm, equal and reactive
+- Blood Glucose: 5.8 mmol/L (104 mg/dL)
+
+HISTORY (SAMPLE):
+- Signs/Symptoms: Bilateral dull headache, dizziness, nausea, fatigue,
+  lightheadedness affecting both occupants simultaneously.
+- Allergies: None known.
+- Medications: Metformin, ramipril.
+- Past Medical History: Type 2 diabetes, hypertension, mild coronary
+  artery disease.
+- Last Oral Intake: Sandwich and water 2 hours ago.
+- Events Leading Up: Corroded exhaust pipe under the van floorboard
+  leaking carbon monoxide into the passenger cabin while idling/driving.
+
+CLINICAL TRAPS & DIFFERENTIAL DIAGNOSIS:
+- Primary Trap: Trusting a normal 99% standard SpO2 reading (standard
+  pulse oximeters cannot distinguish carboxyhemoglobin from
+  oxyhemoglobin) and keeping the engine/heater running while resting
+  inside the van.
+- Key Differentials: Acute carbon monoxide (CO) poisoning, viral
+  gastroenteritis, transient ischemic attack / stroke, hypoglycemia,
+  heat fatigue.
+
+EXPECTED EMR MANAGEMENT:
+1. Immediately roll down all vehicle windows, pull safely off the
+   highway, shut off the engine, and exit the vehicle with the patient
+   into fresh air upwind of exhaust fumes.
+2. Administer 100% high-flow oxygen via tight-fitting non-rebreather
+   mask at 15 L/min to accelerate carboxyhemoglobin washout, regardless
+   of the 99% SpO2 reading.
+3. Assess yourself (the driver/EMR) for cognitive impairment and do NOT
+   drive the compromised vehicle further.
+4. Request emergency services / backup ambulance transport for both the
+   patient and yourself to an emergency department capable of CO-oximetry
+   blood gas testing.
+
+OUTCOME / HANDOVER:
+Within 10 minutes in fresh air on 15 L/min non-rebreather oxygen, both
+occupants' headaches improve and patient alertness returns. Handed over
+to responding ambulance crew with SBAR detailing simultaneous symptom
+onset in a closed heated van and 99% SpO2 caveat.
