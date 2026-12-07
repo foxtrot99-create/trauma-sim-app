@@ -1,0 +1,24 @@
+SCENARIO ID: US-IND-64
+TITLE: West Texas Waterflood Station - Enclosed Pump House H2S Exposure
+SETTING: Enclosed produced-water injection pump building near Odessa, Texas (October morning, 66°F / 19°C; you are an industrial standby EMT-Basic responding from the field office 2 minutes away; county ALS ambulance is 18 minutes out)
+RESPONDER ROLE: Industrial Standby EMT-Basic (NREMT Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 07:45, a lease operator radios that his 26-year-old trainee walked into the enclosed produced-water pump building to check a leaking packing gland and immediately collapsed face-down near the doorway. Your personal H2S clip alarms at 35 ppm as you step out of your medic truck 40 feet upwind. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: Lethal **Hydrogen Sulfide (H2S)** gas pooling inside the poorly ventilated pump house (>300 ppm inside doorway) + flammable methane/hydrocarbon vapor (must NEVER enter the pump house without SCBA; must wait for SCBA-equipped field operator/rescue team to open roll-up doors from upwind and drag victim to the fresh-air cold zone).
+- MECHANISM & INJURIES: Acute inhalation of high-concentration sour-water H2S gas causing rapid cellular hypoxia, apnea, and face-down collapse onto concrete floor.
+  * Hidden Pathology: **Acute H2S histotoxic apnea / respiratory arrest** with preserved pulse initially, **non-cardiogenic pulmonary edema**, and **2 cm forehead laceration** from falling onto concrete.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Unresponsive (GCS 3 — E1 V1 M1) once dragged upwind to clean air; **apneic (0 breaths/min)** with snoring airway obstruction; Carotid pulse **present at 118 bpm (weak)**; SpO2 68% on room air; BP 92/56 mmHg; Skin cyanotic around lips and fingertips; Pupils 6 mm, dilated, non-reactive; small forehead abrasion.
+  * Progression: **Hypoxic cardiac arrest (PEA/asystole)** within 3–4 minutes if **immediate BVM ventilation with 100% O2 (15 LPM) + HEPA/one-way valve** is not started immediately upon clean-air delivery—conversely, if ventilated promptly with 100% O2, spontaneous gasping respirations return within 4 minutes!
+- CRITICAL EMT-BASIC INTERVENTIONS:
+  1. **Scene safety FIRST (Zero Rescuer Entry Without SCBA):** Hold strictly upwind at >=100 feet until SCBA-trained rescue crew extracts the victim and confirms <10 ppm H2S at the treatment area; call emergency services for **ALS + Fire/HazMat** immediately.
+  2. **Immediate Airway & Rescue Breathing (Apnea with Pulse):** Hold manual C-spine/jaw-thrust (witnessed fall), insert an **oropharyngeal airway (OPA)**, and begin **BVM ventilations at 10–12 breaths/min (1 breath every 5–6 seconds) with 15 LPM 100% O2** using a HEPA/one-way exhalation filter to protect yourself from off-gassing H2S.
+  3. **Decontamination & Circulation:** Remove H2S-saturated outer shirt/jacket once in clean air, cover forehead laceration with sterile gauze, attach AED pads proactively, and keep patient warm on stretcher.
+  4. **Reassessment & Handover:** Recheck carotid pulse and SpO2 every 2 minutes; once spontaneous breathing resumes, transition to 15 LPM NRB oxygen and give structured **MIST/SBAR** to arriving ALS crew.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: CSB & OSHA Oilfield Hydrogen Sulfide Fatality Investigation (Odessa, Texas; October 26, 2019).
+  * What Happened: A pump house at a West Texas waterflood station filled with lethal concentrations of hydrogen sulfide gas when a pump seal failed; an operator collapsed inside, and his spouse/coworker who entered without SCBA to rescue him was also overcome.
+  * Actual Outcome: Both victims died from acute H2S inhalation. The CSB and OSHA highlighted mandatory fixed H2S monitors with external strobe alarms, ventilation interlocks, and strict prohibition against unmasked rescue entry.
