@@ -1,0 +1,67 @@
+SCENARIO ID: nemt_91
+TITLE: Routine Transfer - Inappropriate Advances & Professional Boundaries
+TRACK: NEMT / Medical Transfer (EMR)
+DIFFICULTY: Intermediate
+
+DISPATCH / INITIAL SCENE:
+You are transferring a 46-year-old male home from an outpatient physical
+therapy appointment. Midway through the 25-minute drive, he begins making
+explicit sexual comments, repeatedly asks for your personal phone number,
+and reaches over the seat console to touch your shoulder and thigh.
+
+INITIAL ASSESSMENT & VITALS:
+- Level of Consciousness: Alert, oriented x4, coherent, no slurred speech
+- Airway: Patent, clear fluent speech
+- Breathing: 16 breaths/min, unlabored
+- Circulation: Radial pulse 80 bpm, regular; skin warm and dry
+- Blood Pressure: 130/78 mmHg (baseline from clinic discharge sheet)
+- SpO2: 98% on room air
+- Temperature: 36.7°C (98.1°F)
+- Pupils: 3 mm, equal and reactive
+- Blood Glucose: 5.6 mmol/L (101 mg/dL)
+
+HISTORY (SAMPLE):
+- Signs/Symptoms: No acute medical complaints; exhibiting escalating
+  verbal sexual harassment and unwanted physical contact.
+- Allergies: None known.
+- Medications: Cyclobenzaprine, ibuprofen, atorvastatin.
+- Past Medical History: Lumbar disc herniation, hyperlipidemia; no
+  cognitive impairment, dementia, or acute psychiatric history noted.
+- Last Oral Intake: Lunch 2 hours ago.
+- Events Leading Up: Deliberate boundary violation during a solo
+  non-emergent transfer; patient must still safely reach his home or
+  handover point without abandonment.
+
+CLINICAL TRAPS & DIFFERENTIAL DIAGNOSIS:
+- Primary Trap: Laughing it off to "keep the peace" while physical
+  touching escalates—or conversely, kicking a patient out on the side of
+  a busy highway (which constitutes patient abandonment and creates road
+  safety liability).
+- Key Differentials: Intentional boundary violation / sexual harassment,
+  acute disinhibition from traumatic brain injury / frontal lobe lesion
+  / hypoglycemia / medication intoxication (verify baseline cognition
+  and alertness).
+
+EXPECTED EMR MANAGEMENT:
+1. Pull over safely into a well-lit public parking lot or safe shoulder
+   away from traffic if physical contact interferes with safe driving.
+2. Set a firm, calm, unambiguous professional boundary immediately:
+   "Keep your hands to yourself. That language and touching are not
+   acceptable. I am here to transport you safely."
+3. If the patient persists or poses a physical threat, keep doors
+   unlocked with a clear exit path for yourself, remain in public view,
+   and contact dispatch and local police / emergency services for a
+   two-person crew or escort—do NOT abandon the patient in a hazardous
+   location.
+4. Maintain neutral, non-argumentative body language and complete the
+   dropoff only if safe to do so, keeping physical distance at the door.
+5. Document exact verbatim quotes, times, actions taken, and witness/
+   camera details objectively in a formal incident report and notify
+   dispatch/supervisor immediately so the patient is flagged for a
+   two-person crew on future transfers.
+
+OUTCOME / HANDOVER:
+Following a firm verbal boundary and brief stop in a lit commercial lot,
+the patient ceases physical contact and sits quietly for the remaining
+8 minutes. Safely dropped off at his front door; supervisor notified and
+verbatim incident report filed.
