@@ -1,0 +1,60 @@
+SCENARIO ID: nemt_64
+TITLE: Clinic Transfer - Esophageal Variceal Bleed vs. Nosebleed Swallow
+TRACK: NEMT / Medical Transfer (EMR)
+DIFFICULTY: Intermediate
+
+DISPATCH / INITIAL SCENE:
+You are transferring a 55-year-old male from a hepatology clinic to an
+outpatient imaging center for an abdominal ultrasound. Ten minutes after
+departure, he coughs once and suddenly vomits roughly 500 mL of bright
+red blood mixed with dark clots onto his shirt and the stretcher.
+
+INITIAL ASSESSMENT & VITALS:
+- Level of Consciousness: Alert, terrified, becoming lightheaded and
+  restless
+- Airway: Immediately threatened by active large-volume hematemesis
+- Breathing: 26 breaths/min, rapid, coarse gurgling until cleared
+- Circulation: Radial pulse 134 bpm, weak and thready; skin pale, cool,
+  diaphoretic; jaundiced sclera and spider angiomas on upper chest
+- Blood Pressure: 88/54 mmHg
+- SpO2: 91% on room air
+- Temperature: 36.3°C (97.3°F)
+- Pupils: 4 mm, equal and reactive
+- Blood Glucose: 4.9 mmol/L (88 mg/dL)
+
+HISTORY (SAMPLE):
+- Signs/Symptoms: Sudden painless massive bright red hematemesis,
+  dizziness, thirst, feeling faint.
+- Allergies: Penicillin.
+- Medications: Propranolol, spironolactone, lactulose.
+- Past Medical History: Alcoholic cirrhosis with portal hypertension and
+  known esophageal varices, ascites.
+- Last Oral Intake: NPO since midnight for abdominal ultrasound.
+- Events Leading Up: Acute rupture of engorged esophageal varices
+  causing massive upper gastrointestinal hemorrhage.
+
+CLINICAL TRAPS & DIFFERENTIAL DIAGNOSIS:
+- Primary Trap: Keeping the patient supine on his back during active
+  hematemesis (causing fatal blood aspiration) or believing his claim
+  that it is "just a swallowed nosebleed."
+- Key Differentials: Acute esophageal variceal hemorrhage, bleeding
+  peptic ulcer, Mallory-Weiss tear, severe posterior epistaxis.
+
+EXPECTED EMR MANAGEMENT:
+1. Pull over immediately; turn patient onto his left side (left lateral
+   recovery position) with head slightly lowered to prevent aspiration
+   and clear airway with rigid Yankauer suction.
+2. Apply high-flow oxygen at 15 L/min via non-rebreather mask once
+   airway is cleared; keep suction powered on and within reach.
+3. Keep patient strictly NPO (do not give water or ice chips to rinse
+   mouth); cover with blankets to prevent shock-induced hypothermia.
+4. Monitor vitals every 3–5 minutes and estimate total blood loss in
+   emesis bags/linens for hospital transfusion preparation.
+5. Upgrade to emergent red-lights transport to the nearest trauma/GI
+   capable hospital and request ALS intercept via emergency services.
+
+OUTCOME / HANDOVER:
+Airway remains clear via intermittent suctioning with SpO2 at 95% on
+15 L/min oxygen; patient becomes drowsy with BP 82/48 mmHg upon ED
+arrival. Handed over directly to resuscitation team with SBAR noting
+cirrhosis, known varices, and ~700 mL total hematemesis.
