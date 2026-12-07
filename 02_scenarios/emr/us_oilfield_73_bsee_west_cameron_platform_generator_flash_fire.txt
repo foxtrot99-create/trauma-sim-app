@@ -1,0 +1,24 @@
+SCENARIO ID: US-IND-73
+TITLE: Gulf of Mexico Platform - Fuel Gas Filter Pot Flash Fire & Burn
+SETTING: Fixed offshore gas production platform, West Cameron Block 165, 28 miles off the Louisiana coast (July afternoon, 89°F / 32°C, light southerly breeze; you are the offshore medic/EMT-Basic stationed on the platform; USCG/commercial Medevac helicopter with flight paramedic is 32 minutes inbound)
+RESPONDER ROLE: Offshore Industrial EMT-Basic (NREMT Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 13:50 on the generator deck, a 39-year-old offshore mechanic bleeds down a fuel-gas scrubber filter pot into an open bucket to change a filter element. Condensate vapors drift into the running turbine generator air intake, igniting a violent flash fire that engulfs the mechanic and blows out the generator enclosure panels. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: Active fuel-gas/condensate flash fire + energized 480V generator switchgear + flying sheet-metal enclosure debris + 89°F (32°C) heat stress (must confirm Platform Person-in-Charge triggers Emergency Shutdown, trips generator breakers, and extinguishes fire before entering generator deck).
+- MECHANISM & INJURIES: Condensate vapor flash fire + blast impact against steel generator skid.
+  * Hidden Pathology: **Full-thickness and deep partial-thickness thermal burns (~34% TBSA)** across face, neck, chest, and both forearms, **acute inhalation airway burn** (hoarse voice, singed nasal hairs, soot in mouth), and **closed right radial/ulnar fracture** from bracing against deck grating.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Alert, agitated, in severe pain (GCS 14 — E4 V4 M6); **raspy hoarse voice with early inspiratory stridor**, coughing carbonaceous sputum; RR 28/min; SpO2 88% on room air; HR 138 bpm; BP 104/66 mmHg; Right forearm: swollen, deformed, circumferential burn starting to tighten (palpable but weakening radial pulse); Temp 37.9°C (100.2°F).
+  * Progression: Rapid **supraglottic laryngeal edema** + burn fluid-shift shock—if **15 LPM O2 (NRB)**, upright airway positioning, removal of smoldering clothing/jewelry, and immediate **Medevac helicopter** launch are delayed past 6 minutes, stridor worsens to severe airway compromise by 8:30 min.
+- CRITICAL EMT-BASIC INTERVENTIONS:
+  1. **Scene safety & Medevac Launch FIRST:** Verify generator de-energization, fuel gas shut-in, and fire knockdown with Platform PIC; instruct OIM to immediately launch **USCG/Medevac helicopter** emphasizing **imminent thermal airway obstruction**.
+  2. **Airway Priority:** Keep patient sitting upright (semi-Fowler's), apply **15 LPM O2 via non-rebreather mask** immediately, and keep suction ready for carbonaceous secretions.
+  3. **Stop Burning, Splint & Dress Wounds:** Remove smoldering non-adherent FR clothing, watch, and rings (critical on burned/fractured right forearm); cover burns with **clean, dry sterile burn sheets** (NEVER apply wet dressings or ice over 34% TBSA); immobilize right forearm gently with padded splint and check distal radial pulse every 3 minutes.
+  4. **Sickbay Transfer & Handover:** Move carefully to air-conditioned ship sickbay, cover lightly with dry sheet/blanket to prevent hypothermia, and transmit structured **MIST/SBAR** to arriving flight paramedic.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: BSEE Panel Investigation & Safety Alert — Generator Fuel-Gas Filter Pot Flash Fire (West Cameron / Gulf of Mexico Offshore Operations; aligned with BSEE Safety Alerts on Atmospheric Draining of Hydrocarbon Vessels).
+  * What Happened: During filter replacement on a fuel-gas scrubber, liquid condensate and gas were drained into an ungrounded open container near an operating gas turbine generator, igniting a flash fire inside the enclosure.
+  * Actual Outcome: The mechanic suffered severe upper-body and inhalation burns requiring emergent Medevac transport. BSEE prohibited draining volatile hydrocarbons into open buckets and mandated closed-loop drain headers.
