@@ -1,0 +1,54 @@
+SCENARIO ID: EMR-EVENT-70
+TITLE: Carmel Beach Sunset Gathering - Swimmer Pulled From Cold Surf
+SETTING: Carmel-by-the-Sea sandy beach & bluff stairs, Carmel, CA (May
+evening, 19:35, 13°C (55°F), cool Pacific wind, fading twilight; you are
+the solo standby EMR hired for a permitted beachfront charity event with
+jump bag, O2, BVM, suction, C-collar, trauma shears, blankets, and AED;
+fire/ALS ambulance is 10 minutes away at top of bluff stairs)
+RESPONDER ROLE: Solo Event Standby Emergency Medical Responder
+
+DISPATCH / INITIAL SCENE ALERT:
+At 19:35, surfers drag a coughing, sputtering 21-year-old male out of
+the cold Pacific surf onto the wet sand 40 metres from your event post.
+Bystanders shout that he waded out chest-deep after drinking beer, got
+knocked down by a shorebreak wave, and was underwater for ~45 seconds.
+He is spitting up frothy seawater, gasping, and turning dusky around
+his lips. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS & SAFETY: **INCOMING SURF TIDE & STEEP BLUFF STAIRS:**
+  Move patient up onto dry sand well above the high-tide wave line
+  before beginning care; send event volunteers to top of bluff stairs
+  to guide arriving fire/ALS crews down with stokes basket.
+- MECHANISM & INJURIES: **Non-fatal cold-water submersion (drowning) with
+  post-immersion pulmonary edema & laryngospasm.**
+  * Hidden Pathology: Severe **hypoxemia (SpO2 81%)** from alveolar
+    surfactant washout and frothy pulmonary secretions; mild immersion
+    hypothermia; C-spine cleared (knocked down in deep water, no diving/
+    bottom impact, awake without neck pain).
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED):
+  * 0:00–3:00 min: Agitated, air-hungry, coughing pink-tinged frothy
+    sputum (GCS 14: E4 V4 M6); Airway: coarse crackles/rales throughout
+    all lung fields, wet cough; RR 32/min (labored); **SpO2 81% on room
+    air**; HR 132 bpm; BP 136/84 mmHg; Skin cold, pale, cyanotic lips;
+    Temp 35.4°C (95.7°F); BGL 92 mg/dL (5.1 mmol/L).
+  * Progression: If left flat on his back without suction and high-flow
+    O2/assisted BVM breaths, frothy edema floods small airways and SpO2
+    drops to 72% by 5:00 min.
+- CRITICAL EMR INTERVENTIONS:
+  1. **Move above tide line, suction & position upright:** Pull patient
+     onto dry sand; seat upright/semi-Fowler's (or lateral recovery if
+     vomiting seawater), suction frothy airway secretions, and call
+     **emergency services ALS** immediately.
+  2. **High-concentration O2 & assisted ventilation:** Apply **high-flow
+     O2 15 L/min via NRB** (or assist shallow breaths with BVM + 15 L/min
+     O2 if SpO2 stays <90%); do NOT perform abdominal thrusts/Heimlich
+     (causes aspiration!).
+  3. **Hypothermia wrap & ALS handover:** Cut off wet clothes, wrap in
+     dry insulated/foil blankets against coastal wind, monitor SpO2/RR
+     continuously, and deliver **ATMIST/SBAR handover**.
+- REAL-WORLD CLINICAL CONNECTION (FOR DEBRIEF ONLY):
+  * Every submersion victim with coughing, crackles, or hypoxia requires
+    immediate hospital transport even if conscious on the beach, as
+    delayed non-cardiogenic pulmonary edema can worsen rapidly over hours.
+
