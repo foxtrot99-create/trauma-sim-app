@@ -1,0 +1,67 @@
+SCENARIO ID: nemt_68
+TITLE: Pulmonary Discharge - Spontaneous Pneumothorax vs. Pleuritic Ache
+TRACK: NEMT / Medical Transfer (EMR)
+DIFFICULTY: Intermediate
+
+DISPATCH / INITIAL SCENE:
+You are transferring a 66-year-old male home from a pulmonary clinic after
+spirometry testing. Ten minutes into the drive, he experiences a sudden,
+sharp tearing pain in his right chest after coughing, followed rapidly
+by worsening shortness of breath and dry cough.
+
+INITIAL ASSESSMENT & VITALS:
+- Level of Consciousness: Alert, anxious, sitting upright gripping the
+  door armrest
+- Airway: Patent, short clipped sentences
+- Breathing: 28 breaths/min, asymmetrical chest rise (reduced on right),
+  absent breath sounds over right upper and middle lung fields
+- Circulation: Radial pulse 122 bpm, regular; skin pale, cool, mildly
+  diaphoretic; neck veins flat initially, becoming distended if tension
+  develops
+- Blood Pressure: 128/78 mmHg
+- SpO2: 87% on room air
+- Temperature: 36.7°C (98.1°F)
+- Pupils: 4 mm, equal and reactive
+- Blood Glucose: 6.1 mmol/L (110 mg/dL)
+
+HISTORY (SAMPLE):
+- Signs/Symptoms: Sudden sharp right-sided pleuritic chest pain, abrupt
+  dyspnea, dry hacking cough, lightheadedness.
+- Allergies: None known.
+- Medications: Tiotropium inhaler, salbutamol inhaler, aspirin.
+- Past Medical History: Severe emphysema (COPD) with known apical bullae,
+  45-pack-year smoking history.
+- Last Oral Intake: Coffee and toast 3 hours ago.
+- Events Leading Up: Forced expiratory spirometry maneuvers followed by
+  coughing ruptured an emphysematous bulla, causing a secondary
+  spontaneous pneumothorax.
+
+CLINICAL TRAPS & DIFFERENTIAL DIAGNOSIS:
+- Primary Trap: Assuming acute dyspnea in a COPD patient is a routine
+  bronchospasm flare and withholding high-flow oxygen out of fear of
+  "hypoxic drive," or failing to auscultate for unilateral absent breath
+  sounds and early tension physiology.
+- Key Differentials: Secondary spontaneous pneumothorax (progressing to
+  tension pneumothorax), acute COPD exacerbation, pulmonary embolism,
+  acute myocardial infarction.
+
+EXPECTED EMR MANAGEMENT:
+1. Pull over safely; position patient upright (high Fowler's) to maximize
+   ventilation of the unaffected left lung.
+2. Administer high-flow oxygen at 15 L/min via non-rebreather mask
+   immediately to treat severe hypoxia (87%) and promote pleural air
+   resorption—never withhold oxygen in acute life-threatening hypoxemia.
+3. Auscultate lung fields bilaterally and monitor closely for signs of
+   tension pneumothorax (worsening hypotension, JVD, severe tachycardia,
+   tracheal shift).
+4. Avoid excessive positive-pressure ventilation unless respiratory
+   arrest occurs, as BVM pressure can rapidly convert a simple
+   pneumothorax into a tension pneumothorax.
+5. Upgrade to emergent transport to the emergency department and notify
+   emergency services / triage of suspected secondary pneumothorax.
+
+OUTCOME / HANDOVER:
+SpO2 improves from 87% to 94% on 15 L/min non-rebreather oxygen while
+right-sided breath sounds remain absent and BP holds at 122/74 mmHg.
+Handed over to ED team with SBAR noting bullous COPD, post-spirometry
+acute chest pain, and absent right breath sounds.
