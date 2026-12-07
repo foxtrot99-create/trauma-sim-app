@@ -1,0 +1,60 @@
+SCENARIO ID: nemt_51
+TITLE: Eye Clinic Transfer - Acute Angle-Closure Glaucoma vs. Migraine
+TRACK: NEMT / Medical Transfer (EMR)
+DIFFICULTY: Intermediate
+
+DISPATCH / INITIAL SCENE:
+You are transferring a 71-year-old female home from a routine outpatient
+ophthalmology appointment where her pupils were pharmacologically
+dilated. Twenty minutes into the drive, she begins moaning, clutching
+her right forehead, and vomiting into her lap.
+
+INITIAL ASSESSMENT & VITALS:
+- Level of Consciousness: Alert, in severe distress, photophobic
+- Airway: Patent, actively nauseated and retching
+- Breathing: 22 breaths/min, unlabored, clear breath sounds
+- Circulation: Radial pulse 104 bpm, regular; skin warm, slightly
+  diaphoretic
+- Blood Pressure: 174/98 mmHg
+- SpO2: 98% on room air
+- Temperature: 36.8°C (98.2°F)
+- Pupils: Right pupil fixed at 7 mm, mid-dilated, non-reactive; cornea
+  appears hazy/steamy; left pupil 4 mm, sluggish
+- Blood Glucose: 5.9 mmol/L (106 mg/dL)
+
+HISTORY (SAMPLE):
+- Signs/Symptoms: Sudden, excruciating right eye and brow pain, blurred
+  vision with "rainbow halos" around oncoming headlights, severe nausea.
+- Allergies: Penicillin.
+- Medications: Loratadine, calcium/vitamin D, artificial tears.
+- Past Medical History: Hyperopia (farsightedness), mild hypertension.
+- Last Oral Intake: Tea and toast 3 hours ago.
+- Events Leading Up: Had dilating eye drops instilled at the clinic 90
+  minutes prior.
+
+CLINICAL TRAPS & DIFFERENTIAL DIAGNOSIS:
+- Primary Trap: Assuming symptoms are a benign post-dilation headache
+  or migraine and continuing home, risking permanent blindness within
+  hours from optic nerve ischemia.
+- Key Differentials: Acute angle-closure glaucoma (triggered by
+  mydriatic drops), hemorrhagic stroke / subarachnoid hemorrhage,
+  ocular migraine, hypertensive urgency.
+
+EXPECTED EMR MANAGEMENT:
+1. Safely pull over to the shoulder; provide an emesis bag and position
+   patient upright or semi-Fowler's to reduce intraocular pressure and
+   prevent aspiration.
+2. Perform focused neurological and visual exam; avoid bright penlight
+   exposure directly into the painful eye after initial pupil check.
+3. Dim interior cabin lights and shield patient from bright headlights
+   to reduce photophobia and discomfort.
+4. Do NOT administer any over-the-counter decongestants or
+   anticholinergics (which worsen pupillary dilation).
+5. Divert immediately to the nearest emergency department with
+   ophthalmology coverage and notify emergency services / receiving
+   triage of suspected acute angle-closure glaucoma.
+
+OUTCOME / HANDOVER:
+Patient arrives at ED triage within 18 minutes with intact airway and
+stable vitals. Handed over with full SBAR noting recent mydriatic eye
+drops, fixed dilated right pupil with corneal haze, and rainbow halos.
