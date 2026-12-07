@@ -1,0 +1,67 @@
+SCENARIO ID: nemt_94
+TITLE: Dialysis Transfer - Loose Permcath Cap & Venous Air Embolism Risk
+TRACK: NEMT / Medical Transfer (EMR)
+DIFFICULTY: Advanced
+
+DISPATCH / INITIAL SCENE:
+You are transferring a 61-year-old female home from a dialysis unit. She
+has a tunneled right internal jugular hemodialysis catheter (Permcath)
+under her collar. While adjusting her scarf, the red arterial lumen cap
+drops off and the plastic pinch clamp is open, letting air suck audibly
+into the line before she cries out, coughs, and turns cyanotic.
+
+INITIAL ASSESSMENT & VITALS:
+- Level of Consciousness: Suddenly dizzy, panicked, confused, becoming
+  drowsy
+- Airway: Patent, coughing weakly
+- Breathing: 30 breaths/min, labored, clear breath sounds initially
+- Circulation: Radial pulse 138 bpm, weak and thready; central cyanosis
+  around lips; JVD present; open tunneled chest catheter hub visible
+- Blood Pressure: 82/48 mmHg
+- SpO2: 84% on room air
+- Temperature: 36.5°C (97.7°F)
+- Pupils: 4 mm, equal and reactive
+- Blood Glucose: 5.5 mmol/L (99 mg/dL)
+
+HISTORY (SAMPLE):
+- Signs/Symptoms: Sudden air hunger, sharp chest pain, cough, dizziness,
+  sense of impending doom immediately after hearing a hissing sound at
+  her chest catheter.
+- Allergies: None known.
+- Medications: Amlodipine, sevelamer, calcitriol.
+- Past Medical History: End-stage renal disease (dialyzing via right IJ
+  tunneled central venous catheter while awaiting fistula maturation).
+- Last Oral Intake: Lunch 2 hours ago.
+- Events Leading Up: Negative intrathoracic pressure during upright
+  inspiration drew air through an uncapped, unclamped central dialysis
+  catheter into the right atrium/ventricle ("air lock").
+
+CLINICAL TRAPS & DIFFERENTIAL DIAGNOSIS:
+- Primary Trap: Leaving the catheter lumen open while treating breathing,
+  or placing the patient upright or on her RIGHT side (which floats air
+  directly into the pulmonary outflow tract and worsens obstructive
+  shock).
+- Key Differentials: Venous air embolism (central catheter air lock),
+  acute pulmonary embolism, anaphylaxis, tension pneumothorax.
+
+EXPECTED EMR MANAGEMENT:
+1. Immediately snap the catheter's built-in plastic pinch clamp shut
+   (or kink/occlude the catheter tubing firmly with gloved fingers and
+   apply a sterile occlusive cap/dressing) to stop further air entry.
+2. Immediately place the patient in the **Durant maneuver**: left lateral
+   decubitus position (lying on her LEFT side) with head tilted slightly
+   down (Trendelenburg) to trap air bubbles in the apex of the right
+   ventricle away from the pulmonary artery outflow tract.
+3. Administer 100% high-flow oxygen at 15 L/min via tight-fitting non-
+   rebreather mask to treat severe hypoxia and accelerate nitrogen
+   washout from the air bubble.
+4. Keep patient completely still in left-side-down position, monitor
+   vitals every 2–3 minutes, and have AED/BVM ready.
+5. Upgrade to emergent red-lights transport to the nearest emergency
+   department and request ALS intercept via emergency services.
+
+OUTCOME / HANDOVER:
+After clamping the catheter, placing her left-lateral head-down, and
+applying 15 L/min oxygen, SpO2 rises from 84% to 93% and BP stabilizes
+at 94/58 mmHg. Handed over directly to resuscitation bay in Durant
+position with SBAR noting unclamped tunneled dialysis catheter.
