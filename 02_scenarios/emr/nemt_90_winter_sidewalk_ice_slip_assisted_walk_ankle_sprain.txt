@@ -1,0 +1,69 @@
+SCENARIO ID: nemt_90
+TITLE: Curbside Unloading - Assisted-Walk Slip on Black Ice (Ankle Injury)
+TRACK: NEMT / Medical Transfer (EMR)
+DIFFICULTY: Basic
+
+DISPATCH / INITIAL SCENE:
+You are assisting a 63-year-old female from your transfer van up a
+residential front walkway after a routine dermatology visit. Despite
+holding her gait belt, her boot hits a patch of black ice, her right
+ankle rolls inward, and she sits down controlled onto the dry porch step
+without hitting her head.
+
+INITIAL ASSESSMENT & VITALS:
+- Level of Consciousness: Alert, oriented x4, embarrassed but calm,
+  denies hitting head, neck, or hip
+- Airway: Patent, clear speech
+- Breathing: 18 breaths/min, unlabored, clear breath sounds
+- Circulation: Radial pulse 86 bpm, regular; mild swelling over right
+  lateral malleolus without gross deformity; strong dorsalis pedis pulse,
+  warm toes, intact sensation and toe movement
+- Blood Pressure: 140/82 mmHg
+- SpO2: 98% on room air
+- Temperature: 36.6°C (97.9°F)
+- Pupils: 3 mm, equal and reactive
+- Blood Glucose: 5.8 mmol/L (104 mg/dL)
+
+HISTORY (SAMPLE):
+- Signs/Symptoms: Localized aching pain (5/10) over outer right ankle
+  after inversion twist; able to bear weight for 4 steps onto porch when
+  tested briefly; denies knee, hip, back, or head pain.
+- Allergies: None known.
+- Medications: Levothyroxine, calcium/vitamin D.
+- Past Medical History: Hypothyroidism, mild osteopenia; no anticoagulants.
+- Last Oral Intake: Lunch 2 hours ago.
+- Events Leading Up: Controlled slip on shaded black ice during curbside-
+  to-door assist; Ottawa Ankle Rules negative for bony tenderness over
+  posterior malleoli, navicular, or 5th metatarsal base, and patient can
+  bear weight >4 steps.
+
+CLINICAL TRAPS & DIFFERENTIAL DIAGNOSIS:
+- Primary Trap: Trying to immediately dead-lift the patient up alone in
+  an awkward posture (causing EMR lumbar injury or a second fall on the
+  ice), or hiding a minor fall from dispatch/family because she appears
+  uninjured.
+- Key Differentials: Lateral ankle sprain (inversion injury), malleolar
+  or 5th metatarsal avulsion fracture, occult hip/pelvic fracture (must
+  screen thoroughly in older adults).
+
+EXPECTED EMR MANAGEMENT:
+1. Stabilize the scene on the ice (spread traction grit if carried or
+   reposition onto dry porch surface) before assisting the patient to
+   stand or transfer into a stair chair/wheelchair using proper body
+   mechanics.
+2. Perform a complete head-to-toe trauma screen (specifically checking
+   head, cervical spine, hip rotation/shortening, knee, and ankle CMS)
+   rather than focusing solely on the ankle.
+3. Apply RICE/PRICE care once inside: elevate the right ankle on a pillow,
+   apply a cold pack wrapped in a cloth barrier for 15–20 minutes, and
+   recheck distal pulse/sensation.
+4. Notify dispatch/supervisor immediately, document an objective incident
+   report, and inform the patient's family/caregiver so they can monitor
+   swelling and follow up with primary care/urgent care if pain worsens.
+5. Offer transport to urgent care/ED if the patient prefers medical
+   evaluation or if weight-bearing becomes impossible.
+
+OUTCOME / HANDOVER:
+Patient is assisted safely inside her home onto her recliner with ankle
+elevated, cold pack applied, intact distal CMS, and stable vitals.
+Incident documented transparently and reviewed with patient and daughter.
