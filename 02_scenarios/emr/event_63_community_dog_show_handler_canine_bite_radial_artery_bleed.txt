@@ -1,0 +1,51 @@
+SCENARIO ID: EMR-EVENT-63
+TITLE: Kennel Club Agility Trial - Severe Dog Bite to Handler's Forearm
+SETTING: Indoor agriplex arena obedience & agility ring, Camrose, AB
+(October morning, 11:05, 18°C (64°F); you are the solo standby EMR
+stationed near the ring entrance with trauma bag, O2, suction,
+hemostatic gauze, CAT tourniquet, sterile saline, splints, and AED; ALS
+ambulance is 8 minutes away)
+RESPONDER ROLE: Solo Event Standby Emergency Medical Responder (Alberta EMR Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 11:05, a loud commotion erupts near the warm-up crates as a handler
+breaks up a sudden fight between two large working dogs. A 46-year-old
+female handler stumbles out of the crate aisle gripping her left forearm
+with a blood-soaked towel as bright red blood drips rapidly onto the
+concrete floor. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS & SAFETY: **UNRESTRAINED AGITATED DOGS & BLOOD SPILL:**
+  Confirm both dogs are securely locked inside separate crates by show
+  stewards before approaching; don gloves, mask, and eye protection
+  against arterial splash; watch footing on slick blood on concrete.
+- MECHANISM & INJURIES: Deep canine crush-and-tear puncture/laceration
+  to the volar distal left forearm.
+  * Hidden Pathology: Partial laceration of the **left radial artery**
+    with brisk pulsatile hemorrhage + median/radial nerve paresthesia
+    (numbness in thumb/index finger); high polymicrobial infection risk.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED):
+  * 0:00–3:00 min: Alert, pale, anxious (GCS 15); Airway patent; RR
+    22/min; SpO2 97% on room air; HR 124 bpm; BP 104/66 mmHg; Left volar
+    forearm: 5 cm ragged tear with bright red pulsatile bleeding soaking
+    through initial towel; Skin cool, pale; Temp 36.8°C (98.2°F).
+  * Progression: Without early hemostatic packing/pressure or proximal
+    tourniquet, blood loss reaches ~800 mL by 5:00 min and BP drops to
+    84/50 mmHg with presyncope.
+- CRITICAL ALBERTA EMR INTERVENTIONS:
+  1. **Scene safety & full splash PPE:** Verify dogs are crated/secured;
+     don gloves, mask, and eye shield; call **emergency services ALS**.
+  2. **Immediate XABCDE — Aggressive Hemorrhage Control:** Expose wound,
+     apply firm direct pressure with **hemostatic gauze packed into the
+     wound + pressure bandage**; if brisk bleeding persists, apply a
+     **CAT tourniquet 5–8 cm proximal to wound (or high on upper arm)**
+     and record exact application time.
+  3. **Neurovascular check, shock care & handover:** Check distal cap
+     refill and sensation, immobilize forearm in sling/splint, place
+     supine with blanket, monitor vitals q3min, and deliver **ATMIST/SBAR
+     handover** (noting canine vaccination/owner info for hospital).
+- REAL-WORLD CLINICAL CONNECTION (FOR DEBRIEF ONLY):
+  * Deep canine bites to the distal forearm frequently lacerate the
+    radial or ulnar artery while hiding arterial spurting beneath ragged
+    tissue flaps, requiring prompt hemostatic packing or tourniquet use.
+
