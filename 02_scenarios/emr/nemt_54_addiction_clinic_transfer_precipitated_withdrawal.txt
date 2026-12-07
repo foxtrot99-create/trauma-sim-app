@@ -1,0 +1,63 @@
+SCENARIO ID: nemt_54
+TITLE: Clinic Transfer - Precipitated Opioid Withdrawal vs. Psychosis
+TRACK: NEMT / Medical Transfer (EMR)
+DIFFICULTY: Intermediate
+
+DISPATCH / INITIAL SCENE:
+You are transferring a 34-year-old male from a community outpatient
+clinic to a residential recovery center. Ten minutes after departure,
+he begins screaming, writhing on the stretcher, sweating profusely, and
+experiencing explosive vomiting and abdominal cramps.
+
+INITIAL ASSESSMENT & VITALS:
+- Level of Consciousness: Alert, severely distressed, thrashing,
+  pleading for help, oriented to person and place
+- Airway: Patent, frequent gagging and emesis
+- Breathing: 26 breaths/min, unlabored, clear breath sounds
+- Circulation: Radial pulse 128 bpm, bounding; skin drenched in cold
+  sweat with prominent piloerection ("gooseflesh")
+- Blood Pressure: 162/98 mmHg
+- SpO2: 98% on room air
+- Temperature: 37.6°C (99.7°F)
+- Pupils: 8 mm, bilaterally dilated, reactive to light
+- Blood Glucose: 5.5 mmol/L (99 mg/dL)
+
+HISTORY (SAMPLE):
+- Signs/Symptoms: Severe muscle/bone aches, abdominal cramping,
+  profuse sweating, tearing eyes, yawning, nausea, intense anxiety.
+- Allergies: None known.
+- Medications: Just took his first 8 mg sublingual dose of
+  buprenorphine/naloxone (Suboxone) at the clinic 25 minutes ago.
+- Past Medical History: Severe opioid use disorder (fentanyl), mild
+  asthma.
+- Last Oral Intake: Water with clinic medication 25 minutes ago; admits
+  he secretly used fentanyl 4 hours before his appointment.
+- Events Leading Up: Taking buprenorphine too soon after full-agonist
+  fentanyl use displaced opioids from receptors, triggering acute
+  precipitated withdrawal.
+
+CLINICAL TRAPS & DIFFERENTIAL DIAGNOSIS:
+- Primary Trap: Misinterpreting severe agitation and thrashing as a
+  violent psychiatric emergency requiring physical restraints or
+  abandoning the patient at the recovery house instead of ED care.
+- Key Differentials: Acute precipitated opioid withdrawal, stimulant
+  toxicity, acute sepsis / meningitis, serotonin syndrome, acute
+  abdominal emergency.
+
+EXPECTED EMR MANAGEMENT:
+1. Pull over safely; prioritize airway protection during active
+   vomiting by placing patient in left lateral recovery position with
+   suction and emesis bags ready.
+2. Use calm, non-judgmental verbal reassurance; avoid prone restraint
+   or unnecessary physical force that increases aspiration and cardiac
+   risk.
+3. Obtain full vital signs, blood glucose, and continuous SpO2; monitor
+   for severe dehydration, electrolyte loss, or hypertensive spike.
+4. Contact emergency services / receiving emergency department for
+   medical stabilization and symptom-targeted withdrawal management.
+
+OUTCOME / HANDOVER:
+Patient remains conscious and airway-intact during transport with
+ongoing nausea and tachycardia. Handed over to ED triage with clear SBAR
+explaining recent fentanyl use followed by sublingual buprenorphine
+initiation.
