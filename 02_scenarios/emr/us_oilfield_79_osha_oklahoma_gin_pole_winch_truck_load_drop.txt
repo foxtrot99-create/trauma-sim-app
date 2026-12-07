@@ -1,0 +1,24 @@
+SCENARIO ID: US-IND-79
+TITLE: Oklahoma Rig Move - Gin-Pole Winch Truck Cable Snap & Beam Crush
+SETTING: Oilfield drilling pad rig-move operation near Kingfisher, Oklahoma (October afternoon, 68°F / 20°C, brisk wind; you are an industrial standby EMT-Basic contracted for rig-move safety coverage; county ALS ambulance is 24 minutes out; Air Medical helicopter dispatch available)
+RESPONDER ROLE: Industrial Standby EMT-Basic (NREMT Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 13:25 while winching a heavy mud-pump skid onto a lowboy trailer using a tandem gin-pole winch truck, the 7/8-inch steel winch cable snaps under extreme tension. The whipping steel cable lashes across a 44-year-old swamper's right thigh while the shifting skid pins his right lower leg against the trailer axle. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: Remaining tensioned winch lines + unstable shifting mud-pump skid on hydraulic jacks + energized truck PTO (must confirm Rig Move Pusher sets truck brakes, disengages PTO, and cribs/blocks the mud-pump skid securely before approaching).
+- MECHANISM & INJURIES: High-tension steel wire-rope whip laceration to proximal thigh + heavy steel skid crush to lower leg.
+  * Hidden Pathology: **Deep right proximal thigh laceration with brisk femoral/profunda arterial hemorrhage**, **closed comminuted right tibial-fibular crush fracture** with compartment swelling, and **right-sided rib contusions**.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Alert, pale, screaming in severe leg pain (GCS 14 — E4 V4 M6); RR 28/min, shallow; SpO2 92% on room air; HR 142 bpm (weak thready radial); BP 78/44 mmHg; Right upper thigh: deep 12 cm laceration with **bright red pulsatile arterial bleeding** soaking FR jeans; Right lower leg: deformed, tensely swollen, cold pale foot; Skin pale, cold, diaphoretic.
+  * Progression: Rapid **exsanguinating arterial hemorrhage**—if **windlass tourniquet high and tight on right proximal thigh** is not applied within 3–4 minutes, BP crashes below 50/28 mmHg and patient arrests at 6:30 min.
+- CRITICAL EMT-BASIC INTERVENTIONS:
+  1. **Scene safety & Air Medical FIRST:** Confirm winch PTO disengagement and cribbed stabilization of the mud-pump skid with Rig Move Pusher; immediately call emergency services for **Air Medical helicopter + ALS**.
+  2. **Immediate X (Exsanguinating Hemorrhage):** Cut away FR coveralls/jeans over right upper thigh and apply a **windlass tourniquet high and tight** proximal to the cable laceration until all bright red bleeding stops completely; write exact application time on patient's forehead/tourniquet strap.
+  3. **Airway, Breathing & Splinting:** Apply **15 LPM O2 via non-rebreather mask** immediately; once bleeding is controlled and skid is cleared, immobilize the crushed right lower leg using a **padded rigid/board splint** (do NOT apply traction over a tourniquet or crushed leg) and document neurovascular status.
+  4. **Shock Control & Handover:** Move onto stretcher inside heated medic truck, keep supine, wrap aggressively in warm blankets, monitor vitals every 3 minutes, and deliver concise **MIST/SBAR** to arriving flight paramedic crew.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: OSHA Oil & Gas Rig-Move Investigation — Winch Cable Snap & Skid Crush Fatality (Anadarko Basin, Oklahoma; aligned with OSHA Oil & Gas Well Drilling & Servicing eTool — Rig Moving Hazards).
+  * What Happened: During rig-move loading, an overloaded wire-rope winch cable parted without a dampener blanket, whipping across the work zone while the unblocked skid shifted onto a swamper.
+  * Actual Outcome: The swamper suffered fatal lower-extremity hemorrhage and crush trauma. OSHA cited failure to inspect wire ropes for broken strands, lack of cable whip-arrestors, and workers standing inside the bight/snap-back zone.
