@@ -1,0 +1,24 @@
+SCENARIO ID: US-IND-84
+TITLE: Bakken Production Pad - 480V VFD Motor Control Center Arc Flash
+SETTING: Automated oil production and gas compression pad near Stanley, North Dakota (March morning, 22°F / -6°C, brisk wind; you are an industrial standby EMT-Basic stationed in a heated medic truck 65 yards away; county ALS ambulance is 31 minutes out; Air Medical helicopter dispatch available)
+RESPONDER ROLE: Industrial Standby EMT-Basic (NREMT Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 10:20 inside the metal Variable Frequency Drive (VFD) electrical control building, a 42-year-old automation technician opens a live 480-volt switchgear cabinet without arc-flash PPE to reset a tripped pump breaker. A blinding electrical arc-flash explosion blows the steel enclosure door open, throwing him backward out the doorway onto the snow with smoking synthetic clothing. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: Energized 480V high-voltage electrical switchgear + toxic vaporized copper/plastic arc smoke + 22°F (-6°C) subzero temperature causing rapid hypothermia (must confirm Production Operator trips the main pad transformer/disconnect breaker outside the VFD shack and verify zero electrical contact before approaching casualty).
+- MECHANISM & INJURIES: High-energy 480V electrical arc-flash thermal blast + electrical current pathway through right hand to left foot + backward fall onto frozen gravel.
+  * Hidden Pathology: **Full-thickness electrical entry/exit burns** (right palm charred entry wound, left heel exit wound) with occult deep muscle necrosis/rhabdomyolysis, **26% TBSA thermal arc burns** to face, neck, and chest, **acute inhalation airway burn**, and **high risk of ventricular fibrillation arrhythmia**.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Alert, agitated, in severe pain (GCS 14 — E4 V4 M6); **hoarse voice with early inspiratory stridor**, singed eyebrows/nasal hairs; RR 28/min; SpO2 88% on room air; HR 138 bpm, irregular with frequent PVCs; BP 104/66 mmHg; Right hand/forearm: tense, charred entry burn with weak right radial pulse; Temp 35.4°C (95.7°F).
+  * Progression: **Sudden electrical-induced ventricular fibrillation arrest** + rapid **supraglottic airway edema** + 22°F hypothermia—if **AED pad placement**, **15 LPM O2 (NRB)**, extraction into **heated medic truck**, and **Air Medical** launch are delayed past 5 minutes, airway swells shut and patient degenerates into VF arrest by 8:00 min.
+- CRITICAL EMT-BASIC INTERVENTIONS:
+  1. **Scene safety & Air Medical FIRST:** Confirm main pad power disconnect is locked out with Production Operator; immediately call emergency services for **Air Medical helicopter + ALS** emphasizing **480V arc flash with thermal airway swelling**.
+  2. **Immediate Airway & Cardiac Readiness:** Move patient immediately inside **heated medic truck** out of 22°F wind; keep upright (semi-Fowler's), apply **15 LPM O2 via non-rebreather mask**, and attach **AED pads** immediately (high arrhythmia risk from myocardial electrical injury).
+  3. **Stop Burning & Dress Entry/Exit Wounds:** Cut away melted/smoldering synthetic clothing (do NOT rip off fabric fused to burned skin) and remove watch/rings; cover thermal burns and right-hand/left-foot electrical wounds with **clean, dry sterile burn sheets/dressings** (NEVER wet dressings in 22°F weather!) and wrap aggressively in warm blankets.
+  4. **Monitoring & Handover:** Obtain serial vitals/temp every 3 minutes, check right radial and left pedal pulses, and deliver structured **MIST/SBAR** to arriving flight paramedic team.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: OSHA Oil & Gas Production Safety Investigation — 480V VFD Switchgear Arc-Flash Explosion (Bakken Field, North Dakota; aligned with OSHA 1910 Subpart S / NFPA 70E Arc-Flash Investigations).
+  * What Happened: An oilfield electrician/technician opened an energized 480-volt VFD cabinet without de-energizing or wearing arc-rated PPE; a dropped tool/fault triggered a massive arc flash that ignited his non-FR clothing.
+  * Actual Outcome: The worker suffered critical upper-body, hand, and inhalation burns requiring air medevac to a regional burn center. OSHA cited failure to follow Lockout/Tagout (LOTO) and failure to wear arc-rated PPE inside the arc-flash boundary.
