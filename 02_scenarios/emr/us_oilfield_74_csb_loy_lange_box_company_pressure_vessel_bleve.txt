@@ -1,0 +1,24 @@
+SCENARIO ID: US-IND-74
+TITLE: Missouri Industrial Plant - Steam Receiver Pressure Vessel Rupture
+SETTING: Commercial industrial facility in St. Louis, Missouri (April morning, 54°F / 12°C, light rain; you are an industrial standby EMT-Basic contracted for boiler/steam system turnaround coverage; St. Louis Fire Department ALS/Heavy Rescue is 5 minutes out; Level 1 trauma/burn center is 8 minutes away)
+RESPONDER ROLE: Industrial Standby EMT-Basic (NREMT Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 07:31, a corroded 12-foot vertical steel steam-condensate receiver tank ruptures violently at 100 PSI, launching like a rocket through the concrete roof and blasting boiling flash steam and structural masonry across the boiler room. A 45-year-old stationary engineer is pulled out of the boiler room doorway with extensive scalding steam burns and severe blast trauma. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: Active 338°F (170°C) live steam leaks + unstable collapsed masonry/roof structure + energized 480V boiler control panels + 54°F (12°C) rain/wet clothing accelerating hypothermia (must stage upwind at safe perimeter outside building collapse zone, confirm boiler steam main shutoff and power isolation with Fire Command).
+- MECHANISM & INJURIES: High-pressure steam vessel explosion causing flash steam scald burns, primary blast overpressure, and falling masonry impact.
+  * Hidden Pathology: **Deep partial- and full-thickness scalding steam burns (~38% TBSA)** across face, chest, abdomen, and thighs, **acute thermal steam inhalation burn** (rapidly swelling upper airway), and **closed left femur fracture**.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Alert, agitated, gasping in severe pain (GCS 14 — E4 V4 M6); **audible inspiratory stridor**, hoarse voice, swollen red uvula/oropharynx; RR 32/min, labored; SpO2 85% on room air; HR 142 bpm; BP 90/54 mmHg; Left thigh: swollen, shortened, deformed with intact pedal pulse; Skin: wet, scalded, peeling epidermis, shivering; Temp 35.6°C (96.1°F).
+  * Progression: **Life-threatening steam glottic edema** (steam carries 4,000x more heat energy than dry air, causing explosive supraglottic swelling) + burn/hemorrhagic shock + hypothermia—if **15 LPM O2 (NRB)**, wet-clothing removal, dry sterile burn sheets, and immediate **SLFD ALS rapid-sequence intubation (RSI)** request are delayed past 5 minutes, airway swells completely shut by 7:00 min.
+- CRITICAL EMT-BASIC INTERVENTIONS:
+  1. **Scene safety & ALS FIRST:** Hold strictly outside collapsed boiler room perimeter until Fire Command confirms steam/electrical isolation; immediately alert arriving **SLFD ALS** of **imminent steam airway obstruction**.
+  2. **Airway Priority:** Keep patient sitting upright (semi-Fowler's) or supported at 45 degrees, apply **15 LPM O2 via non-rebreather mask** immediately, keep suction powered on, and prepare BVM for potential airway closure.
+  3. **Stop Scalding & Reverse Hypothermia:** Move patient inside heated medic unit out of 54°F rain; immediately cut away boiling-hot wet coveralls/boots (do NOT pull off clothing stuck to burned skin); cover burns with **clean, dry sterile burn sheets** (NEVER apply wet dressings or ice) and layer warm dry blankets on top.
+  4. **Splinting & Handover:** Immobilize fractured left femur cleanly with padded rigid/board splints (or vacuum mattress; avoid traction splint if pelvis/hip trauma cannot be ruled out rapidly), verify distal pedal pulse, and deliver concise **MIST/SBAR** to arriving SLFD ALS crew.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: CSB Investigation — Loy-Lange Box Company Pressure Vessel Explosion (St. Louis, Missouri; April 3, 2017).
+  * What Happened: Severe internal oxygen-pitting corrosion thinned the bottom head of a pressurized steam receiver tank until it failed catastrophically, launching the vessel through the roof and crashing into a neighboring business.
+  * Actual Outcome: One worker at the plant and three people in the neighboring building were killed, and several others suffered severe steam burns and blast trauma. The CSB cited lack of routine ultrasonic thickness inspections and proper water-treatment corrosion control.
