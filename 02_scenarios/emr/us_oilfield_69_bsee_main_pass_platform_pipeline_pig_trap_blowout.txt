@@ -1,0 +1,24 @@
+SCENARIO ID: US-IND-69
+TITLE: Gulf of Mexico Platform - Pressurized Pipeline Pig Launcher Door Blowout
+SETTING: Offshore oil and gas production platform, Main Pass Block 69, 25 miles east of Venice, Louisiana (March morning, 66°F / 19°C, moderate seas; you are the offshore medic/EMT-Basic stationed on the platform; USCG/commercial Medevac helicopter with flight paramedic is 35 minutes inbound)
+RESPONDER ROLE: Offshore Industrial EMT-Basic (NREMT Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 08:30 on the lower production deck, two pipeline technicians attempt to open the hinged closure door on a pipeline pig receiver trap while trapped gas pressure remains behind a fouled pressure gauge. The heavy steel door violently blows open, striking a 37-year-old technician in the left shoulder/chest and hurling him across the deck into a steel I-beam. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: Residual pressurized pipeline gas/condensate mist + H2S/LEL vapor hazard + slick condensate on deck grating (must confirm Production Operator closes main pipeline isolation valve, vents trap safely, and clears LEL/H2S before entering deck area).
+- MECHANISM & INJURIES: High-pressure pneumatic/hydrocarbon door blast impact to left upper torso followed by high-energy deceleration against steel structural beam.
+  * Hidden Pathology: **Severe left-sided flail chest (ribs 2–6) with underlying hemopneumothorax**, **open left humeral/clavicular fracture with brisk bleeding**, and **suspected cervical/thoracic spinal trauma**.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Responsive to voice, groaning in severe chest and shoulder pain (GCS 13 — E3 V4 M6); paradoxical inward chest movement on left anterior thorax during inspiration; RR 32/min, shallow; SpO2 83% on room air; HR 138 bpm (weak right radial, absent left radial); BP 84/50 mmHg; Lung sounds: **absent/dull on left side**, clear on right; Left shoulder: deep laceration with steady dark/bright bleeding; Skin pale, cold, clammy.
+  * Progression: Acute respiratory failure from flail chest/hemopneumothorax + hemorrhagic shock—if **bleeding control**, **15 LPM O2 (NRB -> gentle BVM assist)**, spinal motion restriction, and immediate **Medevac helicopter** launch are delayed past 6 minutes, SpO2 falls below 72% and BP drops to 58/34 mmHg by 9:00 min.
+- CRITICAL EMT-BASIC INTERVENTIONS:
+  1. **Scene safety & Medevac Launch FIRST:** Confirm pipeline isolation and zero LEL/H2S with Platform PIC; instruct OIM to immediately launch **USCG/Medevac helicopter**.
+  2. **Immediate XABCDE:** Control left shoulder/upper-arm hemorrhage immediately with **hemostatic gauze wound packing + firm direct pressure** (junctional/proximal wound too high for standard tourniquet); hold manual **C-spine stabilization**.
+  3. **Airway & Flail Chest Care:** Apply **15 LPM O2 via non-rebreather mask** immediately; prepare **BVM** to assist shallow ventilations gently if respiratory fatigue worsens (do NOT tape or sandbag the flail chest).
+  4. **Immobilization & Handover:** Log-roll/scoop patient cleanly onto a padded long spine board / vacuum mattress with C-collar, immobilize left arm gently against torso, move to heated sickbay, wrap in blankets, and transmit concise **MIST/SBAR** to flight paramedic.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: BSEE Panel Investigation & Safety Alert — Pipeline Pig Launcher/Receiver Closure Door Blowout (Gulf of Mexico Offshore Operations; aligned with BSEE Safety Alerts on Trapped Pressure in Pig Traps).
+  * What Happened: Operators opened the quick-opening closure door on a pipeline pig receiver without verifying zero pressure across an independent bleed valve because a single pressure gauge was plugged with hydrate/paraffin scale.
+  * Actual Outcome: The technician suffered fatal/catastrophic blunt blast trauma from the pressurized door. BSEE mandated mechanical pressure-warning interlocks on pig trap closures and dual independent pressure verification prior to opening.
