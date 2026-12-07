@@ -1,0 +1,24 @@
+SCENARIO ID: US-IND-97
+TITLE: Oklahoma Well Servicing Rig - Sucker-Rod Backlash Wrench Strike
+SETTING: Oil well workover pad near El Reno, Oklahoma (April afternoon, 74°F / 23°C, gusty wind; you are an industrial standby EMT-Basic stationed in a medic truck 55 yards upwind; county ALS ambulance is 20 minutes out; Air Medical helicopter dispatch available)
+RESPONDER ROLE: Industrial Standby EMT-Basic (NREMT Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 13:15 while unseating a stuck downhole sucker-rod pump on a well-servicing rig, stored torsional twist in the 3,500-foot steel rod string releases violently when the air rod-tongs slip. The heavy steel rod wrench whips backward across the rig floor, striking a 31-year-old floorhand squarely across the jaw and forehead despite his hard hat. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: Remaining stored torsional energy in rod string + energized hydraulic rod-tong hoses + open wellhead stuffing box (must confirm Rig Operator engages drawworks brake, bleeds hydraulic tong pressure, and secures rod clamp before stepping onto rig floor).
+- MECHANISM & INJURIES: High-torque rotational steel wrench impact to craniofacial region causing severe maxillofacial fracture and blunt traumatic brain injury.
+  * Hidden Pathology: **Unstable bilateral mandibular ("flail jaw") and mid-face fracture with active airway hemorrhage** (tongue falling backward due to lost anterior mandibular support + blood/broken teeth in mouth), **blunt traumatic brain injury (GCS 8)**, and **suspected cervical spine fracture**.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Responsive only to painful stimuli, groaning incomprehensibly (GCS 8 — E2 V2 M4); **gurgling, obstructed airway with bright red blood, broken teeth, and posteriorly displaced tongue**; RR 24/min, snoring/gurgling; SpO2 84% on room air; HR 136 bpm; BP 156/92 mmHg (sympathetic/early Cushing surge); Pupils: left 5 mm sluggish, right 3 mm reactive; Skin pale, warm, diaphoretic.
+  * Progression: **Fatal airway obstruction / blood aspiration** within 4 minutes if left supine—if **jaw-thrust**, **aggressive Yankauer suction**, **spinal-aligned left lateral recovery positioning (or upright forward lean if conscious)**, **15 LPM O2**, and **Air Medical helicopter** launch (needs urgent surgical airway/RSI) are delayed past 4 minutes, SpO2 crashes below 68% with hypoxic arrest by 7:00 min.
+- CRITICAL EMT-BASIC INTERVENTIONS:
+  1. **Scene safety & Air Medical FIRST:** Confirm rod clamp set and hydraulic tongs isolated with Rig Operator; immediately call emergency services for **Air Medical helicopter + ALS** flagging **GCS 8 maxillofacial trauma with active airway bleeding**.
+  2. **Immediate Airway Clearance & Gravity Drainage:** Hold manual **cervical spine stabilization**; perform **modified jaw-thrust** (lifting mandibular angles forward carefully), suction blood and loose teeth aggressively with **rigid Yankauer suction**, and log-roll/position patient in **spinal-aligned left lateral recumbent position** so blood drains out of the mouth rather than down the trachea.
+  3. **Oxygenation & Ventilation:** Administer **15 LPM O2 via non-rebreather mask** (or assisted BVM ventilation with two-person jaw-thrust if respirations falter; strictly avoid nasal airways/NPA due to mid-face fracture!).
+  4. **Transport & Handover:** Move carefully into air-conditioned medic truck maintaining lateral spinal alignment, monitor GCS/pupils every 3 minutes, and deliver concise **MIST/SBAR** to arriving flight paramedic crew.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: OSHA Oil & Gas Well Servicing Investigation — Sucker-Rod Torque Backlash Strike (Anadarko Basin, Oklahoma; aligned with OSHA Well Servicing eTool — Rod & Tubing Tong Operations).
+  * What Happened: Stored rotational torque in a long sucker-rod string released unexpectedly when a backup wrench slipped, whipping the wrench handle into a floorhand's head and face.
+  * Actual Outcome: The worker suffered fatal/catastrophic craniofacial and brain trauma. OSHA cited failure to use hydraulic rod tongs with functioning torque-limiter valves and safety back-up lines.
