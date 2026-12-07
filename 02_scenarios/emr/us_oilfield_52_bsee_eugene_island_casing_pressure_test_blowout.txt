@@ -1,0 +1,24 @@
+SCENARIO ID: US-IND-52
+TITLE: Gulf of Mexico Offshore Platform - Casing Pressure Test Cap Failure
+SETTING: Fixed offshore oil and gas production platform, Eugene Island Block 158, 40 miles off the Louisiana coast (May afternoon, 84°F / 29°C, high humidity; you are the offshore medic/EMT-Basic stationed on the platform; USCG/commercial Medevac helicopter with flight paramedic is 38 minutes inbound)
+RESPONDER ROLE: Offshore Industrial EMT-Basic (NREMT Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 14:20 on the wellhead deck, a contract well-testing crew is conducting a high-pressure nitrogen/water test on a 16-inch surface casing without a pressure-regulating valve. A sudden deafening bang echoes across the platform as a pressurized test cap and manifold fitting blow off, striking a 42-year-old contract operator in the chest and throwing him against the deck guardrail. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: Residual pressurized nitrogen/wellhead piping + potential sour gas release + open grating edge over Gulf waters (must confirm production supervisor bleeds down test manifold and shuts in wellhead before approaching wellbay; secure rescue perimeter near deck edge).
+- MECHANISM & INJURIES: High-pressure pneumatic/hydraulic test cap failure striking anterior chest and hurling worker against steel guardrail.
+  * Hidden Pathology: **Flail chest (right anterior ribs 3–6)** with underlying pulmonary contusion, **pericardial tamponade / blunt cardiac contusion**, and closed right humeral shaft fracture.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Alert, agitated, gasping in severe chest pain (GCS 14 — E4 V4 M6); paradoxical inward chest wall movement on right anterior thorax during inspiration; RR 34/min, shallow; SpO2 83% on room air; HR 138 bpm (weak radial, fading on inspiration); BP 86/62 mmHg (narrow pulse pressure); prominent **jugular venous distension (JVD)**; Lung sounds: diminished on right with crackles, clear on left; Skin pale, cool, diaphoretic.
+  * Progression: Severe hypoxia from flail segment + obstructive shock from pericardial tamponade—if **high-flow O2 (15 LPM NRB -> gentle BVM assist)**, position of comfort (semi-Fowler's), and urgent **Medevac helicopter** launch are delayed past 7 minutes, SpO2 drops below 72% and patient arrests at 10:00 min.
+- CRITICAL EMT-BASIC INTERVENTIONS:
+  1. **Scene safety FIRST:** Verify test pump shutdown and zero residual manifold pressure with Platform Person-in-Charge (PIC) before entering wellbay; request immediate **Medevac helicopter** launch via platform radio.
+  2. **Airway & Breathing:** Expose chest to identify right-sided paradoxical flail movement; apply **high-flow O2 at 15 LPM via NRB** immediately and prepare **BVM** to assist shallow ventilations gently if respiratory fatigue worsens (do NOT tape or sandbag the chest wall).
+  3. **Circulation & Shock Management:** Position semi-Fowler's (45 degrees) to optimize breathing and cardiac filling, document JVD and narrow pulse pressure, immobilize right humerus with sling and swathe, and attach AED pads prophylactically.
+  4. **Extrication & Handover:** Move carefully via Stokes basket/scoop stretcher to the climate-controlled platform sickbay/helideck staging area and transmit concise **MIST/SBAR** to the inbound flight paramedic.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: BSEE Panel Investigation Report 2023-004 — Eugene Island Block 158 Platform #14 Fatality (Offshore Louisiana; May 15, 2021).
+  * What Happened: During a non-routine 16-inch casing pressure test on a shut-in well, a high-pressure source was connected directly to lower-rated downstream components without a pressure-regulating or pressure-safety valve, causing catastrophic equipment failure.
+  * Actual Outcome: The contract operator suffered fatal blunt force trauma. BSEE mandated formal hazard analyses for non-routine well operations and mandatory pressure-regulating/relief valves when source pressure exceeds downstream ratings.
