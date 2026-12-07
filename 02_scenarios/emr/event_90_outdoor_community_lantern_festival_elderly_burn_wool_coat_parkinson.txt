@@ -1,0 +1,59 @@
+SCENARIO ID: EMR-EVENT-90
+TITLE: Evening Lantern Walk - Elderly Attendee's Sleeve Catches Open Flame
+SETTING: Municipal park walking path evening lantern walk (October
+evening, 19:40, 9°C (48°F), dark with pathway lanterns; you are the solo
+event standby EMR/EMT in a response cart with trauma bag, O2, sterile
+saline, sterile burn dressings, burn sheets, thermometer, AED, and
+blankets; ALS ambulance is 10 minutes away)
+RESPONDER ROLE: Solo Event Standby Emergency Medical Responder / EMT
+
+DISPATCH / INITIAL SCENE ALERT:
+At 19:40 during a community evening lantern walk, an 81-year-old male
+with Parkinson's disease and resting hand tremor accidentally brushed his
+loose fleece jacket sleeve against a tabletop candle lantern. Bystanders
+patted out the flames after ~10 seconds, and you arrive to find him
+standing on the chilly path shivering, holding a charred, melted fleece
+sleeve stuck to his blistered right forearm and hand. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS & SAFETY: **SYNTHETIC MELTED FLEECE & HYPOTHERMIA RISK:**
+  Move open-flame lanterns away from path; **CRITICAL BURN TRAP:**
+  Synthetic polyester fleece melts onto skin—**NEVER peel or pull melted
+  fabric stuck to the burn** (cut clothing *around* adhered material!);
+  also watch 9°C (48°F) evening cold causing rapid hypothermia in an
+  81-year-old!
+- MECHANISM & INJURIES: **Circumferential / near-circumferential deep
+  partial-thickness (2nd-degree) & focal full-thickness (3rd-degree)
+  thermal burn** to the right forearm, wrist, and dorsal hand (~5% TBSA).
+  * Hidden Pathology: Melted synthetic fabric adhered to distal forearm
+    plus **early distal neurovascular constriction** from circumferential
+    wrist burn swelling (must remove watch/ring immediately!).
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED):
+  * 0:00–3:00 min: Alert, mild baseline Parkinson's tremor, stoic despite
+    deep burn (full-thickness nerve endings destroyed—minimal pain in
+    waxy center, painful red edges; GCS 15); Airway patent (no smoke
+    inhalation); RR 20/min; SpO2 96% on room air; HR 104 bpm; BP 148/86
+    mmHg; Right arm: charred synthetic fleece melted onto distal forearm,
+    tight metal wristwatch constricting swollen wrist; Temp 35.8°C
+    (96.4°F).
+  * Progression: Leaving the metal wristwatch on leads to loss of radial
+    pulse and cyanotic fingers by 6:00 min as burn edema swells!
+- CRITICAL EMR / EMT INTERVENTIONS:
+  1. **Remove constricting jewelry/watch & cut around melted fabric:**
+     Immediately remove wristwatch and rings from right wrist/fingers
+     before edema traps them; cut loose jacket fabric away **around**
+     melted fleece without pulling adhered material off skin.
+  2. **Brief cool sterile saline & dry sterile burn dressing:** Cool
+     warm melted residue briefly (<1 min) with sterile room-temp saline
+     so it stops burning, gently separate fingers with **dry sterile
+     gauze**, and wrap forearm/hand loosely in **dry sterile burn
+     dressings** + elevate slightly.
+  3. **Prevent hypothermia & ALS handover:** Move into heated cart/
+     shelter, wrap patient in warm blankets against 9°C (48°F) chill,
+     call **emergency services ALS** (hand/wrist burns and elderly age
+     meet Burn Centre criteria), and deliver **ATMIST/SBAR handover**.
+- REAL-WORLD CLINICAL CONNECTION (FOR DEBRIEF ONLY):
+  * Synthetic fleece and activewear melt onto skin during open-flame
+    accidents; cutting around adhered fabric, removing watches/rings
+    early, and preventing cold-weather hypothermia are essential steps.
+
