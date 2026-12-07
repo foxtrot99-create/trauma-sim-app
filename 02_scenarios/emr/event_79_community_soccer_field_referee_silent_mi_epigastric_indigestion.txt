@@ -1,0 +1,54 @@
+SCENARIO ID: EMR-EVENT-79
+TITLE: Adult Weekend Soccer Tournament - Referee Heartburn & Fatigue
+SETTING: Municipal multi-field soccer complex tent (September afternoon,
+14:45, 21°C (70°F), sunny; you are the solo event standby EMR/EMT at
+the central field tent with trauma bag, O2, suction, aspirin, nitro
+assist, BP cuff, BGL meter, and AED; ALS ambulance is 9 minutes away)
+RESPONDER ROLE: Solo Event Standby Emergency Medical Responder / EMT
+
+DISPATCH / INITIAL SCENE ALERT:
+At 14:45 during halftime of a tournament match, a 56-year-old female
+referee walks slowly to your tent asking if you have antacid tablets.
+She says she ate a spicy lunch wrap, now has nagging "heartburn" and
+upper back ache, feels unusually wiped out, and looks pale and slightly
+sweaty around her forehead. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS & SAFETY: **ATYPICAL FEMALE ACS PRESENTATION TRAP:**
+  Do NOT dismiss epigastric "indigestion" and fatigue as simple acid
+  reflux—women and diabetics frequently present with **atypical acute
+  myocardial infarction (STEMI)** without classic crushing left chest
+  pain!
+- MECHANISM & INJURIES: **Acute Inferior/Posterior Wall Myocardial
+  Infarction (STEMI)** in a 56-year-old female with Type 2 diabetes and
+  hypertension.
+  * Hidden Pathology: Occluded right coronary artery causing **acute MI**
+    with vagal nausea, epigastric burning (6/10), interscapular ache,
+    diaphoresis, and mild hypotension/bradycardia (classic inferior MI
+    hemodynamics—nitroglycerin would be dangerous if hypotensive!).
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED):
+  * 0:00–3:00 min: Alert, fatigued, anxious (GCS 15); Airway patent; RR
+    20/min; SpO2 95% on room air; **HR 58 bpm (sinus bradycardia)**;
+    **BP 96/60 mmHg**; Skin pale, cool, diaphoretic on forehead/neck;
+    Temp 36.6°C (97.9°F); BGL 168 mg/dL (9.3 mmol/L).
+  * Progression: At 5:30 min, nausea worsens and BP dips to 88/54 mmHg
+    with premature ventricular beats—high risk for sudden ventricular
+    fibrillation arrest!
+- CRITICAL EMR / EMT INTERVENTIONS:
+  1. **Recognize atypical ACS & halt exertion immediately:** Seat her in
+     semi-Fowler's position of comfort (do NOT let her walk back to the
+     pitch!), stage **AED pads beside her**, and call **emergency services
+     ALS** immediately for 12-lead ECG and cath-lab alert.
+  2. **Focused OPQRST/SAMPLE & Aspirin administration:** Obtain full
+     OPQRST/SAMPLE history; administer **ASA 160–325 mg chewed** (after
+     confirming no aspirin allergy or active GI bleed); **withhold any
+     nitroglycerin assist due to BP <100 mmHg systolic**!
+  3. **Oxygen titration, continuous monitoring & handover:** Give O2
+     only if SpO2 <94% (current 95%—avoid hyperoxia unless dyspneic),
+     monitor vitals q3min, and deliver **ATMIST/SBAR handover**.
+- REAL-WORLD CLINICAL CONNECTION (FOR DEBRIEF ONLY):
+  * Women and patients with diabetes often experience acute MI as
+    epigastric discomfort, unexplained fatigue, and nausea; inferior
+    MIs also frequently cause bradycardia and hypotension where
+    nitroglycerin is contraindicated.
+
