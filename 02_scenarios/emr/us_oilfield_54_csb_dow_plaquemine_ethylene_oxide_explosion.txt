@@ -1,0 +1,24 @@
+SCENARIO ID: US-IND-54
+TITLE: Louisiana Petrochemical Plant - Ethylene Oxide Finishing Unit Blast
+SETTING: Chemical manufacturing complex in Plaquemine, Louisiana (July night, 82°F / 28°C, 90% humidity; you are an industrial EMT-Basic on the plant emergency squad; parish ALS ambulance is 10 minutes out; Level 1 trauma/burn center in Baton Rouge is 25 minutes away)
+RESPONDER ROLE: Industrial Standby EMT-Basic (NREMT Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 21:15, multiple concussive explosions rock the Glycol II Ethylene Oxide (EO) Finishing unit, launching a fireball visible for miles and triggering site-wide toxic gas sirens. An operator staggers out of the unit perimeter gate coughing violently, holding his bleeding left eye and complaining of chest tightness and burning lungs. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: Extremely flammable and toxic **Ethylene Oxide (EO)** gas release (carcinogenic, CNS depressant, severe pulmonary irritant, explosive vapor) + secondary unit explosions (must stage far upwind at designated Safe Assembly Area, wear respiratory/chemical PPE, and perform rapid gross decontamination before placing patient inside enclosed ambulance).
+- MECHANISM & INJURIES: High-pressure ethylene oxide column explosion causing primary blast overpressure, flying glass shrapnel, and toxic chemical vapor inhalation.
+  * Hidden Pathology: **Penetrating left globe injury** from flying safety-glass/gauge shrapnel, **acute chemical pneumonitis / non-cardiogenic pulmonary edema**, and mild-to-moderate **blast traumatic brain injury (concussion)**.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Alert but confused and repetitive (GCS 13 — E3 V4 M6), coughing spasmodically; RR 28/min, labored; SpO2 88% on room air; HR 128 bpm; BP 152/90 mmHg; Lung sounds: diffuse expiratory wheezes and fine crackles; Left eye: **teardrop-shaped pupil with bloody aqueous fluid** leaking from corneal laceration (DO NOT apply pressure!); Skin flushed, sweaty, smelling faintly sweet/ether-like.
+  * Progression: Progressive chemical pulmonary edema + hypoxia—if **upwind decontamination**, **high-flow O2 (15 LPM NRB)**, and **rigid fox eye shield** protection are delayed past 6 minutes, SpO2 drops to 76% with worsening frothy respiratory distress by 9:00 min.
+- CRITICAL EMT-BASIC INTERVENTIONS:
+  1. **Scene safety & gross decontamination FIRST:** Move patient immediately upwind to the cold zone decontamination shower; remove contaminated outer clothing/PPE and perform rapid water rinse (do NOT irrigate the ruptured left globe forcefully—protect it!).
+  2. **Airway & Breathing:** Position upright (semi-Fowler's) and administer **15 LPM O2 via non-rebreather mask** immediately; keep suction ready for secretions.
+  3. **Ocular Trauma Protection:** Protect the ruptured left eye with a **rigid perforated plastic eye shield** resting strictly on the bony orbital rim—**NEVER place gauze pressure on the eyeball**, cover both eyes gently to minimize sympathetic eye movement, and instruct patient not to cough/strain forcefully.
+  4. **Neuro & Handover:** Obtain baseline vitals/BGL, document EO exposure from plant SDS, and deliver structured **MIST/SBAR** to arriving parish ALS/Trauma crew.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: CSB Investigation — Dow Louisiana Operations Explosions (Plaquemine, Louisiana; July 14, 2023).
+  * What Happened: During a unit restart, high temperatures inside an ethylene oxide purification column caused runaway thermal decomposition of ethylene oxide, triggering multiple explosions and a major fire in the Glycol II unit.
+  * Actual Outcome: Six workers were evaluated/treated without fatalities, and nearby residents sheltered in place. The CSB highlighted runaway reaction hazards during startup and inadequate overpressure safeguards.
