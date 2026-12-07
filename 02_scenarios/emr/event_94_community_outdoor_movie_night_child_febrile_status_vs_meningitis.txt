@@ -1,0 +1,59 @@
+SCENARIO ID: EMR-EVENT-94
+TITLE: Park Outdoor Movie Night - Toddler Fever, Lethargy & Non-Blanching Rash
+SETTING: Municipal park amphitheatre lawn during evening family movie
+(August night, 21:30, 17°C (63°F), dark with projector glow and
+flashlights; you are the solo event standby EMR/EMT at the park pavilion
+aid station with pediatric/adult jump kit, O2, suction, thermometer,
+BGL meter, BP cuffs, AED, and blankets; ALS ambulance is 9 minutes away)
+RESPONDER ROLE: Solo Event Standby Emergency Medical Responder / EMT
+
+DISPATCH / INITIAL SCENE ALERT:
+At 21:30 during an outdoor family movie night, a father rushes into your
+lit pavilion carrying his 4-year-old daughter wrapped in a fleece blanket.
+He says she spiked a sudden fever earlier, threw up once, is now limp
+and barely waking up, and has "weird purple bruises" spreading on her
+legs that weren't there at dinner. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS & SAFETY: **HIGHLY CONTAGIOUS RESPIRATORY DROPLET HAZARD:**
+  **CRITICAL INFECTION CONTROL TRAP:** Fever + lethargy + rapidly
+  spreading non-blanching petechial/purpuric rash in a child is classic
+  **Meningococcal Septicemia / Bacterial Meningitis**! Don surgical/N95
+  mask, eye shield, and gloves immediately and isolate away from other
+  park families!
+- MECHANISM & INJURIES: **Fulminant Meningococcemia / Septic Shock**
+  with early disseminated intravascular coagulation (petechiae/purpura
+  that **do NOT fade when pressed with a clear glass / finger**).
+  * Hidden Pathology: Life-threatening **pediatric septic shock** (high
+    fever 39.8°C / 103.6°F, severe tachycardia 176 bpm, prolonged cap
+    refill 4 sec, mottled extremities, non-blanching purpuric spots on
+    shins and trunk, borderline pediatric hypoglycemia).
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED):
+  * 0:00–3:00 min: Lethargic, moans weakly to voice/pain (AVPU: V/P,
+    pediatric GCS 11); Airway patent; RR 38/min; SpO2 93% on room air;
+    **HR 176 bpm (weak brachial pulse)**; BP 74/44 mmHg; Cap refill 4 sec;
+    Skin: hot torso, cold mottled hands/feet, **clusters of dark red/
+    purple non-blanching petechiae on lower legs and abdomen**; **Temp
+    39.8°C (103.6°F)**; **BGL 54 mg/dL (3.0 mmol/L)**.
+  * Progression: Over 5 minutes, septic shock deepens rapidly (BP drops
+    to 64/36 mmHg, GCS drops to 9)—requires immediate ALS IV fluid
+    resuscitation and early IV antibiotics!
+- CRITICAL EMR / EMT INTERVENTIONS:
+  1. **Immediate droplet/contact PPE & isolation:** Don mask, eye
+     protection, and gloves immediately; isolate child and father away
+     from bystanders; call **emergency services ALS** immediately
+     flagging **suspected meningococcal sepsis** (so hospital can prep
+     isolation bay and alert public health).
+  2. **Airway, high-flow O2 & BGL check:** Maintain airway positioning
+     (suction ready if vomiting recurs), administer **high-flow O2 via
+     pediatric NRB**, and check **BGL** (noting borderline 3.0 mmol/L—
+     do NOT force oral fluids in a lethargic child!).
+  3. **Gentle thermal management & ALS handover:** Uncover heavy fleece
+     blanket to avoid trapping extreme hyperthermia while protecting
+     chilled extremities, monitor vitals q3min, and deliver **ATMIST/SBAR
+     handover**.
+- REAL-WORLD CLINICAL CONNECTION (FOR DEBRIEF ONLY):
+  * Non-blanching petechial or purpuric spots in a febrile, lethargic
+    child are a red-flag emergency for meningococcal sepsis requiring
+    immediate responder droplet precautions and rapid ALS transport.
+
