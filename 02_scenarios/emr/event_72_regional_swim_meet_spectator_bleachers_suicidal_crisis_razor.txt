@@ -1,0 +1,61 @@
+SCENARIO ID: EMR-EVENT-72
+TITLE: Aquatic Centre Swim Meet - Distressed Teen in Locker Room Hallway
+SETTING: Indoor municipal aquatic centre locker room corridor (Saturday
+afternoon, 15:10, 25°C (77°F), humid pool air; you are the solo event
+standby EMR/EMT stationed near the pool deck first aid room with trauma
+bag, O2, suction, hemostatic gauze, pressure bandages, AED, and blankets;
+municipal ALS ambulance is 8 minutes away)
+RESPONDER ROLE: Solo Event Standby Emergency Medical Responder / EMT
+
+DISPATCH / INITIAL SCENE ALERT:
+At 15:10, a swim coach quietly flags you to the quiet corridor behind the
+boys' locker room. You find a 17-year-old male swimmer sitting against
+the tile wall crying silently, holding a small disassembly razor blade
+from a disposable shaver in his right hand with fresh superficial-to-
+moderate transverse cuts bleeding steadily on his left volar forearm.
+What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS & SAFETY: **SHARP WEAPON & PSYCHOLOGICAL SAFETY:**
+  Do NOT rush in or grab his wrist while he holds a razor blade! Keep a
+  safe 2-metre reactionary distance, clear bystanders/teammates out of
+  the corridor for privacy and safety, don gloves, and use calm,
+  non-judgmental verbal de-escalation.
+- MECHANISM & INJURIES: **Acute suicidal crisis / non-suicidal self-
+  injury** with active venous/capillary forearm lacerations (3 parallel
+  4 cm cuts on left distal volar forearm; no arterial spurting, radial
+  pulse intact).
+  * Hidden Pathology: Acute **behavioral/suicidal crisis** triggered by
+    severe performance pressure and isolation—patient verbally admits
+    intent to end his life if left alone, making continuous 1-on-1 line-
+    of-sight supervision and emergency psychiatric evaluation mandatory.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED):
+  * 0:00–3:00 min: Tearful, withdrawn, cooperative once approached calmly
+    (GCS 15); Airway patent; RR 20/min; SpO2 98% on room air; HR 112 bpm;
+    BP 126/78 mmHg; Left forearm: steady dark red venous oozing (~150 mL
+    blood loss), normal finger movement and capillary refill <2 sec;
+    Skin warm, slightly clammy; Temp 36.9°C (98.4°F); BGL 96 mg/dL (5.3
+    mmol/L).
+  * Progression: If scolded, lectured, or threatened with police/parents
+    aggressively, he becomes agitated and refuses care; with calm empathy
+    and non-shaming tone, he places the blade on the floor and lets you
+    dress his arm.
+- CRITICAL EMR / EMT INTERVENTIONS:
+  1. **Scene safety, privacy & calm de-escalation:** Clear hallway of
+     onlookers, maintain safe distance, speak softly and empathetically
+     ("I'm here to help you stay safe—can you set the blade down on the
+     floor so we can take care of your arm?"), and secure the blade once
+     placed down.
+  2. **Hemorrhage control & neurovascular check:** Don gloves, apply
+     firm direct pressure with sterile gauze and roller bandage to left
+     forearm, check distal radial pulse/sensation, and ask direct,
+     compassionate suicide-risk questions.
+  3. **Continuous observation & ALS/crisis handover:** Never leave the
+     patient unattended (not even for restroom); call **emergency services
+     ALS/crisis response** for mandatory hospital behavioral evaluation
+     and deliver **ATMIST/SBAR handover**.
+- REAL-WORLD CLINICAL CONNECTION (FOR DEBRIEF ONLY):
+  * In acute self-harm calls, securing scene safety without escalating
+    shame or physical confrontation allows safe wound control and vital
+    psychiatric safety transfer.
+
