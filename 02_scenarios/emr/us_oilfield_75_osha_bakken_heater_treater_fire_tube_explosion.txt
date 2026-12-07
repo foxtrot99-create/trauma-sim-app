@@ -1,0 +1,24 @@
+SCENARIO ID: US-IND-75
+TITLE: North Dakota Well Pad - Heater-Treater Burner Tube Flash Explosion
+SETTING: Remote oil and gas production battery near Tioga, North Dakota (January afternoon, 4°F / -16°C, 20-knot northwest wind; you are an industrial standby EMT-Basic stationed in a heated medic truck 60 yards upwind; county ALS ambulance is 38 minutes out; Air Medical helicopter dispatch available)
+RESPONDER ROLE: Industrial Standby EMT-Basic (NREMT Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 14:15 during cold-weather troubleshooting on a horizontal oil-water heater-treater vessel, a 32-year-old lease operator attempts to relight a balky pilot burner without purging accumulated natural gas from the fire tube. A violent flashback explosion blows open the burner housing, knocking him backward onto the snow-packed berm with severe facial/chest burns and a mangled right hand. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: Secondary unburned natural gas / sour gas venting from damaged heater-treater burner + active hydrocarbon fire + extreme 4°F (-16°C) subzero windchill causing catastrophic hypothermia within minutes (must confirm production operator closes fuel-gas supply valve and verifies zero LEL/H2S before approaching; rapidly extract casualty into heated medic truck).
+- MECHANISM & INJURIES: Confined fire-tube gas deflagration throwing heavy burner housing cover into worker at close range.
+  * Hidden Pathology: **Deep partial- and full-thickness thermal burns (~24% TBSA)** to face, neck, and anterior chest, **acute thermal inhalation burn** (singed beard/nasal hairs, hoarse voice, early stridor), and **open mangled right hand fracture with brisk bleeding**.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Alert, agitated, shivering violently (GCS 14 — E4 V4 M6); **hoarse raspy voice with early inspiratory stridor**, soot around nostrils; RR 28/min; SpO2 88% on room air; HR 136 bpm; BP 104/66 mmHg; Right hand: severe open laceration/deformity across dorsum and wrist with steady arterial/venous bleeding; Temp 35.1°C (95.2°F).
+  * Progression: Rapid **supraglottic airway edema** + **severe subzero hypothermia (35.1°C dropping rapidly in 4°F wind)** + hand hemorrhage—if **immediate shelter inside heated medic truck**, **15 LPM O2 (NRB)**, hemorrhage control, dry sterile burn sheets, and **Air Medical helicopter** activation are delayed past 5 minutes, airway closes and core temp falls below 33.5°C (92.3°F) by 8:30 min.
+- CRITICAL EMT-BASIC INTERVENTIONS:
+  1. **Scene safety & Air Medical FIRST:** Confirm fuel-gas shutoff and zero LEL/H2S; immediately request **Air Medical helicopter + ALS** emphasizing **imminent thermal airway obstruction**; move patient immediately inside **heated medic truck** out of 4°F wind.
+  2. **Airway Priority:** Keep patient sitting upright (semi-Fowler's), apply **15 LPM O2 via non-rebreather mask** immediately, and keep suction ready.
+  3. **Hemorrhage Control & Burn Care:** Apply firm direct pressure and bulky sterile trauma dressing/wrap to bleeding right hand (or forearm windlass tourniquet if bleeding fails direct pressure), splint hand in position of function, and elevate slightly; cover facial/chest burns with **clean, dry sterile burn sheets** (NEVER wet dressings in 4°F weather!) and wrap aggressively in warm blankets.
+  4. **Monitoring & Handover:** Obtain serial vitals/temp every 3 minutes, protect burned/injured hand from cold, and transmit concise **MIST/SBAR** to arriving flight paramedic team.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: OSHA Oil & Gas Production Safety Investigation — Heater-Treater Fire-Tube Explosion (Bakken Field, North Dakota; aligned with OSHA Oil & Gas Well Servicing & Production Safety Advisories on Heater-Treater Ignition).
+  * What Happened: Fuel gas leaked past a faulty valve into a heater-treater fire tube during cold-weather maintenance and ignited explosively when the operator attempted to relight the burner without purging the firebox.
+  * Actual Outcome: The operator suffered critical facial, airway, and extremity blast/burn injuries. OSHA emphasized automated flame-safeguard purge timers, gas-detector verification prior to ignition, and standing clear of burner housings during startup.
