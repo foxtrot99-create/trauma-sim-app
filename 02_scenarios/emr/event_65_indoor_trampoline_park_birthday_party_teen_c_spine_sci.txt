@@ -1,0 +1,57 @@
+SCENARIO ID: EMR-EVENT-65
+TITLE: Indoor Trampoline Arena - Teenager Lands Inverted in Foam Pit
+SETTING: Indoor trampoline park foam-pit court, Edmonton, AB (Saturday
+afternoon, 15:05, 22°C (72°F), loud music and children jumping nearby;
+you are the solo standby EMR hired for a regional youth showcase event
+with trauma bag, O2, suction, adjustable C-collars, scoop stretcher,
+backboard, head blocks, and AED; ALS ambulance is 8 minutes away)
+RESPONDER ROLE: Solo Event Standby Emergency Medical Responder (Alberta EMR Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 15:05, court monitors blow their whistles and clear the foam-pit
+lane after a 15-year-old male attempted a double front flip, over-
+rotated, and landed upside down on the back of his neck near the shallow
+edge of the foam pit. He is lying face-down among foam cubes, awake,
+crying out, "My neck hurts and I can't feel my legs!" What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS & SAFETY: **OTHER JUMPERS & UNSTABLE FOAM CUBES:**
+  Ensure court monitors shut down the entire foam-pit section and clear
+  all jumpers so nobody lands on you or the patient; recognize unstable
+  foam cubes make C-spine extraction delicate.
+- MECHANISM & INJURIES: High-energy axial loading + hyperflexion to the
+  cervical spine.
+  * Hidden Pathology: Unstable **C5–C6 cervical fracture-dislocation
+    with acute spinal cord injury (SCI)** and early **neurogenic shock**
+    (loss of sympathetic vascular tone -> hypotension with paradoxical
+    bradycardia, warm flushed skin below injury, sensory/motor loss
+    below T4/clavicles).
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED):
+  * 0:00–3:00 min: Alert, terrified (GCS 15); Airway patent (prone/side-
+    angled in foam, breathing using diaphragm only—abdominal breathing,
+    absent intercostal chest rise!); RR 22/min (shallow); SpO2 93% on
+    room air; **HR 56 bpm (bradycardic!)**; **BP 86/50 mmHg**; Neuro:
+    absent sensation and motor function from upper chest down, weak
+    hand grip; Skin warm, pink, dry below neck.
+  * Progression: Any uncoordinated movement of the head/neck risks
+    ascending C3–C4 cord edema and diaphragmatic respiratory arrest!
+- CRITICAL ALBERTA EMR INTERVENTIONS:
+  1. **Immediate manual C-spine stabilization & court lockdown:** Lock
+     down foam pit, take **immediate manual inline C-spine stabilization**
+     while carefully clearing foam cubes around head/chest to assess
+     airway and diaphragmatic breathing; call **emergency services ALS**.
+  2. **Oxygenation & coordinated log-roll onto scoop/spine board:**
+     Apply high-flow O2 15 L/min via NRB; recruit and brief trained
+     court staff for a **slow, synchronized 4-person log-roll** to
+     supine onto a scoop stretcher / spine board with properly sized
+     C-collar and head blocks.
+  3. **Neurogenic shock monitoring & ALS handover:** Document baseline
+     motor/sensory level, keep warm with blankets (neurogenic shock
+     causes rapid heat loss), monitor respirations/SpO2 continuously,
+     and deliver **ATMIST/SBAR handover**.
+- REAL-WORLD CLINICAL CONNECTION (FOR DEBRIEF ONLY):
+  * Foam-pit axial neck injuries can cause acute cervical spinal cord
+    injury with neurogenic shock—presenting with hypotension, low heart
+    rate, warm skin, and diaphragm-only breathing that requires strict
+    spinal motion restriction.
+
