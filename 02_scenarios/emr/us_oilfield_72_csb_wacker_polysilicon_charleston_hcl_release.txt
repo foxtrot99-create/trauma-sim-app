@@ -1,0 +1,24 @@
+SCENARIO ID: US-IND-72
+TITLE: Tennessee Chemical Plant - Anhydrous Hydrogen Chloride Pipe Cracking
+SETTING: Polysilicon manufacturing complex in Charleston, Tennessee (November morning, 46°F / 8°C, calm wind; you are an industrial standby EMT-Basic assigned to the site emergency response team; county ALS ambulance is 12 minutes out; Chattanooga regional medical center is 30 minutes away)
+RESPONDER ROLE: Industrial Standby EMT-Basic (NREMT Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 07:45 during torque tightening on a graphite heat-exchanger flange in the hydrochlorination unit, a brittle flange cracks and releases a dense, fuming cloud of corrosive anhydrous hydrogen chloride (HCl) gas across a three-story steel platform. Two pipefitters scrambling down the exterior ladder are engulfed in the acrid white vapor cloud, choking violently with burning eyes and chest pain. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: Corrosive, toxic **Hydrogen Chloride (HCl)** acid gas cloud (forms hydrochloric acid immediately on contact with moist mucous membranes, eyes, and sweaty skin) + fall hazard on wet steel grating (must stage far upwind in cold zone, wear Level B/respiratory & splash PPE, and perform immediate gross water decontamination before enclosed transport).
+- MECHANISM & INJURIES: Acute toxic acid gas inhalation + ocular/dermal acid exposure + rapid ladder descent.
+  * Focus Patient (44-year-old pipefitter): **Acute chemical inhalation pneumonitis / severe bronchospasm & laryngeal edema**, **bilateral corneal chemical acid burns**, and **partial-thickness acid burns** on neck and wrists.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Alert, panicked, severe blepharospasm (eyes squeezed shut in agony) (GCS 14 — E3 V5 M6); hoarse coughing, audible wheezing and early inspiratory stridor; RR 32/min, labored; SpO2 86% on room air; HR 136 bpm; BP 156/92 mmHg; Skin: erythematous weeping acid burns on exposed neck/wrists; Temp 36.4°C (97.5°F).
+  * Progression: Rapid **non-cardiogenic chemical pulmonary edema** and glottic swelling—if **immediate upwind decontamination**, **copious ocular saline irrigation**, **15 LPM O2 (NRB)**, and urgent **ALS airway/bronchodilator** transport are delayed past 6 minutes, SpO2 drops below 76% with severe airway distress by 9:00 min.
+- CRITICAL EMT-BASIC INTERVENTIONS:
+  1. **Scene safety & Decontamination FIRST:** Stage strictly upwind out of white HCl plume; don chemical splash/respiratory PPE; immediately strip contaminated clothing/PPE and irrigate skin and eyes copiously under the upwind emergency drench shower for 15–20 minutes.
+  2. **Ocular Irrigation Priority:** Flush both eyes continuously with **sterile normal saline** (using nasal cannula bridge or Morgan lens if equipped) while moving patient into clean cold-zone treatment area.
+  3. **Airway & Breathing:** Position bolt upright (high Fowler's) and administer **15 LPM O2 via non-rebreather mask** immediately; keep rigid suction powered on for copious frothy secretions and notify ALS/Air Medical for rapid airway/nebulizer intervention.
+  4. **Hypothermia Control & Handover:** After decontamination, dry skin gently, cover chemical burns with dry sterile dressings, wrap in warm blankets (46°F ambient chill), and deliver structured **MIST/SBAR** with the HCl Safety Data Sheet (SDS).
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: CSB Investigation — Wacker Polysilicon Chemical Release (Charleston, Tennessee; November 13, 2020).
+  * What Happened: Workers applied excessive torque to bolts on a brittle graphite heat-exchanger flange, cracking the flange and releasing anhydrous hydrogen chloride gas across a multi-level structure where seven workers were trapped without adequate egress.
+  * Actual Outcome: One worker fell to his death while escaping the toxic cloud and two others suffered serious chemical inhalation/burn injuries. The CSB cited brittle graphite component handling, torque controls, and secondary emergency egress routes.
