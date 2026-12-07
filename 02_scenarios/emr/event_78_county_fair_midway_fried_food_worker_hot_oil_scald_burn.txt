@@ -1,0 +1,55 @@
+SCENARIO ID: EMR-EVENT-78
+TITLE: County Fair Midway - Concession Worker Splashed With Boiling Oil
+SETTING: Outdoor fairground midway concession trailer (August evening,
+19:20, 25°C (77°F), busy midway crowd; you are the solo event standby
+EMR/EMT stationed at the midway first aid trailer with trauma bag, O2,
+sterile water/saline, sterile burn dressings, burn sheets, BP cuff, AED,
+and blankets; ALS ambulance is 11 minutes away)
+RESPONDER ROLE: Solo Event Standby Emergency Medical Responder / EMT
+
+DISPATCH / INITIAL SCENE ALERT:
+At 19:20, a 21-year-old female concession worker runs out the back door
+of a mini-donut trailer screaming in pain after a pot of hot frying oil
+slipped off a counter, splashing across her chest, abdomen, and both
+thighs through her cotton apron and shorts. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS & SAFETY: **ONGOING THERMAL BURN & SLIPPERY GREASE:**
+  Hot oil-soaked cotton apron and clothing continue burning skin until
+  removed! Keep clear of spilled hot oil on trailer steps; don gloves;
+  assign fair security to clear midway crowd for ambulance access.
+- MECHANISM & INJURIES: **Deep partial-thickness (2nd-degree) & focal
+  full-thickness (3rd-degree) thermal scald burns** covering **~22%
+  Total Body Surface Area (TBSA)** (anterior trunk ~12% + bilateral
+  anterior thighs ~10%).
+  * Hidden Pathology: Major thermal burn (>15–20% TBSA) with rapid
+    capillary fluid shift, severe pain, and **high risk of burn-induced
+    hypothermia** if over-cooled with cold water or left uncovered!
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED):
+  * 0:00–3:00 min: Alert, screaming in 10/10 pain (GCS 15); Airway
+    patent (no facial/inhalation burn); RR 26/min; SpO2 97% on room air;
+    HR 134 bpm; BP 136/84 mmHg; Burns: blistering, weeping red skin over
+    lower chest/abdomen and waxy white patches on anterior thighs (~22%
+    TBSA); Skin shivering slightly as evaporation cools her; Temp 36.4°C
+    (97.5°F).
+  * Progression: If doused continuously with cold water/ice packs over
+    22% TBSA, core temp drops to 34.8°C (94.6°F) by 7:00 min with
+    shivering and early burn shock (BP 96/60 mmHg).
+- CRITICAL EMR / EMT INTERVENTIONS:
+  1. **Stop the burning process immediately:** Cut away and remove the
+     hot oil-soaked apron, shirt, and shorts gently (do NOT peel off
+     any fabric melted/adhered to skin); remove jewelry/belt; call
+     **emergency services ALS** immediately for Burn Centre transport.
+  2. **Controlled brief cooling, then dry sterile coverage:** Cool with
+     cool (not ice-cold!) clean water for **no more than 1–2 minutes**
+     given large >20% TBSA; cover burns loosely with **dry sterile burn
+     sheets/dressings** (do NOT apply ointments, butter, or break
+     intact blisters).
+  3. **Prevent hypothermia, oxygenate & handover:** Apply O2 15 L/min
+     via NRB, wrap dry blankets *over* sterile burn sheets to preserve
+     body heat, monitor vitals q3min, and deliver **ATMIST/SBAR handover**.
+- REAL-WORLD CLINICAL CONNECTION (FOR DEBRIEF ONLY):
+  * Oil-soaked clothing acts as a heat reservoir that deepens burns;
+    once clothing is removed and brief cooling is done, aggressive
+    warmth preservation is critical in burns exceeding 20% TBSA.
+
