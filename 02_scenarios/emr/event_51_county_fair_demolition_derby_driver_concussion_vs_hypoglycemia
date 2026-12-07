@@ -1,0 +1,57 @@
+SCENARIO ID: EMR-EVENT-51
+TITLE: County Fair Demolition Derby - Disoriented Driver After Impact
+SETTING: Rural county fairgrounds dirt arena, Wetaskiwin, AB (August
+afternoon, 15:20, 26°C (79°F), dusty and loud; you are the solo standby
+EMR stationed at the pit gate with trauma bag, O2, suction, BGL meter,
+C-collars, backboard, AED, and blankets; ALS ambulance is 14 min away)
+RESPONDER ROLE: Solo Event Standby Emergency Medical Responder (Alberta EMR Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 15:20 during the final heat of a county fair demolition derby, car
+#42 takes a heavy driver-side T-bone hit into the concrete barrier. The
+red flag waves, and the 29-year-old male driver climbs out on his own
+but stumbles, swears at track officials, and tries to walk back onto
+the active mud track. Track marshals guide him to your pit-side post.
+What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS & SAFETY: **ACTIVE DERBY ARENA & LEAKING FUEL:** Confirm
+  all derby cars are shut off under red flag before approaching; watch
+  for leaking fuel/hot exhausts and moving tow tractors in the pit lane;
+  wear gloves and eye protection against dust/fluids.
+- MECHANISM & INJURIES: Lateral vehicular impact with helmeted head
+  strike PLUS **covert severe hypoglycemia** (driver skipped lunch and
+  took morning insulin before the heat).
+  * Hidden Pathology: Mild concussion + **acute hypoglycemia (BGL 41
+    mg/dL / 2.3 mmol/L)** causing combativeness, slurred speech, and
+    ataxia—classic differential trap mimicking pure head injury or
+    intoxication! Also mild left shoulder seatbelt contusion; C-spine
+    nontender, full neck ROM, no midline pain.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED):
+  * 0:00–3:00 min: Agitated, combative, confused (GCS 14: E4 V4 M6),
+    asking "Where's my wrench?" repeatedly; Airway patent; RR 20/min;
+    SpO2 98% on room air; HR 118 bpm (bounding); BP 146/88 mmHg; Skin
+    pale, cool, profuse diaphoresis ("cold and clammy"); Pupils 4 mm
+    equal and reactive; **BGL 41 mg/dL (2.3 mmol/L)**.
+  * Progression: If BGL is missed and he is only placed in C-spine
+    immobilization, BGL drops to 31 mg/dL (1.7 mmol/L) at 6:00 min with
+    a generalized tonic-clonic seizure and airway compromise. If oral
+    glucose gel is given while alert with intact gag reflex, mentation
+    improves to GCS 15 within 5–7 minutes.
+- CRITICAL ALBERTA EMR INTERVENTIONS:
+  1. **Scene safety & de-escalation:** Verify track red-flagged and cars
+     powered down; use calm, non-confrontational verbal de-escalation
+     while guiding him away from pit traffic; don PPE.
+  2. **Primary survey & differential trap check (BGL!):** Perform XABCDE,
+     check C-spine (cleared/low suspicion or manual stabilization if
+     combative), note diaphoretic skin, and **check BGL immediately**
+     before assuming combativeness is purely from a concussion.
+  3. **Hypoglycemia treatment & ALS handover:** While alert and able to
+     swallow safely, administer **oral glucose gel (15–20 g)** via
+     buccal/tongue depressor protocol, recheck BGL in 5 min, monitor for
+     delayed concussion symptoms, call **emergency services ALS**, and
+     deliver a structured **ATMIST/SBAR patch**.
+- REAL-WORLD CLINICAL CONNECTION (FOR DEBRIEF ONLY):
+  * Motorsports drivers often fast before heats to avoid nausea,
+    putting insulin-dependent racers at high risk for hypoglycemia that
+    closely mimics post-crash concussion or combativeness.
