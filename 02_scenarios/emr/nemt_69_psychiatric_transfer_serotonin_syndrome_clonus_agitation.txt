@@ -1,0 +1,65 @@
+SCENARIO ID: nemt_69
+TITLE: Psych Transfer - Serotonin Syndrome vs. Medication Noncompliance
+TRACK: NEMT / Medical Transfer (EMR)
+DIFFICULTY: Advanced
+
+DISPATCH / INITIAL SCENE:
+You are transferring a 29-year-old female from an urgent care clinic to a
+mental health crisis residence after she was treated for a migraine and
+cough earlier today. En route, she becomes intensely agitated, shivering
+uncontrollably, sweating profusely, and complaining of jerking legs.
+
+INITIAL ASSESSMENT & VITALS:
+- Level of Consciousness: Alert but hypervigilant, confused, restless,
+  startles easily to cabin sounds
+- Airway: Patent, rapid tremulous speech
+- Breathing: 26 breaths/min, unlabored, clear breath sounds
+- Circulation: Radial pulse 138 bpm, bounding; skin flushed, warm, and
+  drenched in sweat
+- Blood Pressure: 166/96 mmHg
+- SpO2: 97% on room air
+- Temperature: 38.8°C (101.8°F)
+- Pupils: 7 mm, bilaterally dilated, reactive to light; horizontal ocular
+  clonus (rapid side-to-side eye oscillations) noted
+- Blood Glucose: 5.5 mmol/L (99 mg/dL)
+
+HISTORY (SAMPLE):
+- Signs/Symptoms: Profuse sweating, shivering/tremor, involuntary leg
+  jerking (spontaneous ankle clonus), hyperactive bowel sounds, anxiety.
+- Allergies: None known.
+- Medications: Sertraline 150 mg daily, trazodone; received sumatriptan
+  for migraine and dextromethorphan cough syrup at urgent care 90
+  minutes ago.
+- Past Medical History: Major depressive disorder, chronic migraines.
+- Last Oral Intake: Cough syrup and water 90 minutes ago.
+- Events Leading Up: Drug interaction combining SSRI (sertraline) +
+  triptan (sumatriptan) + dextromethorphan triggered acute serotonin
+  toxicity.
+
+CLINICAL TRAPS & DIFFERENTIAL DIAGNOSIS:
+- Primary Trap: Dismissing agitation, shivering, and leg jerks as a
+  behavioral outburst or panic attack and dropping her off at a non-
+  medical crisis bed instead of an emergency department.
+- Key Differentials: Serotonin syndrome (neuromuscular hyperactivity /
+  clonus), neuroleptic malignant syndrome (lead-pipe rigidity),
+  sympathomimetic overdose, sepsis, thyroid storm.
+
+EXPECTED EMR MANAGEMENT:
+1. Pull over safely; minimize bright lights, sirens/loud radio chatter,
+   and abrupt physical touch to reduce sensory-triggered agitation.
+2. Initiate active cooling: turn cabin air conditioning to cool, remove
+   excess layers, and apply cool damp cloths to forehead, neck, and
+   axillae.
+3. Assess neuromuscular signs (tremor, spontaneous lower-extremity
+   clonus) and monitor temperature and vital signs every 5 minutes for
+   rapid hyperthermic escalation (>40°C / 104°F).
+4. Collect urgent care discharge papers and medication bottles to verify
+   all serotonergic agents taken.
+5. Upgrade to emergent transport to the emergency department and notify
+   emergency services / triage of suspected serotonin syndrome.
+
+OUTCOME / HANDOVER:
+Patient remains conscious and airway-intact with temperature stabilizing
+at 38.5°C (101.3°F) during transport. Handed over to ED team with SBAR
+detailing sertraline, sumatriptan, and dextromethorphan co-ingestion,
+hyperthermia, dilated pupils, and lower-extremity clonus.
