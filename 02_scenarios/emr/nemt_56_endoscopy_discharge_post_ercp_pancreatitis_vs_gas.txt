@@ -1,0 +1,63 @@
+SCENARIO ID: nemt_56
+TITLE: Endoscopy Discharge - Post-ERCP Pancreatitis vs. Trapped Gas
+TRACK: NEMT / Medical Transfer (EMR)
+DIFFICULTY: Intermediate
+
+DISPATCH / INITIAL SCENE:
+You are transferring a 49-year-old female home from an outpatient
+endoscopy center 2 hours after an endoscopic retrograde
+cholangiopancreatography (ERCP) for gallstone removal. Twenty minutes
+into the drive, she begins groaning, clutching her upper abdomen, and
+leaning forward in severe pain.
+
+INITIAL ASSESSMENT & VITALS:
+- Level of Consciousness: Alert, pale, visibly distressed, guarding her
+  epigastrium
+- Airway: Patent, shallow guarded speech
+- Breathing: 24 breaths/min, shallow due to abdominal pain, clear lungs
+- Circulation: Radial pulse 118 bpm, regular; skin cool, pale, and
+  clammy
+- Blood Pressure: 108/68 mmHg (down from 132/80 mmHg at discharge)
+- SpO2: 96% on room air
+- Temperature: 37.9°C (100.2°F)
+- Pupils: 3 mm, equal and reactive
+- Blood Glucose: 6.8 mmol/L (122 mg/dL)
+
+HISTORY (SAMPLE):
+- Signs/Symptoms: Sharp, boring epigastric pain radiating straight
+  through to her mid-back, persistent nausea, two episodes of bilious
+  vomiting.
+- Allergies: Codeine.
+- Medications: Atorvastatin, pantoprazole; received midazolam and
+  fentanyl during procedure 2.5 hours ago.
+- Past Medical History: Cholelithiasis, hyperlipidemia.
+- Last Oral Intake: Clear apple juice in recovery 45 minutes ago.
+- Events Leading Up: Underwent therapeutic ERCP with sphincterotomy
+  this morning.
+
+CLINICAL TRAPS & DIFFERENTIAL DIAGNOSIS:
+- Primary Trap: Assuming upper abdominal pain after endoscopy is just
+  benign insufflated air/gas and continuing home, missing acute
+  post-ERCP pancreatitis or duodenal perforation.
+- Key Differentials: Acute post-ERCP pancreatitis, duodenal perforation
+  (retroperitoneal air), acute cholangitis, residual sedation nausea,
+  inferior myocardial infarction.
+
+EXPECTED EMR MANAGEMENT:
+1. Pull over safely; keep patient strictly NPO (nothing by mouth—do not
+   give water, crackers, or antacids).
+2. Allow patient to assume a position of comfort (typically sitting
+   upright and leaning slightly forward, or left lateral with emesis
+   basin ready).
+3. Perform focused abdominal and cardiovascular check; watch for board-
+   like rigidity, subcutaneous emphysema, or worsening hypotension.
+4. Administer low-flow oxygen if SpO2 drops below 94% and obtain serial
+   vitals every 5 minutes for early third-spacing hypovolemic shock.
+5. Divert immediately to the nearest emergency department and notify
+   emergency services / triage of post-ERCP acute abdomen.
+
+OUTCOME / HANDOVER:
+Patient arrives at the ED tachycardic at 122 bpm with persistent
+epigastric-to-back pain and stable airway. Handed over with full SBAR
+noting morning ERCP, boring epigastric/back pain, emesis, and falling
+blood pressure.
