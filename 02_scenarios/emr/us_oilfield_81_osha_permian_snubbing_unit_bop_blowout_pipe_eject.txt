@@ -1,0 +1,24 @@
+SCENARIO ID: US-IND-81
+TITLE: Permian Basin Well Pad - Hydraulic Snubbing Unit Tubing Ejection
+SETTING: High-pressure gas-condensate well servicing pad near Pecos, Texas (April afternoon, 92°F / 33°C, brisk wind; you are an industrial standby EMT-Basic stationed in a medic truck 70 yards upwind; county ALS ambulance is 28 minutes out; Air Medical helicopter dispatch available)
+RESPONDER ROLE: Industrial Standby EMT-Basic (NREMT Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 14:40 during live-well snubbing operations to run production tubing under 3,200 PSI wellhead pressure, the stationary snubbing slips fail to grip a worn tubing joint. The high-pressure wellbore launches the steel tubing string upward through the work basket, striking a 35-year-old snubbing operator in the chest and hurling him 14 feet onto the rig substructure stairs. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: Uncontrolled live high-pressure gas/condensate release + potential H2S/LEL vapor cloud + falling ejected steel tubing joints from derrick (must stage far upwind at cold zone perimeter, confirm Snubbing Supervisor closes blind/shear rams on the BOP stack and clears LEL/H2S before approaching).
+- MECHANISM & INJURIES: High-velocity upward steel tubing impact to anterior thorax followed by 14-foot fall onto steel stairs.
+  * Hidden Pathology: **Severe right-sided flail chest (ribs 3–7) with underlying tension pneumothorax**, **closed right humeral shaft fracture**, and **suspected cervical/thoracic spinal trauma**.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Responsive to voice/pain, gasping in severe chest pain (GCS 13 — E3 V4 M6); paradoxical inward chest movement on right anterior thorax; RR 34/min, shallow and labored; SpO2 81% on room air; HR 144 bpm (weak thready radial); BP 80/46 mmHg; Lung sounds: **absent on right side**, hyperresonant to percussion, distended neck veins (JVD); Skin pale, cold, diaphoretic.
+  * Progression: Acute respiratory failure from flail chest + obstructive shock from tension pneumothorax—if **15 LPM O2 (NRB -> gentle BVM assist)**, spinal motion restriction, and immediate **Air Medical helicopter** launch (needs urgent needle thoracostomy beyond EMT-B scope) are delayed past 5 minutes, BP drops to 54/30 mmHg and patient arrests at 8:30 min.
+- CRITICAL EMT-BASIC INTERVENTIONS:
+  1. **Scene safety & Air Medical FIRST:** Confirm BOP shear-ram shut-in, falling-pipe clearance, and zero LEL/H2S with Snubbing Supervisor; immediately call emergency services for **Air Medical helicopter + ALS** flagging **flail chest and absent right breath sounds**.
+  2. **Immediate XABCDE & Airway/Breathing:** Hold manual **cervical spine stabilization**; expose thorax to confirm right paradoxical flail movement and absent right breath sounds; apply **15 LPM O2 via non-rebreather mask** immediately and prepare **BVM** for gentle assisted ventilations if respiratory effort fails (do NOT tape/sandbag flail chest).
+  3. **Spinal & Limb Immobilization:** Log-roll/scoop cleanly onto padded long spine board / vacuum mattress with C-collar; immobilize right upper arm gently against torso with sling/swathe and verify right radial pulse.
+  4. **Shock Control & Handover:** Move inside air-conditioned medic unit, cover with warm blanket (preventing lethal triad hypothermia), monitor vitals every 3 minutes, and deliver structured **MIST/SBAR** to arriving flight paramedic team.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: OSHA Oil & Gas Well Servicing Investigation — Hydraulic Snubbing Unit Tubing Ejection Fatality (Permian Basin, Texas; aligned with OSHA Well Servicing eTool — Snubbing & Stripping Hazards).
+  * What Happened: During live-well snubbing operations, worn slip dies failed to hold against wellbore pressure, ejecting the tubing string upward through the work basket and fatally injuring the snubbing operator.
+  * Actual Outcome: The operator suffered fatal blunt thoracic trauma. OSHA cited failure to inspect slip dies for wear limits, inadequate back-pressure check valves inside the tubing, and lack of secondary safety slips.
