@@ -1,0 +1,69 @@
+SCENARIO ID: nemt_74
+TITLE: Rehab Transfer - Wernicke Encephalopathy vs. Intoxication
+TRACK: NEMT / Medical Transfer (EMR)
+DIFFICULTY: Intermediate
+
+DISPATCH / INITIAL SCENE:
+You are transferring a 51-year-old male from an outpatient medical clinic
+to a supportive recovery residence. Staff state he "looks drunk again."
+During loading, he stumbles wide-legged, stares blankly, has jerky
+horizontal eye movements, and confabulates stories about driving here
+himself.
+
+INITIAL ASSESSMENT & VITALS:
+- Level of Consciousness: Awake but confused, disoriented to time and
+  place, confabulating (making up plausible-sounding false answers)
+- Airway: Patent, no alcohol odor on breath
+- Breathing: 18 breaths/min, regular, clear lung sounds
+- Circulation: Radial pulse 108 bpm, regular; skin warm, dry, mildly
+  cachectic/malnourished appearance
+- Blood Pressure: 112/68 mmHg
+- SpO2: 97% on room air
+- Temperature: 35.8°C (96.4°F) (mild hypothermia common in Wernicke's)
+- Pupils: 4 mm, equal and reactive; marked bilateral horizontal nystagmus
+  and sixth-nerve palsy (impaired lateral eye movement)
+- Blood Glucose: 3.6 mmol/L (65 mg/dL)
+
+HISTORY (SAMPLE):
+- Signs/Symptoms: Wide-based staggering gait (ataxia), double vision /
+  jerky eye movements (ophthalmoplegia), acute confusion/memory gaps.
+- Allergies: None known.
+- Medications: None currently; recently discharged from detox 5 days ago
+  without vitamin supplementation and eating only sugary snacks/soda.
+- Past Medical History: Severe chronic alcohol use disorder, poor
+  nutrition, gastritis.
+- Last Oral Intake: Two cans of regular cola and a donut 1 hour ago.
+- Events Leading Up: High carbohydrate load (cola/donut) in a severely
+  thiamine-depleted patient precipitated acute Wernicke encephalopathy.
+
+CLINICAL TRAPS & DIFFERENTIAL DIAGNOSIS:
+- Primary Trap: Assuming ataxia and confusion mean alcohol relapse and
+  dropping him at a non-medical recovery house—or administering high-dose
+  oral/IV glucose without alerting the ED that thiamine (vitamin B1)
+  must be given before/with glucose to prevent irreversible Korsakoff
+  brain damage.
+- Key Differentials: Acute Wernicke encephalopathy (thiamine deficiency),
+  acute alcohol intoxication, hepatic encephalopathy, subdural hematoma
+  from unwitnessed fall, hypoglycemia.
+
+EXPECTED EMR MANAGEMENT:
+1. Cancel drop-off at the non-medical recovery residence and assist the
+   patient safely onto the stretcher with side rails up to prevent falls
+   from severe truncal ataxia.
+2. Perform full neurological assessment documenting the classic triad:
+   global confusion, ocular abnormalities (nystagmus/gaze palsy), and
+   ataxia, plus absence of alcohol odor.
+3. Check blood glucose and temperature; warm the patient gently with
+   blankets for mild hypothermia (35.8°C / 96.4°F).
+4. Note recent carbohydrate intake and malnutrition in clinical report;
+   if blood glucose drops into frank hypoglycemia (<3.5 mmol/L or <63
+   mg/dL), treat per protocol while flagging urgent thiamine need at
+   handover.
+5. Divert to the emergency department and notify emergency services /
+   triage of suspected acute Wernicke encephalopathy.
+
+OUTCOME / HANDOVER:
+Patient arrives at ED triage safely secured with stable vitals, persistent
+nystagmus, and confabulation. Handed over to ED team with SBAR noting
+malnutrition, recent sugary intake, negative alcohol breath, and classic
+Wernicke triad requiring urgent parenteral thiamine.
