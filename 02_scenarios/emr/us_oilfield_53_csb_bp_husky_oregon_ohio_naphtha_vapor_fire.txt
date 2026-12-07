@@ -1,0 +1,24 @@
+SCENARIO ID: US-IND-53
+TITLE: Toledo/Oregon Refinery - Naphtha Overflow Vapor Cloud Ignition
+SETTING: Midwest oil refinery in Oregon, Ohio (September evening, 64°F / 18°C, calm wind; you are an industrial standby EMT-Basic assigned to the refinery emergency response team; municipal ALS/Fire mutual aid is 8 minutes out; regional burn center is 22 minutes away)
+RESPONDER ROLE: Industrial Standby EMT-Basic (NREMT Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 22:15 during a refinery-wide process upset, liquid naphtha overflows a fuel-gas mix drum, forming a low-lying white vapor cloud across the crude/coker unit roadway. Moments later, a furnace ignition source triggers a massive flash fire and explosion, engulfing two outside operators trying to isolate valves. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: Active hydrocarbon pool/vapor fire + toxic combustion smoke + potential secondary process unit releases (must stage strictly upwind at Safe Haven / cold zone perimeter until Refinery Fire Brigade knocks down active flames and clears LEL/H2S/CO).
+- MECHANISM & INJURIES: Hydrocarbon vapor cloud deflagration enveloping two operators in flame-resistant (FR) clothing.
+  * Focus Patient (36-year-old outside operator): **Full-thickness and deep partial-thickness thermal burns (~38% TBSA)** across face, neck, anterior torso, and both arms, plus **acute inhalation airway burn** (hoarse voice, carbonaceous sputum, singed nasal hairs).
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Alert, agitated, in severe pain (GCS 14 — E4 V4 M6); **raspy, hoarse voice with early inspiratory stridor**, soot in oropharynx; RR 28/min, wheezing; SpO2 89% on room air; HR 136 bpm; BP 104/66 mmHg; Skin: charred/blistered burns on face, neck, chest, and circumferential burns on right forearm (weak right radial pulse); Temp 36.3°C (97.3°F).
+  * Progression: Rapid **supraglottic airway edema** from inhalation burn—if **high-flow humidified/15 LPM O2 (NRB)**, upright positioning, and urgent **ALS / Air Medical rapid-sequence intubation (RSI)** activation are delayed past 6 minutes, upper airway swells shut with complete stridor obstruction by 8:30 min.
+- CRITICAL EMT-BASIC INTERVENTIONS:
+  1. **Scene safety & upwind staging FIRST:** Hold at cold zone perimeter until Refinery Fire Brigade extinguishes active flames and clears atmosphere; call emergency services for **ALS + Burn Center / Air Medical** emphasizing **imminent airway burn swelling**.
+  2. **Airway Priority:** Keep patient sitting upright (semi-Fowler's), apply **15 LPM O2 via non-rebreather mask** immediately, keep suction ready, and do NOT insert blind nasal airways or delay ALS transfer (needs early endotracheal intubation before edema closes the glottis).
+  3. **Burn & Circulation Care:** Stop the burning process by removing smoldering non-adherent clothing, watches, and rings (especially on circumferentially burned right forearm); cover burns with **clean, dry sterile burn sheets** (NEVER apply ice, ointments, or wet dressings over >10–15% TBSA due to severe hypothermia risk).
+  4. **Hypothermia Prevention & Handover:** Wrap patient in clean dry blankets over burn sheets, monitor right distal radial pulse, and give structured **MIST/SBAR** to arriving ALS/Burn transport.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: CSB Investigation — BP-Husky Toledo Refinery Fatal Fire (Oregon, Ohio; September 20, 2022).
+  * What Happened: During a multi-unit process upset and alarm flood, operators did not recognize liquid naphtha overflowing a fuel-gas mix drum into the vapor recovery system, releasing a flammable vapor cloud that ignited and engulfed two brothers working outside.
+  * Actual Outcome: Both operators suffered fatal thermal and inhalation injuries. The CSB cited alarm flooding, inadequate abnormal-situation training, and failure to exercise Stop Work Authority.
