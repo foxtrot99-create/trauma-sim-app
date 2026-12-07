@@ -1,0 +1,24 @@
+SCENARIO ID: US-IND-51
+TITLE: Torrance Refinery - Electrostatic Precipitator Hydrocarbon Explosion
+SETTING: Major petroleum refinery in Torrance, California (February morning, 58°F / 14°C, light coastal breeze; you are an industrial standby EMT-Basic stationed at the plant medical dispensary 200 yards from the Fluid Catalytic Cracking unit; municipal ALS fire/rescue is 6 minutes out; Level 1 trauma center is 12 minutes away)
+RESPONDER ROLE: Industrial Standby EMT-Basic (NREMT Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 08:50 during maintenance isolation work on the Fluid Catalytic Cracking (FCC) unit, a massive blast shakes the refinery complex, shattering control-room glass and raining catalyst dust and twisted steel across the unit perimeter. Radio traffic reports four contract workers down near the Electrostatic Precipitator (ESP) access stairs. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: Secondary flammable hydrocarbon vapor release + energized high-voltage ESP transformer equipment + falling structural debris + potential HF alkylation unit proximity hazard (must stage upwind at designated triage rally point, verify unit Emergency Shutdown/de-energization and LEL/gas clearance from plant incident command, and triage incoming walking/rescued casualties rather than entering an active blast zone).
+- MECHANISM & INJURIES: Hydrocarbon vapor backflow from an eroded expander slide valve ignited inside the energized Electrostatic Precipitator, generating a high-pressure blast wave and shrapnel.
+  * Focus Patient (38-year-old contract boilermaker): Thrown 15 feet against steel piping; **primary blast lung injury** with bilateral pulmonary contusions, deep **right femoral/groin laceration with spurting arterial bleeding**, and a **left open tibial-fibular fracture**.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Alert but terrified and restless (GCS 14 — E4 V4 M6), coughing up pink frothy sputum; RR 32/min, labored; SpO2 84% on room air; HR 142 bpm (weak thready radial); BP 78/44 mmHg; Lung sounds: diffuse coarse crackles bilaterally; Right groin: bright red pulsatile hemorrhage soaking FR coveralls; Left lower leg: angulated open tibia fracture with pale cool foot; Skin pale, cold, diaphoretic.
+  * Progression: Exsanguination + acute blast lung hypoxia—if **high-and-tight windlass tourniquet** on right thigh/inguinal wound packing, **high-flow O2 (15 LPM NRB)**, and rapid ALS/Trauma Center transfer are delayed past 5 minutes, BP drops to 54/30 mmHg and patient arrests from hemorrhagic shock at 8:00 min.
+- CRITICAL EMT-BASIC INTERVENTIONS:
+  1. **Scene safety & upwind triage staging FIRST:** Confirm plant Emergency Response Team (ERT) LEL/electrical isolation before approaching outer casualty collection point; don full PPE/double gloves/eye protection.
+  2. **Immediate X (Exsanguinating Hemorrhage):** Cut away FR coveralls over right thigh/groin and apply a **windlass tourniquet high and tight** (or hemostatic wound packing + direct pressure if junctional) immediately; note exact time.
+  3. **Airway/Breathing:** Sit semi-Fowler's if tolerated (or spinal precautions if neck pain present) and apply **15 LPM O2 via non-rebreather mask**; suction bloody sputum gently and monitor closely for tension pneumothorax.
+  4. **Disability/Exposure/Splinting:** Stabilize open left tibia fracture with sterile dressing + rigid/vacuum splint, recheck distal pedal pulse, cover with thermal blanket, and hand off via structured **MIST/SBAR** to arriving municipal ALS/Trauma crew.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: CSB Investigation — ExxonMobil Torrance Refinery Explosion (Torrance, California; February 18, 2015).
+  * What Happened: During maintenance on the FCC unit's expander, a worn slide valve allowed flammable hydrocarbons to backflow through an unblinded line into the energized Electrostatic Precipitator, causing a massive explosion that injured four workers and hurled debris near a modified hydrofluoric acid tank.
+  * Actual Outcome: Four contract workers sustained blast, orthopedic, and laceration injuries (no fatalities). The CSB cited reliance on leaking valves instead of positive isolation blinds during transient maintenance.
