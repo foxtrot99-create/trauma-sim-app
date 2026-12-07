@@ -1,0 +1,68 @@
+SCENARIO ID: nemt_83
+TITLE: Home Pickup - Wheelchair Threshold Tip on Blood Thinners
+TRACK: NEMT / Medical Transfer (EMR)
+DIFFICULTY: Intermediate
+
+DISPATCH / INITIAL SCENE:
+You are picking up an 80-year-old male in his manual wheelchair from his
+home front porch for a routine podiatry visit. While backing the chair
+over an uneven wooden threshold ramp without anti-tippers engaged, the
+front casters catch and the chair tips backward, striking the back of
+his head on the wooden deck.
+
+INITIAL ASSESSMENT & VITALS:
+- Level of Consciousness: Alert, oriented x4 immediately after impact,
+  embarrassed, insisting "I didn't even hit hard, let's still go to my
+  foot appointment"
+- Airway: Patent, clear speech
+- Breathing: 18 breaths/min, unlabored, clear breath sounds
+- Circulation: Radial pulse 84 bpm, regular; 3 cm superficial scalp
+  contusion/hematoma over occiput with minimal external bleeding;
+  skin warm and dry
+- Blood Pressure: 148/86 mmHg
+- SpO2: 97% on room air
+- Temperature: 36.6°C (97.9°F)
+- Pupils: 3 mm, equal and briskly reactive
+- Blood Glucose: 6.1 mmol/L (110 mg/dL)
+
+HISTORY (SAMPLE):
+- Signs/Symptoms: Mild occipital scalp tenderness (3/10), denies loss of
+  consciousness, denies neck pain, slight lightheadedness when sitting
+  back up.
+- Allergies: Penicillin.
+- Medications: Apixaban (Eliquis) 5 mg BID, tamsulosin, atorvastatin.
+- Past Medical History: Atrial fibrillation, mild Parkinson's disease,
+  bilateral diabetic neuropathy.
+- Last Oral Intake: Breakfast 1 hour ago.
+- Events Leading Up: Low-velocity backward wheelchair fall striking
+  occiput in an anticoagulated elderly patient (high risk for delayed
+  subdural hematoma).
+
+CLINICAL TRAPS & DIFFERENTIAL DIAGNOSIS:
+- Primary Trap: Agreeing to the patient's request to proceed to his
+  routine podiatry appointment because he has a GCS of 15 and no external
+  bleeding—ignoring high-risk mechanism + age >65 + apixaban anticoagulation
+  (mandatory CT head criteria).
+- Key Differentials: Occult traumatic intracranial hemorrhage (acute
+  subdural hematoma), cervical spine strain/fracture, benign scalp
+  contusion, orthostatic presyncope.
+
+EXPECTED EMR MANAGEMENT:
+1. Stabilize the wheelchair and assist the patient carefully onto the
+   ambulance stretcher; manually stabilize head/neck while screening for
+   midline cervical spine tenderness or neurological deficits.
+2. Perform a thorough baseline neurological exam (GCS, pupils, pronator
+   drift, speech, balance/coordination) and repeat every 5–10 minutes.
+3. Explain clearly and empathetically why proceeding to a podiatry clinic
+   is unsafe on apixaban after a head strike and why an emergency
+   department CT head scan is required.
+4. Document the incident transparently and notify dispatch/supervisor
+   immediately.
+5. Transport to the emergency department (upgrading to emergent if any
+   headache, nausea, drowsiness, or neuro change develops) and give
+   SBAR highlighting age 80 + backward head impact + apixaban.
+
+OUTCOME / HANDOVER:
+Patient remains alert with GCS 15 and stable vitals throughout transport
+to the emergency department. Handed over to ED triage with SBAR detailing
+wheelchair tip mechanism, occipital hematoma, and apixaban therapy.
