@@ -1,0 +1,24 @@
+SCENARIO ID: US-IND-62
+TITLE: Deepwater Semisubmersible Rig - Uncontrolled Well Kick & Drill Floor Blast
+SETTING: Offshore deepwater drilling rig in Mississippi Canyon Block 252, Gulf of Mexico (April night, 72°F / 22°C, calm seas; you are the offshore medic/EMT-Basic stationed in the rig hospital; USCG/commercial Medevac helicopters are 65 minutes outbound)
+RESPONDER ROLE: Offshore Industrial EMT-Basic (NREMT Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 21:49 during temporary well abandonment operations, mud and gas shoot violently up the derrick followed seconds later by two deafening explosions that blow out the drill floor, knock out main rig power, and ignite a towering gas fire. Crewmembers carry a 35-year-old assistant driller into the forward muster station with a mangled, bleeding right thigh and severe blast trauma. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: Active pressurized gas blowout fire + loss of rig station-keeping/power + falling derrick debris + toxic combustion smoke (must triage and treat inside the protected forward muster/lifeboat staging zone, initiate immediate USCG/offshore Medevac distress alert via OIM/bridge, and prepare for lifeboat evacuation if fire encroaches).
+- MECHANISM & INJURIES: High-pressure hydrocarbon blowout explosion throwing worker across steel drill floor into rotary equipment.
+  * Hidden Pathology: **Open comminuted right mid-shaft femur fracture with severe femoral artery/venous hemorrhage**, **right-sided tension pneumothorax**, and **20% TBSA flash burns** to face and forearms.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Responsive to voice, pale, gasping for air (GCS 13 — E3 V4 M6); RR 34/min, shallow; SpO2 82% on room air; HR 146 bpm (barely palpable radial); BP 76/42 mmHg; Lung sounds: **absent on right side**, hyperresonant to percussion, tracheal shift starting; Right thigh: large open laceration with brisk dark/bright blood soaking FR pants; Skin cold, grey, clammy.
+  * Progression: Combined hemorrhagic + obstructive shock—if **high-and-tight windlass tourniquet** on right proximal thigh, **high-flow O2 (15 LPM NRB -> BVM assist)**, and urgent **Medevac helicopter** request (needs needle decompression + blood products beyond EMT-B scope) are delayed past 5 minutes, BP drops to 52/28 mmHg and patient arrests at 8:00 min.
+- CRITICAL EMT-BASIC INTERVENTIONS:
+  1. **Scene safety & Distress Launch FIRST:** Confirm muster station structural safety and coordinate with OIM/Bridge to declare MAYDAY and launch **USCG/Medevac helicopters** immediately.
+  2. **Immediate X (Exsanguinating Hemorrhage):** Cut away FR coveralls over right thigh and apply a **windlass tourniquet high and tight** proximal to the open femur wound until all bleeding ceases; mark exact time.
+  3. **Airway & Breathing:** Apply **15 LPM O2 via non-rebreather mask** immediately; prepare **BVM** to assist ventilations gently if respiratory effort falters (note: positive-pressure BVM can worsen tension pneumothorax, so use gentle tidal volumes and flag urgent needle decompression for arriving flight paramedic).
+  4. **Immobilization, Burns & Handover:** Because a tourniquet is in place and femur is open, immobilize leg with **padded rigid/board splints** (do NOT apply traction over a tourniquet/open femur), cover flash burns with **dry sterile dressings**, wrap in blankets, and deliver concise **MIST/SBAR** to flight crew.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: CSB & BSEE Joint Investigation — Macondo Blowout and Explosion (Deepwater Horizon, Gulf of Mexico; April 20, 2010).
+  * What Happened: Misinterpreted negative-pressure test results allowed high-pressure hydrocarbons to surge up the riser onto the rig floor, where gas ignited in the engine rooms, causing catastrophic explosions and fire.
+  * Actual Outcome: Eleven crewmembers on the drill floor were killed and 17 others were critically injured before evacuating by lifeboat and Medevac helicopter. The disaster drove sweeping federal offshore well-control and safety management reforms.
