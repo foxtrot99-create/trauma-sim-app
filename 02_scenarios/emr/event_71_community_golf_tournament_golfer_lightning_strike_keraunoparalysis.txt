@@ -1,0 +1,57 @@
+SCENARIO ID: EMR-EVENT-71
+TITLE: Charity Golf Tournament - Golfer Struck Near Metal Shelter
+SETTING: Municipal 18-hole golf course 14th fairway (Summer afternoon,
+16:40, 23°C (73°F), sudden squall with thunder and lightning; you are
+the solo event standby EMR/EMT in a covered utility cart with jump bag,
+O2, suction, C-collar, burn dressings, AED, and blankets; municipal ALS
+ambulance is 11 minutes away)
+RESPONDER ROLE: Solo Event Standby Emergency Medical Responder / EMT
+
+DISPATCH / INITIAL SCENE ALERT:
+At 16:40 during a sudden summer squall, a thunderclap echoes across the
+14th fairway. Golfers radio that a 48-year-old male standing under a
+lone pine tree beside his metal-shaft golf bag collapsed when lightning
+struck nearby. When you arrive in your cart, he is awake, confused,
+bleeding from his left ear, and screaming that he cannot move or feel
+his legs. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS & SAFETY: **ACTIVE LIGHTNING STORM HAZARD:** Ensure
+  scene is safe from ongoing strikes—move patient immediately into your
+  enclosed metal-roof clubhouse/cart shelter or low depression away from
+  lone tall trees and metal golf clubs; wear PPE.
+- MECHANISM & INJURIES: **Side-flash / ground-current lightning strike**
+  causing transient **keraunoparalysis** (temporary lower-limb paralysis
+  with mottled, pulseless-feeling blue legs from severe vasospasm),
+  ruptured left tympanic membrane, and superficial fern-like
+  Lichtenberg skin markings—**DIFFERENTIAL TRAP:** looks like permanent
+  traumatic paraplegia or femoral artery occlusion!
+  * Hidden Pathology: Lightning ground-current injury with **transient
+    keraunoparalysis**, ruptured eardrum, mild concussion, and risk of
+    delayed cardiac arrhythmia (C-spine nontender, no blunt fall impact).
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED):
+  * 0:00–3:00 min: Alert, disoriented, anxious (GCS 14: E4 V4 M6);
+    Airway patent; RR 22/min; SpO2 97% on room air; HR 116 bpm (occasional
+    ectopic beat); BP 148/92 mmHg; Ears: small trickle of blood from
+    left ear canal (do NOT pack ear canal!); Legs: pale/mottled, cool,
+    absent motor/sensation below waist; Skin: faint feathery red marks
+    on left shoulder; Temp 36.7°C (98.1°F).
+  * Progression: Over 10–15 minutes, lower-limb pulses and sensation
+    gradually return as vasospasm resolves, though cardiac monitoring
+    remains mandatory.
+- CRITICAL EMR / EMT INTERVENTIONS:
+  1. **Lightning scene safety & rapid shelter extraction:** Move patient
+     out from under lone tall trees/golf clubs into safe enclosed shelter;
+     call **emergency services ALS** immediately.
+  2. **Primary survey, AED readiness & ear/spinal care:** Perform XABCDE,
+     stage **AED pads ready** (lightning victims can arrest), protect
+     C-spine until cleared, and place a **loose sterile gauze pad over
+     the bleeding ear** without packing inside the canal.
+  3. **Neurovascular checks, thermal care & handover:** Reassess distal
+     leg pulses/sensation q5min (noting keraunoparalysis recovery), cover
+     with warm blankets, and deliver **ATMIST/SBAR handover**.
+- REAL-WORLD CLINICAL CONNECTION (FOR DEBRIEF ONLY):
+  * Lightning strikes commonly cause temporary lower-limb paralysis
+    (keraunoparalysis) and ruptured eardrums; in multi-victim lightning
+    incidents, reverse triage applies (treat the apparently dead first).
+
