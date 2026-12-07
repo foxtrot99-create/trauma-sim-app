@@ -1,0 +1,24 @@
+SCENARIO ID: US-IND-94
+TITLE: Permian Well Servicing Pad - Liquid Nitrogen Line Rupture & Cryogenic Burn
+SETTING: Oil well stimulation/nitrogen-lifting pad near Midland, Texas (May afternoon, 91°F / 33°C, light wind; you are an industrial standby EMT-Basic stationed in a medic truck 65 yards upwind; county ALS ambulance is 22 minutes out; Air Medical helicopter dispatch available)
+RESPONDER ROLE: Industrial Standby EMT-Basic (NREMT Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 13:50 during nitrogen well-unloading operations, a non-cryogenic rubber transfer hose connected mistakenly between a liquid nitrogen pumper truck and the wellhead manifold freezes brittle at -320°F (-196°C) and shatters violently. A dense white cloud of freezing nitrogen vapor engulfs a 31-year-old nitrogen operator, knocking him backward with severe cryogenic frostbite burns and acute hypoxia. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: **Oxygen-deficient (<10% O2) invisible nitrogen gas cloud** hugging low ground/cellar + extreme **-320°F (-196°C) cryogenic liquid/vapor splash** + pressurized whipping hose remnants (must stay upwind on higher ground until Nitrogen Supervisor shuts down pumper truck, vapor cloud disperses, and O2 sensor confirms >=19.5% oxygen at casualty).
+- MECHANISM & INJURIES: Sudden oxygen-displacement hypoxia + cryogenic -320°F liquid nitrogen splash onto face, chest, and hands + backward fall onto gravel pad.
+  * Hidden Pathology: **Severe full-thickness cryogenic thermal/frostbite burns (~25% TBSA)** to anterior chest, neck, and both hands (waxy, white, rock-hard frozen skin), **acute hypoxic/cold-air bronchospasm**, and **closed left radial/ulnar wrist fracture**.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Confused, drowsy, gasping for air, shivering violently (GCS 12 — E3 V4 M5); raspy cough, no stridor; RR 30/min, labored with wheezing; SpO2 82% on room air; HR 136 bpm; BP 98/60 mmHg; Hands/Chest: **waxy white, rigid, ice-cold frozen tissue** with absent capillary refill in fingers; Temp 35.2°C (95.4°F).
+  * Progression: Severe hypoxia + systemic hypothermia + tissue necrosis if frozen skin is rubbed or thawed prematurely in the field—conversely, **15 LPM O2 (NRB)**, gentle removal of frozen-stiff FR shirt (never pull adhered fabric!), dry sterile dressings without rubbing, and **Air Medical** transport preserve life and digits!
+- CRITICAL EMT-BASIC INTERVENTIONS:
+  1. **Scene safety & Air Medical FIRST:** Hold upwind until nitrogen pumper is shut down and multi-gas meter confirms >=19.5% O2; immediately call emergency services for **Air Medical helicopter + ALS** (needs burn center cryogenic care).
+  2. **Immediate Airway & Oxygenation:** Move patient inside heated medic truck out of vapor cloud; position semi-Fowler's and apply **15 LPM O2 via non-rebreather mask** immediately to reverse nitrogen-displacement hypoxia.
+  3. **Cryogenic Burn & Frostbite Care (Do NOT Rub or Refreeze!):** Carefully cut away non-adherent frozen clothing and remove rings/watch before swelling begins; **NEVER rub, massage, or apply dry heat/hot water** to frozen white tissue in the field (causes catastrophic cellular ice-crystal shearing and reperfusion necrosis); cover frozen hands/chest loosely with **clean, dry sterile dressings**, separate fingers gently with dry sterile gauze, and wrap torso in warm blankets to treat systemic hypothermia (35.2°C / 95.4°F).
+  4. **Splinting & Handover:** Immobilize fractured left wrist gently with padded splint, monitor vitals/temp every 3 minutes, and deliver structured **MIST/SBAR** to arriving flight paramedic crew.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: OSHA & CSB Nitrogen Asphyxiation & Cryogenic Line Rupture Investigation (Permian Basin, Texas; aligned with CSB Safety Bulletin on Hazards of Nitrogen Asphyxiation and Cryogenic Service).
+  * What Happened: A standard rubber hose unrated for cryogenic temperatures was used on a liquid nitrogen pump discharge line; the -320°F liquid embrittled the hose, causing it to shatter and engulf the operator in freezing, oxygen-displacing vapor.
+  * Actual Outcome: The operator suffered severe cryogenic burns and hypoxic collapse. OSHA and the CSB emphasized cryogenic-rated stainless steel hoses, continuous personal oxygen-depletion monitors, and upwind exclusion zones.
