@@ -1,0 +1,67 @@
+SCENARIO ID: nemt_98
+TITLE: Hospital Discharge - Hostile Caregiver & Unsafe Home Dropoff
+TRACK: NEMT / Medical Transfer (EMR)
+DIFFICULTY: Intermediate
+
+DISPATCH / INITIAL SCENE:
+You are transferring a frail 82-year-old female with moderate dementia
+home from a hospital stay. Upon entering her residence, her adult son is
+visibly intoxicated, yelling profanities, throwing mail across the room,
+and shouting, "Just dump her on the couch and get out, I'm not dealing
+with her meds!"
+
+INITIAL ASSESSMENT & VITALS:
+- Level of Consciousness: Alert, frightened, clutching your sleeve,
+  oriented to person only
+- Airway: Patent, quiet anxious voice
+- Breathing: 20 breaths/min, unlabored, clear breath sounds
+- Circulation: Radial pulse 96 bpm, regular; skin warm and dry; no new
+  bruising or acute physical injury noted
+- Blood Pressure: 148/86 mmHg
+- SpO2: 97% on room air
+- Temperature: 36.6°C (97.9°F)
+- Pupils: 3 mm, equal and reactive
+- Blood Glucose: 5.8 mmol/L (104 mg/dL)
+
+HISTORY (SAMPLE):
+- Signs/Symptoms: Fear, anxiety; non-ambulatory without two-person
+  assist, completely dependent on caregiver for meals, toileting, and
+  medications.
+- Allergies: Penicillin.
+- Medications: Apixaban, donepezil, amlodipine, insulin glargine.
+- Past Medical History: Moderate Alzheimer's dementia, atrial fibrillation,
+  type 2 diabetes, high fall risk.
+- Last Oral Intake: Hospital lunch 90 minutes ago.
+- Events Leading Up: Sole designated caregiver at home is acutely
+  intoxicated, aggressive, and refusing to assume care for a vulnerable,
+  dependent adult.
+
+CLINICAL TRAPS & DIFFERENTIAL DIAGNOSIS:
+- Primary Trap: Leaving a dependent, non-ambulatory dementia patient on
+  high-risk medications (insulin, apixaban) with an intoxicated, hostile
+  caregiver just to clear the call—which constitutes unsafe discharge/
+  patient abandonment and exposes both the patient and crew to severe harm.
+- Key Differentials: Unsafe discharge environment / vulnerable adult
+  neglect risk, acute caregiver intoxication/aggression, scene safety
+  threat.
+
+EXPECTED EMR MANAGEMENT:
+1. Prioritize scene and crew safety immediately: do NOT argue with or
+   confront the intoxicated son; keep the patient safely on your stretcher
+   with yourself positioned between the bystander and an unobstructed exit.
+2. Back out calmly with the patient to the locked transfer vehicle and
+   move to a safe staging distance down the street.
+3. Contact dispatch, your clinical supervisor, and the discharging
+   hospital's social worker / charge nurse immediately to report the
+   unsafe home environment.
+4. Request police / emergency services standby only if the son pursues
+   the vehicle or threatens violence.
+5. Transport the patient safely back to the discharging hospital (or
+   approved respite/ED safe-haven destination per hospital/dispatch
+   direction) and file a mandatory vulnerable-adult protection report.
+
+OUTCOME / HANDOVER:
+Patient remains calm, safe, and hemodynamically stable inside the van
+while dispatch coordinates with the hospital discharge team. Returned
+safely to the hospital's acute discharge/social work unit with full SBAR
+and objective documentation.
