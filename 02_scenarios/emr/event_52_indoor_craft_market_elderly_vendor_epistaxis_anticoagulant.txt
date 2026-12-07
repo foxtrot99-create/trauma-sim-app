@@ -1,0 +1,54 @@
+SCENARIO ID: EMR-EVENT-52
+TITLE: Holiday Craft Market - Elderly Vendor Uncontrolled Nosebleed
+SETTING: Community recreation centre gymnasium craft market, Spruce
+Grove, AB (November Saturday, 13:15, 21°C (70°F) indoors, -12°C (10°F)
+outside; crowded aisles; you are the solo standby EMR at the lobby first
+aid station with trauma bag, O2, suction, nasal clamps, gauze, emesis
+basins, BP cuff, AED, and blankets; ALS ambulance is 9 minutes away)
+RESPONDER ROLE: Solo Event Standby Emergency Medical Responder (Alberta EMR Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 13:15, a market volunteer runs to your lobby post saying an elderly
+vendor at Booth 18 has been bleeding from her nose for 25 minutes and is
+starting to feel dizzy. When you reach Booth 18 with your jump kit, you
+find a 78-year-old female leaning her head far back in a folding chair,
+coughing up bright red blood clots onto a soaked towel. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS & SAFETY: **BLOODBORNE BIOHAZARD & CROWDED AISLES:**
+  Blood pooling on floor and table (slip hazard); narrow craft-market
+  aisles blocked by shoppers—assign market staff to clear an aisle to
+  the lobby exit for EMS stretcher access; don gloves, mask, and eye
+  protection immediately.
+- MECHANISM & INJURIES: Spontaneous posterior/anterior epistaxis
+  exacerbated by **warfarin (Coumadin) + daily aspirin** for atrial
+  fibrillation and dry winter indoor air.
+  * Hidden Pathology: High-volume posterior/anterior epistaxis with
+    swallowed blood causing nausea and airway aspiration risk; early
+    compensated hypovolemic shock (baseline hypertensive, so BP 104/62
+    mmHg represents a significant drop!).
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED):
+  * 0:00–3:00 min: Alert, anxious, pale (GCS 15), gagging on blood
+    draining down posterior pharynx; Airway threatened by blood/clots
+    when leaning back; RR 22/min; SpO2 94% on room air; HR 112 bpm
+    (irregularly irregular); BP 104/62 mmHg; Skin cool, pale, clammy;
+    Temp 36.6°C (97.9°F).
+  * Progression: If left leaning back, she aspirates blood, vomits
+    dark clots, and SpO2 drops to 87% by 5:00 min while BP falls to
+    88/50 mmHg. Leaning forward with firm direct nasal pinching, cold
+    pack to bridge of nose, and suctioning protects the airway.
+- CRITICAL ALBERTA EMR INTERVENTIONS:
+  1. **PPE, airway positioning & hemorrhage control:** Don full splash
+     PPE; **immediately sit her upright leaning FORWARD** (never back!)
+     with an emesis basin to spit out blood; apply continuous firm
+     pinching over the soft cartilaginous nose for 10–15 min.
+  2. **Airway suctioning, O2 & shock management:** Have portable
+     suction ready to clear oral clots; apply O2 if SpO2 <94%; keep
+     warm with blanket; check medication list (warfarin/aspirin).
+  3. **Escalate to ALS:** Call **emergency services ALS** early due to
+     anticoagulant use, posterior bleed signs, and hypotension; have
+     staff clear exit corridor and give **ATMIST/SBAR handover**.
+- REAL-WORLD CLINICAL CONNECTION (FOR DEBRIEF ONLY):
+  * Tilting the head backward during severe epistaxis in anticoagulated
+    older adults causes blood aspiration and hides ongoing blood loss
+    until sudden hemorrhagic shock or airway obstruction occurs.
