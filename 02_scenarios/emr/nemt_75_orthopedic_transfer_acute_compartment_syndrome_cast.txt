@@ -1,0 +1,68 @@
+SCENARIO ID: nemt_75
+TITLE: Ortho Transfer - Acute Compartment Syndrome vs. Cast Tightness
+TRACK: NEMT / Medical Transfer (EMR)
+DIFFICULTY: Intermediate
+
+DISPATCH / INITIAL SCENE:
+You are transferring a 24-year-old male from an urgent care fracture
+clinic back to his university residence 4 hours after a fiberglass
+short-leg cast was applied for a closed tibial shaft fracture. Fifteen
+minutes into the drive, he screams in escalating agony that two pain
+pills failed to touch.
+
+INITIAL ASSESSMENT & VITALS:
+- Level of Consciousness: Alert, diaphoretic, crying out in 10/10
+  throbbing, burning right lower leg pain
+- Airway: Patent, hyperventilating from pain
+- Breathing: 26 breaths/min, unlabored, clear breath sounds
+- Circulation: Radial pulse 124 bpm, bounding; exposed right toes are
+  swollen, tense, and pale; dorsalis pedis pulse is still palpable (late
+  loss!)
+- Blood Pressure: 152/90 mmHg
+- SpO2: 98% on room air
+- Temperature: 37.1°C (98.8°F)
+- Pupils: 4 mm, equal and reactive
+- Blood Glucose: 5.6 mmol/L (101 mg/dL)
+
+HISTORY (SAMPLE):
+- Signs/Symptoms: Escalating, unrelenting deep aching/burning leg pain
+  out of proportion to fracture, severe pain with gentle passive toe
+  extension, pins-and-needles numbness in first web space of foot.
+- Allergies: None known.
+- Medications: Oxycodone 10 mg taken 60 minutes ago with zero relief,
+  ibuprofen.
+- Past Medical History: Healthy college soccer player; sustained high-
+  energy tibial fracture this morning.
+- Last Oral Intake: Water with pain pills 1 hour ago.
+- Events Leading Up: Post-traumatic muscle swelling inside a rigid,
+  non-yielding circumferential fiberglass cast raised intracompartmental
+  pressure above capillary perfusion pressure.
+
+CLINICAL TRAPS & DIFFERENTIAL DIAGNOSIS:
+- Primary Trap: Waiting for absent distal pulses before acting (pulses
+  disappear only at the end stage after irreversible muscle/nerve
+  necrosis), elevating the leg high above heart level (reduces arterial
+  inflow pressure further), or applying ice directly over the cast.
+- Key Differentials: Acute compartment syndrome (ACS), deep vein
+  thrombosis, normal post-fracture swelling, arterial occlusion.
+
+EXPECTED EMR MANAGEMENT:
+1. Pull over safely; position the injured right leg strictly at heart
+   level (neutral horizontal position)—do NOT elevate above heart level
+   and do NOT apply ice packs.
+2. Perform neurovascular check of exposed toes: document excruciating
+   pain on passive toe stretch, paresthesia, tenseness, capillary refill,
+   and distal pulse presence.
+3. Keep patient strictly NPO in preparation for emergent surgical
+   fasciotomy / cast bivalving.
+4. Coach slow breathing for pain-induced hyperventilation and monitor
+   vital signs every 5 minutes.
+5. Upgrade immediately to emergent transport to an orthopedic-capable
+   emergency department and notify emergency services / triage of
+   suspected acute compartment syndrome in a fresh circumferential cast.
+
+OUTCOME / HANDOVER:
+Patient arrives at ED triage within 15 minutes with severe pain on
+passive toe stretch and intact airway/vitals. Handed over directly to
+orthopedic/ED team with SBAR noting fresh tibial cast, narcotic-refractory
+pain, and passive-stretch tenderness for immediate cast splitting.
