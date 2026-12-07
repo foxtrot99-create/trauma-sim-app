@@ -1,0 +1,24 @@
+SCENARIO ID: US-IND-78
+TITLE: Eagle Ford Well Pad - Coiled Tubing Injector Chain & Lubricator Strike
+SETTING: High-pressure shale gas completion pad near Karnes City, Texas (August afternoon, 101°F / 38°C, bright sun; you are an industrial standby EMT-Basic stationed in a medic truck 65 yards upwind; county ALS ambulance is 22 minutes out; Air Medical helicopter dispatch available)
+RESPONDER ROLE: Industrial Standby EMT-Basic (NREMT Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 15:45 during coiled-tubing mill-out operations on a live well, the coiled tubing parts inside the injector head, whipping the severed steel tubing tail violently out of the gooseneck and striking a 33-year-old coiled-tubing operator standing on the work basket platform, knocking him 10 feet onto the wellhead cellar grating. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: Live high-pressure wellhead + severed coiled tubing + energized hydraulic injector pack + 101°F (38°C) extreme heat stress (must confirm Coiled Tubing Supervisor closes hydraulic BOP/shear rams on wellhead, bleeds down lubricator, and shuts down hydraulic power unit before entering exclusion zone).
+- MECHANISM & INJURIES: High-energy whipping steel coiled tubing impact to left flank/abdomen followed by 10-foot fall onto metal grating.
+  * Hidden Pathology: **Severe blunt splenic/left renal laceration with internal intra-abdominal hemorrhage**, **left lower rib fractures (ribs 9–11)**, and **closed unstable left wrist (Colles) fracture**.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Alert, pale, anxious, clutching left upper abdomen/flank (GCS 14 — E4 V4 M6); RR 28/min, shallow; SpO2 91% on room air; HR 138 bpm (weak thready radial); BP 82/48 mmHg; Abdomen: rigid, tender, guarding in left upper quadrant with expanding flank bruising (Grey Turner sign developing); Lung sounds: diminished at left base; Skin cold, pale, diaphoretic despite 101°F heat.
+  * Progression: Class III/IV hemorrhagic shock from ruptured spleen—if **high-flow O2 (15 LPM NRB)**, **supine/spinal shock positioning**, thermal blanket (preventing hypothermia despite 101°F ambient temp), and urgent **Air Medical helicopter** launch are delayed past 6 minutes, BP drops to 58/34 mmHg and patient becomes unresponsive by 9:00 min.
+- CRITICAL EMT-BASIC INTERVENTIONS:
+  1. **Scene safety & Air Medical FIRST:** Verify wellhead BOP shut-in and hydraulic isolation with Coiled Tubing Supervisor before approaching; call emergency services immediately for **Air Medical helicopter + ALS** (needs emergent surgical trauma center).
+  2. **Immediate XABCDE & Spinal Precautions:** Hold manual **cervical spine stabilization** (10-foot fall onto grating); apply **15 LPM O2 via non-rebreather mask** immediately; expose abdomen/flank to document rigid LUQ tenderness and bruising without aggressive deep palpation.
+  3. **Immobilization & Shock Management:** Log-roll/scoop cleanly onto padded long spine board / vacuum mattress with C-collar; splint left wrist with padded splint (checking radial pulse before and after); move inside air-conditioned medic truck and cover with clean blanket to prevent lethal-triad hypothermia.
+  4. **Monitoring & Handover:** Keep patient strictly NPO for surgery, monitor vitals every 3 minutes, and deliver concise **MIST/SBAR** to arriving flight paramedic team.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: OSHA Oil & Gas Well Servicing Investigation — Coiled Tubing Parting & Whipping Fatality/Trauma (Eagle Ford Shale, Texas; aligned with IADC/OSHA Coiled Tubing Well Control Bulletins).
+  * What Happened: Metal fatigue and excessive injector chain tension caused 2-inch coiled tubing to part above the stripper assembly, whipping the pressurized steel tubing across the work platform and striking the operator.
+  * Actual Outcome: The operator sustained critical internal blunt trauma. OSHA and industry safety bulletins emphasized keeping personnel clear of the gooseneck/injector red zone and using remote operator control cabins.
