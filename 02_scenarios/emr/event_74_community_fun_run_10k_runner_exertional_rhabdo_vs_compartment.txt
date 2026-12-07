@@ -1,0 +1,59 @@
+SCENARIO ID: EMR-EVENT-74
+TITLE: Community 10K Charity Run - Runner With Severe Calf Pain & Cramping
+SETTING: Park pavilion finish-line medical tent (September morning,
+11:20, 24°C (75°F), sunny; you are the solo event standby EMR/EMT in
+the medical tent with trauma bag, O2, ice packs, BP cuff, thermometer,
+BGL meter, splints, and AED; ALS ambulance is 10 minutes away)
+RESPONDER ROLE: Solo Event Standby Emergency Medical Responder / EMT
+
+DISPATCH / INITIAL SCENE ALERT:
+At 11:20, two race volunteers half-carry a 27-year-old male 10K runner
+into your finish-line tent. He is groaning in 9/10 pain, clutching his
+right lower leg, saying his calf "locked up like concrete" during the
+final kilometer. He tells you he took pre-workout stimulants and ran the
+race dehydrated after taking ibuprofen before the start. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS & SAFETY: **TENT ACCESS & DIAGNOSTIC TRAP:** Keep tent
+  entrance clear for stretcher access; do NOT stretch, massage, or apply
+  tight compression wraps to a rock-hard, tensely swollen calf—this is
+  **acute exertional compartment syndrome / rhabdomyolysis**, NOT a
+  simple muscle cramp!
+- MECHANISM & INJURIES: **Acute Anterior/Posterior Lower-Leg Compartment
+  Syndrome + Exertional Rhabdomyolysis** (tissue pressure rising inside
+  fascial compartment, cutting off capillary perfusion and risking
+  permanent muscle/nerve necrosis and acute kidney injury).
+  * Hidden Pathology: Classic **6 P's of Compartment Syndrome**—Pain out
+    of proportion (worsened sharply by passive toe/ankle stretch!),
+    Paresthesia (pins and needles between 1st/2nd toes), Pallor/tense
+    shiny skin, developing Pulselessness (diminished dorsalis pedis
+    pulse).
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED):
+  * 0:00–3:00 min: Alert, in severe 9/10 agonizing pain (GCS 15); Airway
+    patent; RR 24/min; SpO2 98% on room air; HR 128 bpm; BP 146/90 mmHg;
+    Right lower leg: **rock-hard, tensely swollen calf, excruciating
+    pain on gentle passive dorsiflexion of foot**, numbness on dorsal
+    foot, weak dorsalis pedis pulse compared to left; Temp 37.8°C
+    (100.0°F); BGL 94 mg/dL (5.2 mmol/L).
+  * Progression: Tight elastic wrapping or aggressive leg elevation above
+    heart level worsens ischemic pain and obliterates distal pulse by
+    5:00 min!
+- CRITICAL EMR / EMT INTERVENTIONS:
+  1. **Recognize compartment syndrome over benign cramp:** Inspect and
+     palpate both calves side-by-side, test gentle passive toe/ankle
+     stretch, check distal pulses/sensation, and call **emergency services
+     ALS** for urgent surgical fasciotomy/hospital eval.
+  2. **Protect limb perfusion (NO tight wraps, keep at heart level!):**
+     Remove tight compression sock/shoe immediately, **keep leg level
+     with the heart (do NOT elevate high or apply tight ACE wraps or
+     direct ice directly onto ischemic skin)**, and splint gently in
+     position of comfort.
+  3. **Hydration/monitoring & ALS handover:** Allow small sips of water
+     only if alert and not nauseous (or keep NPO for surgery per local
+     protocol), monitor distal neurovascular status q3min, and deliver
+     **ATMIST/SBAR handover**.
+- REAL-WORLD CLINICAL CONNECTION (FOR DEBRIEF ONLY):
+  * Treating acute exertional compartment syndrome like a routine calf
+    cramp with tight compression wraps or high elevation further reduces
+    arterial inflow and accelerates irreversible muscle and nerve loss.
+
