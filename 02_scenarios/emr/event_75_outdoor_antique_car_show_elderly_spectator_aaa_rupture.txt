@@ -1,0 +1,56 @@
+SCENARIO ID: EMR-EVENT-75
+TITLE: Classic Car Show - Elderly Spectator Sudden Back & Flank Pain
+SETTING: Municipal park grass showground (July afternoon, 13:50, 27°C
+(81°F), sunny; you are the solo event standby EMR/EMT in a shade tent
+with trauma bag, O2, suction, BP cuff, BGL meter, AED, and blankets;
+ALS ambulance is 12 minutes away)
+RESPONDER ROLE: Solo Event Standby Emergency Medical Responder / EMT
+
+DISPATCH / INITIAL SCENE ALERT:
+At 13:50, car show organizers flag you down beside a row of vintage
+sedans where a 74-year-old male spectator suddenly grabbed his lower
+back, felt dizzy, and sank onto a folding lawn chair. His wife says he
+has high blood pressure and thought he just pulled his back bending over
+to look at an engine. He looks gray and sweaty. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS & SAFETY: **CROWDED SHOWGROUND & TIME-CRITICAL SHOCK:**
+  Clear spectators away from the shade canopy and assign show staff to
+  guide incoming ALS ambulance across the park access lane; do NOT let
+  him stand or walk!
+- MECHANISM & INJURIES: **Symptomatic / Leaking Abdominal Aortic Aneurysm
+  (AAA)**—**DIFFERENTIAL TRAP:** sudden tearing lower back/flank pain
+  in an older male smoker with hypertension closely mimics a simple
+  musculoskeletal back strain or kidney stone!
+  * Hidden Pathology: Expanding/leaking **abdominal aortic aneurysm**
+    with a palpable pulsatile epigastric/periumbilical mass, unequal
+    femoral/pedal pulses, and progressive retroperitoneal hemorrhagic
+    shock.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED):
+  * 0:00–3:00 min: Alert, restless, anxious (GCS 15), complaining of
+    10/10 "ripping" lower back and left flank pain; Airway patent; RR
+    24/min; SpO2 95% on room air; HR 128 bpm (weak); **BP 94/58 mmHg**
+    (right arm) / **82/50 mmHg** (left arm); Abdomen: soft, tender
+    midline **pulsatile mass** above umbilicus; Weak left pedal pulse;
+    Skin pale, gray, cool, clammy; Temp 36.4°C (97.5°F); BGL 110 mg/dL
+    (6.1 mmol/L).
+  * Progression: Over 6 minutes, retroperitoneal leak worsens and BP
+    falls to 76/44 mmHg with presyncope—sudden catastrophic rupture is
+    imminent if moved roughly or forced upright!
+- CRITICAL EMR / EMT INTERVENTIONS:
+  1. **Recognize AAA red flags & immediate ALS activation:** Spot the
+     classic triad (**older male + sudden tearing back/abdominal pain +
+     hypotension/pulsatile abdominal mass**); call **emergency services
+     ALS** immediately for rapid surgical centre transport.
+  2. **Gentle supine positioning & gentle exam:** Lay patient flat/
+     supine (or knees slightly bent for comfort) gently without jarring;
+     **do NOT palpate abdomen aggressively** (risk of rupturing contained
+     hematoma!).
+  3. **Oxygenation, thermal care & handover:** Apply high-flow O2 15
+     L/min via NRB, cover with blankets to prevent hypothermia, keep strictly
+     NPO, monitor vitals q3min, and deliver **ATMIST/SBAR handover**.
+- REAL-WORLD CLINICAL CONNECTION (FOR DEBRIEF ONLY):
+  * Leaking abdominal aortic aneurysms frequently present as sudden
+    severe lower back or flank pain in older hypertensive men; early
+    recognition and gentle rapid transport save lives.
+
