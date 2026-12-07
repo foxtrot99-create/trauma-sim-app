@@ -1,0 +1,55 @@
+SCENARIO ID: EMR-EVENT-60
+TITLE: Summer Rodeo Parade - Elderly Marshal Slurred Speech & Confusion
+SETTING: Small-town main street parade marshaling area, Sundre, AB (June
+morning, 11:40, 25°C (77°F), sunny; you are the solo standby EMR in a
+marked response truck near the parade staging lot with trauma bag, O2,
+suction, BGL meter, BP cuff, thermometer, and AED; local hospital/ALS is
+6 minutes away)
+RESPONDER ROLE: Solo Event Standby Emergency Medical Responder (Alberta EMR Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 11:40, parade organizers flag down your response truck beside the
+staging lot. A 72-year-old male volunteer route marshal has been standing
+in the sun since 08:30 without drinking water; coworkers noticed him
+slurring his words, dropping his clipboard, and staring blankly when
+asked a question. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS & SAFETY: **PARADE VEHICLE & HORSE TRAFFIC:** Antique
+  tractors, floats, and draft horses staging within 10 metres; park
+  response truck safely to shield the scene and assign a parade marshal
+  to halt nearby float movement.
+- MECHANISM & INJURIES: **Hyperosmolar Hyperglycemic State (HHS) / severe
+  hyperglycemia** in a Type 2 diabetic with heat dehydration—**DIFFERENTIAL
+  TRAP:** focal neurological deficits (slurred speech, mild right facial
+  droop/weakness) closely mimic an **acute ischemic stroke (CVA)**!
+  * Hidden Pathology: Severe hyperglycemia (**BGL 522 mg/dL / 29.0
+    mmol/L**), profound dehydration, and hyperosmolar encephalopathy
+    producing stroke-like focal deficits that require immediate BGL
+    screening alongside FAST stroke evaluation.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED):
+  * 0:00–3:00 min: Drowsy, confused, dysarthric (GCS 13: E3 V4 M6);
+    Airway patent; RR 22/min (no fruity acetone breath—unlike DKA);
+    SpO2 95% on room air; HR 116 bpm (weak); BP 98/58 mmHg; Skin hot,
+    dry, flushed, poor skin turgor; Temp 38.6°C (101.5°F); **BGL 522
+    mg/dL (29.0 mmol/L)**; FAST exam: mild slurred speech and slight
+    right arm drift, last known well 20 minutes ago.
+  * Progression: Over 6 minutes in sun, temperature climbs to 39.1°C
+    (102.4°F) and GCS drops to 11 unless moved to shade/AC and cooled.
+- CRITICAL ALBERTA EMR INTERVENTIONS:
+  1. **Scene safety & shade/cooling:** Shield from parade traffic, move
+     into air-conditioned cab/shade, loosen outer vest/clothing, and
+     apply cool damp cloths to neck/axillae.
+  2. **FAST stroke screen + mandatory BGL trap check:** Perform full
+     XABCDE, **FAST neurological screen** (noting exact last-known-well
+     time), and **check BGL immediately**—identifying **522 mg/dL (29.0
+     mmol/L)**!
+  3. **O2, ALS stroke/hyperglycemia alert & handover:** Apply O2 if
+     SpO2 <94%, call **emergency services ALS** immediately (both HHS and
+     possible CVA require urgent hospital labs/CT), monitor airway, and
+     deliver **ATMIST/SBAR handover**.
+- REAL-WORLD CLINICAL CONNECTION (FOR DEBRIEF ONLY):
+  * Both severe hypoglycemia and hyperosmolar hyperglycemia (HHS) can
+    produce focal stroke-like signs in older adults—making blood glucose
+    measurement mandatory on every suspected stroke call.
+
