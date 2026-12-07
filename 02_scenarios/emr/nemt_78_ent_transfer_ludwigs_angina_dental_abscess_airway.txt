@@ -1,0 +1,68 @@
+SCENARIO ID: nemt_78
+TITLE: Dental Clinic Transfer - Ludwig Angina Airway Threat vs. Toothache
+TRACK: NEMT / Medical Transfer (EMR)
+DIFFICULTY: Advanced
+
+DISPATCH / INITIAL SCENE:
+You are transferring a 41-year-old male from a community dental clinic to
+an outpatient pharmacy for antibiotics after treatment of an infected
+lower molar. Ten minutes into the drive, he begins drooling uncontrollably,
+cannot swallow, and leans forward with a muffled "hot potato" voice.
+
+INITIAL ASSESSMENT & VITALS:
+- Level of Consciousness: Alert, panicked, sitting bolt upright leaning
+  forward on his hands (tripod position)
+- Airway: Severely threatened; tongue pushed upward and backward against
+  palate, brawny rock-hard swelling under chin/submandibular space,
+  drooling, early inspiratory stridor
+- Breathing: 26 breaths/min, using accessory neck muscles, clear distal
+  breath sounds with transmitted upper airway stridor
+- Circulation: Radial pulse 124 bpm, regular; skin warm, flushed,
+  diaphoretic
+- Blood Pressure: 148/90 mmHg
+- SpO2: 92% on room air
+- Temperature: 38.9°C (102.0°F)
+- Pupils: 4 mm, equal and reactive
+- Blood Glucose: 7.4 mmol/L (133 mg/dL)
+
+HISTORY (SAMPLE):
+- Signs/Symptoms: Rapidly spreading firm swelling under tongue and
+  jaw, inability to close mouth or swallow saliva, muffled voice, fever,
+  worsening shortness of breath.
+- Allergies: Penicillin.
+- Medications: Ibuprofen, acetaminophen.
+- Past Medical History: Untreated mandibular molar infection for 4 days,
+  poorly controlled type 2 diabetes.
+- Last Oral Intake: Unable to swallow liquids since early morning.
+- Events Leading Up: Rapidly spreading bilateral submandibular/sublingual
+  cellulitis (Ludwig angina) elevating the floor of mouth and occluding
+  the posterior pharynx.
+
+CLINICAL TRAPS & DIFFERENTIAL DIAGNOSIS:
+- Primary Trap: Laying the patient flat on the stretcher (causes the
+  elevated tongue to fall back and completely obstruct the airway),
+  attempting forceful oral airway insertion (triggers fatal laryngospasm),
+  or stopping at a retail pharmacy instead of an emergency department.
+- Key Differentials: Ludwig angina (submandibular space infection),
+  peritonsillar abscess, epiglottitis, anaphylactic angioedema, dental
+  hematoma.
+
+EXPECTED EMR MANAGEMENT:
+1. Keep patient strictly upright and leaning forward in his self-selected
+   tripod position—NEVER force him supine or restrain his head back.
+2. Do NOT insert oropharyngeal airways, tongue depressors, or fingers
+   into the mouth; provide gentle blow-by or non-rebreather oxygen
+   tolerated by the patient to maintain SpO2 >= 94%.
+3. Keep rigid Yankauer suction ready in the patient's own hand so he can
+   gently clear pooled saliva without triggering gagging/laryngospasm.
+4. Keep patient calm to minimize turbulent airflow and oxygen demand,
+   and prepare BVM with two-person jaw-thrust technique if complete
+   obstruction occurs.
+5. Upgrade to emergent red-lights transport to an ED with anesthesia/ENT
+   airway capability and request ALS intercept via emergency services.
+
+OUTCOME / HANDOVER:
+Patient maintains upright tripod position with SpO2 at 96% on 15 L/min
+oxygen and audible stridor upon arrival at ED resuscitation bay. Handed
+over immediately to airway team with SBAR noting mandibular infection,
+woody submental swelling, tongue elevation, and drooling.
