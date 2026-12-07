@@ -1,0 +1,62 @@
+SCENARIO ID: nemt_63
+TITLE: Psych Clinic Transfer - Neuroleptic Malignant Syndrome vs. Catatonia
+TRACK: NEMT / Medical Transfer (EMR)
+DIFFICULTY: Advanced
+
+DISPATCH / INITIAL SCENE:
+You are transporting a 36-year-old male from an outpatient psychiatric
+clinic to a supportive housing facility after his antipsychotic dose was
+increased 4 days ago. During the drive, he becomes mute, stares blankly,
+sweats heavily, and his arms and legs become stiff like lead pipes.
+
+INITIAL ASSESSMENT & VITALS:
+- Level of Consciousness: Stuporous, mute, eyes open and tracking slowly,
+  unable to follow commands
+- Airway: Patent, pooling saliva due to dysphagia; requires monitoring
+- Breathing: 26 breaths/min, shallow, clear breath sounds
+- Circulation: Radial pulse 136 bpm, bounding; skin flushed, hot, and
+  diaphoretic
+- Blood Pressure: 176/104 mmHg (fluctuating/labile)
+- SpO2: 93% on room air
+- Temperature: 39.6°C (103.3°F)
+- Pupils: 4 mm, equal and reactive
+- Blood Glucose: 6.0 mmol/L (108 mg/dL)
+
+HISTORY (SAMPLE):
+- Signs/Symptoms: Severe generalized "lead-pipe" muscular rigidity,
+  mutism, high fever, profuse sweating, difficulty swallowing.
+- Allergies: No known drug allergies.
+- Medications: Haloperidol (dose doubled 4 days ago), benztropine,
+  lorazepam.
+- Past Medical History: Schizoaffective disorder.
+- Last Oral Intake: Minimal sips of water this morning.
+- Events Leading Up: Recent escalation of high-potency dopamine
+  antagonist (haloperidol) triggered neuroleptic malignant syndrome (NMS).
+
+CLINICAL TRAPS & DIFFERENTIAL DIAGNOSIS:
+- Primary Trap: Assuming mutism and rigid posture are benign psychiatric
+  catatonia or stubborn refusal to exit the van at his group home,
+  missing fatal hyperthermia, rhabdomyolysis, and autonomic instability.
+- Key Differentials: Neuroleptic malignant syndrome (NMS), serotonin
+  syndrome, malignant catatonia, bacterial meningitis / encephalitis,
+  heat stroke.
+
+EXPECTED EMR MANAGEMENT:
+1. Pull over safely and position patient in semi-Fowler's or left lateral
+   position to protect airway from pooling oral secretions; keep suction
+   immediately ready.
+2. Administer high-flow oxygen via non-rebreather mask to support high
+   metabolic demand and maintain SpO2 >= 94%.
+3. Initiate rapid external cooling: remove outer clothing, turn cabin AC
+   to maximum, and apply ice/cold packs to neck, axillae, and groin.
+4. Do NOT administer any additional psychiatric medications or attempt
+   to force rigid limbs straight.
+5. Upgrade to emergent transport and notify emergency services / ED of
+   suspected NMS with severe rigidity, autonomic instability, and
+   39.6°C (103.3°F) hyperthermia.
+
+OUTCOME / HANDOVER:
+Temperature trends down slightly to 39.1°C (102.4°F) with cooling packs
+and SpO2 improves to 98% on 15 L/min oxygen. Handed over to ED team with
+SBAR detailing recent haloperidol increase, lead-pipe rigidity, and
+autonomic instability.
