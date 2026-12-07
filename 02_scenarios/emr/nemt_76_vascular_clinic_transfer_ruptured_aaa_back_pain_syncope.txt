@@ -1,0 +1,62 @@
+SCENARIO ID: nemt_76
+TITLE: Vascular Transfer - Symptomatic Abdominal Aortic Aneurysm vs. Sciatica
+TRACK: NEMT / Medical Transfer (EMR)
+DIFFICULTY: Advanced
+
+DISPATCH / INITIAL SCENE:
+You are transferring a 75-year-old male home from an outpatient imaging
+center after a routine abdominal ultrasound. While walking to the van,
+he suddenly grabs his lower back and left flank, turns grey, and nearly
+collapses onto the stretcher.
+
+INITIAL ASSESSMENT & VITALS:
+- Level of Consciousness: Alert but pale, anxious, lightheaded, sweating
+- Airway: Patent, weak speech
+- Breathing: 26 breaths/min, shallow, clear breath sounds
+- Circulation: Radial pulse 132 bpm, weak and thready; skin cool, grey,
+  diaphoretic; wide pulsatile epigastric mass visible/felt gently; left
+  femoral pulse weaker than right
+- Blood Pressure: 84/50 mmHg (right arm)
+- SpO2: 93% on room air
+- Temperature: 36.1°C (97.0°F)
+- Pupils: 4 mm, equal and reactive
+- Blood Glucose: 6.2 mmol/L (112 mg/dL)
+
+HISTORY (SAMPLE):
+- Signs/Symptoms: Sudden tearing lower back and left groin pain,
+  presyncope, urge to defecate, cold sweat.
+- Allergies: None known.
+- Medications: Atorvastatin, amlodipine, low-dose aspirin.
+- Past Medical History: Known 5.8 cm infrarenal abdominal aortic aneurysm
+  (AAA) under surveillance, hypertension, 50-pack-year smoking history.
+- Last Oral Intake: Toast and tea 3 hours ago.
+- Events Leading Up: Acute expansion and contained retroperitoneal
+  rupture of known abdominal aortic aneurysm.
+
+CLINICAL TRAPS & DIFFERENTIAL DIAGNOSIS:
+- Primary Trap: Dismissing severe lower back and groin pain as benign
+  mechanical sciatica or kidney stones, or performing deep aggressive
+  abdominal palpation (which can rupture a contained retroperitoneal
+  hematoma).
+- Key Differentials: Ruptured / leaking abdominal aortic aneurysm (AAA),
+  renal colic (nephrolithiasis), acute lumbar disc herniation, inferior
+  myocardial infarction, acute pancreatitis.
+
+EXPECTED EMR MANAGEMENT:
+1. Place patient immediately supine with knees slightly bent for comfort
+   (avoid steep Trendelenburg that impairs breathing) and keep him
+   completely still to avoid blood pressure spikes.
+2. NEVER deeply palpate or compress the abdomen; document gentle visual
+   or light-touch findings only.
+3. Administer high-flow oxygen at 15 L/min via non-rebreather mask and
+   cover with warm blankets to prevent lethal triad hypothermia.
+4. Keep patient strictly NPO for immediate operating room intervention
+   and monitor vitals every 3 minutes.
+5. Upgrade to emergent red-lights transport to a vascular/trauma center
+   and request ALS intercept via emergency services.
+
+OUTCOME / HANDOVER:
+Patient remains conscious with BP 86/52 mmHg and SpO2 97% on 15 L/min
+oxygen during rapid transport. Handed over directly to trauma/vascular
+bay with SBAR noting known 5.8 cm AAA, acute tearing back/flank pain,
+and hemorrhagic shock.
