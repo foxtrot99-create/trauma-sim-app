@@ -1,0 +1,24 @@
+SCENARIO ID: US-IND-99
+TITLE: Gulf of Mexico Platform - Pedestal Crane Boom Hoist Wire Rope Failure
+SETTING: Deepwater oil and gas production platform, Green Canyon Block 244, 110 miles off the Louisiana coast (June morning, 85°F / 29°C, 10-knot breeze; you are the offshore medic/EMT-Basic stationed in the platform hospital; long-range offshore Medevac helicopter with flight medical crew is 55 minutes outbound)
+RESPONDER ROLE: Offshore Industrial EMT-Basic (NREMT Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 09:30 while offloading a 6-ton chemical tote basket from an offshore supply vessel onto the main pipe deck, the pedestal crane's corroded boom-hoist wire rope parts. The heavy steel crane boom crashes onto the pipe deck, striking a 43-year-old rigger across the pelvis and left lower extremity before coming to rest across pipe stanchions. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: Unstable fallen steel crane boom + spilled hazardous drilling chemicals from ruptured tote basket + energized crane hydraulic/diesel engine + unguarded platform deck edge (must confirm Crane Operator shuts down crane engine, Platform PIC identifies spilled chemical SDS/hazards, and deck crew cribs the fallen boom before approaching casualty).
+- MECHANISM & INJURIES: High-mass falling steel crane boom crush across pelvis and left lower extremity.
+  * Hidden Pathology: **Unstable open-book pelvic fracture with severe retroperitoneal hemorrhage**, **open comminuted left mid-shaft femur fracture with brisk arterial/venous hemorrhage**, and **blunt lower abdominal trauma**.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Alert, pale, anxious, groaning in severe pelvic and thigh pain (GCS 14 — E4 V4 M6); RR 32/min, shallow; SpO2 89% on room air; HR 146 bpm (barely palpable radial); BP 76/42 mmHg; Left thigh: deep open laceration with **bright red pulsatile bleeding** soaking FR pants; Pelvis: widened/asymmetric with severe tenderness (do NOT rock pelvis!); Skin cold, grey, clammy.
+  * Progression: Rapid **combined exsanguination (open femoral bleed + open-book pelvic venous plexus)**—if **windlass tourniquet high and tight on left thigh**, **commercial pelvic binder**, **15 LPM O2 (NRB)**, and immediate **long-range Medevac** launch are delayed past 5 minutes, BP drops to 50/28 mmHg and patient arrests at 8:00 min.
+- CRITICAL EMT-BASIC INTERVENTIONS:
+  1. **Scene safety & Medevac Launch FIRST:** Confirm crane shutdown, chemical tote hazard clearance, and cribbed boom stability with Platform PIC; instruct OIM to immediately launch **long-range offshore Medevac helicopter** (needs blood transfusion/trauma surgery).
+  2. **Immediate X (Exsanguinating Left Thigh Hemorrhage):** Cut away FR coveralls over left thigh and apply a **windlass tourniquet high and tight** proximal to the open femur wound until all bright red bleeding ceases; record exact application time.
+  3. **Pelvic & Limb Stabilization:** Center a **commercial pelvic binder** directly over the greater trochanters, tighten firmly, and bind knees/ankles together (do NOT rock pelvis!); immobilize the open left femur cleanly with **padded rigid/board splints** (do NOT apply traction over a tourniquet or open femur) and document left pedal status.
+  4. **Shock Control & Handover:** Apply **15 LPM O2 via non-rebreather mask**, move carefully via Stokes basket/scoop stretcher to the ship hospital, wrap in warm blankets to prevent lethal-triad hypothermia, monitor vitals every 3 minutes, and transmit structured **MIST/SBAR** to flight medical team.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: BSEE Panel Investigation & Safety Alert — Offshore Pedestal Crane Boom Hoist Wire Rope Failure (Gulf of Mexico Offshore Operations; aligned with BSEE Crane Safety & API RP 2D Inspection Bulletins).
+  * What Happened: Internal salt-water corrosion inside a pedestal crane's boom-hoist wire rope went undetected during visual inspections, causing the cable to part under load and drop the crane boom across the platform deck.
+  * Actual Outcome: The rigger suffered fatal/catastrophic pelvic and lower-extremity crush trauma. BSEE mandated magnetic/lubrication wire-rope inspections, replacement schedules, and strict exclusion of personnel beneath suspended booms.
