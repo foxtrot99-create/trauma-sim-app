@@ -1,0 +1,24 @@
+SCENARIO ID: US-IND-59
+TITLE: Permian Basin Frac Spread - Pressurized Flowback Tank Hatch Blowoff
+SETTING: Multi-well hydraulic fracturing and flowback pad near Midland, Texas (June afternoon, 102°F / 39°C, bright sun; you are an industrial standby EMT-Basic stationed in the site medic trailer; county ALS ambulance is 24 minutes out; Air Medical helicopter dispatch available)
+RESPONDER ROLE: Industrial Standby EMT-Basic (NREMT Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 15:10, a flowback crew pumps high-pressure well fluids into a closed atmospheric 500-barrel frac tank whose vent line is plugged with paraffin/scale. The tank bulges and violently blows its heavy steel top manway hatch open, striking a 29-year-old flowback hand across the face and chest and knocking him backward onto the caliche pad. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: Continuing pressurized well flowback + flammable hydrocarbon/H2S vapor venting from ruptured tank + 102°F (39°C) extreme heat stress (must confirm flowback supervisor shuts in wellhead choke/manifold and verify zero H2S/LEL at downwind edge before approaching).
+- MECHANISM & INJURIES: High-velocity heavy steel hatch impact to mid-face and anterior chest followed by backward fall onto hard caliche gravel.
+  * Hidden Pathology: **Severe Le Fort mid-face / mandibular fractures with active airway bleeding** (loose teeth, pooling blood in oropharynx), **blunt traumatic brain injury (GCS 9)**, and **sternal/anterior chest contusion**.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Responsive only to painful stimuli, groaning incomprehensibly (GCS 9 — E2 V2 M5); **gurgling airway with bright red blood and broken teeth pooling in mouth**, unstable lower jaw; RR 24/min, snoring/gurgling; SpO2 86% on room air; HR 134 bpm; BP 158/94 mmHg (early Cushing/sympathetic surge); Pupils: right 5 mm sluggish, left 3 mm reactive; Skin hot, flushed, sweaty.
+  * Progression: **Fatal blood aspiration** into the airway within minutes if patient is left supine—if immediate **jaw-thrust**, **Yankauer suctioning**, **left lateral recovery / spinal-aligned airway drainage**, **high-flow O2**, and **Air Medical helicopter** activation are delayed past 4 minutes, SpO2 crashes below 70% with hypoxic bradycardia by 7:00 min.
+- CRITICAL EMT-BASIC INTERVENTIONS:
+  1. **Scene safety & Air Medical FIRST:** Verify flowback well shut-in and H2S/LEL clearance with Company Man; immediately call emergency services for **Air Medical helicopter** (needs emergent flight paramedic airway/RSI).
+  2. **Immediate Airway Clearance & Positioning:** Hold manual **C-spine stabilization**, perform **modified jaw-thrust** (avoid hyperextending neck), clear blood and loose teeth aggressively using **rigid Yankauer suction**, and place patient in **spinal-aligned left lateral recumbent position** so blood drains out of the mouth rather than down the trachea.
+  3. **Oxygenation & Ventilation:** Administer **15 LPM O2 via non-rebreather mask** (or assisted BVM ventilation with jaw-thrust if respirations slow/shallow; avoid nasal airways/NPA due to severe mid-face fracture!).
+  4. **Cooling & Handover:** Move patient out of 102°F sun into air-conditioned medic trailer/ambulance, monitor GCS/pupils every 3 minutes, and deliver concise **MIST/SBAR** to flight crew.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: OSHA Oil & Gas Well Servicing & Flowback Tank Overpressurization Fatality Investigation (Permian Basin, Texas; aligned with OSHA Safety Bulletin on Atmospheric Frac/Flowback Tank Overpressurization).
+  * What Happened: Well fluids and entrained gas were routed into a standard atmospheric 500-barrel frac tank with an obstructed vent line, overpressurizing the vessel until the manway hatch violently failed and struck the flowback worker.
+  * Actual Outcome: The worker suffered fatal craniofacial and thoracic blunt trauma. OSHA cited failure to maintain unobstructed pressure-relief venting and allowing workers near unrated pressurized tanks.
