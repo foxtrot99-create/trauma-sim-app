@@ -1,0 +1,63 @@
+SCENARIO ID: nemt_57
+TITLE: Memory Care Transfer - Anticholinergic Toxicity vs. Sundowning
+TRACK: NEMT / Medical Transfer (EMR)
+DIFFICULTY: Advanced
+
+DISPATCH / INITIAL SCENE:
+You are transferring a 76-year-old male from a walk-in urgent care clinic
+back to his memory care residence after he was treated for seasonal
+allergies and mild insomnia. Ten minutes into the drive, he begins
+picking at imaginary threads in the air, mumbling incoherently, and
+trying to open the moving door.
+
+INITIAL ASSESSMENT & VITALS:
+- Level of Consciousness: Agitated, confused, visual hallucinations,
+  disoriented to person, place, and time
+- Airway: Patent, dry raspy voice, difficulty swallowing saliva
+- Breathing: 20 breaths/min, regular, clear breath sounds
+- Circulation: Radial pulse 126 bpm, regular; skin bright red/flushed,
+  hot, and completely dry (absent axillary sweat)
+- Blood Pressure: 154/90 mmHg
+- SpO2: 97% on room air
+- Temperature: 38.3°C (100.9°F)
+- Pupils: 7 mm, bilaterally dilated, minimally reactive to light
+- Blood Glucose: 5.7 mmol/L (103 mg/dL)
+
+HISTORY (SAMPLE):
+- Signs/Symptoms: Restless picking movements ("carphologia"), dry mouth,
+  flushed skin, inability to focus, suprapubic fullness.
+- Allergies: None known.
+- Medications: Donepezil, oxybutynin, amitriptyline; caregiver gave him
+  two extra-strength diphenhydramine (Benadryl) tablets 1 hour ago per
+  clinic advice.
+- Past Medical History: Alzheimer's dementia, overactive bladder,
+  neuropathic pain.
+- Last Oral Intake: Sip of water with pills 1 hour ago.
+- Events Leading Up: Cumulative anticholinergic burden (oxybutynin +
+  amitriptyline + diphenhydramine) triggered acute central and
+  peripheral anticholinergic delirium.
+
+CLINICAL TRAPS & DIFFERENTIAL DIAGNOSIS:
+- Primary Trap: Dismissing acute delirium as routine dementia progression
+  or "sundowning" and dropping him off at memory care, missing a
+  life-threatening anticholinergic toxidrome ("red as a beet, dry as a
+  bone, hot as a hare, blind as a bat, mad as a hatter").
+- Key Differentials: Acute anticholinergic toxidrome, urinary retention
+  delirium, urosepsis, acute ischemic stroke, hypoglycemia.
+
+EXPECTED EMR MANAGEMENT:
+1. Safely pull over and engage child/safety locks; use calm, low-stimulus
+   verbal redirection without physical confrontation.
+2. Perform primary survey, check blood glucose, and assess temperature,
+   pupils, mucous membranes, and skin moisture.
+3. Gather all medication bottles and clinic discharge paperwork from the
+   caregiver bag to identify overlapping anticholinergic agents.
+4. Monitor closely for hyperthermia, worsening tachycardia, or acute
+   seizures during transport.
+5. Divert to the emergency department and notify emergency services /
+   triage of suspected acute anticholinergic delirium.
+
+OUTCOME / HANDOVER:
+Patient remains agitated but safely secured during emergent ED transfer
+without seizures. Handed over to ED team with medication list detailing
+oxybutynin, amitriptyline, and recent diphenhydramine ingestion.
