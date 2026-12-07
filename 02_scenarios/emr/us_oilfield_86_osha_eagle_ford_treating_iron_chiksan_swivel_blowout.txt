@@ -1,0 +1,24 @@
+SCENARIO ID: US-IND-86
+TITLE: Eagle Ford Frac Pad - High-Pressure Treating Iron & Chiksan Blowout
+SETTING: Multi-well hydraulic fracturing pad near Cotulla, Texas (June afternoon, 103°F / 39°C, light wind; you are an industrial standby EMT-Basic stationed in a medic truck 75 yards upwind; county ALS ambulance is 25 minutes out; Air Medical helicopter dispatch available)
+RESPONDER ROLE: Industrial Standby EMT-Basic (NREMT Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 15:20 during a 9,200 PSI hydraulic fracturing stage, an eroded 3-inch Chiksan swivel joint on the ground manifold fails catastrophically because its safety restraint cable was unhooked. The whipping high-pressure iron strikes a 30-year-old frac equipment operator across the chest and left thigh before the pump crew hits the emergency shutdown. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: Residual trapped pressure in frac manifold/wellhead + flying silica/proppant dust + 103°F (39°C) extreme heat stress (must confirm Frac Treating Van Supervisor shuts down all high-pressure pumps, bleeds manifold pressure to 0 PSI, and clears red zone before approaching).
+- MECHANISM & INJURIES: High-velocity 9,200 PSI whipping steel treating iron impact to left anterior chest and proximal thigh.
+  * Hidden Pathology: **Severe left-sided tension pneumothorax**, **open comminuted left mid-shaft femur fracture with brisk hemorrhage**, and **blunt cardiac contusion**.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Responsive to voice/pain, gasping in severe chest and leg pain (GCS 13 — E3 V4 M6); RR 34/min, shallow and labored; SpO2 81% on room air; HR 144 bpm (weak thready radial); BP 78/44 mmHg; Lung sounds: **absent on left side**, hyperresonant to percussion, distended neck veins (JVD); Left thigh: bleeding open fracture with cool pale foot; Skin cold, grey, clammy despite 103°F heat.
+  * Progression: Obstructive shock from tension pneumothorax + hemorrhagic shock—if **bleeding control**, **15 LPM O2 (NRB -> gentle BVM assist)**, rigid leg splinting, and immediate **Air Medical helicopter** launch (needs urgent needle thoracostomy + blood beyond EMT-B scope) are delayed past 5 minutes, BP drops to 54/30 mmHg and patient arrests at 8:00 min.
+- CRITICAL EMT-BASIC INTERVENTIONS:
+  1. **Scene safety & Air Medical FIRST:** Confirm zero manifold pressure and pump lockout with Frac Supervisor; immediately call emergency services for **Air Medical helicopter + ALS** flagging **absent left breath sounds / tension pneumothorax**.
+  2. **Immediate XABCDE:** Control left thigh bleeding immediately with firm direct pressure/hemostatic gauze packing (or high-and-tight windlass tourniquet if bright red arterial bleeding persists); apply **15 LPM O2 via non-rebreather mask** immediately.
+  3. **Breathing & Splinting:** Monitor breath sounds and respirations closely (prepare BVM for gentle assisted ventilations if respiratory arrest occurs, avoiding excessive airway pressure); immobilize open left femur using **padded rigid/board splints** (do NOT apply traction over an open femur or tourniquet) and verify left pedal pulse.
+  4. **Shock Control & Handover:** Move inside air-conditioned medic unit, cover with clean blanket to prevent lethal-triad hypothermia, monitor vitals every 3 minutes, and deliver structured **MIST/SBAR** to arriving flight paramedic team.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: OSHA & NIOSH Oil & Gas Well Stimulation Investigation — High-Pressure Treating Iron / Chiksan Swivel Failure (Eagle Ford Shale, Texas; aligned with NIOSH-OSHA Hydraulic Fracturing Iron Safety Bulletins).
+  * What Happened: An eroded high-pressure swivel joint failed during pumping operations without properly anchored whip-check restraint cables, violently whipping heavy steel iron across the pad.
+  * Actual Outcome: The operator suffered fatal/critical thoracic and extremity blunt trauma. OSHA mandated ultrasonic wall-thickness tracking of treating iron, mandatory whip-check restraints, and strict red-zone exclusion during pressurization.
