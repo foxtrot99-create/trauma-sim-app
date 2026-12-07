@@ -1,0 +1,65 @@
+SCENARIO ID: nemt_96
+TITLE: Home Pickup - Peritoneal Dialysis Cloudy Bag & Early Peritonitis
+TRACK: NEMT / Medical Transfer (EMR)
+DIFFICULTY: Intermediate
+
+DISPATCH / INITIAL SCENE:
+You arrive at a 54-year-old female's apartment for a routine scheduled
+transfer to an outpatient nephrology clinic. At pickup, she mentions her
+morning peritoneal dialysis (PD) drain bag looked "cloudy like skim milk"
+instead of clear, and she now has diffuse belly soreness and chills.
+
+INITIAL ASSESSMENT & VITALS:
+- Level of Consciousness: Alert, oriented x4, uncomfortable, guarding
+  her lower abdomen
+- Airway: Patent, clear speech
+- Breathing: 20 breaths/min, unlabored, clear breath sounds
+- Circulation: Radial pulse 108 bpm, regular; skin warm, mildly flushed;
+  diffuse abdominal tenderness with mild rebound; PD catheter exit site
+  shows erythema and crusting
+- Blood Pressure: 116/70 mmHg (baseline 136/82 mmHg)
+- SpO2: 97% on room air
+- Temperature: 38.3°C (100.9°F)
+- Pupils: 3 mm, equal and reactive
+- Blood Glucose: 6.4 mmol/L (115 mg/dL)
+
+HISTORY (SAMPLE):
+- Signs/Symptoms: Diffuse abdominal aching, chills, mild nausea, cloudy
+  dialysate effluent bag sitting on her bathroom scale.
+- Allergies: Vancomycin (red man infusion rash—not true anaphylaxis).
+- Medications: Amlodipine, sevelamer, calcitriol, erythropoietin.
+- Past Medical History: End-stage renal disease on continuous ambulatory
+  peritoneal dialysis (CAPD), hypertension.
+- Last Oral Intake: Tea and toast 2 hours ago.
+- Events Leading Up: Accidental touch contamination during last night's
+  PD exchange introduced bacteria into the peritoneal cavity.
+
+CLINICAL TRAPS & DIFFERENTIAL DIAGNOSIS:
+- Primary Trap: Throwing away the cloudy peritoneal drain bag before
+  leaving the apartment (the hospital lab needs that exact effluent bag
+  for cell count, Gram stain, and culture) or dropping her at a routine
+  office visit instead of urgent PD unit/ED care before septic shock
+  develops.
+- Key Differentials: Peritoneal dialysis-associated peritonitis, exit-
+  site / tunnel infection, acute appendicitis, viral gastroenteritis.
+
+EXPECTED EMR MANAGEMENT:
+1. Keep the intact, sealed cloudy peritoneal drain bag and transport it
+   upright in a clean secondary biohazard/plastic bag alongside the
+   patient for immediate laboratory analysis.
+2. Do NOT disconnect, flush, or manipulate the peritoneal dialysis
+   catheter transfer set; ensure the catheter is securely taped to the
+   abdomen to prevent traction.
+3. Position patient comfortably in semi-Fowler's with knees slightly
+   flexed to reduce abdominal wall tension and monitor vitals for early
+   sepsis progression.
+4. Contact the renal/peritoneal dialysis clinic nurse or divert directly
+   to the emergency department per regional renal protocol so rapid
+   intraperitoneal antibiotics can be started.
+5. Relay full SBAR report noting fever 38.3°C (100.9°F), diffuse
+   abdominal tenderness, and preserved cloudy PD effluent bag.
+
+OUTCOME / HANDOVER:
+Patient arrives at ED triage / acute renal unit with stable airway, BP
+114/68 mmHg, and HR 106 bpm, accompanied by her intact cloudy drain bag.
+Handed over with SBAR detailing CAPD history, fever, and abdominal pain.
