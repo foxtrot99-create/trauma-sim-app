@@ -1,0 +1,24 @@
+SCENARIO ID: US-IND-65
+TITLE: Florida Chemical Synthesis Plant - Runaway Reactor Explosion & Debris
+SETTING: Specialty chemical manufacturing facility in Jacksonville, Florida (December afternoon, 68°F / 20°C, sunny; you are an industrial standby EMT-Basic contracted for plant maintenance turnaround; Jacksonville Fire & Rescue ALS/HazMat is 6 minutes out; Level 1 trauma center is 15 minutes away)
+RESPONDER ROLE: Industrial Standby EMT-Basic (NREMT Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 13:33, a 2,500-gallon batch chemical reactor producing gasoline octane additive (MCMT) suffers a cooling-water loss and runaway exothermic reaction, detonating with a force that shatters concrete walls and hurls heavy steel reactor fragments across the industrial park. A 37-year-old process operator stumbles out of the smoke holding his right abdomen where a jagged steel fragment pierced his FR jacket. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: Toxic organometallic / chemical smoke plume + secondary solvent drum fires + unstable collapsed concrete/steel structures (must stage upwind at cold zone triage point, wear chemical/N95 PPE, perform rapid dry/wet decontamination as appropriate without dislodging impaled object, and confirm Fire/HazMat response).
+- MECHANISM & INJURIES: High-pressure runaway reactor detonation causing flying metal shrapnel impalement and primary blast overpressure.
+  * Hidden Pathology: **Impaled steel fragment in right upper/lower quadrant of abdomen** with suspected liver/mesenteric hemorrhage, **blast tympanic membrane rupture**, and **closed left radius/ulna fracture**.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Alert, pale, anxious, grimacing in severe abdominal pain (GCS 14 — E4 V4 M6); RR 28/min, shallow; SpO2 90% on room air; HR 138 bpm (weak radial); BP 84/50 mmHg; Abdomen: 10 cm jagged steel shard protruding 6 cm from right abdomen with dark blood oozing around base (DO NOT remove impaled object!); Left forearm: swollen, deformed, intact radial pulse; Skin pale, cold, clammy.
+  * Progression: Intra-abdominal hemorrhagic shock—if **stabilization of impaled object in place**, **high-flow O2 (15 LPM NRB)**, supine/knees-flexed shock positioning, and rapid **ALS / Level 1 Trauma** transfer are delayed past 6 minutes, BP drops to 60/34 mmHg and patient becomes unresponsive by 9:00 min.
+- CRITICAL EMT-BASIC INTERVENTIONS:
+  1. **Scene safety & upwind staging FIRST:** Stage strictly upwind out of chemical smoke plume; don PPE/double gloves/eye shield, verify JFRD ALS/HazMat dispatch, and move patient cleanly to safe cold-zone stretcher.
+  2. **Impaled Abdominal Object Stabilization:** Cut FR jacket/shirt carefully around the protruding steel shard—**NEVER pull, twist, or remove the impaled object**; pack bulky sterile trauma dressings tightly around the base of the object and tape firmly to prevent movement during transport.
+  3. **Airway, Breathing & Shock Care:** Place patient supine with knees slightly flexed (unless dyspnea requires slight head elevation), apply **15 LPM O2 via non-rebreather mask** immediately, keep strictly NPO for emergency laparotomy, and cover with warm blankets.
+  4. **Splinting & Handover:** Immobilize left forearm with padded splint (checking radial pulse before and after), communicate clearly face-to-face due to blast ear trauma, and deliver structured **MIST/SBAR** to arriving JFRD ALS crew.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: CSB Investigation — T2 Laboratories Inc. Runaway Reaction Explosion and Fire (Jacksonville, Florida; December 19, 2007).
+  * What Happened: During a batch production of methylcyclopentadienyl manganese tricarbonyl (MCMT), a blockage in the reactor's cooling water system prevented heat removal, triggering an uncontrollable runaway exothermic reaction that ruptured the reactor vessel with the force of 1,400 pounds of TNT.
+  * Actual Outcome: Four workers were killed and 32 people (including 4 employees and 28 nearby business workers) were injured. The CSB highlighted reactive chemical hazard evaluation and redundant backup cooling systems.
