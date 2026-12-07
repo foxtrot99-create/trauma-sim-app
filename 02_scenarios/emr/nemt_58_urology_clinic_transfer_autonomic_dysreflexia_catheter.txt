@@ -1,0 +1,63 @@
+SCENARIO ID: nemt_58
+TITLE: Urology Transfer - Autonomic Dysreflexia from Kinked Catheter
+TRACK: NEMT / Medical Transfer (EMR)
+DIFFICULTY: Intermediate
+
+DISPATCH / INITIAL SCENE:
+You are transferring a 38-year-old male with a C6 spinal cord injury
+home from a urology clinic after a routine suprapubic catheter change.
+Midway through the drive, he complains of a sudden, pounding headache,
+blurred vision, and nasal congestion, while sweating heavily above his
+collarbone.
+
+INITIAL ASSESSMENT & VITALS:
+- Level of Consciousness: Alert, anxious, severe throbbing headache
+- Airway: Patent, nasal stuffiness
+- Breathing: 20 breaths/min, unlabored, clear bilaterally
+- Circulation: Radial pulse 48 bpm, strong and regular (reflex
+  bradycardia); flushed, profusely sweating face and neck; pale, cool,
+  gooseflesh skin below the chest
+- Blood Pressure: 214/122 mmHg (baseline systolic is typically 95 mmHg)
+- SpO2: 98% on room air
+- Temperature: 36.5°C (97.7°F)
+- Pupils: 4 mm, equal and reactive
+- Blood Glucose: 5.3 mmol/L (95 mg/dL)
+
+HISTORY (SAMPLE):
+- Signs/Symptoms: Pounding occipital headache, visual spots, flushing
+  and sweating above injury level, severe anxiety.
+- Allergies: Latex.
+- Medications: Baclofen, tamsulosin, vitamin D.
+- Past Medical History: Complete C6 quadriplegia (2019 motor vehicle
+  collision), neurogenic bladder with suprapubic catheter.
+- Last Oral Intake: Bottle of water 1 hour ago.
+- Events Leading Up: Suprapubic catheter replaced 40 minutes ago; leg
+  bag tubing became kinked underneath his wheelchair cushion during
+  loading.
+
+CLINICAL TRAPS & DIFFERENTIAL DIAGNOSIS:
+- Primary Trap: Laying the patient flat for comfort or ignoring a blood
+  pressure of 214/122 mmHg while failing to inspect the urinary drainage
+  tubing—risking fatal hypertensive hemorrhagic stroke.
+- Key Differentials: Autonomic dysreflexia (AD), primary hypertensive
+  crisis, subarachnoid hemorrhage, acute sepsis.
+
+EXPECTED EMR MANAGEMENT:
+1. Pull over immediately and keep the patient sitting bolt upright (90
+   degrees) with legs lowered if possible to promote orthostatic blood
+   pressure reduction; NEVER lay supine.
+2. Loosen any tight clothing, abdominal binders, wheelchair straps, or
+   compression stockings immediately.
+3. Inspect the suprapubic catheter and drainage tubing from insertion
+   site to collection bag; unkink the folded tubing and lower the bag
+   below bladder level to restore urine flow.
+4. Recheck blood pressure every 2–3 minutes as the bladder drains to
+   confirm safe pressure drop; watch for rebound hypotension.
+5. Contact emergency services / divert to the emergency department for
+   urgent physician evaluation given severe hypertensive spike and
+   potential catheter trauma/obstruction.
+
+OUTCOME / HANDOVER:
+Within 5 minutes of unkinking the tubing, 450 mL of urine drains into
+the bag and blood pressure decreases to 146/86 mmHg with headache
+subsiding. Transported to ED for evaluation with full SBAR report.
