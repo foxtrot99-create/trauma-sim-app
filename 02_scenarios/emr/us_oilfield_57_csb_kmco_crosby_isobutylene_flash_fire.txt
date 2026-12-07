@@ -1,0 +1,24 @@
+SCENARIO ID: US-IND-57
+TITLE: Texas Chemical Plant - Isobutylene Y-Strainer Leak & Flash Fire
+SETTING: Specialty chemical toll-manufacturing facility in Crosby, Texas (April morning, 74°F / 23°C, light southeast wind; you are an industrial standby EMT-Basic stationed at the plant gatehouse; Harris County ALS ambulance and Air Medical dispatch are 9 minutes out; Houston burn center is 28 minutes away)
+RESPONDER ROLE: Industrial Standby EMT-Basic (NREMT Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 10:40, a pressurized liquid isobutylene line ruptures at a cast-iron Y-strainer outside the reactor building, releasing a dense white vapor cloud that ignites seconds later in a roaring flash fire and tank explosion. Two operators sprint out of the unit perimeter—one collapses on the asphalt road with smoking FR coveralls and severe burns across his face, chest, and arms. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: Secondary pressurized **isobutylene** vapor releases + boiling liquid expanding vapor explosion (BLEVE) threat from adjacent chemical storage tanks + toxic smoke plume (must stage upwind at cold zone gate, confirm Plant Fire Brigade water-curtain cooling and unit evacuation before approaching casualty, and prepare for rapid retreat if tank pressure relief valves whistle).
+- MECHANISM & INJURIES: Liquefied flammable gas flash fire engulfing worker during emergency valve isolation attempt.
+  * Hidden Pathology: **Deep partial- and full-thickness thermal burns (~45% TBSA)** involving face, neck, anterior/posterior trunk, and both upper extremities, **severe supraglottic inhalation burn** with rapidly progressing laryngeal edema, and circumferential full-thickness burns to the left forearm/hand.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Alert, agitated, thrashing in severe pain (GCS 14 — E4 V4 M6); **high-pitched inspiratory stridor**, hoarse barking cough, soot in mouth/nose; RR 32/min, using accessory neck muscles; SpO2 86% on room air; HR 144 bpm; BP 96/58 mmHg; Left hand: cold, pale, tight leathery circumferential forearm burn with absent radial pulse; Temp 36.1°C (97.0°F).
+  * Progression: Acute airway closure from thermal edema + burn shock + hypothermia—if **15 LPM O2 (NRB)**, upright airway positioning, removal of smoldering clothing/jewelry, and immediate **Air Medical / ALS rapid-sequence intubation (RSI)** request are delayed past 5 minutes, stridor progresses to complete airway obstruction by 7:30 min.
+- CRITICAL EMT-BASIC INTERVENTIONS:
+  1. **Scene safety & upwind staging FIRST:** Hold at cold zone perimeter until Fire Brigade clears toxic/flammable vapor hazard; request immediate **Air Medical helicopter + ALS** emphasizing **imminent thermal airway occlusion**.
+  2. **Airway Priority:** Keep patient sitting upright (semi-Fowler's), apply **15 LPM O2 via non-rebreather mask** immediately, keep suction powered on for carbonaceous secretions, and prepare BVM for potential airway collapse prior to ALS intubation.
+  3. **Stop Burning & Prevent Hypothermia:** Remove all smoldering non-adherent clothing, belt, watch, and rings (especially on left wrist/fingers); cover burns with **clean, dry sterile burn sheets** (NEVER apply wet dressings, cold water, or ice over 45% TBSA burns) and wrap in dry thermal blankets.
+  4. **Circulation & Handover:** Elevate burned left arm slightly while documenting absent radial pulse (needs emergent ED escharotomy), monitor vitals every 3 minutes, and deliver structured **MIST/SBAR** to arriving flight/ALS crew.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: CSB Investigation — KMCO LLC Fatal Explosion and Fire (Crosby, Texas; April 2, 2019).
+  * What Happened: A brittle cast-iron Y-strainer on a pressurized liquid isobutylene piping system fractured, releasing a massive flammable vapor cloud that ignited when workers entered the area attempting to isolate the leak instead of evacuating.
+  * Actual Outcome: One operator was killed and two others were critically burned. The CSB recommended replacing brittle cast-iron components in hazardous service and implementing remote-operated emergency isolation valves.
