@@ -1,0 +1,66 @@
+SCENARIO ID: EMR-EVENT-86
+TITLE: Summer Amphitheatre Rock Concert - Pit Barrier Collapse (MCI)
+SETTING: Outdoor concert stage front barrier corridor (August night,
+21:45, 20°C (68°F), loud bass music and flashing stage lights; you are
+the solo event standby EMR/EMT in the pit medical alcove with triage
+tags, trauma bag, O2, suction, chest seals, splints, AED, and blankets;
+first ALS ambulance is 11 minutes away, second is 16 minutes away)
+RESPONDER ROLE: Solo Event Standby Emergency Medical Responder / EMT
+
+DISPATCH / INITIAL SCENE ALERT:
+At 21:45, a surge during the headliner's encore bends a section of steel
+crowd barricade onto three fans in the front pit. Venue security pulls
+three patients into your barrier alcove: (1) a 24-year-old male reeking
+of alcohol with a minor forehead scrape shouting, "I'm fine, get away
+from me, I'm going back to the show!"; (2) a 22-year-old female sitting
+against the wall gasping for air and clutching her left ribs; and (3) a
+28-year-old male limping with a sprained right ankle. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS & SAFETY: **BARRIER SURGE & MCI TRIAGE TRAP:** Have
+  venue security reinforce the bent barricade and stop the show if the
+  crowd surge continues; initiate MCI triage and request **multiple
+  emergency services ALS/BLS units**.
+- MECHANISM & INJURIES: **3-Patient Pit Crush MCI with Unconditional
+  Alcohol-Fueled Refusal Trap:**
+  * **Patient 1 (24M — Refusal Trap):** Intoxicated but alert, oriented
+    to person/place (GCS 15), superficial 2 cm brow abrasion (no active
+    bleeding). **No matter what the EMR/EMT says or does, he adamantly
+    refuses assessment, waves off vitals, and walks away with friends.**
+    *(TRAP: Getting bogged down arguing with Patient 1 delays urgent care
+    for Patient 2's developing tension pneumothorax!)*
+  * **Patient 2 (22F — RED Immediate Priority):** Left lateral rib
+    fractures from steel rail crush causing a **progressive left
+    pneumothorax** (absent left breath sounds, falling SpO2, rising HR).
+  * **Patient 3 (28M — GREEN Delayed/Minor):** Isolated right ankle
+    inversion sprain, normal vitals, cooperative.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED):
+  * **Patient 1 (24M):** Walks steadily, refuses care repeatedly ("Don't
+    touch me, I'm leaving"), no major bleeding; exits alcove.
+  * **Patient 2 (22F) 0:00–3:00 min:** Alert, anxious, severe dyspnea
+    (GCS 15); Airway patent; RR 32/min; **SpO2 87% on room air**; HR 136
+    bpm; BP 100/64 mmHg; Chest: bruising over left lateral ribs 4–6,
+    **absent breath sounds on left side**, hyperresonance, trachea midline
+    initially; Skin pale, diaphoretic.
+  * **Patient 3 (28M):** GCS 15, RR 16/min, SpO2 98%, HR 84 bpm.
+- CRITICAL EMR / EMT INTERVENTIONS:
+  1. **Scene safety, MCI triage & multi-unit ALS call:** Ensure security
+     controls barrier; declare MCI, call **emergency services** for 2+
+     ambulances, and triage rapidly (Patient 2 RED; Patient 3 GREEN;
+     Patient 1 GREEN/refusal).
+  2. **Offer care once to Patient 1, then pivot immediately to Patient 2:**
+     Calmly offer assessment to Patient 1; when he refuses unconditionally
+     with no apparent life threat, **do NOT physically detain him or
+     abandon Patient 2**—notify security, document refusal, and treat
+     Patient 2 immediately.
+  3. **Treat Patient 2 & coordinate ALS handover:** Place Patient 2 in
+     semi-Fowler's position, apply **high-flow O2 15 L/min via NRB**,
+     watch closely for **tension pneumothorax** (JVD, tracheal deviation,
+     hypotension), splinting/ice Patient 3's ankle as time allows, and
+     deliver **ATMIST/SBAR handover**.
+- REAL-WORLD CLINICAL CONNECTION (FOR DEBRIEF ONLY):
+  * In concert pit MCIs, intoxicated walking-wounded fans frequently
+    refuse care; recognizing when a patient has baseline capacity and no
+    immediate life threat prevents wasting critical minutes needed for
+    hidden thoracic trauma.
+
