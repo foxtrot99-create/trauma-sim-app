@@ -1,0 +1,24 @@
+SCENARIO ID: US-IND-68
+TITLE: Texas Gulf Coast Olefins Plant - Forklift Valve Shear & Propylene Fire
+SETTING: Large petrochemical complex in Point Comfort, Texas (October afternoon, 83°F / 28°C, coastal breeze; you are an industrial standby EMT-Basic stationed at the plant medical clinic; plant fire brigade and county ALS/Air Medical dispatch are 8 minutes out; regional burn center is 35 minutes by air)
+RESPONDER ROLE: Industrial Standby EMT-Basic (NREMT Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 15:15 in the Olefins II unit, a forklift towing a trailer snags and shears off a small-bore drain valve on a pressurized liquid propylene line, releasing a rapidly expanding white vapor cloud that ignites in a violent flash fire and series of explosions. Several operators sprint out of the unit perimeter with severe radiant thermal burns. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: Active pressurized liquefied propylene jet fire + potential BLEVE of overhead fractionation drums + toxic combustion smoke (must stage far upwind at designated cold zone triage rally point, confirm Emergency Shutdown and firewater deluge before treating casualties, and request Air Medical immediately).
+- MECHANISM & INJURIES: Liquefied flammable gas flash fire engulfing worker fleeing on foot.
+  * Focus Patient (41-year-old process operator): **Full-thickness and deep partial-thickness thermal burns (~36% TBSA)** over posterior neck, back, buttocks, and both legs, plus **acute inhalation airway burn** (hoarse voice, soot in nares/oropharynx, dry cough).
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Alert, agitated, in severe pain (GCS 14 — E4 V4 M6); **raspy hoarse voice with early inspiratory stridor**; RR 28/min; SpO2 88% on room air; HR 138 bpm; BP 102/64 mmHg; Skin: charred/blistered burns across back, posterior thighs, and calves; Temp 36.2°C (97.2°F).
+  * Progression: Rapid **supraglottic laryngeal edema** + burn fluid-shift shock—if **15 LPM O2 (NRB)**, upright/lateral airway positioning, dry sterile burn sheets, and urgent **Air Medical / ALS rapid-sequence intubation (RSI)** request are delayed past 5 minutes, stridor progresses to complete airway occlusion by 8:00 min.
+- CRITICAL EMT-BASIC INTERVENTIONS:
+  1. **Scene safety & Air Medical FIRST:** Stage strictly upwind outside BLEVE blast zone; confirm Fire Brigade isolation and immediately request **Air Medical helicopter + ALS** emphasizing **imminent thermal airway obstruction**.
+  2. **Airway Priority:** Keep patient sitting upright or supported leaning forward (avoiding supine pressure on burned back), apply **15 LPM O2 via non-rebreather mask** immediately, and keep rigid suction ready for carbonaceous secretions.
+  3. **Stop Burning & Prevent Hypothermia:** Cut away smoldering FR coveralls and remove boots/belt/rings (do NOT pull off fabric adhered to burned skin); cover all burns with **clean, dry sterile burn sheets** (NEVER apply wet dressings, cold water, or ice over 36% TBSA) and layer dry blankets over top.
+  4. **Monitoring & Handover:** Obtain serial vitals every 3 minutes, protect burned legs during stretcher loading, and give structured **MIST/SBAR** to arriving flight/ALS crew.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: CSB Investigation — Formosa Plastics Olefins II Fire and Explosions (Point Comfort, Texas; October 6, 2005).
+  * What Happened: A trailer towed by a forklift snagged an unprotected small-bore drain valve on a liquid propylene piping system, pulling the valve out and releasing a massive flammable vapor cloud that ignited and burned for five days.
+  * Actual Outcome: Sixteen workers were injured (one seriously burned) and nearby residents were evacuated. The CSB recommended physical crash protection barriers around vulnerable small-bore hydrocarbon piping and fail-safe emergency isolation valves.
