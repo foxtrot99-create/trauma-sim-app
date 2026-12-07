@@ -1,0 +1,63 @@
+SCENARIO ID: nemt_66
+TITLE: Cardiology Discharge - Pericardial Tamponade vs. Post-Procedure Pain
+TRACK: NEMT / Medical Transfer (EMR)
+DIFFICULTY: Advanced
+
+DISPATCH / INITIAL SCENE:
+You are transferring a 61-year-old male home from a cardiac center 4 hours
+after an atrial fibrillation catheter ablation. Twenty minutes into the
+drive, he becomes suddenly pale, dizzy, and breathless, complaining of
+sharp chest pressure that eases slightly when he leans forward.
+
+INITIAL ASSESSMENT & VITALS:
+- Level of Consciousness: Alert but anxious, restless, lightheaded
+- Airway: Patent, speaking in short 3-to-4-word phrases
+- Breathing: 26 breaths/min, labored, clear breath sounds bilaterally
+- Circulation: Radial pulse 136 bpm, weak and thready; pronounced jugular
+  venous distension (JVD) at 45 degrees; muffled heart sounds
+- Blood Pressure: 84/62 mmHg (narrow pulse pressure; radial pulse fades
+  noticeably on inspiration / pulsus paradoxus)
+- SpO2: 91% on room air
+- Temperature: 36.4°C (97.5°F)
+- Pupils: 4 mm, equal and reactive
+- Blood Glucose: 5.8 mmol/L (104 mg/dL)
+
+HISTORY (SAMPLE):
+- Signs/Symptoms: Sudden presyncope, air hunger, sharp retrosternal
+  pressure radiating to left trapezius ridge, cold sweat.
+- Allergies: None known.
+- Medications: Rivaroxaban, metoprolol, atorvastatin; received IV heparin
+  during ablation 4 hours ago.
+- Past Medical History: Paroxysmal atrial fibrillation, hypertension.
+- Last Oral Intake: Ginger ale and crackers in recovery 1 hour ago.
+- Events Leading Up: Delayed myocardial perforation from catheter
+  ablation causing rapid blood accumulation in the pericardial sac.
+
+CLINICAL TRAPS & DIFFERENTIAL DIAGNOSIS:
+- Primary Trap: Assuming symptoms are benign post-ablation pericarditis
+  or anxiety—or laying the patient completely flat—missing obstructive
+  shock from cardiac tamponade (Beck's triad: hypotension, JVD, muffled
+  heart sounds).
+- Key Differentials: Acute pericardial tamponade, acute pulmonary
+  embolism, tension pneumothorax, acute myocardial infarction, acute
+  post-ablation pericarditis.
+
+EXPECTED EMR MANAGEMENT:
+1. Pull over immediately; place patient in a semi-Fowler's position of
+   comfort (45 degrees) rather than flat supine to ease dyspnea while
+   monitoring blood pressure closely.
+2. Administer high-flow oxygen at 15 L/min via non-rebreather mask to
+   maintain SpO2 >= 94%.
+3. Obtain serial vitals every 3 minutes and document Beck's triad (JVD,
+   narrowing pulse pressure, hypotension) and clear lung sounds.
+4. Keep patient strictly NPO and prepare defibrillator/AED pads nearby
+   in case of sudden PEA arrest.
+5. Upgrade to emergent red-lights transport to the nearest hospital with
+   interventional cardiology/pericardiocentesis capability and request
+   ALS intercept via emergency services.
+
+OUTCOME / HANDOVER:
+SpO2 improves to 95% on 15 L/min oxygen while BP drops further to 78/58
+mmHg with persistent JVD upon ED arrival. Handed over directly to
+resuscitation bay with SBAR noting recent AF ablation, anticoagulation,
+and Beck's triad.
