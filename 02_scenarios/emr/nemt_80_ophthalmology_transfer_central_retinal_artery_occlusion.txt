@@ -1,0 +1,67 @@
+SCENARIO ID: nemt_80
+TITLE: Clinic Transfer - Central Retinal Artery Occlusion vs. Eye Fatigue
+TRACK: NEMT / Medical Transfer (EMR)
+DIFFICULTY: Intermediate
+
+DISPATCH / INITIAL SCENE:
+You are transferring a 69-year-old male home from a routine diabetes
+checkup. Ten minutes into the drive, he calmly states, "My left eye
+just went completely dark like someone pulled a black curtain down,"
+denying any eye pain, headache, or weakness.
+
+INITIAL ASSESSMENT & VITALS:
+- Level of Consciousness: Alert, oriented x4, calm but concerned
+- Airway: Patent, clear fluent speech
+- Breathing: 18 breaths/min, unlabored, clear breath sounds
+- Circulation: Radial pulse 84 bpm, regular; faint carotid bruit on left
+  neck; skin warm and dry
+- Blood Pressure: 166/92 mmHg
+- SpO2: 97% on room air
+- Temperature: 36.7°C (98.1°F)
+- Pupils: Left pupil sluggishly reactive to direct light with relative
+  afferent pupillary defect (constricts when light shines in right eye,
+  dilates when swung to left eye); right pupil 3 mm and brisk
+- Blood Glucose: 7.8 mmol/L (140 mg/dL)
+
+HISTORY (SAMPLE):
+- Signs/Symptoms: Sudden, completely painless monocular vision loss in
+  left eye (counting fingers/light perception only); no pain, no halos,
+  no focal limb weakness.
+- Allergies: None known.
+- Medications: Atorvastatin, metformin, ramipril, clopidogrel.
+- Past Medical History: Carotid artery stenosis, type 2 diabetes,
+  hypertension, hyperlipidemia.
+- Last Oral Intake: Lunch 2 hours ago.
+- Events Leading Up: Thromboembolism from carotid plaque occluded the
+  central retinal artery—an ocular stroke equivalent with a narrow
+  90-to-120-minute retinal salvage window.
+
+CLINICAL TRAPS & DIFFERENTIAL DIAGNOSIS:
+- Primary Trap: Being fooled by the patient's calm demeanor and complete
+  absence of pain or arm/face droop, and continuing home rather than
+  treating sudden painless vision loss as a time-critical stroke alert.
+- Key Differentials: Central retinal artery occlusion (CRAO / retinal
+  stroke), retinal detachment, vitreous hemorrhage, amaurosis fugax
+  (ocular TIA), giant cell arteritis.
+
+EXPECTED EMR MANAGEMENT:
+1. Record the exact minute vision loss occurred ("Last Known Well" time)
+   and perform a full FAST/BE-FAST neurological stroke screen (Balance,
+   Eyes, Face, Arms, Speech, Time).
+2. Position patient supine or low semi-Fowler's (flat positioning may
+   help maintain retinal arterial perfusion pressure) and administer
+   oxygen only if SpO2 < 94%.
+3. Do NOT rub, press on, or massage the eyeball unless specifically
+   directed by an ophthalmologist/stroke physician, and do NOT give
+   aspirin prior to stroke imaging.
+4. Check blood glucose and blood pressure without aggressively lowering
+   blood pressure.
+5. Upgrade immediately to emergent transport to a designated stroke
+   center with ophthalmology coverage and notify emergency services of a
+   suspected acute retinal stroke (CRAO).
+
+OUTCOME / HANDOVER:
+Patient arrives at stroke center ED within 20 minutes of vision loss
+onset with intact airway and stable hemodynamics. Handed over directly
+to stroke team with SBAR documenting exact onset time, painless left
+monocular blindness, afferent pupillary defect, and carotid stenosis.
