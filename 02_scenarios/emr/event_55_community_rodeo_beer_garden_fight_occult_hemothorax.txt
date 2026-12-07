@@ -1,0 +1,50 @@
+SCENARIO ID: EMR-EVENT-55
+TITLE: Pro Rodeo Beer Gardens - Post-Altercation Rib Pain & Dyspnea
+SETTING: Outdoor rodeo grounds fenced beer garden, Ponoka, AB (June
+night, 23:10, 14°C (57°F), dim string lighting; loud music; you are the
+solo standby EMR summoned by security with trauma bag, O2, suction,
+stethoscope, SpO2, BP cuff, chest seals, and AED; ALS ambulance is 10
+minutes away)
+RESPONDER ROLE: Solo Event Standby Emergency Medical Responder (Alberta EMR Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 23:10, rodeo security escorts a 31-year-old male out of the beer
+gardens to your medical trailer after a brief fistfight. Security says
+"He just got knocked down and had the wind knocked out of him, he's a
+bit drunk." The patient sits on your cot holding his right lower ribs,
+grimacing with every shallow breath. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS & SAFETY: **AGGRESSIVE BYSTANDERS & ALCOHOL BIAS:**
+  Ensure security keeps the other fight participants separated outside
+  the medical area; guard against diagnostic anchoring on alcohol
+  intoxication; don gloves and eye protection.
+- MECHANISM & INJURIES: Blunt force kicks to the right lateral chest
+  wall after falling to the ground.
+  * Hidden Pathology: Right 6th–8th rib fractures causing an **occult
+    traumatic hemothorax / pulmonary contusion** (dullness to
+    percussion and absent/diminished breath sounds at right lung base,
+    progressive hypoxia, and hemorrhagic tachycardia).
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED):
+  * 0:00–3:00 min: Alert, smells of alcohol, oriented x4 (GCS 15),
+    splinting right chest; Airway patent; RR 26/min (shallow); SpO2 91%
+    on room air; HR 122 bpm; BP 108/68 mmHg; Chest exam: crepitus and
+    tenderness over right lateral ribs 6–8, **markedly decreased breath
+    sounds in right lower lung field**, trachea midline; Skin cool, pale.
+  * Progression: Over 6 minutes, internal pleural bleeding worsens;
+    SpO2 drops to 86% and BP falls to 90/58 mmHg as shock progresses.
+- CRITICAL ALBERTA EMR INTERVENTIONS:
+  1. **Scene security & bias-free trauma survey:** Confirm security
+     controls the area; perform full XABCDE trauma assessment and
+     expose/inspect and auscultate the chest thoroughly.
+  2. **Oxygenation & shock support:** Apply high-flow O2 15 L/min via
+     NRB (do NOT circumferentially wrap/bind ribs, which restricts
+     ventilation); place in position of comfort (semi-Fowler's or
+     injured-side slightly down if tolerated); keep warm.
+  3. **Urgent ALS transport & handover:** Call **emergency services ALS**
+     for rapid trauma transport (needs chest tube/blood); monitor vitals
+     every 3–5 min and deliver **ATMIST/SBAR handover**.
+- REAL-WORLD CLINICAL CONNECTION (FOR DEBRIEF ONLY):
+  * Blunt lower rib fractures in intoxicated patients are frequently
+    underestimated at event standbys, yet can lacerate intercostal
+    vessels and cause life-threatening hemothorax.
