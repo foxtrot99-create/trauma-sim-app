@@ -1,0 +1,71 @@
+SCENARIO ID: nemt_99
+TITLE: Eye Surgery Discharge - Dislodged Fox Shield & Corneal Protection
+TRACK: NEMT / Medical Transfer (EMR)
+DIFFICULTY: Basic
+
+DISPATCH / INITIAL SCENE:
+You are transferring a 75-year-old female home from an outpatient surgical
+center 45 minutes after right-eye cataract extraction and intraocular
+lens implantation. During the drive, she dozes off, accidentally knocks
+her rigid plastic eye shield loose against the pillow, and reaches up to
+rub her itchy right eye.
+
+INITIAL ASSESSMENT & VITALS:
+- Level of Consciousness: Alert, oriented x4, anxious after realizing
+  her eye shield fell off
+- Airway: Patent, clear fluent speech
+- Breathing: 16 breaths/min, unlabored, clear breath sounds
+- Circulation: Radial pulse 78 bpm, regular; skin warm and dry; right
+  eyelid mildly red with slight watery tearing, NO blood or dark iris
+  protrusion visible, pupil round
+- Blood Pressure: 136/78 mmHg
+- SpO2: 98% on room air
+- Temperature: 36.6°C (97.9°F)
+- Pupils: Left pupil 3 mm reactive; right pupil pharmacologically
+  dilated from surgery (expected)
+- Blood Glucose: 5.7 mmol/L (103 mg/dL)
+
+HISTORY (SAMPLE):
+- Signs/Symptoms: Mild scratchy foreign-body sensation in right eye
+  (typical post-cataract); denies sudden severe throbbing eye pain,
+  nausea, or loss of light perception.
+- Allergies: None known.
+- Medications: Prescribed moxifloxacin and prednisolone eye drops (in
+  discharge bag), atorvastatin.
+- Past Medical History: Age-related cataracts, hyperlipidemia.
+- Last Oral Intake: Juice and crackers in recovery 30 minutes ago.
+- Events Leading Up: Post-sedation drowsiness led to inadvertent eye
+  shield displacement and brief digital contact near a fresh corneal
+  incision.
+
+CLINICAL TRAPS & DIFFERENTIAL DIAGNOSIS:
+- Primary Trap: Pressing a gauze pad tightly against the eyeball (raises
+  intraocular pressure and can rupture a sutureless corneal incision/
+  extrude the new lens), instilling eye drops yourself without checking
+  with the surgical clinic, or ignoring severe pain/teardrop pupil if
+  globe rupture occurred.
+- Key Differentials: Uncomplicated post-op corneal irritation with shield
+  displacement vs. traumatic wound dehiscence / shallow anterior chamber /
+  hyphema (would present with severe pain, gush of fluid, blood, or
+  peaked pupil).
+
+EXPECTED EMR MANAGEMENT:
+1. Pull over safely; instruct the patient gently NOT to rub, squeeze, or
+   touch her right eye and keep her head elevated at 30–45 degrees.
+2. Inspect the eye gently under normal cabin light without touching the
+   eyelids or pressing on the globe—confirm absence of frank blood,
+   gushing fluid, or distorted/peaked pupil.
+3. Reposition the rigid perforated plastic Fox eye shield cleanly over
+   the bony orbital rim (resting on forehead and cheekbone, NEVER
+   touching the eyelid) and secure with hypoallergenic paper tape.
+4. Contact the outpatient eye surgery center nurse to report the brief
+   rubbing episode and confirm whether the surgeon wants a quick slit-
+   lamp check or is comfortable proceeding home.
+5. Complete safe dropoff with family/caregiver and remind them of strict
+   shield and no-bending/no-rubbing precautions.
+
+OUTCOME / HANDOVER:
+Eye surgery nurse confirms no red-flag symptoms and clears home dropoff;
+rigid shield is securely taped over the bony orbit with zero pressure on
+the globe. Patient handed over safely to her husband at home with full
+discharge review.
