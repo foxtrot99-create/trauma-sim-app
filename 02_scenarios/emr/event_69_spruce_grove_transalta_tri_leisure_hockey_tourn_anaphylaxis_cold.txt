@@ -1,0 +1,53 @@
+SCENARIO ID: EMR-EVENT-69
+TITLE: Spruce Grove Tri-Leisure Arena - Youth Skater Hives & Wheezing
+SETTING: TransAlta Tri-Leisure Centre NHL-size ice rink, Spruce Grove,
+AB (November Saturday, 13:40, 6°C (43°F) rinkside, -14°C (7°F) outside;
+you are the solo standby EMR stationed at the Zamboni gate with trauma
+bag, O2, suction, epinephrine auto-injectors, salbutamol MDI/spacer, BP
+cuff, AED, and blankets; ALS ambulance is 7 minutes away)
+RESPONDER ROLE: Solo Event Standby Emergency Medical Responder (Alberta EMR Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 13:40 during a minor hockey tournament at the Tri-Leisure Centre in
+Spruce Grove, the referee blows play dead as a 14-year-old female player
+skates frantically to the bench, rips off her helmet, and gasps that she
+can't breathe. Her coach waves you onto the bench, saying, "She didn't
+eat anything—she just skated hard and now her face is swelling up!"
+What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS & SAFETY: **ICE SURFACE & HOCKEY GEAR OBSTRUCTION:**
+  Ensure play is halted and bench gate is clear; rapidly remove helmet,
+  neck guard, and chest protector to expose neck/chest and assess airway
+  and breathing; assign rink staff to meet EMS at south ambulance bay.
+- MECHANISM & INJURIES: **Cold-Induced Anaphylaxis (Cold Urticaria
+  Anaphylaxis)** triggered by intense exertion in cold arena air and
+  sweat evaporation—**DIFFERENTIAL TRAP:** no food or bee sting trigger,
+  leading bystanders to dismiss it as exercise-induced asthma!
+  * Hidden Pathology: True systemic **anaphylactic shock** (diffuse
+    raised hives across neck/chest, periorbital/lip angioedema, tight
+    expiratory wheezing, hoarse voice, and hypotension).
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED):
+  * 0:00–3:00 min: Alert, panicked, speaking in broken words (GCS 15);
+    Airway: swollen lips, raspy voice, tight wheezes bilaterally; RR
+    30/min; SpO2 90% on room air; HR 140 bpm (weak); BP 88/52 mmHg;
+    Skin: prominent blotchy urticaria (hives) on face, neck, and upper
+    chest; Temp 36.2°C (97.2°F).
+  * Progression: Without immediate **IM epinephrine**, stridor develops
+    and BP falls to 72/40 mmHg within 5 minutes.
+- CRITICAL ALBERTA EMR INTERVENTIONS:
+  1. **Gear removal, warm environment & immediate ALS:** Remove helmet/
+     shoulder pads, move into warm first aid room/heated hallway away
+     from cold rink air, and call **emergency services ALS**.
+  2. **First-line Epinephrine IM immediately:** Administer **epinephrine
+     0.3 mg IM** into mid-anterolateral thigh right away (do NOT waste
+     time giving salbutamol first!), apply **high-flow O2 15 L/min via
+     NRB**, and keep supine/semi-reclined with warm blankets.
+  3. **Second-dose readiness & handover:** Assist with salbutamol MDI/
+     spacer only *after* epinephrine if wheezing persists; prepare second
+     epinephrine dose at 5 min if needed; deliver **ATMIST/SBAR handover**.
+- REAL-WORLD CLINICAL CONNECTION (FOR DEBRIEF ONLY):
+  * Cold-induced anaphylaxis is a recognized hazard in Canadian ice
+    arenas; lack of a food trigger does not exclude anaphylaxis when
+    hives, angioedema, and hypotension accompany wheezing.
+
