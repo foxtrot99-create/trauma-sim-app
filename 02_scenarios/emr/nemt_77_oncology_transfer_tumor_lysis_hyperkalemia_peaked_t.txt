@@ -1,0 +1,66 @@
+SCENARIO ID: nemt_77
+TITLE: Oncology Transfer - Tumor Lysis Syndrome vs. Chemo Fatigue
+TRACK: NEMT / Medical Transfer (EMR)
+DIFFICULTY: Advanced
+
+DISPATCH / INITIAL SCENE:
+You are transferring a 47-year-old male from an oncology day-unit to a
+step-down hotel lodge 24 hours after receiving his first cycle of
+chemotherapy for aggressive Burkitt lymphoma. En route, he develops
+severe muscle cramps, tingling around his mouth, palpitations, and
+profound weakness.
+
+INITIAL ASSESSMENT & VITALS:
+- Level of Consciousness: Alert, lethargic, anxious, complaining of
+  heavy limbs and skipped heartbeats
+- Airway: Patent, clear speech
+- Breathing: 22 breaths/min, unlabored, clear breath sounds
+- Circulation: Radial pulse 46 bpm, irregular with frequent pauses; skin
+  pale, cool, clammy; positive Chvostek sign (facial twitching when
+  tapping cheek)
+- Blood Pressure: 94/58 mmHg
+- SpO2: 96% on room air
+- Temperature: 37.2°C (99.0°F)
+- Pupils: 4 mm, equal and reactive
+- Blood Glucose: 5.4 mmol/L (97 mg/dL)
+
+HISTORY (SAMPLE):
+- Signs/Symptoms: Muscle cramps/spasms in hands and calves, perioral and
+  fingertip paresthesias, palpitations, nausea, minimal urine output
+  since last night.
+- Allergies: Sulfa drugs.
+- Medications: Allopurinol, ondansetron, dexamethasone.
+- Past Medical History: Newly diagnosed high-grade non-Hodgkin lymphoma
+  (high tumor burden).
+- Last Oral Intake: Sip of water 2 hours ago; vomited twice overnight.
+- Events Leading Up: Rapid chemotherapy-induced tumor cell lysis released
+  massive intracellular potassium, phosphate, and uric acid, causing
+  life-threatening hyperkalemia, hypocalcemia, and acute kidney injury.
+
+CLINICAL TRAPS & DIFFERENTIAL DIAGNOSIS:
+- Primary Trap: Attributing weakness, cramps, and nausea to routine
+  post-chemotherapy fatigue and dropping him off at a non-medical lodge,
+  missing imminent hyperkalemic cardiac arrest or hypocalcemic tetany.
+- Key Differentials: Tumor lysis syndrome (hyperkalemia + hypocalcemia),
+  chemotherapy-induced dehydration, acute myocardial infarction,
+  neutropenic sepsis, pulmonary embolism.
+
+EXPECTED EMR MANAGEMENT:
+1. Pull over immediately; place patient semi-Fowler's on the stretcher
+   and attach cardiac monitor / have defibrillator pads immediately
+   accessible due to high risk of ventricular fibrillation or asystole.
+2. Administer supplemental oxygen to maintain SpO2 >= 94% and obtain
+   serial blood pressures and pulse checks every 3 minutes.
+3. Do NOT give potassium-containing sports drinks or oral fluids if
+   nauseated; keep NPO in case of arrhythmia or airway compromise.
+4. Collect oncology discharge summary detailing tumor type and yesterday's
+   chemotherapy regimen.
+5. Upgrade immediately to emergent transport to the emergency department
+   and notify emergency services / triage of suspected tumor lysis
+   syndrome with bradyarrhythmia.
+
+OUTCOME / HANDOVER:
+Patient arrives at ED resuscitation bay conscious with irregular HR 44
+bpm, BP 90/54 mmHg, and severe hand carpopedal spasm. Handed over with
+SBAR noting Day-1 lymphoma chemo, oliguria, neuromuscular tetany, and
+bradyarrhythmia.
