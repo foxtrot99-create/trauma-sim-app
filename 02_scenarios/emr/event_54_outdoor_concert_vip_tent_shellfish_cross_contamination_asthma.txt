@@ -1,0 +1,56 @@
+SCENARIO ID: EMR-EVENT-54
+TITLE: Lakeside Jazz Festival - Catered Tent Severe Wheezing & Swelling
+SETTING: Waterfront park amphitheatre VIP tent, Sylvan Lake, AB (July
+evening, 19:50, 22°C (72°F), light wind; you are the solo standby EMR
+stationed 60 metres away with trauma bag, O2, suction, epinephrine
+auto-injectors, salbutamol MDI/spacer, BP cuff, and AED; ALS ambulance is
+12 minutes away)
+RESPONDER ROLE: Solo Event Standby Emergency Medical Responder (Alberta EMR Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 19:50, VIP tent security radios that a 26-year-old female guest is
+having a severe asthma attack after eating appetizers and her inhaler
+is not working. You arrive to find her leaning forward on a table in
+tripod position, visibly anxious, scratching her neck and forearms,
+with audible inspiratory and expiratory wheezing. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS & SAFETY: **ONGOING ALLERGEN EXPOSURE & TENT ACCESS:**
+  Catering trays of shrimp skewers and crab cakes sit on the table
+  beside her (cross-contaminated utensils used on vegetable platter);
+  narrow VIP tent exit flaps—assign security to clear pathway for EMS.
+- MECHANISM & INJURIES: **Severe anaphylaxis masquerading as refractory
+  asthma** following accidental shellfish cross-contamination (patient
+  has mild childhood asthma + known severe shellfish allergy, left her
+  personal EpiPen in her car).
+  * Hidden Pathology: Multi-system **anaphylactic shock** (respiratory
+    bronchospasm + laryngeal edema + cutaneous urticaria + progressive
+    vasodilatory hypotension). Salbutamol alone will NOT reverse
+    laryngeal edema or distributive shock!
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED):
+  * 0:00–3:00 min: Alert, terrified, speaking in 2-word phrases (GCS 15);
+    Airway: hoarse voice, mild lip/tongue swelling, tight inspiratory
+    and expiratory wheezes; RR 30/min; SpO2 90% on room air; HR 136 bpm
+    (thready); BP 92/56 mmHg; Skin: diffuse raised urticaria (hives) on
+    neck/chest/arms, flushed; Temp 36.9°C (98.4°F).
+  * Progression: Without **IM epinephrine 0.3 mg**, airway stridor
+    develops and BP plunges to 74/42 mmHg by 5:00 min. With prompt IM
+    epinephrine into anterolateral thigh, wheezing and BP begin
+    stabilizing within 3–4 minutes.
+- CRITICAL ALBERTA EMR INTERVENTIONS:
+  1. **Recognize anaphylaxis over isolated asthma:** Spot hives, lip
+     swelling, hoarseness, and hypotension alongside wheezing; call
+     **emergency services ALS** immediately.
+  2. **First-line Epinephrine IM FIRST:** Administer **epinephrine 0.3 mg
+     IM** into the mid-anterolateral thigh immediately (through light
+     clothing if needed), apply high-flow O2 15 L/min via NRB, and
+     position supine with legs elevated (or semi-reclined if breathing
+     worsens—NEVER stand her up!).
+  3. **Adjunct care & repeat dosing readiness:** Assist with salbutamol
+     MDI/spacer after epinephrine if wheezing persists; prepare second
+     epinephrine dose at 5 min if no improvement; deliver **ATMIST/SBAR
+     patch** to arriving ALS.
+- REAL-WORLD CLINICAL CONNECTION (FOR DEBRIEF ONLY):
+  * Fatalities in food-induced anaphylaxis are strongly linked to
+    mistaking anaphylactic bronchospasm for an asthma flare and delaying
+    intramuscular epinephrine.
