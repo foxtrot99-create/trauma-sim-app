@@ -1,0 +1,60 @@
+SCENARIO ID: EMR-EVENT-93
+TITLE: Flatwater Kayak Regatta - Paddler Capsizes After Bracing Stroke
+SETTING: Municipal rowing lake boat dock & boathouse bay (July morning,
+10:50, 23°C (73°F), sunny; you are the solo event standby EMR/EMT on the
+floating dock with trauma bag, O2, splints, slings, swathe bandages, BP
+cuff, AED, and blankets; ALS ambulance is 10 minutes away)
+RESPONDER ROLE: Solo Event Standby Emergency Medical Responder / EMT
+
+DISPATCH / INITIAL SCENE ALERT:
+At 10:50, safety boat volunteers tow a 24-year-old male sprint kayaker
+to the floating dock after he capsized while executing a hard high-brace
+paddle stroke in choppy wake. He climbs onto the dock shivering slightly,
+holding his left arm tightly adducted across his stomach in severe
+anterior shoulder pain, unable to rotate his arm outward. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS & SAFETY: **UNSTABLE FLOATING DOCK & REDUCTION TRAP:**
+  Assist patient safely off the narrow floating dock onto solid ground/
+  boathouse bench; **CRITICAL ORTHOPEDIC TRAP:** Never attempt forceful
+  field shoulder reduction! Furthermore, this is an uncommon **Posterior
+  Shoulder Dislocation** (arm locked in internal rotation across chest,
+  prominent posterior humeral head, flat anterior shoulder—often missed
+  if compared casually to common anterior dislocations!).
+- MECHANISM & INJURIES: High-force abduction/internal-rotation paddle
+  leveraging causing a **left posterior glenohumeral dislocation** (with
+  possible associated humeral neck/glenoid rim fracture).
+  * Hidden Pathology: **Left posterior shoulder dislocation** with
+    intact radial pulse and axillary nerve sensation ("regimental badge"
+    deltoid patch intact), severe muscle spasm, and zero external
+    rotation capability.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED):
+  * 0:00–3:00 min: Alert, in 8/10 sharp shoulder pain (GCS 15); Airway
+    patent; RR 20/min; SpO2 98% on room air; HR 108 bpm; BP 136/82 mmHg;
+    Left shoulder: flattened anterior contour, palpable fullness
+    posteriorly, arm locked in adduction and internal rotation across
+    abdomen; Neurovascular: radial pulse 2+, cap refill <2 sec, normal
+    finger sensation and lateral deltoid sensation; Temp 36.6°C (97.9°F).
+  * Progression: Attempting to force the forearm outward into a standard
+    horizontal sling causes agonizing pain and risks fracturing the
+    humeral head!
+- CRITICAL EMR / EMT INTERVENTIONS:
+  1. **Move off dock & check baseline neurovascular status (PMS):**
+     Guide patient onto stable bench on shore; assess and document
+     **radial pulse, capillary refill, finger motor/sensation, and
+     deltoid sensation** *before* splinting.
+  2. **Immobilize strictly IN POSITION FOUND (pillow/sling-and-swathe):**
+     Do NOT force external rotation or attempt reduction; pad the space
+     between his arm and chest wall with a **folded blanket/pillow** and
+     secure gently with a **sling and swathe** in the exact internally
+     rotated position found; apply wrapped cold pack over shoulder.
+  3. **Recheck PMS, warmth & transport handover:** Reverify distal pulse/
+     sensation *after* splinting, dry wet paddling shirt and wrap in
+     blanket, arrange transport via **emergency services** for X-ray and
+     sedated hospital reduction, and deliver **ATMIST/SBAR handover**.
+- REAL-WORLD CLINICAL CONNECTION (FOR DEBRIEF ONLY):
+  * Posterior shoulder dislocations occur in paddling sports, seizures,
+    and electric shocks; because the arm is locked internally across
+    the chest, forcing it into a standard outward sling causes severe
+    pain and bone damage.
+
