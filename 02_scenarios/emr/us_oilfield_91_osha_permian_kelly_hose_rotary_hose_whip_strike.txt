@@ -1,0 +1,24 @@
+SCENARIO ID: US-IND-91
+TITLE: Permian Drilling Rig - High-Pressure Rotary Kelly Hose Failure
+SETTING: Land drilling rig pad near Monahans, Texas (August afternoon, 98°F / 37°C, gusty wind; you are an industrial standby EMT-Basic stationed in a medic trailer 60 yards upwind; county ALS ambulance is 25 minutes out; Air Medical helicopter dispatch available)
+RESPONDER ROLE: Industrial Standby EMT-Basic (NREMT Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 14:55 while circulating drilling mud at 2,800 PSI, the 3-inch flexible rubber rotary (kelly) hose bursts near the standpipe gooseneck. Because its safety whip-check chain was corroded and snapped, the heavy steel-reinforced hose lashes violently across the rig floor, striking a 34-year-old mud-pump hand in the head and left chest before the driller shuts down the mud pumps. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: Residual pressurized mud standpipe + slick oil-based drilling mud across rig floor + overhead suspended swivel/kelly assembly (must confirm Driller shuts down mud pumps, bleeds standpipe pressure to 0 PSI, and locks out drawworks before stepping onto rig floor).
+- MECHANISM & INJURIES: High-energy whipping steel-reinforced rotary hose impact to left temporal/parietal head and left thorax despite hard hat.
+  * Hidden Pathology: **Severe blunt traumatic brain injury (GCS 7) with left epidural/subdural hematoma**, **left-sided flail chest (ribs 3–6) with underlying pulmonary contusion**, and **suspected cervical spine fracture**.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Unresponsive to voice, localizes/flexes abnormally to pain (GCS 7 — E1 V2 M4); snoring airway with blood-tinged sputum; paradoxical inward chest wall movement on left thorax; RR 28/min, irregular; SpO2 83% on room air; HR 62 bpm (inappropriately slow relative to trauma); BP 168/96 mmHg (early Cushing triad!); Pupils: left 6 mm fixed/dilated, right 3 mm sluggish; Skin warm, clammy.
+  * Progression: **Secondary hypoxic brain injury + cerebral herniation** within 6–8 minutes if **jaw-thrust + OPA + gentle BVM ventilation with 15 LPM 100% O2** (maintaining SpO2 >= 95% and avoiding hyperventilation unless active herniation per protocol), **full spinal immobilization with 30-degree head-of-bed tilt**, and **Air Medical helicopter** launch are delayed!
+- CRITICAL EMT-BASIC INTERVENTIONS:
+  1. **Scene safety & Air Medical FIRST:** Confirm mud pump shutoff, zero standpipe pressure, and overhead lock-out with Driller; immediately call emergency services for **Air Medical helicopter + ALS** flagging **GCS 7 head trauma with blown left pupil and flail chest**.
+  2. **Immediate Airway & Assisted Ventilation:** Hold manual **cervical spine stabilization**; open airway with **modified jaw-thrust**, suction blood/mud from mouth, insert an **oropharyngeal airway (OPA)**, and assist shallow/flail respirations with **BVM + 15 LPM 100% O2** (gentle tidal volumes, targeting SpO2 >= 95%, avoiding excessive rate unless directed by medical control).
+  3. **Spinal & ICP Positioning:** Log-roll/scoop cleanly onto a padded long spine board / vacuum mattress with rigid C-collar; elevate head of board/stretcher 30 degrees (maintaining neutral spine alignment) to reduce intracranial pressure.
+  4. **Monitoring & Handover:** Check blood glucose (rule out hypoglycemia), monitor GCS, pupils, and Cushing vitals every 3 minutes inside air-conditioned medic trailer, and transmit structured **MIST/SBAR** to arriving flight paramedic crew.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: OSHA Oil & Gas Well Drilling Investigation — Rotary Kelly Hose Whip Fatality (Permian Basin, Texas; aligned with OSHA Well Drilling eTool — High-Pressure Mud & Rotary Hose Hazards).
+  * What Happened: A high-pressure rotary hose ruptured during drilling mud circulation; the safety chain failed to hold the hose end, allowing the heavy hose to whip across the rig floor and strike a crewmember.
+  * Actual Outcome: The worker suffered fatal craniocerebral and thoracic trauma. OSHA cited failure to inspect high-pressure mud hoses, corroded safety restraint chains, and lack of secondary snubbing lines.
