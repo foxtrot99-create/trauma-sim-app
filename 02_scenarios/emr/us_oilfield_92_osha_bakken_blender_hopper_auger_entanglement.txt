@@ -1,0 +1,24 @@
+SCENARIO ID: US-IND-92
+TITLE: Bakken Frac Spread - Sand Blender Hopper Auger Entanglement
+SETTING: Multi-well hydraulic fracturing pad near Watford City, North Dakota (October afternoon, 38°F / 3°C, brisk wind; you are an industrial standby EMT-Basic stationed in a heated medic truck 60 yards upwind; county ALS ambulance is 30 minutes out; Air Medical helicopter dispatch available)
+RESPONDER ROLE: Industrial Standby EMT-Basic (NREMT Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 16:10 during a hydraulic fracturing stage, a sand-feed gate jams on the frac blender tub. A 26-year-old blender tender climbs onto the unguarded grating over the hopper to prod bridged sand with a shovel; his boot slips through a missing grate section, catching his right lower leg in the rotating steel auger screw before the operator hits the emergency stop. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: Energized hydraulic blender augers + silica dust cloud + 38°F (3°C) cold exposure (must confirm Frac Van Supervisor hits Emergency Stop, locks out/tags out hydraulic drive power to the blender augers, and shunts proppant feed before anyone climbs onto the blender deck).
+- MECHANISM & INJURIES: High-torque rotating steel auger crush and traumatic avulsion of right lower extremity below the knee.
+  * Hidden Pathology: **Traumatic near-complete right below-knee amputation / mangled lower leg** with severe popliteal/tibial arterial hemorrhage, **crush syndrome / rhabdomyolysis risk**, and **acute hemorrhagic shock**.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Alert, pale, screaming in agonizing leg pain (GCS 14 — E4 V4 M6); RR 30/min, shallow; SpO2 90% on room air; HR 144 bpm (weak thready radial); BP 76/42 mmHg; Right leg: lower leg severely mangled and trapped against stopped auger flight with **bright red pulsatile bleeding** soaking FR pants; Temp 35.8°C (96.4°F).
+  * Progression: Rapid **exsanguinating arterial hemorrhage**—if **windlass tourniquet high and tight on right thigh** is not applied immediately (even before technical extrication from the auger!), BP crashes below 50/26 mmHg and patient arrests at 6:30 min.
+- CRITICAL EMT-BASIC INTERVENTIONS:
+  1. **Scene safety & Air Medical FIRST:** Confirm hydraulic auger Lockout/Tagout with Frac Supervisor before climbing onto blender deck; immediately call emergency services for **Air Medical helicopter + ALS + Technical Rescue** (for auger reverse/cutting extrication).
+  2. **Immediate X (Exsanguinating Hemorrhage):** Cut away FR coveralls/jeans over right thigh while patient is still being freed and apply a **windlass tourniquet high and tight on the right thigh** until all bright red bleeding stops completely; write exact application time on patient's forehead/tourniquet strap.
+  3. **Airway, Breathing & Extrication Support:** Apply **15 LPM O2 via non-rebreather mask** immediately; cover patient with warm thermal blankets on the blender deck during extrication to prevent 38°F hypothermia.
+  4. **Post-Extrication Care & Handover:** Once freed from the auger, dress the mangled stump/leg with bulky sterile trauma dressings, immobilize on a padded board/vacuum mattress inside the heated medic truck, attach **AED pads** proactively (reperfusion hyperkalemia risk), and transmit structured **MIST/SBAR** to arriving flight crew.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: OSHA Oil & Gas Well Stimulation Investigation — Frac Blender Hopper Auger Entanglement & Amputation (Bakken Field, North Dakota; aligned with OSHA Oil & Gas Well Servicing eTool — Machine Guarding & Lockout/Tagout).
+  * What Happened: A frac crewmember stepped over an unguarded opening on a sand blender hopper to clear bridged proppant while the augers were running and became entangled in the rotating screw conveyor.
+  * Actual Outcome: The worker suffered a catastrophic traumatic lower-extremity amputation requiring emergency air medevac. OSHA cited missing machine guarding over blender hoppers and failure to enforce Lockout/Tagout prior to clearing jams.
