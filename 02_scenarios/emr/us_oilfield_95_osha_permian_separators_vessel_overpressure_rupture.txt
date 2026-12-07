@@ -1,0 +1,24 @@
+SCENARIO ID: US-IND-95
+TITLE: Permian Production Battery - Two-Phase Gas Separator Overpressure Rupture
+SETTING: Oil and gas production separator battery near Orla, Texas (November afternoon, 56°F / 13°C, brisk wind; you are an industrial standby EMT-Basic stationed in a medic truck 80 yards upwind; county ALS ambulance is 35 minutes out; Air Medical helicopter dispatch available)
+RESPONDER ROLE: Industrial Standby EMT-Basic (NREMT Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 15:05, a hydrate ice plug blocks the pressure-relief valve discharge line on a high-pressure two-phase oil/gas separator vessel. The steel pressure vessel ruptures along its longitudinal weld seam, launching heavy steel shrapnel across the battery and igniting a condensate flash fire that hurls a 41-year-old production technician 18 feet into a containment wall. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: Active condensate fire inside containment berm + toxic H2S/hydrocarbon smoke + shrapnel hazard + 56°F (13°C) windchill (must stage upwind at cold zone perimeter, confirm Production Operator triggers remote wellhead Emergency Shutdown, and verify zero H2S/LEL before entering containment area).
+- MECHANISM & INJURIES: High-pressure vessel rupture blast wave + flying steel shrapnel impact + 18-foot blunt impact against concrete containment wall.
+  * Hidden Pathology: **Sucking/open right lateral chest wound from steel shrapnel**, **closed unstable pelvic fracture**, **18% TBSA flash burns** to face and forearms, and **suspected cervical/lumbar spinal trauma**.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Responsive to voice/pain, groaning in severe chest and pelvic pain (GCS 13 — E3 V4 M6); audible bubbling/sucking air from a 4 cm jagged wound on right lateral chest; RR 32/min, shallow; SpO2 83% on room air; HR 142 bpm (weak thready radial); BP 80/46 mmHg; Lung sounds: **absent on right side**, clear on left; Pelvis: widened/tender on single gentle visual/palpation check; Skin cold, pale, diaphoretic.
+  * Progression: Combined **tension/open pneumothorax + pelvic hemorrhagic shock + hypothermia**—if **vented chest seal**, **15 LPM O2 (NRB)**, **commercial pelvic binder**, and immediate **Air Medical helicopter** launch are delayed past 6 minutes, BP drops to 54/30 mmHg and patient arrests at 9:00 min.
+- CRITICAL EMT-BASIC INTERVENTIONS:
+  1. **Scene safety & Air Medical FIRST:** Confirm remote wellhead ESD and zero H2S/LEL before entering containment berm; immediately call emergency services for **Air Medical helicopter + ALS**.
+  2. **Immediate XABCDE & Open Chest Wound:** Hold manual **cervical spine stabilization**; expose chest and apply a **commercial vented chest seal** over the right lateral sucking chest wound during exhalation; apply **15 LPM O2 via non-rebreather mask** immediately.
+  3. **Pelvic & Spinal Stabilization:** Center a **commercial pelvic binder** directly over the greater trochanters, tighten firmly, and bind knees/ankles together (do NOT rock pelvis!); log-roll/scoop cleanly onto a padded long spine board / vacuum mattress with C-collar.
+  4. **Burn, Warmth & Handover:** Cover facial/forearm flash burns with **clean, dry sterile burn sheets**, move inside heated medic truck, wrap aggressively in warm blankets, monitor chest seal (burp if tension signs develop), and transmit structured **MIST/SBAR** to arriving flight paramedic crew.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: OSHA & CSB Oil & Gas Production Facility Investigation — Pressurized Separator Vessel Rupture (Permian Basin, Texas; aligned with CSB/OSHA Pressure Vessel Integrity & Hydrate Blockage Advisories).
+  * What Happened: Hydrate formation plugged the pressure-relief path on a field gas-liquid separator during cold weather while incoming wellhead pressure exceeded the vessel's corroded shell rating, causing a catastrophic rupture.
+  * Actual Outcome: The production technician suffered fatal blast, shrapnel, and blunt force injuries. OSHA cited lack of periodic ultrasonic vessel wall thickness testing and unprotected relief-valve discharge piping.
