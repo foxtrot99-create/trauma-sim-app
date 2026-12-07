@@ -1,0 +1,56 @@
+SCENARIO ID: EMR-EVENT-82
+TITLE: Autumn Harvest Festival - Passenger Run Over by Hayride Wagon
+SETTING: Rural farm orchard tractor-hayride trail (October afternoon,
+15:10, 14°C (57°F), breezy; you are the solo event standby EMR/EMT in a
+medical utility vehicle with trauma bag, O2, suction, pelvic binder,
+scoop stretcher, traction splint, AED, and blankets; ALS ambulance is 15
+minutes away)
+RESPONDER ROLE: Solo Event Standby Emergency Medical Responder / EMT
+
+DISPATCH / INITIAL SCENE ALERT:
+At 15:10, festival staff radio that a 39-year-old female fell off the
+side of a slow-moving flatbed hayride wagon while reaching for her
+dropped phone, and the rear wagon wheel rolled across her lower hips
+before the tractor stopped. She is lying supine on the dirt trail,
+groaning in severe groin and lower back pain. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS & SAFETY: **TRACTOR & CROWD SAFETY:** Confirm tractor
+  engine is shut off with parking brake set and wheels chocked; clear
+  hayride passengers back; **CRITICAL PELVIC TRAP:** Never "rock" or
+  press down hard on an unstable pelvis—one gentle palpation or visual
+  instability is enough to apply a **pelvic binder**!
+- MECHANISM & INJURIES: High-force crush/roll-over mechanism across the
+  pelvic ring.
+  * Hidden Pathology: Unstable **open-book pelvic fracture** with massive
+    retroperitoneal venous/arterial hemorrhage (can hide 1,500–2,500 mL
+    of blood inside the pelvis with zero external bleeding!) + early
+    decompensated hemorrhagic shock.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED):
+  * 0:00–3:00 min: Alert, pale, restless, in 10/10 pelvic/groin pain
+    (GCS 15); Airway patent; RR 26/min; SpO2 95% on room air; HR 136
+    bpm (thready); **BP 88/52 mmHg**; Pelvis: externally rotated lower
+    limbs, severe pubic symphysis/iliac crest tenderness; Abdomen soft,
+    lower tenderness; Skin pale, cold, diaphoretic; Temp 36.2°C (97.2°F).
+  * Progression: Without early circumferential **pelvic binder** at the
+    level of the **greater trochanters** and hypothermia prevention, BP
+    drops to 70/40 mmHg by 6:00 min with declining mentation!
+- CRITICAL EMR / EMT INTERVENTIONS:
+  1. **Scene safety & immediate ALS trauma activation:** Verify tractor
+     stopped/chocked; call **emergency services ALS** immediately for
+     major trauma/blood resuscitation.
+  2. **Pelvic binder placement (greater trochanters!) & leg binding:**
+     Avoid repeated pelvic springing; apply a commercial **pelvic binder
+     (or folded sheet sling) centered over the greater trochanters**
+     (NOT high on the waist/iliac crests!), tie knees/ankles together
+     gently to reduce internal pelvic volume, and use a **scoop stretcher**
+     rather than rolling if moving.
+  3. **High-flow O2, aggressive warmth & handover:** Apply 15 L/min O2
+     via NRB, insulate from cold ground with blankets (lethal triad
+     prevention), monitor vitals q3min, and deliver **ATMIST/SBAR
+     handover**.
+- REAL-WORLD CLINICAL CONNECTION (FOR DEBRIEF ONLY):
+  * Unstable pelvic fractures cause life-threatening hidden internal
+    bleeding; placing a binder directly over the greater trochanters
+    closes the pelvic ring and stabilizes blood clots.
+
