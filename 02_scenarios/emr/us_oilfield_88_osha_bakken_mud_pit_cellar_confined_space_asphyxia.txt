@@ -1,0 +1,24 @@
+SCENARIO ID: US-IND-88
+TITLE: Bakken Drilling Pad - Enclosed Mud Pit & Well Cellar Oxygen Deficiency
+SETTING: Enclosed winterized mud-tank building on a drilling rig near Williston, North Dakota (February morning, -6°F / -21°C, 25-knot wind; you are an industrial standby EMT-Basic stationed in a heated medic trailer 50 yards upwind; county ALS ambulance is 33 minutes out; Air Medical helicopter dispatch available)
+RESPONDER ROLE: Industrial Standby EMT-Basic (NREMT Scope)
+
+DISPATCH / INITIAL SCENE ALERT:
+At 06:40 during winter circulation of oil-based drilling mud inside an enclosed, heated mud-tank house, a 33-year-old mud logger climbs down into the sub-floor mud cellar pit to clear a plugged suction screen and collapses face-down onto the grating. A derrickhand yells over the radio that he is going down the ladder to grab him. What do you do?
+
+HIDDEN GROUND TRUTH (REVEAL ONLY THROUGH SENSORY ACTIONS):
+- SCENE HAZARDS: **Oxygen-deficient (<11% O2) and hydrocarbon/H2S vapor-laden confined space** inside enclosed winterized mud house + toxic diesel-base mud fumes + -6°F (-21°C) extreme subzero outdoor cold (must IMMEDIATELY stop the derrickhand via radio from entering without SCBA! Must wait for SCBA-equipped rig rescue crew with tripod/winch to extract victim to clean upwind medic trailer).
+- MECHANISM & INJURIES: Acute confined-space hypoxia / hydrocarbon-mud vapor narcosis causing rapid loss of consciousness and face-down collapse onto steel pit grating.
+  * Hidden Pathology: **Acute hypoxic respiratory arrest / coma (GCS 3)** with preserved pulse initially, **hydrocarbon aspiration pneumonitis** (mud around mouth/nose), and **moderate hypothermia (34.8°C / 94.6°F)** once brought through -6°F air.
+- BASELINE & PROGRESSIVE VITALS (REVEAL ONLY WHEN EXPLICITLY ASSESSED WITH TOOLS):
+  * 0:00–3:00 min: Unresponsive (GCS 3 — E1 V1 M1) once hoisted out by SCBA rescue crew and brought inside heated medic trailer; **apneic (0 breaths/min)** with mud/secretions in mouth; Carotid pulse **present at 114 bpm (weak)**; SpO2 66% on room air; BP 90/54 mmHg; Skin cyanotic, cold; Temp 34.8°C (94.6°F).
+  * Progression: **Hypoxic cardiac arrest** within 3 minutes if **immediate suctioning, OPA, and BVM ventilation with 100% O2 (15 LPM)** are delayed—plus second-victim fatality if you fail to stop the unmasked derrickhand from entering the pit!
+- CRITICAL EMT-BASIC INTERVENTIONS:
+  1. **Scene safety FIRST (Prevent Second Rescuer Fatality):** Immediately order the derrickhand via radio **DO NOT enter the pit without SCBA**; activate site confined-space SCBA rescue team and call emergency services for **Air Medical helicopter + ALS**.
+  2. **Immediate Airway Clearance & Rescue Breathing:** Once SCBA rescue brings patient into heated medic trailer, hold manual C-spine/jaw-thrust, clear drilling mud from mouth aggressively with **rigid Yankauer suction**, insert an **oropharyngeal airway (OPA)**, and start **BVM ventilations at 10–12 breaths/min with 15 LPM 100% O2** (using HEPA/one-way valve).
+  3. **Decontamination & Rewarming:** Cut away mud-saturated winter coveralls (prevents ongoing hydrocarbon vapor off-gassing and evaporative heat loss), apply **AED pads** proactively, and wrap aggressively in heated blankets.
+  4. **Reassessment & Handover:** Recheck carotid pulse and SpO2 every 2 minutes; transition to 15 LPM NRB once spontaneous breathing resumes and transmit structured **MIST/SBAR** to arriving flight crew.
+- REAL-WORLD HISTORICAL REFERENCE (FOR DEBRIEF ONLY):
+  * Incident: OSHA Oil & Gas Well Drilling Investigation — Enclosed Mud House / Cellar Confined-Space Asphyxiation (Williston Basin, North Dakota; aligned with OSHA Confined Spaces in Oil & Gas Drilling Advisories).
+  * What Happened: Heavy hydrocarbon vapors from heated oil-based drilling mud displaced oxygen inside a winterized mud cellar pit; a worker entered without atmospheric testing or ventilation and collapsed, followed by an unmasked would-be rescuer.
+  * Actual Outcome: Both workers suffered fatal/critical hypoxic asphyxiation. OSHA cited failure to treat enclosed mud cellars as permit-required confined spaces with continuous gas monitoring and mechanical ventilation.
