@@ -147,6 +147,7 @@ else:
         with st.expander("📜 View Full Scenario Transcript", expanded=False):
             for m in st.session_state.msgs[:-1]:
                 st.chat_message(m["role"], avatar="🩺" if m["role"] == "assistant" else "🧑‍⚕️").markdown(m["content"])
+        st.markdown('<div id="debrief-top"></div>', unsafe_allow_html=True)
         st.chat_message("assistant", avatar="🩺").markdown(st.session_state.msgs[-1]["content"])
     else:
         for m in st.session_state.msgs:
