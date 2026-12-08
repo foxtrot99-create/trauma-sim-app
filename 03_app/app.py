@@ -123,6 +123,7 @@ if not st.session_state.get("active"):
         begin_case(api_key.strip(), model, models, m_reg, m_scope, m_stg, random.choice(m_paths))
         st.rerun()
     st.link_button("💬 Send Feedback / Request Scenarios", FEEDBACK_URL, use_container_width=True)
+    st.info("📱 **On your phone?** Tap **Share** (iPhone) or **⋮ Menu** (Android) and select **Add to Home Screen** to install TrauMax as an app.")
 else:
     done = st.session_state.get("debriefed", False)
     typed = None if done else st.chat_input("State your exact actions, assessments, and tools...", key="main_chat_input")
